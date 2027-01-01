@@ -11688,28 +11688,28 @@
           "bern": {
             "bern-minster": {
               "file": "landmarks/europe/western-europe/switzerland/bern/bern-minster.png",
-              "width": 25,
+              "width": 23,
               "height": 34
             },
             "federal-palace-of-switzerland": {
               "file": "landmarks/europe/western-europe/switzerland/bern/federal-palace-of-switzerland.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 18
             },
             "nydegg-church": {
               "file": "landmarks/europe/western-europe/switzerland/bern/nydegg-church.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 24
             },
             "wankdorf-stadium": {
               "file": "landmarks/europe/western-europe/switzerland/bern/wankdorf-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "zytglogge": {
               "file": "landmarks/europe/western-europe/switzerland/bern/zytglogge.png",
-              "width": 13,
-              "height": 44
+              "width": 9,
+              "height": 30
             }
           }
         }
