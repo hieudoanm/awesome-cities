@@ -10912,27 +10912,27 @@
             "arena-kombetare": {
               "file": "landmarks/europe/southern-europe/albania/tirana/arena-kombetare.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "clock-tower-of-tirana": {
               "file": "landmarks/europe/southern-europe/albania/tirana/clock-tower-of-tirana.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 36
             },
             "et-hem-bey-mosque": {
               "file": "landmarks/europe/southern-europe/albania/tirana/et-hem-bey-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 22,
+              "height": 23
             },
             "pyramid-of-tirana": {
               "file": "landmarks/europe/southern-europe/albania/tirana/pyramid-of-tirana.png",
-              "width": 49,
-              "height": 25
+              "width": 27,
+              "height": 20
             },
             "resurrection-cathedral-tirana": {
               "file": "landmarks/europe/southern-europe/albania/tirana/resurrection-cathedral-tirana.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 24
             }
           }
         },
