@@ -7621,30 +7621,30 @@
             }
           },
           "chittagong": {
-            "bayazid-bostami-shrine": {
-              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/bayazid-bostami-shrine.png",
-              "width": 31,
+            "chittagong-court-building": {
+              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/chittagong-court-building.png",
+              "width": 37,
               "height": 27
-            },
-            "bir-shrestho-flight-lieutenant-matiur-rahman-cricket-stadium": {
-              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/bir-shrestho-flight-lieutenant-matiur-rahman-cricket-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "ethnological-museum-chittagong": {
-              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/ethnological-museum-chittagong.png",
-              "width": 27,
-              "height": 15
             },
             "guliakhali-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/guliakhali-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 29,
+              "height": 31
+            },
+            "ethnological-museum-chittagong": {
+              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/ethnological-museum-chittagong.png",
+              "width": 33,
+              "height": 16
             },
             "ma-aziz-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/ma-aziz-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 14
+            },
+            "bayazid-bostami-shrine": {
+              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/bayazid-bostami-shrine.png",
+              "width": 33,
+              "height": 26
             }
           },
           "dhaka": {
