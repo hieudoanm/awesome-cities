@@ -10707,27 +10707,27 @@
             "hallgrimskirkja": {
               "file": "landmarks/europe/northern-europe/iceland/reykjavik/hallgrimskirkja.png",
               "width": 19,
-              "height": 40
+              "height": 31
             },
             "harpa-concert-hall": {
               "file": "landmarks/europe/northern-europe/iceland/reykjavik/harpa-concert-hall.png",
-              "width": 39,
-              "height": 23
+              "width": 28,
+              "height": 13
             },
             "laugardalsvollur": {
               "file": "landmarks/europe/northern-europe/iceland/reykjavik/laugardalsvollur.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "perlan": {
               "file": "landmarks/europe/northern-europe/iceland/reykjavik/perlan.png",
-              "width": 29,
-              "height": 26
+              "width": 21,
+              "height": 18
             },
             "sun-voyager": {
               "file": "landmarks/europe/northern-europe/iceland/reykjavik/sun-voyager.png",
-              "width": 14,
-              "height": 22
+              "width": 29,
+              "height": 10
             }
           }
         },
