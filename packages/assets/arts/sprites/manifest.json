@@ -4318,28 +4318,28 @@
           "liupanshui": {
             "duge-bridge": {
               "file": "landmarks/asia/east-asia/china/liupanshui/duge-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 24,
+              "width": 33
             },
             "guizhou-third-front-construction-museum": {
               "file": "landmarks/asia/east-asia/china/liupanshui/guizhou-third-front-construction-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 12,
+              "width": 27
             },
             "minghu-rainbow-bridge": {
               "file": "landmarks/asia/east-asia/china/liupanshui/minghu-rainbow-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 17,
+              "width": 31
             },
-            "zangkejiang-bridge": {
-              "file": "landmarks/asia/east-asia/china/liupanshui/zangkejiang-bridge.png",
-              "width": 41,
-              "height": 21
+            "wumeng-grassland": {
+              "file": "landmarks/asia/east-asia/china/liupanshui/wumeng-grassland.png",
+              "height": 30,
+              "width": 31
             },
-            "zongqihe-bridge": {
-              "file": "landmarks/asia/east-asia/china/liupanshui/zongqihe-bridge.png",
-              "width": 41,
-              "height": 21
+            "yushe-national-forest-park": {
+              "file": "landmarks/asia/east-asia/china/liupanshui/yushe-national-forest-park.png",
+              "height": 19,
+              "width": 29
             }
           },
           "liuzhou": {
