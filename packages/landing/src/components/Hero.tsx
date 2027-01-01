@@ -1,6 +1,6 @@
 import { PiArrowRight, PiCity, PiDownloadSimple } from 'react-icons/pi';
 import { CitySkylineVisual } from '@/components/CitySkylineVisual';
-import { GITHUB, MACOS_ZIP } from '@/lib/links';
+import { GITHUB, MACOS_DMG } from '@/lib/links';
 import Reveal from './Reveal';
 
 const STATS: Array<[string, string]> = [
@@ -27,7 +27,7 @@ export const Hero = () => (
             pixels. Native, offline, no accounts. The artwork is the app.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href={MACOS_ZIP} className="btn btn-primary btn-lg">
+            <a href={MACOS_DMG} className="btn btn-primary btn-lg">
               <PiDownloadSimple className="h-5 w-5" />
               Download for macOS
             </a>

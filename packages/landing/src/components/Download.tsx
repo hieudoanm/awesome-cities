@@ -4,7 +4,7 @@ import {
   PiDownloadSimple,
   PiInfo,
 } from 'react-icons/pi';
-import { MACOS_ZIP, RELEASES } from '@/lib/links';
+import { MACOS_DMG, RELEASES } from '@/lib/links';
 import Reveal from './Reveal';
 
 export const Download = () => (
@@ -26,12 +26,12 @@ export const Download = () => (
               <PiAppleLogo className="h-7 w-7" />
               <h3 className="m-0 text-xl font-semibold">macOS</h3>
               <p className="text-base-content/60 m-0 text-sm">
-                macOS 13 or newer, Apple Silicon and Intel. Unzip, drag to
-                Applications, and a skyline appears next to your clock.
+                macOS 13 or newer, Apple Silicon and Intel. Open the dmg, drag
+                to Applications, and a skyline appears next to your clock.
               </p>
-              <a href={MACOS_ZIP} className="btn btn-primary mt-4">
+              <a href={MACOS_DMG} className="btn btn-primary mt-4">
                 <PiDownloadSimple className="h-5 w-5" />
-                Download zip
+                Download dmg
               </a>
             </div>
           </article>
