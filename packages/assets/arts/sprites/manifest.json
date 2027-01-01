@@ -13649,28 +13649,28 @@
           "buenos-aires": {
             "casa-rosada": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/casa-rosada.png",
-              "width": 41,
-              "height": 28
+              "width": 30,
+              "height": 15
             },
             "la-bombonera": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/la-bombonera.png",
-              "width": 44,
-              "height": 27
+              "width": 26,
+              "height": 25
             },
             "obelisco-de-buenos-aires": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/obelisco-de-buenos-aires.png",
-              "width": 13,
-              "height": 35
+              "width": 7,
+              "height": 39
             },
             "puente-de-la-mujer": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/puente-de-la-mujer.png",
-              "width": 41,
-              "height": 21
+              "width": 27,
+              "height": 24
             },
             "teatro-colon": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/teatro-colon.png",
-              "width": 39,
-              "height": 23
+              "width": 27,
+              "height": 17
             }
           },
           "cordoba": {
