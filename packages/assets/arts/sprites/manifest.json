@@ -11228,28 +11228,28 @@
           "san-marino": {
             "basilica-di-san-marino": {
               "file": "landmarks/europe/southern-europe/san-marino/san-marino/basilica-di-san-marino.png",
-              "width": 37,
-              "height": 34
+              "width": 25,
+              "height": 16
             },
             "cesta-tower": {
               "file": "landmarks/europe/southern-europe/san-marino/san-marino/cesta-tower.png",
-              "width": 33,
-              "height": 26
+              "width": 23,
+              "height": 28
             },
             "guaita": {
               "file": "landmarks/europe/southern-europe/san-marino/san-marino/guaita.png",
-              "width": 33,
-              "height": 26
+              "width": 23,
+              "height": 23
             },
             "montale-tower": {
               "file": "landmarks/europe/southern-europe/san-marino/san-marino/montale-tower.png",
-              "width": 33,
-              "height": 26
+              "width": 23,
+              "height": 20
             },
             "palazzo-pubblico-san-marino": {
               "file": "landmarks/europe/southern-europe/san-marino/san-marino/palazzo-pubblico-san-marino.png",
-              "width": 41,
-              "height": 28
+              "width": 23,
+              "height": 25
             }
           }
         },
