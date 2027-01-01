@@ -10532,28 +10532,28 @@
           "bratislava": {
             "bratislava-castle": {
               "file": "landmarks/europe/eastern-europe/slovakia/bratislava/bratislava-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 29,
+              "height": 21
             },
             "michael-s-gate": {
               "file": "landmarks/europe/eastern-europe/slovakia/bratislava/michael-s-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 9,
+              "height": 28
             },
             "slovak-national-theatre": {
               "file": "landmarks/europe/eastern-europe/slovakia/bratislava/slovak-national-theatre.png",
-              "width": 27,
+              "width": 29,
               "height": 15
             },
             "st-martin-s-cathedral-bratislava": {
               "file": "landmarks/europe/eastern-europe/slovakia/bratislava/st-martin-s-cathedral-bratislava.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 31
             },
             "ufo-bridge": {
               "file": "landmarks/europe/eastern-europe/slovakia/bratislava/ufo-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 29,
+              "height": 28
             }
           }
         },
