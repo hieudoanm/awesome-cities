@@ -8111,30 +8111,30 @@
             }
           },
           "kanpur": {
-            "allen-forest-zoo-gate": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/allen-forest-zoo-gate.png",
-              "width": 31,
-              "height": 21
-            },
-            "green-park-stadium": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/green-park-stadium.png",
-              "width": 29,
-              "height": 16
+            "kanpur-memorial-church": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-memorial-church.png",
+              "width": 27,
+              "height": 39
             },
             "jk-temple-kanpur": {
               "file": "landmarks/asia/southern-asia/india/kanpur/jk-temple-kanpur.png",
-              "width": 31,
-              "height": 27
+              "width": 29,
+              "height": 43
             },
-            "kanpur-memorial-church": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-memorial-church.png",
-              "width": 19,
-              "height": 40
+            "green-park-stadium": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/green-park-stadium.png",
+              "width": 31,
+              "height": 20
+            },
+            "allen-forest-zoo-gate": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/allen-forest-zoo-gate.png",
+              "width": 29,
+              "height": 19
             },
             "kanpur-sangrahalaya-museum": {
               "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-sangrahalaya-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 28
             }
           },
           "kolkata": {
