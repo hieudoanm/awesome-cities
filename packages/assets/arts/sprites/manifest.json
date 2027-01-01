@@ -983,7 +983,7 @@
             "kanmon-bridge": {
               "file": "landmarks/asia/east-asia/japan/kitakyushu/kanmon-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "kokura-castle": {
               "file": "landmarks/asia/east-asia/japan/kitakyushu/kokura-castle.png",
@@ -995,7 +995,7 @@
             "akashi-kaikyo-bridge": {
               "file": "landmarks/asia/east-asia/japan/kobe/akashi-kaikyo-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "kobe-mosque": {
               "file": "landmarks/asia/east-asia/japan/kobe/kobe-mosque.png",
@@ -1132,7 +1132,7 @@
             "dong-nai-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/bien-hoa/dong-nai-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "can-tho": {
@@ -1144,7 +1144,7 @@
             "can-tho-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "can-tho-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-museum.png",
@@ -1176,7 +1176,7 @@
             "han-river-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/da-nang/han-river-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "museum-of-cham-sculpture": {
               "file": "landmarks/asia/southeast-asia/vietnam/da-nang/museum-of-cham-sculpture.png",
@@ -1186,14 +1186,14 @@
             "thuan-phuoc-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/da-nang/thuan-phuoc-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "hai-phong": {
             "binh-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/binh-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/du-hang-pagoda.png",
@@ -1220,7 +1220,7 @@
             "binh-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/binh-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/du-hang-pagoda.png",
@@ -1252,7 +1252,7 @@
             "long-bien-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/long-bien-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "temple-of-literature": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/temple-of-literature.png",
@@ -1331,14 +1331,14 @@
             "truong-tien-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/truong-tien-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "thanh-hoa": {
             "ham-rong-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/thanh-hoa/ham-rong-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "ho-citadel": {
               "file": "landmarks/asia/southeast-asia/vietnam/thanh-hoa/ho-citadel.png",
@@ -1365,7 +1365,7 @@
             "ben-thuy-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/vinh/ben-thuy-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "hong-son-temple": {
               "file": "landmarks/asia/southeast-asia/vietnam/vinh/hong-son-temple.png",
@@ -1794,22 +1794,434 @@
     },
     "europe": {
       "eastern-europe": {
-        "russia": {
-          "chelyabinsk": {
-            "traktor-ice-arena": {
-              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/traktor-ice-arena.png",
+        "belarus": {
+          "minsk": {
+            "church-of-saints-simon-and-helena": {
+              "file": "landmarks/europe/eastern-europe/belarus/minsk/church-of-saints-simon-and-helena.png",
+              "width": 19,
+              "height": 40
+            },
+            "holy-spirit-cathedral-minsk": {
+              "file": "landmarks/europe/eastern-europe/belarus/minsk/holy-spirit-cathedral-minsk.png",
+              "width": 25,
+              "height": 34
+            },
+            "island-of-tears-chapel": {
+              "file": "landmarks/europe/eastern-europe/belarus/minsk/island-of-tears-chapel.png",
+              "width": 19,
+              "height": 40
+            },
+            "minsk-arena": {
+              "file": "landmarks/europe/eastern-europe/belarus/minsk/minsk-arena.png",
               "width": 29,
               "height": 16
             },
-            "yunost-sport-palace": {
-              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/yunost-sport-palace.png",
+            "national-library-of-belarus": {
+              "file": "landmarks/europe/eastern-europe/belarus/minsk/national-library-of-belarus.png",
+              "width": 15,
+              "height": 36
+            }
+          }
+        },
+        "bulgaria": {
+          "plovdiv": {
+            "alyosha-monument": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/plovdiv/alyosha-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "ancient-theatre-of-philippopolis": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/plovdiv/ancient-theatre-of-philippopolis.png",
+              "width": 27,
+              "height": 15
+            },
+            "dzhumaya-mosque": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/plovdiv/dzhumaya-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "plovdiv-roman-stadium": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/plovdiv/plovdiv-roman-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-marina-church-plovdiv": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/plovdiv/st-marina-church-plovdiv.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "sofia": {
+            "alexander-nevsky-cathedral-sofia": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/sofia/alexander-nevsky-cathedral-sofia.png",
+              "width": 25,
+              "height": 34
+            },
+            "banya-bashi-mosque": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/sofia/banya-bashi-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "ivan-vazov-national-theatre": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/sofia/ivan-vazov-national-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-george-rotunda-sofia": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/sofia/st-george-rotunda-sofia.png",
+              "width": 29,
+              "height": 26
+            },
+            "vasil-levski-national-stadium": {
+              "file": "landmarks/europe/eastern-europe/bulgaria/sofia/vasil-levski-national-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "czechia": {
+          "brno": {
+            "brno-exhibition-tower": {
+              "file": "landmarks/europe/eastern-europe/czechia/brno/brno-exhibition-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "cathedral-of-st-peter-and-paul-brno": {
+              "file": "landmarks/europe/eastern-europe/czechia/brno/cathedral-of-st-peter-and-paul-brno.png",
+              "width": 25,
+              "height": 34
+            },
+            "mestsky-fotbalovy-stadion": {
+              "file": "landmarks/europe/eastern-europe/czechia/brno/mestsky-fotbalovy-stadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "spilberk-castle": {
+              "file": "landmarks/europe/eastern-europe/czechia/brno/spilberk-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "villa-tugendhat": {
+              "file": "landmarks/europe/eastern-europe/czechia/brno/villa-tugendhat.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "prague": {
+            "charles-bridge": {
+              "file": "landmarks/europe/eastern-europe/czechia/prague/charles-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "petrin-lookout-tower": {
+              "file": "landmarks/europe/eastern-europe/czechia/prague/petrin-lookout-tower.png",
+              "width": 23,
+              "height": 45
+            },
+            "prague-astronomical-clock": {
+              "file": "landmarks/europe/eastern-europe/czechia/prague/prague-astronomical-clock.png",
+              "width": 13,
+              "height": 44
+            },
+            "prague-castle": {
+              "file": "landmarks/europe/eastern-europe/czechia/prague/prague-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "st-vitus-cathedral": {
+              "file": "landmarks/europe/eastern-europe/czechia/prague/st-vitus-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "hungary": {
+          "budapest": {
+            "buda-castle": {
+              "file": "landmarks/europe/eastern-europe/hungary/budapest/buda-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "fisherman-s-bastion": {
+              "file": "landmarks/europe/eastern-europe/hungary/budapest/fisherman-s-bastion.png",
+              "width": 33,
+              "height": 26
+            },
+            "hungarian-parliament": {
+              "file": "landmarks/europe/eastern-europe/hungary/budapest/hungarian-parliament.png",
+              "width": 35,
+              "height": 28
+            },
+            "st-stephen-s-basilica": {
+              "file": "landmarks/europe/eastern-europe/hungary/budapest/st-stephen-s-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "szechenyi-chain-bridge": {
+              "file": "landmarks/europe/eastern-europe/hungary/budapest/szechenyi-chain-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          },
+          "pest": {
+            "buda-castle": {
+              "file": "landmarks/europe/eastern-europe/hungary/pest/buda-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "fisherman-s-bastion": {
+              "file": "landmarks/europe/eastern-europe/hungary/pest/fisherman-s-bastion.png",
+              "width": 33,
+              "height": 26
+            },
+            "hungarian-parliament": {
+              "file": "landmarks/europe/eastern-europe/hungary/pest/hungarian-parliament.png",
+              "width": 35,
+              "height": 28
+            },
+            "st-stephen-s-basilica": {
+              "file": "landmarks/europe/eastern-europe/hungary/pest/st-stephen-s-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "szechenyi-chain-bridge": {
+              "file": "landmarks/europe/eastern-europe/hungary/pest/szechenyi-chain-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          }
+        },
+        "moldova": {
+          "chisinau": {
+            "eternitate-memorial": {
+              "file": "landmarks/europe/eastern-europe/moldova/chisinau/eternitate-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "nativity-cathedral-chisinau": {
+              "file": "landmarks/europe/eastern-europe/moldova/chisinau/nativity-cathedral-chisinau.png",
+              "width": 25,
+              "height": 34
+            },
+            "parliament-of-moldova": {
+              "file": "landmarks/europe/eastern-europe/moldova/chisinau/parliament-of-moldova.png",
+              "width": 35,
+              "height": 28
+            },
+            "stephen-the-great-monument": {
+              "file": "landmarks/europe/eastern-europe/moldova/chisinau/stephen-the-great-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "triumphal-arch-chisinau": {
+              "file": "landmarks/europe/eastern-europe/moldova/chisinau/triumphal-arch-chisinau.png",
+              "width": 25,
+              "height": 22
+            }
+          }
+        },
+        "poland": {
+          "gdansk": {
+            "gdansk-main-town-hall": {
+              "file": "landmarks/europe/eastern-europe/poland/gdansk/gdansk-main-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "golden-gate-gdansk": {
+              "file": "landmarks/europe/eastern-europe/poland/gdansk/golden-gate-gdansk.png",
+              "width": 41,
+              "height": 25
+            },
+            "neptune-fountain-gdansk": {
+              "file": "landmarks/europe/eastern-europe/poland/gdansk/neptune-fountain-gdansk.png",
+              "width": 14,
+              "height": 22
+            },
+            "st-mary-s-church-gdansk": {
+              "file": "landmarks/europe/eastern-europe/poland/gdansk/st-mary-s-church-gdansk.png",
+              "width": 19,
+              "height": 40
+            },
+            "westerplatte-monument": {
+              "file": "landmarks/europe/eastern-europe/poland/gdansk/westerplatte-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "krakow": {
+            "florian-gate": {
+              "file": "landmarks/europe/eastern-europe/poland/krakow/florian-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "krakow-barbican": {
+              "file": "landmarks/europe/eastern-europe/poland/krakow/krakow-barbican.png",
+              "width": 39,
+              "height": 17
+            },
+            "st-mary-s-basilica-krakow": {
+              "file": "landmarks/europe/eastern-europe/poland/krakow/st-mary-s-basilica-krakow.png",
+              "width": 37,
+              "height": 34
+            },
+            "wawel-castle": {
+              "file": "landmarks/europe/eastern-europe/poland/krakow/wawel-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "wawel-cathedral": {
+              "file": "landmarks/europe/eastern-europe/poland/krakow/wawel-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "warsaw": {
+            "national-stadium-warsaw": {
+              "file": "landmarks/europe/eastern-europe/poland/warsaw/national-stadium-warsaw.png",
+              "width": 29,
+              "height": 16
+            },
+            "palace-of-culture-and-science": {
+              "file": "landmarks/europe/eastern-europe/poland/warsaw/palace-of-culture-and-science.png",
               "width": 41,
               "height": 28
+            },
+            "royal-castle-warsaw": {
+              "file": "landmarks/europe/eastern-europe/poland/warsaw/royal-castle-warsaw.png",
+              "width": 33,
+              "height": 26
+            },
+            "sigismund-s-column": {
+              "file": "landmarks/europe/eastern-europe/poland/warsaw/sigismund-s-column.png",
+              "width": 11,
+              "height": 32
+            },
+            "warsaw-uprising-monument": {
+              "file": "landmarks/europe/eastern-europe/poland/warsaw/warsaw-uprising-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "wrocaw": {
+            "grunwald-bridge": {
+              "file": "landmarks/europe/eastern-europe/poland/wrocaw/grunwald-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "olympic-stadium-wrocaw": {
+              "file": "landmarks/europe/eastern-europe/poland/wrocaw/olympic-stadium-wrocaw.png",
+              "width": 29,
+              "height": 16
+            },
+            "racawice-panorama": {
+              "file": "landmarks/europe/eastern-europe/poland/wrocaw/racawice-panorama.png",
+              "width": 27,
+              "height": 15
+            },
+            "wrocaw-cathedral": {
+              "file": "landmarks/europe/eastern-europe/poland/wrocaw/wrocaw-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "wrocaw-town-hall": {
+              "file": "landmarks/europe/eastern-europe/poland/wrocaw/wrocaw-town-hall.png",
+              "width": 29,
+              "height": 35
+            }
+          }
+        },
+        "romania": {
+          "bucharest": {
+            "arch-of-triumph-bucharest": {
+              "file": "landmarks/europe/eastern-europe/romania/bucharest/arch-of-triumph-bucharest.png",
+              "width": 25,
+              "height": 22
+            },
+            "arena-nationala": {
+              "file": "landmarks/europe/eastern-europe/romania/bucharest/arena-nationala.png",
+              "width": 29,
+              "height": 16
+            },
+            "palace-of-the-parliament": {
+              "file": "landmarks/europe/eastern-europe/romania/bucharest/palace-of-the-parliament.png",
+              "width": 35,
+              "height": 28
+            },
+            "romanian-athenaeum": {
+              "file": "landmarks/europe/eastern-europe/romania/bucharest/romanian-athenaeum.png",
+              "width": 39,
+              "height": 23
+            },
+            "stavropoleos-monastery": {
+              "file": "landmarks/europe/eastern-europe/romania/bucharest/stavropoleos-monastery.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "cluj-napoca": {
+            "banffy-palace": {
+              "file": "landmarks/europe/eastern-europe/romania/cluj-napoca/banffy-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "cluj-arena": {
+              "file": "landmarks/europe/eastern-europe/romania/cluj-napoca/cluj-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "cluj-napoca-national-theatre": {
+              "file": "landmarks/europe/eastern-europe/romania/cluj-napoca/cluj-napoca-national-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "dormition-of-the-theotokos-cathedral": {
+              "file": "landmarks/europe/eastern-europe/romania/cluj-napoca/dormition-of-the-theotokos-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "st-michael-church-cluj": {
+              "file": "landmarks/europe/eastern-europe/romania/cluj-napoca/st-michael-church-cluj.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "russia": {
+          "chelyabinsk": {
+            "aloye-pole-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/aloye-pole-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "ascension-cathedral-chelyabinsk": {
+              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/ascension-cathedral-chelyabinsk.png",
+              "width": 25,
+              "height": 34
+            },
+            "chelyabinsk-opera-and-ballet-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/chelyabinsk-opera-and-ballet-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "chelyabinsk-railway-station-tower": {
+              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/chelyabinsk-railway-station-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "traktor-stadium": {
+              "file": "landmarks/europe/eastern-europe/russia/chelyabinsk/traktor-stadium.png",
+              "width": 29,
+              "height": 16
             }
           },
           "kazan": {
-            "ak-bars-arena": {
-              "file": "landmarks/europe/eastern-europe/russia/kazan/ak-bars-arena.png",
+            "annunciation-cathedral-kazan": {
+              "file": "landmarks/europe/eastern-europe/russia/kazan/annunciation-cathedral-kazan.png",
+              "width": 25,
+              "height": 34
+            },
+            "kazan-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/kazan/kazan-arena.png",
               "width": 29,
               "height": 16
             },
@@ -1822,28 +2234,63 @@
               "file": "landmarks/europe/eastern-europe/russia/kazan/kul-sharif-mosque.png",
               "width": 37,
               "height": 32
+            },
+            "soyembika-tower": {
+              "file": "landmarks/europe/eastern-europe/russia/kazan/soyembika-tower.png",
+              "width": 15,
+              "height": 35
             }
           },
           "krasnodar": {
+            "krasnodar-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnodar/krasnodar-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "krasnodar-stadium": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnodar/krasnodar-stadium.png",
+              "width": 29,
+              "height": 16
+            },
             "kuban-stadium": {
               "file": "landmarks/europe/eastern-europe/russia/krasnodar/kuban-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "st-catherine-s-cathedral-krasnodar": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnodar/st-catherine-s-cathedral-krasnodar.png",
+              "width": 25,
+              "height": 34
+            },
+            "triumphal-arch-krasnodar": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnodar/triumphal-arch-krasnodar.png",
+              "width": 25,
+              "height": 22
             }
           },
           "krasnoyarsk": {
-            "central-stadium": {
-              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/central-stadium.png",
+            "krasnoyarsk-communal-bridge": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/krasnoyarsk-communal-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "krasnoyarsk-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/krasnoyarsk-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "platinum-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/platinum-arena.png",
               "width": 29,
               "height": 16
             },
-            "krasnoyarsk-bridge": {
-              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/krasnoyarsk-bridge.png",
-              "width": 41,
-              "height": 24
+            "st-nicholas-cathedral-krasnoyarsk": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/st-nicholas-cathedral-krasnoyarsk.png",
+              "width": 25,
+              "height": 34
             },
-            "transfiguration-church-krasnoyarsk": {
-              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/transfiguration-church-krasnoyarsk.png",
+            "st-nicholas-chapel-krasnoyarsk": {
+              "file": "landmarks/europe/eastern-europe/russia/krasnoyarsk/st-nicholas-chapel-krasnoyarsk.png",
               "width": 19,
               "height": 40
             }
@@ -1876,104 +2323,323 @@
             }
           },
           "nizhniy-novgorod": {
+            "alexander-nevsky-cathedral-nizhny-novgorod": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhniy-novgorod/alexander-nevsky-cathedral-nizhny-novgorod.png",
+              "width": 25,
+              "height": 34
+            },
+            "chkalov-stairs": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhniy-novgorod/chkalov-stairs.png",
+              "width": 37,
+              "height": 28
+            },
+            "nizhny-novgorod-kremlin": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhniy-novgorod/nizhny-novgorod-kremlin.png",
+              "width": 37,
+              "height": 32
+            },
             "nizhny-novgorod-stadium": {
               "file": "landmarks/europe/eastern-europe/russia/nizhniy-novgorod/nizhny-novgorod-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "pechersky-monastery": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhniy-novgorod/pechersky-monastery.png",
+              "width": 19,
+              "height": 40
             }
           },
           "nizhny-novgorod": {
+            "alexander-nevsky-cathedral-nizhny-novgorod": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhny-novgorod/alexander-nevsky-cathedral-nizhny-novgorod.png",
+              "width": 25,
+              "height": 34
+            },
+            "chkalov-stairs": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhny-novgorod/chkalov-stairs.png",
+              "width": 37,
+              "height": 28
+            },
+            "nizhny-novgorod-kremlin": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhny-novgorod/nizhny-novgorod-kremlin.png",
+              "width": 37,
+              "height": 32
+            },
             "nizhny-novgorod-stadium": {
               "file": "landmarks/europe/eastern-europe/russia/nizhny-novgorod/nizhny-novgorod-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "pechersky-monastery": {
+              "file": "landmarks/europe/eastern-europe/russia/nizhny-novgorod/pechersky-monastery.png",
+              "width": 19,
+              "height": 40
             }
           },
           "novosibirsk": {
+            "alexander-nevsky-cathedral-novosibirsk": {
+              "file": "landmarks/europe/eastern-europe/russia/novosibirsk/alexander-nevsky-cathedral-novosibirsk.png",
+              "width": 25,
+              "height": 34
+            },
+            "bugrinsky-bridge": {
+              "file": "landmarks/europe/eastern-europe/russia/novosibirsk/bugrinsky-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "novosibirsk-metro-bridge": {
+              "file": "landmarks/europe/eastern-europe/russia/novosibirsk/novosibirsk-metro-bridge.png",
+              "width": 41,
+              "height": 21
+            },
             "novosibirsk-opera-and-ballet-theatre": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/novosibirsk-opera-and-ballet-theatre.png",
               "width": 39,
               "height": 23
+            },
+            "st-nicholas-chapel-novosibirsk": {
+              "file": "landmarks/europe/eastern-europe/russia/novosibirsk/st-nicholas-chapel-novosibirsk.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "omsk": {
+            "omsk-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/omsk/omsk-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "omsk-assumption-cathedral": {
+              "file": "landmarks/europe/eastern-europe/russia/omsk/omsk-assumption-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "omsk-drama-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/omsk/omsk-drama-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-nicholas-cossack-cathedral": {
+              "file": "landmarks/europe/eastern-europe/russia/omsk/st-nicholas-cossack-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "tara-gate": {
+              "file": "landmarks/europe/eastern-europe/russia/omsk/tara-gate.png",
+              "width": 31,
+              "height": 21
             }
           },
           "perm": {
-            "perm-mosque": {
-              "file": "landmarks/europe/eastern-europe/russia/perm/perm-mosque.png",
-              "width": 37,
-              "height": 32
+            "motovilikha-bell-tower": {
+              "file": "landmarks/europe/eastern-europe/russia/perm/motovilikha-bell-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "perm-bear-statue": {
+              "file": "landmarks/europe/eastern-europe/russia/perm/perm-bear-statue.png",
+              "width": 14,
+              "height": 22
+            },
+            "perm-cathedral": {
+              "file": "landmarks/europe/eastern-europe/russia/perm/perm-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "perm-opera-and-ballet-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/perm/perm-opera-and-ballet-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "zvezda-stadium-perm": {
+              "file": "landmarks/europe/eastern-europe/russia/perm/zvezda-stadium-perm.png",
+              "width": 29,
+              "height": 16
             }
           },
           "rostov-on-don": {
+            "cathedral-of-the-nativity-rostov": {
+              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/cathedral-of-the-nativity-rostov.png",
+              "width": 25,
+              "height": 34
+            },
+            "don-river-lighthouse": {
+              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/don-river-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "gorky-theatre-rostov": {
+              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/gorky-theatre-rostov.png",
+              "width": 27,
+              "height": 15
+            },
+            "paramonov-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/paramonov-monument.png",
+              "width": 11,
+              "height": 32
+            },
             "rostov-arena": {
               "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/rostov-arena.png",
               "width": 29,
               "height": 16
+            }
+          },
+          "saint-petersburg": {
+            "church-of-the-savior-on-blood": {
+              "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/church-of-the-savior-on-blood.png",
+              "width": 19,
+              "height": 40
             },
-            "rostov-city-hall": {
-              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/rostov-city-hall.png",
+            "gazprom-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/gazprom-arena.png",
               "width": 29,
-              "height": 35
+              "height": 16
             },
-            "rostov-on-don-cathedral": {
-              "file": "landmarks/europe/eastern-europe/russia/rostov-on-don/rostov-on-don-cathedral.png",
+            "peter-and-paul-fortress": {
+              "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/peter-and-paul-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "saint-isaac-s-cathedral": {
+              "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/saint-isaac-s-cathedral.png",
               "width": 25,
               "height": 34
+            },
+            "winter-palace": {
+              "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/winter-palace.png",
+              "width": 41,
+              "height": 28
             }
           },
           "samara": {
-            "metallurg-stadium": {
-              "file": "landmarks/europe/eastern-europe/russia/samara/metallurg-stadium.png",
+            "iversky-monastery-samara": {
+              "file": "landmarks/europe/eastern-europe/russia/samara/iversky-monastery-samara.png",
+              "width": 19,
+              "height": 40
+            },
+            "samara-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/samara/samara-arena.png",
               "width": 29,
               "height": 16
-            }
-          },
-          "saratov": {
-            "saratov-bridge": {
-              "file": "landmarks/europe/eastern-europe/russia/saratov/saratov-bridge.png",
-              "width": 41,
-              "height": 24
-            }
-          },
-          "tolyatti": {
-            "loyalty": {
-              "file": "landmarks/europe/eastern-europe/russia/tolyatti/loyalty.png",
+            },
+            "samara-embankment-lighthouse": {
+              "file": "landmarks/europe/eastern-europe/russia/samara/samara-embankment-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "soyuz-rocket-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/samara/soyuz-rocket-monument.png",
               "width": 11,
               "height": 32
             },
-            "obelisk-of-glory": {
-              "file": "landmarks/europe/eastern-europe/russia/tolyatti/obelisk-of-glory.png",
-              "width": 13,
-              "height": 35
+            "st-george-cathedral-samara": {
+              "file": "landmarks/europe/eastern-europe/russia/samara/st-george-cathedral-samara.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "saratov": {
+            "lokomotiv-stadium-saratov": {
+              "file": "landmarks/europe/eastern-europe/russia/saratov/lokomotiv-stadium-saratov.png",
+              "width": 29,
+              "height": 16
             },
-            "transfiguration-cathedral": {
-              "file": "landmarks/europe/eastern-europe/russia/tolyatti/transfiguration-cathedral.png",
+            "saratov-bridge": {
+              "file": "landmarks/europe/eastern-europe/russia/saratov/saratov-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "saratov-conservatory": {
+              "file": "landmarks/europe/eastern-europe/russia/saratov/saratov-conservatory.png",
+              "width": 39,
+              "height": 23
+            },
+            "saratov-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/saratov/saratov-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "trinity-cathedral-saratov": {
+              "file": "landmarks/europe/eastern-europe/russia/saratov/trinity-cathedral-saratov.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "tolyatti": {
+            "lada-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/tolyatti/lada-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "tatishchev-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/tolyatti/tatishchev-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "tolyatti-museum-of-technology": {
+              "file": "landmarks/europe/eastern-europe/russia/tolyatti/tolyatti-museum-of-technology.png",
+              "width": 27,
+              "height": 15
+            },
+            "transfiguration-cathedral-tolyatti": {
+              "file": "landmarks/europe/eastern-europe/russia/tolyatti/transfiguration-cathedral-tolyatti.png",
               "width": 25,
               "height": 34
             },
-            "victory-monument": {
-              "file": "landmarks/europe/eastern-europe/russia/tolyatti/victory-monument.png",
+            "victory-park-monument-tolyatti": {
+              "file": "landmarks/europe/eastern-europe/russia/tolyatti/victory-park-monument-tolyatti.png",
               "width": 11,
               "height": 32
             }
           },
           "tyumen": {
-            "church-of-the-saviour-tyumen": {
-              "file": "landmarks/europe/eastern-europe/russia/tyumen/church-of-the-saviour-tyumen.png",
-              "width": 19,
-              "height": 40
-            },
             "geolog-stadium": {
               "file": "landmarks/europe/eastern-europe/russia/tyumen/geolog-stadium.png",
               "width": 29,
               "height": 16
             },
-            "st-joseph-s-church-tyumen": {
-              "file": "landmarks/europe/eastern-europe/russia/tyumen/st-joseph-s-church-tyumen.png",
+            "trinity-monastery-tyumen": {
+              "file": "landmarks/europe/eastern-europe/russia/tyumen/trinity-monastery-tyumen.png",
               "width": 19,
               "height": 40
+            },
+            "tsvetnoy-fountain-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/tyumen/tsvetnoy-fountain-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "tyumen-drama-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/tyumen/tyumen-drama-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "znamensky-cathedral-tyumen": {
+              "file": "landmarks/europe/eastern-europe/russia/tyumen/znamensky-cathedral-tyumen.png",
+              "width": 25,
+              "height": 34
             }
           },
           "ufa": {
+            "bashkir-state-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/ufa/bashkir-state-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "cathedral-of-the-nativity-ufa": {
+              "file": "landmarks/europe/eastern-europe/russia/ufa/cathedral-of-the-nativity-ufa.png",
+              "width": 25,
+              "height": 34
+            },
+            "lyalya-tulip-mosque": {
+              "file": "landmarks/europe/eastern-europe/russia/ufa/lyalya-tulip-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "salavat-yulaev-statue": {
+              "file": "landmarks/europe/eastern-europe/russia/ufa/salavat-yulaev-statue.png",
+              "width": 14,
+              "height": 22
+            },
             "ufa-arena": {
               "file": "landmarks/europe/eastern-europe/russia/ufa/ufa-arena.png",
               "width": 29,
@@ -1981,13 +2647,53 @@
             }
           },
           "vladivostok": {
+            "golden-bridge-vladivostok": {
+              "file": "landmarks/europe/eastern-europe/russia/vladivostok/golden-bridge-vladivostok.png",
+              "width": 41,
+              "height": 21
+            },
+            "nicholas-triumphal-arch": {
+              "file": "landmarks/europe/eastern-europe/russia/vladivostok/nicholas-triumphal-arch.png",
+              "width": 25,
+              "height": 22
+            },
             "russky-bridge": {
               "file": "landmarks/europe/eastern-europe/russia/vladivostok/russky-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
+            },
+            "tokarevsky-lighthouse": {
+              "file": "landmarks/europe/eastern-europe/russia/vladivostok/tokarevsky-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "vladivostok-fortress": {
+              "file": "landmarks/europe/eastern-europe/russia/vladivostok/vladivostok-fortress.png",
+              "width": 39,
+              "height": 17
             }
           },
           "volgograd": {
+            "alexander-nevsky-cathedral-volgograd": {
+              "file": "landmarks/europe/eastern-europe/russia/volgograd/alexander-nevsky-cathedral-volgograd.png",
+              "width": 25,
+              "height": 34
+            },
+            "mamayev-kurgan-memorial": {
+              "file": "landmarks/europe/eastern-europe/russia/volgograd/mamayev-kurgan-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "panorama-museum-of-the-battle-of-stalingrad": {
+              "file": "landmarks/europe/eastern-europe/russia/volgograd/panorama-museum-of-the-battle-of-stalingrad.png",
+              "width": 27,
+              "height": 15
+            },
+            "the-motherland-calls": {
+              "file": "landmarks/europe/eastern-europe/russia/volgograd/the-motherland-calls.png",
+              "width": 14,
+              "height": 22
+            },
             "volgograd-arena": {
               "file": "landmarks/europe/eastern-europe/russia/volgograd/volgograd-arena.png",
               "width": 29,
@@ -1995,22 +2701,678 @@
             }
           },
           "voronezh": {
-            "tsentralnyi-profsoyuz-stadion": {
-              "file": "landmarks/europe/eastern-europe/russia/voronezh/tsentralnyi-profsoyuz-stadion.png",
+            "admiralty-ship-monument": {
+              "file": "landmarks/europe/eastern-europe/russia/voronezh/admiralty-ship-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "annunciation-cathedral-voronezh": {
+              "file": "landmarks/europe/eastern-europe/russia/voronezh/annunciation-cathedral-voronezh.png",
+              "width": 25,
+              "height": 34
+            },
+            "central-stadium-voronezh": {
+              "file": "landmarks/europe/eastern-europe/russia/voronezh/central-stadium-voronezh.png",
               "width": 29,
               "height": 16
+            },
+            "voronezh-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/voronezh/voronezh-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "voronezh-puppet-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/voronezh/voronezh-puppet-theatre.png",
+              "width": 27,
+              "height": 15
             }
           },
           "yekaterinburg": {
-            "central-stadium": {
-              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/central-stadium.png",
+            "church-on-the-blood": {
+              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/church-on-the-blood.png",
+              "width": 25,
+              "height": 34
+            },
+            "ekaterinburg-arena": {
+              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/ekaterinburg-arena.png",
               "width": 29,
               "height": 16
+            },
+            "rastorguyev-kharitonov-palace": {
+              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/rastorguyev-kharitonov-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "vysotsky-skyscraper": {
+              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/vysotsky-skyscraper.png",
+              "width": 15,
+              "height": 36
+            },
+            "yekaterinburg-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/russia/yekaterinburg/yekaterinburg-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            }
+          }
+        },
+        "slovakia": {
+          "bratislava": {
+            "bratislava-castle": {
+              "file": "landmarks/europe/eastern-europe/slovakia/bratislava/bratislava-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "michael-s-gate": {
+              "file": "landmarks/europe/eastern-europe/slovakia/bratislava/michael-s-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "slovak-national-theatre": {
+              "file": "landmarks/europe/eastern-europe/slovakia/bratislava/slovak-national-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-martin-s-cathedral-bratislava": {
+              "file": "landmarks/europe/eastern-europe/slovakia/bratislava/st-martin-s-cathedral-bratislava.png",
+              "width": 25,
+              "height": 34
+            },
+            "ufo-bridge": {
+              "file": "landmarks/europe/eastern-europe/slovakia/bratislava/ufo-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          }
+        },
+        "ukraine": {
+          "dnipro": {
+            "bogoroditsky-cathedral-dnipro": {
+              "file": "landmarks/europe/eastern-europe/ukraine/dnipro/bogoroditsky-cathedral-dnipro.png",
+              "width": 25,
+              "height": 34
+            },
+            "dnipro-arena": {
+              "file": "landmarks/europe/eastern-europe/ukraine/dnipro/dnipro-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "merefa-kherson-bridge": {
+              "file": "landmarks/europe/eastern-europe/ukraine/dnipro/merefa-kherson-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "monastery-island-church": {
+              "file": "landmarks/europe/eastern-europe/ukraine/dnipro/monastery-island-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "transfiguration-cathedral-dnipro": {
+              "file": "landmarks/europe/eastern-europe/ukraine/dnipro/transfiguration-cathedral-dnipro.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "donetsk": {
+            "artema-monument": {
+              "file": "landmarks/europe/eastern-europe/ukraine/donetsk/artema-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "donbass-arena": {
+              "file": "landmarks/europe/eastern-europe/ukraine/donetsk/donbass-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "donetsk-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/ukraine/donetsk/donetsk-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "shahtar-stadium": {
+              "file": "landmarks/europe/eastern-europe/ukraine/donetsk/shahtar-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "transfiguration-cathedral-donetsk": {
+              "file": "landmarks/europe/eastern-europe/ukraine/donetsk/transfiguration-cathedral-donetsk.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "kharkiv": {
+            "annunciation-cathedral-kharkiv": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/annunciation-cathedral-kharkiv.png",
+              "width": 25,
+              "height": 34
+            },
+            "derzhprom": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/derzhprom.png",
+              "width": 15,
+              "height": 36
+            },
+            "kharkiv-opera-theatre": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/kharkiv-opera-theatre.png",
+              "width": 39,
+              "height": 23
+            },
+            "metalist-stadium": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/metalist-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "pokrovsky-monastery-kharkiv": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/pokrovsky-monastery-kharkiv.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "kyiv": {
+            "kyiv-pechersk-lavra": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kyiv/kyiv-pechersk-lavra.png",
+              "width": 25,
+              "height": 34
+            },
+            "motherland-monument": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kyiv/motherland-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "olimpiyskiy-stadium": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kyiv/olimpiyskiy-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "saint-sophia-cathedral": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kyiv/saint-sophia-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "st-michael-s-golden-domed-monastery": {
+              "file": "landmarks/europe/eastern-europe/ukraine/kyiv/st-michael-s-golden-domed-monastery.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "lviv": {
+            "arena-lviv": {
+              "file": "landmarks/europe/eastern-europe/ukraine/lviv/arena-lviv.png",
+              "width": 29,
+              "height": 16
+            },
+            "dominican-church-lviv": {
+              "file": "landmarks/europe/eastern-europe/ukraine/lviv/dominican-church-lviv.png",
+              "width": 19,
+              "height": 40
+            },
+            "latin-cathedral-lviv": {
+              "file": "landmarks/europe/eastern-europe/ukraine/lviv/latin-cathedral-lviv.png",
+              "width": 25,
+              "height": 34
+            },
+            "lviv-city-hall": {
+              "file": "landmarks/europe/eastern-europe/ukraine/lviv/lviv-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "lviv-opera-house": {
+              "file": "landmarks/europe/eastern-europe/ukraine/lviv/lviv-opera-house.png",
+              "width": 39,
+              "height": 23
+            }
+          },
+          "odesa": {
+            "duc-de-richelieu-statue": {
+              "file": "landmarks/europe/eastern-europe/ukraine/odesa/duc-de-richelieu-statue.png",
+              "width": 14,
+              "height": 22
+            },
+            "odesa-opera-house": {
+              "file": "landmarks/europe/eastern-europe/ukraine/odesa/odesa-opera-house.png",
+              "width": 39,
+              "height": 23
+            },
+            "potemkin-stairs": {
+              "file": "landmarks/europe/eastern-europe/ukraine/odesa/potemkin-stairs.png",
+              "width": 37,
+              "height": 28
+            },
+            "transfiguration-cathedral-odesa": {
+              "file": "landmarks/europe/eastern-europe/ukraine/odesa/transfiguration-cathedral-odesa.png",
+              "width": 25,
+              "height": 34
+            },
+            "vorontsov-lighthouse": {
+              "file": "landmarks/europe/eastern-europe/ukraine/odesa/vorontsov-lighthouse.png",
+              "width": 11,
+              "height": 30
+            }
+          },
+          "zaporizhzhya": {
+            "dniprohes-dam-monument": {
+              "file": "landmarks/europe/eastern-europe/ukraine/zaporizhzhya/dniprohes-dam-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "khortytsia-memorial": {
+              "file": "landmarks/europe/eastern-europe/ukraine/zaporizhzhya/khortytsia-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "slavutych-arena": {
+              "file": "landmarks/europe/eastern-europe/ukraine/zaporizhzhya/slavutych-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "transfiguration-cathedral-zaporizhzhya": {
+              "file": "landmarks/europe/eastern-europe/ukraine/zaporizhzhya/transfiguration-cathedral-zaporizhzhya.png",
+              "width": 25,
+              "height": 34
+            },
+            "zaporizhzhia-city-hall": {
+              "file": "landmarks/europe/eastern-europe/ukraine/zaporizhzhya/zaporizhzhia-city-hall.png",
+              "width": 29,
+              "height": 35
             }
           }
         }
       },
       "northern-europe": {
+        "denmark": {
+          "aarhus": {
+            "aarhus-cathedral": {
+              "file": "landmarks/europe/northern-europe/denmark/aarhus/aarhus-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "aarhus-city-hall": {
+              "file": "landmarks/europe/northern-europe/denmark/aarhus/aarhus-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "aarhus-stadium": {
+              "file": "landmarks/europe/northern-europe/denmark/aarhus/aarhus-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "aros-aarhus-art-museum": {
+              "file": "landmarks/europe/northern-europe/denmark/aarhus/aros-aarhus-art-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "marselisborg-palace": {
+              "file": "landmarks/europe/northern-europe/denmark/aarhus/marselisborg-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "copenhagen": {
+            "christiansborg": {
+              "file": "landmarks/europe/northern-europe/denmark/copenhagen/christiansborg.png",
+              "width": 35,
+              "height": 28
+            },
+            "parken-stadium": {
+              "file": "landmarks/europe/northern-europe/denmark/copenhagen/parken-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "rosenborg-castle": {
+              "file": "landmarks/europe/northern-europe/denmark/copenhagen/rosenborg-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "rundetarn": {
+              "file": "landmarks/europe/northern-europe/denmark/copenhagen/rundetarn.png",
+              "width": 15,
+              "height": 35
+            },
+            "the-little-mermaid": {
+              "file": "landmarks/europe/northern-europe/denmark/copenhagen/the-little-mermaid.png",
+              "width": 14,
+              "height": 22
+            }
+          }
+        },
+        "estonia": {
+          "tallinn": {
+            "alexander-nevsky-cathedral-tallinn": {
+              "file": "landmarks/europe/northern-europe/estonia/tallinn/alexander-nevsky-cathedral-tallinn.png",
+              "width": 25,
+              "height": 34
+            },
+            "st-olaf-s-church-tallinn": {
+              "file": "landmarks/europe/northern-europe/estonia/tallinn/st-olaf-s-church-tallinn.png",
+              "width": 19,
+              "height": 40
+            },
+            "tallinn-town-hall": {
+              "file": "landmarks/europe/northern-europe/estonia/tallinn/tallinn-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "tallinn-tv-tower": {
+              "file": "landmarks/europe/northern-europe/estonia/tallinn/tallinn-tv-tower.png",
+              "width": 13,
+              "height": 45
+            },
+            "toompea-castle": {
+              "file": "landmarks/europe/northern-europe/estonia/tallinn/toompea-castle.png",
+              "width": 33,
+              "height": 26
+            }
+          }
+        },
+        "finland": {
+          "helsinki": {
+            "helsinki-cathedral": {
+              "file": "landmarks/europe/northern-europe/finland/helsinki/helsinki-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "helsinki-olympic-stadium": {
+              "file": "landmarks/europe/northern-europe/finland/helsinki/helsinki-olympic-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "sibelius-monument": {
+              "file": "landmarks/europe/northern-europe/finland/helsinki/sibelius-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "temppeliaukio-church": {
+              "file": "landmarks/europe/northern-europe/finland/helsinki/temppeliaukio-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "uspenski-cathedral": {
+              "file": "landmarks/europe/northern-europe/finland/helsinki/uspenski-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "tampere": {
+            "finlayson-church": {
+              "file": "landmarks/europe/northern-europe/finland/tampere/finlayson-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "nasinneula": {
+              "file": "landmarks/europe/northern-europe/finland/tampere/nasinneula.png",
+              "width": 13,
+              "height": 45
+            },
+            "nokia-arena": {
+              "file": "landmarks/europe/northern-europe/finland/tampere/nokia-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "tampere-cathedral": {
+              "file": "landmarks/europe/northern-europe/finland/tampere/tampere-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "tampere-city-hall": {
+              "file": "landmarks/europe/northern-europe/finland/tampere/tampere-city-hall.png",
+              "width": 29,
+              "height": 35
+            }
+          }
+        },
+        "iceland": {
+          "reykjavik": {
+            "hallgrimskirkja": {
+              "file": "landmarks/europe/northern-europe/iceland/reykjavik/hallgrimskirkja.png",
+              "width": 19,
+              "height": 40
+            },
+            "harpa-concert-hall": {
+              "file": "landmarks/europe/northern-europe/iceland/reykjavik/harpa-concert-hall.png",
+              "width": 39,
+              "height": 23
+            },
+            "laugardalsvollur": {
+              "file": "landmarks/europe/northern-europe/iceland/reykjavik/laugardalsvollur.png",
+              "width": 29,
+              "height": 16
+            },
+            "perlan": {
+              "file": "landmarks/europe/northern-europe/iceland/reykjavik/perlan.png",
+              "width": 29,
+              "height": 26
+            },
+            "sun-voyager": {
+              "file": "landmarks/europe/northern-europe/iceland/reykjavik/sun-voyager.png",
+              "width": 14,
+              "height": 22
+            }
+          }
+        },
+        "ireland": {
+          "cork": {
+            "cork-city-hall": {
+              "file": "landmarks/europe/northern-europe/ireland/cork/cork-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "elizabeth-fort": {
+              "file": "landmarks/europe/northern-europe/ireland/cork/elizabeth-fort.png",
+              "width": 39,
+              "height": 17
+            },
+            "pairc-ui-chaoimh": {
+              "file": "landmarks/europe/northern-europe/ireland/cork/pairc-ui-chaoimh.png",
+              "width": 29,
+              "height": 16
+            },
+            "saint-fin-barre-s-cathedral": {
+              "file": "landmarks/europe/northern-europe/ireland/cork/saint-fin-barre-s-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "shandon-tower-cork": {
+              "file": "landmarks/europe/northern-europe/ireland/cork/shandon-tower-cork.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "dublin": {
+            "aviva-stadium": {
+              "file": "landmarks/europe/northern-europe/ireland/dublin/aviva-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "dublin-castle": {
+              "file": "landmarks/europe/northern-europe/ireland/dublin/dublin-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "ha-penny-bridge": {
+              "file": "landmarks/europe/northern-europe/ireland/dublin/ha-penny-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "spire-of-dublin": {
+              "file": "landmarks/europe/northern-europe/ireland/dublin/spire-of-dublin.png",
+              "width": 13,
+              "height": 45
+            },
+            "st-patrick-s-cathedral-dublin": {
+              "file": "landmarks/europe/northern-europe/ireland/dublin/st-patrick-s-cathedral-dublin.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "latvia": {
+          "riga": {
+            "freedom-monument-riga": {
+              "file": "landmarks/europe/northern-europe/latvia/riga/freedom-monument-riga.png",
+              "width": 11,
+              "height": 32
+            },
+            "nativity-cathedral-riga": {
+              "file": "landmarks/europe/northern-europe/latvia/riga/nativity-cathedral-riga.png",
+              "width": 25,
+              "height": 34
+            },
+            "riga-cathedral": {
+              "file": "landmarks/europe/northern-europe/latvia/riga/riga-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "riga-tv-tower": {
+              "file": "landmarks/europe/northern-europe/latvia/riga/riga-tv-tower.png",
+              "width": 13,
+              "height": 45
+            },
+            "st-peter-s-church-riga": {
+              "file": "landmarks/europe/northern-europe/latvia/riga/st-peter-s-church-riga.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "lithuania": {
+          "vilnius": {
+            "gate-of-dawn": {
+              "file": "landmarks/europe/northern-europe/lithuania/vilnius/gate-of-dawn.png",
+              "width": 31,
+              "height": 21
+            },
+            "gediminas-tower": {
+              "file": "landmarks/europe/northern-europe/lithuania/vilnius/gediminas-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "st-anne-s-church-vilnius": {
+              "file": "landmarks/europe/northern-europe/lithuania/vilnius/st-anne-s-church-vilnius.png",
+              "width": 19,
+              "height": 40
+            },
+            "vilnius-cathedral": {
+              "file": "landmarks/europe/northern-europe/lithuania/vilnius/vilnius-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "vilnius-tv-tower": {
+              "file": "landmarks/europe/northern-europe/lithuania/vilnius/vilnius-tv-tower.png",
+              "width": 13,
+              "height": 45
+            }
+          }
+        },
+        "norway": {
+          "bergen": {
+            "bergen-cathedral": {
+              "file": "landmarks/europe/northern-europe/norway/bergen/bergen-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "bergenhus-fortress": {
+              "file": "landmarks/europe/northern-europe/norway/bergen/bergenhus-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "brann-stadion": {
+              "file": "landmarks/europe/northern-europe/norway/bergen/brann-stadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "rosenkrantz-tower": {
+              "file": "landmarks/europe/northern-europe/norway/bergen/rosenkrantz-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "st-mary-church-bergen": {
+              "file": "landmarks/europe/northern-europe/norway/bergen/st-mary-church-bergen.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "oslo": {
+            "akershus-fortress": {
+              "file": "landmarks/europe/northern-europe/norway/oslo/akershus-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "oslo-city-hall": {
+              "file": "landmarks/europe/northern-europe/norway/oslo/oslo-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "oslo-opera-house": {
+              "file": "landmarks/europe/northern-europe/norway/oslo/oslo-opera-house.png",
+              "width": 39,
+              "height": 23
+            },
+            "royal-palace-oslo": {
+              "file": "landmarks/europe/northern-europe/norway/oslo/royal-palace-oslo.png",
+              "width": 41,
+              "height": 28
+            },
+            "vigeland-monolith": {
+              "file": "landmarks/europe/northern-europe/norway/oslo/vigeland-monolith.png",
+              "width": 11,
+              "height": 32
+            }
+          }
+        },
+        "sweden": {
+          "gothenburg": {
+            "feskekorka": {
+              "file": "landmarks/europe/northern-europe/sweden/gothenburg/feskekorka.png",
+              "width": 19,
+              "height": 40
+            },
+            "gothenburg-cathedral": {
+              "file": "landmarks/europe/northern-europe/sweden/gothenburg/gothenburg-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "karlatornet": {
+              "file": "landmarks/europe/northern-europe/sweden/gothenburg/karlatornet.png",
+              "width": 15,
+              "height": 36
+            },
+            "skansen-kronan": {
+              "file": "landmarks/europe/northern-europe/sweden/gothenburg/skansen-kronan.png",
+              "width": 39,
+              "height": 17
+            },
+            "ullevi": {
+              "file": "landmarks/europe/northern-europe/sweden/gothenburg/ullevi.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "stockholm": {
+            "friends-arena": {
+              "file": "landmarks/europe/northern-europe/sweden/stockholm/friends-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "riddarholmen-church": {
+              "file": "landmarks/europe/northern-europe/sweden/stockholm/riddarholmen-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "royal-palace-stockholm": {
+              "file": "landmarks/europe/northern-europe/sweden/stockholm/royal-palace-stockholm.png",
+              "width": 41,
+              "height": 28
+            },
+            "stockholm-city-hall": {
+              "file": "landmarks/europe/northern-europe/sweden/stockholm/stockholm-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "vasa-museum": {
+              "file": "landmarks/europe/northern-europe/sweden/stockholm/vasa-museum.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
         "united-kingdom": {
           "belfast": {
             "albert-memorial-clock-belfast": {
@@ -2090,7 +3452,7 @@
             "clifton-suspension-bridge": {
               "file": "landmarks/europe/northern-europe/united-kingdom/bristol/clifton-suspension-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "edinburgh": {
@@ -2170,8 +3532,8 @@
             },
             "leeds-minster-church": {
               "file": "landmarks/europe/northern-europe/united-kingdom/leeds/leeds-minster-church.png",
-              "width": 19,
-              "height": 40
+              "width": 25,
+              "height": 34
             }
           },
           "liverpool": {
@@ -2279,7 +3641,7 @@
             "tyne-bridge": {
               "file": "landmarks/europe/northern-europe/united-kingdom/newcastle-upon-tyne/tyne-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "nottingham": {
@@ -2301,7 +3663,7 @@
             "trent-bridge-stadium": {
               "file": "landmarks/europe/northern-europe/united-kingdom/nottingham/trent-bridge-stadium.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "ye-olde-trip-to-jerusalem-church": {
               "file": "landmarks/europe/northern-europe/united-kingdom/nottingham/ye-olde-trip-to-jerusalem-church.png",
@@ -2366,12 +3728,231 @@
         }
       },
       "southern-europe": {
+        "albania": {
+          "tirana": {
+            "arena-kombetare": {
+              "file": "landmarks/europe/southern-europe/albania/tirana/arena-kombetare.png",
+              "width": 29,
+              "height": 16
+            },
+            "clock-tower-of-tirana": {
+              "file": "landmarks/europe/southern-europe/albania/tirana/clock-tower-of-tirana.png",
+              "width": 13,
+              "height": 44
+            },
+            "et-hem-bey-mosque": {
+              "file": "landmarks/europe/southern-europe/albania/tirana/et-hem-bey-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "pyramid-of-tirana": {
+              "file": "landmarks/europe/southern-europe/albania/tirana/pyramid-of-tirana.png",
+              "width": 49,
+              "height": 25
+            },
+            "resurrection-cathedral-tirana": {
+              "file": "landmarks/europe/southern-europe/albania/tirana/resurrection-cathedral-tirana.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "andorra": {
+          "andorra-la-vella": {
+            "andorra-national-stadium": {
+              "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/andorra-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "casa-de-la-vall": {
+              "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/casa-de-la-vall.png",
+              "width": 35,
+              "height": 28
+            },
+            "esglesia-de-sant-andreu": {
+              "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/esglesia-de-sant-andreu.png",
+              "width": 19,
+              "height": 40
+            },
+            "pont-de-paris": {
+              "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/pont-de-paris.png",
+              "width": 41,
+              "height": 21
+            },
+            "sant-esteve-church": {
+              "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/sant-esteve-church.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "bosnia-and-herzegovina": {
+          "sarajevo": {
+            "avaz-twist-tower": {
+              "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/avaz-twist-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "gazi-husrev-beg-mosque": {
+              "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/gazi-husrev-beg-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "latin-bridge": {
+              "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/latin-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "sacred-heart-cathedral-sarajevo": {
+              "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/sacred-heart-cathedral-sarajevo.png",
+              "width": 25,
+              "height": 34
+            },
+            "vijecnica": {
+              "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/vijecnica.png",
+              "width": 29,
+              "height": 35
+            }
+          }
+        },
+        "croatia": {
+          "split": {
+            "cathedral-of-saint-domnius": {
+              "file": "landmarks/europe/southern-europe/croatia/split/cathedral-of-saint-domnius.png",
+              "width": 25,
+              "height": 34
+            },
+            "diocletian-s-palace": {
+              "file": "landmarks/europe/southern-europe/croatia/split/diocletian-s-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "fort-klis": {
+              "file": "landmarks/europe/southern-europe/croatia/split/fort-klis.png",
+              "width": 39,
+              "height": 17
+            },
+            "riva-harbor-tower": {
+              "file": "landmarks/europe/southern-europe/croatia/split/riva-harbor-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "stadion-poljud": {
+              "file": "landmarks/europe/southern-europe/croatia/split/stadion-poljud.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "zagreb": {
+            "church-of-st-mark-zagreb": {
+              "file": "landmarks/europe/southern-europe/croatia/zagreb/church-of-st-mark-zagreb.png",
+              "width": 19,
+              "height": 40
+            },
+            "croatian-national-theatre-zagreb": {
+              "file": "landmarks/europe/southern-europe/croatia/zagreb/croatian-national-theatre-zagreb.png",
+              "width": 27,
+              "height": 15
+            },
+            "lotrscak-tower": {
+              "file": "landmarks/europe/southern-europe/croatia/zagreb/lotrscak-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "stadion-maksimir": {
+              "file": "landmarks/europe/southern-europe/croatia/zagreb/stadion-maksimir.png",
+              "width": 29,
+              "height": 16
+            },
+            "zagreb-cathedral": {
+              "file": "landmarks/europe/southern-europe/croatia/zagreb/zagreb-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "greece": {
+          "athens": {
+            "acropolis-museum": {
+              "file": "landmarks/europe/southern-europe/greece/athens/acropolis-museum.png",
+              "width": 41,
+              "height": 25
+            },
+            "acropolis-of-athens": {
+              "file": "landmarks/europe/southern-europe/greece/athens/acropolis-of-athens.png",
+              "width": 41,
+              "height": 25
+            },
+            "arch-of-hadrian": {
+              "file": "landmarks/europe/southern-europe/greece/athens/arch-of-hadrian.png",
+              "width": 25,
+              "height": 22
+            },
+            "panathenaic-stadium": {
+              "file": "landmarks/europe/southern-europe/greece/athens/panathenaic-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "temple-of-olympian-zeus": {
+              "file": "landmarks/europe/southern-europe/greece/athens/temple-of-olympian-zeus.png",
+              "width": 31,
+              "height": 27
+            }
+          },
+          "thessaloniki": {
+            "arch-of-galerius": {
+              "file": "landmarks/europe/southern-europe/greece/thessaloniki/arch-of-galerius.png",
+              "width": 25,
+              "height": 22
+            },
+            "hagia-sophia-thessaloniki": {
+              "file": "landmarks/europe/southern-europe/greece/thessaloniki/hagia-sophia-thessaloniki.png",
+              "width": 37,
+              "height": 32
+            },
+            "rotunda-of-galerius": {
+              "file": "landmarks/europe/southern-europe/greece/thessaloniki/rotunda-of-galerius.png",
+              "width": 29,
+              "height": 26
+            },
+            "toumba-stadium": {
+              "file": "landmarks/europe/southern-europe/greece/thessaloniki/toumba-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "white-tower-of-thessaloniki": {
+              "file": "landmarks/europe/southern-europe/greece/thessaloniki/white-tower-of-thessaloniki.png",
+              "width": 15,
+              "height": 35
+            }
+          }
+        },
         "italy": {
           "bologna": {
+            "neptune-fountain-bologna": {
+              "file": "landmarks/europe/southern-europe/italy/bologna/neptune-fountain-bologna.png",
+              "width": 14,
+              "height": 22
+            },
+            "san-petronio-basilica": {
+              "file": "landmarks/europe/southern-europe/italy/bologna/san-petronio-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "santo-stefano-bologna": {
+              "file": "landmarks/europe/southern-europe/italy/bologna/santo-stefano-bologna.png",
+              "width": 19,
+              "height": 40
+            },
             "stadio-renato-dall-ara": {
               "file": "landmarks/europe/southern-europe/italy/bologna/stadio-renato-dall-ara.png",
               "width": 29,
               "height": 16
+            },
+            "two-towers-of-bologna": {
+              "file": "landmarks/europe/southern-europe/italy/bologna/two-towers-of-bologna.png",
+              "width": 33,
+              "height": 43
             }
           },
           "florence": {
@@ -2380,32 +3961,106 @@
               "width": 25,
               "height": 34
             },
-            "palazzo-pitti": {
-              "file": "landmarks/europe/southern-europe/italy/florence/palazzo-pitti.png",
+            "giotto-s-campanile": {
+              "file": "landmarks/europe/southern-europe/italy/florence/giotto-s-campanile.png",
+              "width": 13,
+              "height": 44
+            },
+            "palazzo-vecchio": {
+              "file": "landmarks/europe/southern-europe/italy/florence/palazzo-vecchio.png",
               "width": 41,
               "height": 28
+            },
+            "ponte-vecchio": {
+              "file": "landmarks/europe/southern-europe/italy/florence/ponte-vecchio.png",
+              "width": 41,
+              "height": 21
+            },
+            "uffizi-gallery": {
+              "file": "landmarks/europe/southern-europe/italy/florence/uffizi-gallery.png",
+              "width": 27,
+              "height": 15
             }
           },
           "genoa": {
+            "castello-d-albertis": {
+              "file": "landmarks/europe/southern-europe/italy/genoa/castello-d-albertis.png",
+              "width": 33,
+              "height": 26
+            },
             "doge-s-palace-genoa": {
               "file": "landmarks/europe/southern-europe/italy/genoa/doge-s-palace-genoa.png",
               "width": 41,
               "height": 28
             },
-            "palazzo-rosso": {
-              "file": "landmarks/europe/southern-europe/italy/genoa/palazzo-rosso.png",
-              "width": 41,
-              "height": 28
+            "genoa-cathedral": {
+              "file": "landmarks/europe/southern-europe/italy/genoa/genoa-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "lighthouse-of-genoa": {
+              "file": "landmarks/europe/southern-europe/italy/genoa/lighthouse-of-genoa.png",
+              "width": 11,
+              "height": 30
             },
             "stadio-luigi-ferraris": {
               "file": "landmarks/europe/southern-europe/italy/genoa/stadio-luigi-ferraris.png",
               "width": 29,
               "height": 16
+            }
+          },
+          "milan": {
+            "castello-sforzesco": {
+              "file": "landmarks/europe/southern-europe/italy/milan/castello-sforzesco.png",
+              "width": 33,
+              "height": 26
             },
-            "teatro-carlo-felice": {
-              "file": "landmarks/europe/southern-europe/italy/genoa/teatro-carlo-felice.png",
+            "galleria-vittorio-emanuele-ii": {
+              "file": "landmarks/europe/southern-europe/italy/milan/galleria-vittorio-emanuele-ii.png",
               "width": 27,
               "height": 15
+            },
+            "milan-cathedral": {
+              "file": "landmarks/europe/southern-europe/italy/milan/milan-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "san-siro": {
+              "file": "landmarks/europe/southern-europe/italy/milan/san-siro.png",
+              "width": 44,
+              "height": 27
+            },
+            "torre-velasca": {
+              "file": "landmarks/europe/southern-europe/italy/milan/torre-velasca.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "naples": {
+            "castel-dell-ovo": {
+              "file": "landmarks/europe/southern-europe/italy/naples/castel-dell-ovo.png",
+              "width": 33,
+              "height": 26
+            },
+            "certosa-di-san-martino": {
+              "file": "landmarks/europe/southern-europe/italy/naples/certosa-di-san-martino.png",
+              "width": 19,
+              "height": 40
+            },
+            "naples-cathedral": {
+              "file": "landmarks/europe/southern-europe/italy/naples/naples-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "royal-palace-of-naples": {
+              "file": "landmarks/europe/southern-europe/italy/naples/royal-palace-of-naples.png",
+              "width": 41,
+              "height": 28
+            },
+            "stadio-diego-armando-maradona": {
+              "file": "landmarks/europe/southern-europe/italy/naples/stadio-diego-armando-maradona.png",
+              "width": 29,
+              "height": 16
             }
           },
           "rome": {
@@ -2436,48 +4091,812 @@
             }
           },
           "turin": {
+            "egyptian-museum": {
+              "file": "landmarks/europe/southern-europe/italy/turin/egyptian-museum.png",
+              "width": 27,
+              "height": 15
+            },
             "juventus-stadium": {
               "file": "landmarks/europe/southern-europe/italy/turin/juventus-stadium.png",
               "width": 29,
               "height": 16
             },
-            "museo-egizio": {
-              "file": "landmarks/europe/southern-europe/italy/turin/museo-egizio.png",
+            "mole-antonelliana": {
+              "file": "landmarks/europe/southern-europe/italy/turin/mole-antonelliana.png",
+              "width": 13,
+              "height": 45
+            },
+            "palazzo-madama-turin": {
+              "file": "landmarks/europe/southern-europe/italy/turin/palazzo-madama-turin.png",
+              "width": 41,
+              "height": 28
+            },
+            "turin-cathedral": {
+              "file": "landmarks/europe/southern-europe/italy/turin/turin-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "venice": {
+            "ca-d-oro": {
+              "file": "landmarks/europe/southern-europe/italy/venice/ca-d-oro.png",
+              "width": 41,
+              "height": 28
+            },
+            "doge-s-palace": {
+              "file": "landmarks/europe/southern-europe/italy/venice/doge-s-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "rialto-bridge": {
+              "file": "landmarks/europe/southern-europe/italy/venice/rialto-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "st-mark-s-basilica": {
+              "file": "landmarks/europe/southern-europe/italy/venice/st-mark-s-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "st-mark-s-campanile": {
+              "file": "landmarks/europe/southern-europe/italy/venice/st-mark-s-campanile.png",
+              "width": 13,
+              "height": 44
+            }
+          }
+        },
+        "malta": {
+          "valletta": {
+            "fort-saint-elmo": {
+              "file": "landmarks/europe/southern-europe/malta/valletta/fort-saint-elmo.png",
+              "width": 39,
+              "height": 17
+            },
+            "grandmaster-s-palace-valletta": {
+              "file": "landmarks/europe/southern-europe/malta/valletta/grandmaster-s-palace-valletta.png",
+              "width": 41,
+              "height": 28
+            },
+            "manoel-theatre": {
+              "file": "landmarks/europe/southern-europe/malta/valletta/manoel-theatre.png",
               "width": 27,
               "height": 15
+            },
+            "national-stadium-ta-qali": {
+              "file": "landmarks/europe/southern-europe/malta/valletta/national-stadium-ta-qali.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-john-s-co-cathedral": {
+              "file": "landmarks/europe/southern-europe/malta/valletta/st-john-s-co-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "montenegro": {
+          "podgorica": {
+            "cathedral-of-the-resurrection-of-christ-podgorica": {
+              "file": "landmarks/europe/southern-europe/montenegro/podgorica/cathedral-of-the-resurrection-of-christ-podgorica.png",
+              "width": 25,
+              "height": 34
+            },
+            "millennium-bridge": {
+              "file": "landmarks/europe/southern-europe/montenegro/podgorica/millennium-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "podgorica-city-stadium": {
+              "file": "landmarks/europe/southern-europe/montenegro/podgorica/podgorica-city-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "podgorica-clock-tower": {
+              "file": "landmarks/europe/southern-europe/montenegro/podgorica/podgorica-clock-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "ribnica-fortress": {
+              "file": "landmarks/europe/southern-europe/montenegro/podgorica/ribnica-fortress.png",
+              "width": 39,
+              "height": 17
+            }
+          }
+        },
+        "north-macedonia": {
+          "skopje": {
+            "mustafa-pasha-mosque": {
+              "file": "landmarks/europe/southern-europe/north-macedonia/skopje/mustafa-pasha-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "skopje-fortress": {
+              "file": "landmarks/europe/southern-europe/north-macedonia/skopje/skopje-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "stone-bridge-skopje": {
+              "file": "landmarks/europe/southern-europe/north-macedonia/skopje/stone-bridge-skopje.png",
+              "width": 41,
+              "height": 21
+            },
+            "tose-proeski-arena": {
+              "file": "landmarks/europe/southern-europe/north-macedonia/skopje/tose-proeski-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "warrior-on-a-horse": {
+              "file": "landmarks/europe/southern-europe/north-macedonia/skopje/warrior-on-a-horse.png",
+              "width": 14,
+              "height": 22
+            }
+          }
+        },
+        "portugal": {
+          "lisbon": {
+            "25-de-abril-bridge": {
+              "file": "landmarks/europe/southern-europe/portugal/lisbon/25-de-abril-bridge.png",
+              "width": 41,
+              "height": 25
+            },
+            "belem-tower": {
+              "file": "landmarks/europe/southern-europe/portugal/lisbon/belem-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "cristo-rei": {
+              "file": "landmarks/europe/southern-europe/portugal/lisbon/cristo-rei.png",
+              "width": 17,
+              "height": 26
+            },
+            "jeronimos-monastery": {
+              "file": "landmarks/europe/southern-europe/portugal/lisbon/jeronimos-monastery.png",
+              "width": 19,
+              "height": 40
+            },
+            "sao-jorge-castle": {
+              "file": "landmarks/europe/southern-europe/portugal/lisbon/sao-jorge-castle.png",
+              "width": 33,
+              "height": 26
+            }
+          },
+          "porto": {
+            "clerigos-tower": {
+              "file": "landmarks/europe/southern-europe/portugal/porto/clerigos-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "dom-luis-i-bridge": {
+              "file": "landmarks/europe/southern-europe/portugal/porto/dom-luis-i-bridge.png",
+              "width": 41,
+              "height": 23
+            },
+            "estadio-do-dragao": {
+              "file": "landmarks/europe/southern-europe/portugal/porto/estadio-do-dragao.png",
+              "width": 29,
+              "height": 16
+            },
+            "palacio-da-bolsa": {
+              "file": "landmarks/europe/southern-europe/portugal/porto/palacio-da-bolsa.png",
+              "width": 41,
+              "height": 28
+            },
+            "porto-cathedral": {
+              "file": "landmarks/europe/southern-europe/portugal/porto/porto-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "san-marino": {
+          "san-marino": {
+            "basilica-di-san-marino": {
+              "file": "landmarks/europe/southern-europe/san-marino/san-marino/basilica-di-san-marino.png",
+              "width": 37,
+              "height": 34
+            },
+            "cesta-tower": {
+              "file": "landmarks/europe/southern-europe/san-marino/san-marino/cesta-tower.png",
+              "width": 33,
+              "height": 26
+            },
+            "guaita": {
+              "file": "landmarks/europe/southern-europe/san-marino/san-marino/guaita.png",
+              "width": 33,
+              "height": 26
+            },
+            "montale-tower": {
+              "file": "landmarks/europe/southern-europe/san-marino/san-marino/montale-tower.png",
+              "width": 33,
+              "height": 26
+            },
+            "palazzo-pubblico-san-marino": {
+              "file": "landmarks/europe/southern-europe/san-marino/san-marino/palazzo-pubblico-san-marino.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "serbia": {
+          "belgrade": {
+            "avala-tower": {
+              "file": "landmarks/europe/southern-europe/serbia/belgrade/avala-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "church-of-saint-sava": {
+              "file": "landmarks/europe/southern-europe/serbia/belgrade/church-of-saint-sava.png",
+              "width": 19,
+              "height": 40
+            },
+            "gardos-tower": {
+              "file": "landmarks/europe/southern-europe/serbia/belgrade/gardos-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "kalemegdan-fortress": {
+              "file": "landmarks/europe/southern-europe/serbia/belgrade/kalemegdan-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "red-star-stadium": {
+              "file": "landmarks/europe/southern-europe/serbia/belgrade/red-star-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "novi-sad": {
+            "karaore-stadium": {
+              "file": "landmarks/europe/southern-europe/serbia/novi-sad/karaore-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "name-of-mary-church": {
+              "file": "landmarks/europe/southern-europe/serbia/novi-sad/name-of-mary-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "novi-sad-city-hall": {
+              "file": "landmarks/europe/southern-europe/serbia/novi-sad/novi-sad-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "petrovaradin-fortress": {
+              "file": "landmarks/europe/southern-europe/serbia/novi-sad/petrovaradin-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "serbian-national-theatre": {
+              "file": "landmarks/europe/southern-europe/serbia/novi-sad/serbian-national-theatre.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "slovenia": {
+          "ljubljana": {
+            "dragon-bridge-ljubljana": {
+              "file": "landmarks/europe/southern-europe/slovenia/ljubljana/dragon-bridge-ljubljana.png",
+              "width": 42,
+              "height": 12
+            },
+            "ljubljana-castle": {
+              "file": "landmarks/europe/southern-europe/slovenia/ljubljana/ljubljana-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "ljubljana-cathedral": {
+              "file": "landmarks/europe/southern-europe/slovenia/ljubljana/ljubljana-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "stozice-stadium": {
+              "file": "landmarks/europe/southern-europe/slovenia/ljubljana/stozice-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "triple-bridge": {
+              "file": "landmarks/europe/southern-europe/slovenia/ljubljana/triple-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          }
+        },
+        "spain": {
+          "barcelona": {
+            "barcelona-cathedral": {
+              "file": "landmarks/europe/southern-europe/spain/barcelona/barcelona-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "camp-nou": {
+              "file": "landmarks/europe/southern-europe/spain/barcelona/camp-nou.png",
+              "width": 44,
+              "height": 27
+            },
+            "montjuic-castle": {
+              "file": "landmarks/europe/southern-europe/spain/barcelona/montjuic-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "sagrada-familia": {
+              "file": "landmarks/europe/southern-europe/spain/barcelona/sagrada-familia.png",
+              "width": 37,
+              "height": 34
+            },
+            "torre-glories": {
+              "file": "landmarks/europe/southern-europe/spain/barcelona/torre-glories.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "bilbao": {
+            "bilbao-cathedral": {
+              "file": "landmarks/europe/southern-europe/spain/bilbao/bilbao-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "guggenheim-museum-bilbao": {
+              "file": "landmarks/europe/southern-europe/spain/bilbao/guggenheim-museum-bilbao.png",
+              "width": 27,
+              "height": 15
+            },
+            "iberdrola-tower": {
+              "file": "landmarks/europe/southern-europe/spain/bilbao/iberdrola-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "san-mames-stadium": {
+              "file": "landmarks/europe/southern-europe/spain/bilbao/san-mames-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "zubizuri": {
+              "file": "landmarks/europe/southern-europe/spain/bilbao/zubizuri.png",
+              "width": 41,
+              "height": 21
+            }
+          },
+          "madrid": {
+            "almudena-cathedral": {
+              "file": "landmarks/europe/southern-europe/spain/madrid/almudena-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "museo-del-prado": {
+              "file": "landmarks/europe/southern-europe/spain/madrid/museo-del-prado.png",
+              "width": 27,
+              "height": 15
+            },
+            "puerta-de-alcala": {
+              "file": "landmarks/europe/southern-europe/spain/madrid/puerta-de-alcala.png",
+              "width": 25,
+              "height": 22
+            },
+            "royal-palace-of-madrid": {
+              "file": "landmarks/europe/southern-europe/spain/madrid/royal-palace-of-madrid.png",
+              "width": 41,
+              "height": 28
+            },
+            "santiago-bernabeu-stadium": {
+              "file": "landmarks/europe/southern-europe/spain/madrid/santiago-bernabeu-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "seville": {
+            "alcazar-of-seville": {
+              "file": "landmarks/europe/southern-europe/spain/seville/alcazar-of-seville.png",
+              "width": 41,
+              "height": 28
+            },
+            "giralda": {
+              "file": "landmarks/europe/southern-europe/spain/seville/giralda.png",
+              "width": 7,
+              "height": 41
+            },
+            "plaza-de-espana-seville": {
+              "file": "landmarks/europe/southern-europe/spain/seville/plaza-de-espana-seville.png",
+              "width": 41,
+              "height": 28
+            },
+            "seville-cathedral": {
+              "file": "landmarks/europe/southern-europe/spain/seville/seville-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "torre-del-oro": {
+              "file": "landmarks/europe/southern-europe/spain/seville/torre-del-oro.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "valencia": {
+            "llotja-de-la-seda": {
+              "file": "landmarks/europe/southern-europe/spain/valencia/llotja-de-la-seda.png",
+              "width": 41,
+              "height": 28
+            },
+            "mestalla-stadium": {
+              "file": "landmarks/europe/southern-europe/spain/valencia/mestalla-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "miguelete": {
+              "file": "landmarks/europe/southern-europe/spain/valencia/miguelete.png",
+              "width": 13,
+              "height": 44
+            },
+            "torres-de-serranos": {
+              "file": "landmarks/europe/southern-europe/spain/valencia/torres-de-serranos.png",
+              "width": 31,
+              "height": 21
+            },
+            "valencia-cathedral": {
+              "file": "landmarks/europe/southern-europe/spain/valencia/valencia-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "vatican-city": {
+          "vatican-city": {
+            "apostolic-palace": {
+              "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/apostolic-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "sistine-chapel": {
+              "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/sistine-chapel.png",
+              "width": 19,
+              "height": 40
+            },
+            "st-peter-s-basilica": {
+              "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/st-peter-s-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "vatican-museums": {
+              "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/vatican-museums.png",
+              "width": 27,
+              "height": 15
+            },
+            "vatican-obelisk": {
+              "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/vatican-obelisk.png",
+              "width": 13,
+              "height": 35
             }
           }
         }
       },
       "western-europe": {
+        "austria": {
+          "graz": {
+            "eggenberg-palace": {
+              "file": "landmarks/europe/western-europe/austria/graz/eggenberg-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "grazer-uhrturm": {
+              "file": "landmarks/europe/western-europe/austria/graz/grazer-uhrturm.png",
+              "width": 13,
+              "height": 44
+            },
+            "herz-jesu-kirche": {
+              "file": "landmarks/europe/western-europe/austria/graz/herz-jesu-kirche.png",
+              "width": 19,
+              "height": 40
+            },
+            "kunsthaus-graz": {
+              "file": "landmarks/europe/western-europe/austria/graz/kunsthaus-graz.png",
+              "width": 27,
+              "height": 15
+            },
+            "merkur-arena-graz": {
+              "file": "landmarks/europe/western-europe/austria/graz/merkur-arena-graz.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "salzburg": {
+            "hohensalzburg-fortress": {
+              "file": "landmarks/europe/western-europe/austria/salzburg/hohensalzburg-fortress.png",
+              "width": 39,
+              "height": 17
+            },
+            "mirabell-palace": {
+              "file": "landmarks/europe/western-europe/austria/salzburg/mirabell-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "nonnberg-abbey": {
+              "file": "landmarks/europe/western-europe/austria/salzburg/nonnberg-abbey.png",
+              "width": 19,
+              "height": 40
+            },
+            "red-bull-arena-salzburg": {
+              "file": "landmarks/europe/western-europe/austria/salzburg/red-bull-arena-salzburg.png",
+              "width": 29,
+              "height": 16
+            },
+            "salzburg-cathedral": {
+              "file": "landmarks/europe/western-europe/austria/salzburg/salzburg-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "vienna": {
+            "hofburg-palace": {
+              "file": "landmarks/europe/western-europe/austria/vienna/hofburg-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "schonbrunn-palace": {
+              "file": "landmarks/europe/western-europe/austria/vienna/schonbrunn-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "stephansdom": {
+              "file": "landmarks/europe/western-europe/austria/vienna/stephansdom.png",
+              "width": 25,
+              "height": 34
+            },
+            "vienna-state-opera": {
+              "file": "landmarks/europe/western-europe/austria/vienna/vienna-state-opera.png",
+              "width": 39,
+              "height": 23
+            },
+            "wiener-riesenrad": {
+              "file": "landmarks/europe/western-europe/austria/vienna/wiener-riesenrad.png",
+              "width": 35,
+              "height": 35
+            }
+          }
+        },
+        "belgium": {
+          "antwerp": {
+            "boerentoren": {
+              "file": "landmarks/europe/western-europe/belgium/antwerp/boerentoren.png",
+              "width": 15,
+              "height": 35
+            },
+            "bosuilstadion": {
+              "file": "landmarks/europe/western-europe/belgium/antwerp/bosuilstadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "cathedral-of-our-lady-antwerp": {
+              "file": "landmarks/europe/western-europe/belgium/antwerp/cathedral-of-our-lady-antwerp.png",
+              "width": 25,
+              "height": 34
+            },
+            "het-steen": {
+              "file": "landmarks/europe/western-europe/belgium/antwerp/het-steen.png",
+              "width": 33,
+              "height": 26
+            },
+            "museum-aan-de-stroom": {
+              "file": "landmarks/europe/western-europe/belgium/antwerp/museum-aan-de-stroom.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "brussels": {
+            "atomium": {
+              "file": "landmarks/europe/western-europe/belgium/brussels/atomium.png",
+              "width": 29,
+              "height": 38
+            },
+            "brussels-town-hall": {
+              "file": "landmarks/europe/western-europe/belgium/brussels/brussels-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "cinquantenaire": {
+              "file": "landmarks/europe/western-europe/belgium/brussels/cinquantenaire.png",
+              "width": 25,
+              "height": 22
+            },
+            "royal-palace-of-brussels": {
+              "file": "landmarks/europe/western-europe/belgium/brussels/royal-palace-of-brussels.png",
+              "width": 41,
+              "height": 28
+            },
+            "st-michael-and-st-gudula-cathedral": {
+              "file": "landmarks/europe/western-europe/belgium/brussels/st-michael-and-st-gudula-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "ghent": {
+            "belfry-of-ghent": {
+              "file": "landmarks/europe/western-europe/belgium/ghent/belfry-of-ghent.png",
+              "width": 13,
+              "height": 44
+            },
+            "ghelamco-arena": {
+              "file": "landmarks/europe/western-europe/belgium/ghent/ghelamco-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "gravensteen": {
+              "file": "landmarks/europe/western-europe/belgium/ghent/gravensteen.png",
+              "width": 33,
+              "height": 26
+            },
+            "saint-bavo-cathedral": {
+              "file": "landmarks/europe/western-europe/belgium/ghent/saint-bavo-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "saint-nicholas-church-ghent": {
+              "file": "landmarks/europe/western-europe/belgium/ghent/saint-nicholas-church-ghent.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
         "france": {
+          "bordeaux": {
+            "bordeaux-cathedral": {
+              "file": "landmarks/europe/western-europe/france/bordeaux/bordeaux-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "cite-du-vin": {
+              "file": "landmarks/europe/western-europe/france/bordeaux/cite-du-vin.png",
+              "width": 27,
+              "height": 15
+            },
+            "grand-theatre-de-bordeaux": {
+              "file": "landmarks/europe/western-europe/france/bordeaux/grand-theatre-de-bordeaux.png",
+              "width": 39,
+              "height": 23
+            },
+            "pont-de-pierre": {
+              "file": "landmarks/europe/western-europe/france/bordeaux/pont-de-pierre.png",
+              "width": 41,
+              "height": 21
+            },
+            "stade-matmut-atlantique": {
+              "file": "landmarks/europe/western-europe/france/bordeaux/stade-matmut-atlantique.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "lille": {
+            "belfry-of-lille": {
+              "file": "landmarks/europe/western-europe/france/lille/belfry-of-lille.png",
+              "width": 13,
+              "height": 44
+            },
+            "citadel-of-lille": {
+              "file": "landmarks/europe/western-europe/france/lille/citadel-of-lille.png",
+              "width": 39,
+              "height": 17
+            },
+            "notre-dame-de-la-treille": {
+              "file": "landmarks/europe/western-europe/france/lille/notre-dame-de-la-treille.png",
+              "width": 25,
+              "height": 34
+            },
+            "palais-des-beaux-arts-de-lille": {
+              "file": "landmarks/europe/western-europe/france/lille/palais-des-beaux-arts-de-lille.png",
+              "width": 41,
+              "height": 28
+            },
+            "stade-pierre-mauroy": {
+              "file": "landmarks/europe/western-europe/france/lille/stade-pierre-mauroy.png",
+              "width": 29,
+              "height": 16
+            }
+          },
           "lyon": {
+            "ancient-theatre-of-fourviere": {
+              "file": "landmarks/europe/western-europe/france/lyon/ancient-theatre-of-fourviere.png",
+              "width": 27,
+              "height": 15
+            },
+            "basilica-of-notre-dame-de-fourviere": {
+              "file": "landmarks/europe/western-europe/france/lyon/basilica-of-notre-dame-de-fourviere.png",
+              "width": 37,
+              "height": 34
+            },
             "lyon-cathedral": {
               "file": "landmarks/europe/western-europe/france/lyon/lyon-cathedral.png",
               "width": 25,
               "height": 34
             },
-            "stade-de-gerland": {
-              "file": "landmarks/europe/western-europe/france/lyon/stade-de-gerland.png",
-              "width": 29,
-              "height": 16
+            "parc-olympique-lyonnais": {
+              "file": "landmarks/europe/western-europe/france/lyon/parc-olympique-lyonnais.png",
+              "width": 44,
+              "height": 27
+            },
+            "tour-part-dieu": {
+              "file": "landmarks/europe/western-europe/france/lyon/tour-part-dieu.png",
+              "width": 15,
+              "height": 35
             }
           },
           "marseille": {
-            "chateau-d-if": {
-              "file": "landmarks/europe/western-europe/france/marseille/chateau-d-if.png",
-              "width": 33,
-              "height": 26
+            "fort-saint-jean": {
+              "file": "landmarks/europe/western-europe/france/marseille/fort-saint-jean.png",
+              "width": 39,
+              "height": 17
             },
             "marseille-cathedral": {
               "file": "landmarks/europe/western-europe/france/marseille/marseille-cathedral.png",
               "width": 25,
               "height": 34
             },
+            "mucem": {
+              "file": "landmarks/europe/western-europe/france/marseille/mucem.png",
+              "width": 27,
+              "height": 15
+            },
+            "notre-dame-de-la-garde": {
+              "file": "landmarks/europe/western-europe/france/marseille/notre-dame-de-la-garde.png",
+              "width": 37,
+              "height": 34
+            },
             "stade-velodrome": {
               "file": "landmarks/europe/western-europe/france/marseille/stade-velodrome.png",
               "width": 29,
               "height": 16
+            }
+          },
+          "nantes": {
+            "basilica-of-saint-nicolas-nantes": {
+              "file": "landmarks/europe/western-europe/france/nantes/basilica-of-saint-nicolas-nantes.png",
+              "width": 37,
+              "height": 34
+            },
+            "chateau-des-ducs-de-bretagne": {
+              "file": "landmarks/europe/western-europe/france/nantes/chateau-des-ducs-de-bretagne.png",
+              "width": 33,
+              "height": 26
+            },
+            "nantes-cathedral": {
+              "file": "landmarks/europe/western-europe/france/nantes/nantes-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-de-la-beaujoire": {
+              "file": "landmarks/europe/western-europe/france/nantes/stade-de-la-beaujoire.png",
+              "width": 29,
+              "height": 16
+            },
+            "tour-bretagne": {
+              "file": "landmarks/europe/western-europe/france/nantes/tour-bretagne.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "nice": {
+            "allianz-riviera": {
+              "file": "landmarks/europe/western-europe/france/nice/allianz-riviera.png",
+              "width": 44,
+              "height": 27
+            },
+            "basilique-notre-dame-de-nice": {
+              "file": "landmarks/europe/western-europe/france/nice/basilique-notre-dame-de-nice.png",
+              "width": 37,
+              "height": 34
+            },
+            "nice-cathedral": {
+              "file": "landmarks/europe/western-europe/france/nice/nice-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "tour-saint-francois": {
+              "file": "landmarks/europe/western-europe/france/nice/tour-saint-francois.png",
+              "width": 15,
+              "height": 35
+            },
+            "villa-massena": {
+              "file": "landmarks/europe/western-europe/france/nice/villa-massena.png",
+              "width": 27,
+              "height": 15
             }
           },
           "paris": {
@@ -2508,6 +4927,26 @@
             }
           },
           "strasbourg": {
+            "barrage-vauban": {
+              "file": "landmarks/europe/western-europe/france/strasbourg/barrage-vauban.png",
+              "width": 41,
+              "height": 21
+            },
+            "european-parliament": {
+              "file": "landmarks/europe/western-europe/france/strasbourg/european-parliament.png",
+              "width": 35,
+              "height": 28
+            },
+            "palais-rohan": {
+              "file": "landmarks/europe/western-europe/france/strasbourg/palais-rohan.png",
+              "width": 41,
+              "height": 28
+            },
+            "stade-de-la-meinau": {
+              "file": "landmarks/europe/western-europe/france/strasbourg/stade-de-la-meinau.png",
+              "width": 29,
+              "height": 16
+            },
             "strasbourg-cathedral": {
               "file": "landmarks/europe/western-europe/france/strasbourg/strasbourg-cathedral.png",
               "width": 25,
@@ -2515,10 +4954,582 @@
             }
           },
           "toulouse": {
+            "basilica-of-saint-sernin": {
+              "file": "landmarks/europe/western-europe/france/toulouse/basilica-of-saint-sernin.png",
+              "width": 37,
+              "height": 34
+            },
+            "capitole-de-toulouse": {
+              "file": "landmarks/europe/western-europe/france/toulouse/capitole-de-toulouse.png",
+              "width": 29,
+              "height": 35
+            },
+            "couvent-des-jacobins": {
+              "file": "landmarks/europe/western-europe/france/toulouse/couvent-des-jacobins.png",
+              "width": 19,
+              "height": 40
+            },
+            "pont-neuf-toulouse": {
+              "file": "landmarks/europe/western-europe/france/toulouse/pont-neuf-toulouse.png",
+              "width": 41,
+              "height": 21
+            },
             "stadium-de-toulouse": {
               "file": "landmarks/europe/western-europe/france/toulouse/stadium-de-toulouse.png",
               "width": 29,
               "height": 16
+            }
+          }
+        },
+        "germany": {
+          "berlin": {
+            "berlin-television-tower": {
+              "file": "landmarks/europe/western-europe/germany/berlin/berlin-television-tower.png",
+              "width": 13,
+              "height": 45
+            },
+            "berliner-dom": {
+              "file": "landmarks/europe/western-europe/germany/berlin/berliner-dom.png",
+              "width": 25,
+              "height": 34
+            },
+            "brandenburg-gate": {
+              "file": "landmarks/europe/western-europe/germany/berlin/brandenburg-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "kaiser-wilhelm-memorial-church": {
+              "file": "landmarks/europe/western-europe/germany/berlin/kaiser-wilhelm-memorial-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "reichstag": {
+              "file": "landmarks/europe/western-europe/germany/berlin/reichstag.png",
+              "width": 35,
+              "height": 28
+            }
+          },
+          "cologne": {
+            "cologne-cathedral": {
+              "file": "landmarks/europe/western-europe/germany/cologne/cologne-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "cologne-city-hall": {
+              "file": "landmarks/europe/western-europe/germany/cologne/cologne-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "great-st-martin-church": {
+              "file": "landmarks/europe/western-europe/germany/cologne/great-st-martin-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "hohenzollern-bridge": {
+              "file": "landmarks/europe/western-europe/germany/cologne/hohenzollern-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "rheinenergiestadion": {
+              "file": "landmarks/europe/western-europe/germany/cologne/rheinenergiestadion.png",
+              "width": 44,
+              "height": 27
+            }
+          },
+          "dresden": {
+            "dresden-castle": {
+              "file": "landmarks/europe/western-europe/germany/dresden/dresden-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "dresden-frauenkirche": {
+              "file": "landmarks/europe/western-europe/germany/dresden/dresden-frauenkirche.png",
+              "width": 25,
+              "height": 34
+            },
+            "rudolf-harbig-stadion": {
+              "file": "landmarks/europe/western-europe/germany/dresden/rudolf-harbig-stadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "semperoper": {
+              "file": "landmarks/europe/western-europe/germany/dresden/semperoper.png",
+              "width": 39,
+              "height": 23
+            },
+            "zwinger-palace": {
+              "file": "landmarks/europe/western-europe/germany/dresden/zwinger-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "dusseldorf": {
+            "benrath-palace": {
+              "file": "landmarks/europe/western-europe/germany/dusseldorf/benrath-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "dusseldorf-city-hall": {
+              "file": "landmarks/europe/western-europe/germany/dusseldorf/dusseldorf-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "merkur-spiel-arena": {
+              "file": "landmarks/europe/western-europe/germany/dusseldorf/merkur-spiel-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "rheinturm": {
+              "file": "landmarks/europe/western-europe/germany/dusseldorf/rheinturm.png",
+              "width": 13,
+              "height": 45
+            },
+            "st-lambertus-church": {
+              "file": "landmarks/europe/western-europe/germany/dusseldorf/st-lambertus-church.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "frankfurt": {
+            "alte-oper": {
+              "file": "landmarks/europe/western-europe/germany/frankfurt/alte-oper.png",
+              "width": 39,
+              "height": 23
+            },
+            "commerzbank-arena": {
+              "file": "landmarks/europe/western-europe/germany/frankfurt/commerzbank-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "frankfurt-cathedral": {
+              "file": "landmarks/europe/western-europe/germany/frankfurt/frankfurt-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "main-tower": {
+              "file": "landmarks/europe/western-europe/germany/frankfurt/main-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "romer": {
+              "file": "landmarks/europe/western-europe/germany/frankfurt/romer.png",
+              "width": 29,
+              "height": 35
+            }
+          },
+          "hamburg": {
+            "elbphilharmonie": {
+              "file": "landmarks/europe/western-europe/germany/hamburg/elbphilharmonie.png",
+              "width": 39,
+              "height": 23
+            },
+            "hamburg-city-hall": {
+              "file": "landmarks/europe/western-europe/germany/hamburg/hamburg-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "heinrich-hertz-tower": {
+              "file": "landmarks/europe/western-europe/germany/hamburg/heinrich-hertz-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "st-michaelis-church": {
+              "file": "landmarks/europe/western-europe/germany/hamburg/st-michaelis-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "volksparkstadion": {
+              "file": "landmarks/europe/western-europe/germany/hamburg/volksparkstadion.png",
+              "width": 44,
+              "height": 27
+            }
+          },
+          "koln": {
+            "cologne-cathedral": {
+              "file": "landmarks/europe/western-europe/germany/koln/cologne-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "cologne-city-hall": {
+              "file": "landmarks/europe/western-europe/germany/koln/cologne-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "great-st-martin-church": {
+              "file": "landmarks/europe/western-europe/germany/koln/great-st-martin-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "hohenzollern-bridge": {
+              "file": "landmarks/europe/western-europe/germany/koln/hohenzollern-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "rheinenergiestadion": {
+              "file": "landmarks/europe/western-europe/germany/koln/rheinenergiestadion.png",
+              "width": 44,
+              "height": 27
+            }
+          },
+          "leipzig": {
+            "leipzig-old-town-hall": {
+              "file": "landmarks/europe/western-europe/germany/leipzig/leipzig-old-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "leipzig-opera": {
+              "file": "landmarks/europe/western-europe/germany/leipzig/leipzig-opera.png",
+              "width": 39,
+              "height": 23
+            },
+            "red-bull-arena": {
+              "file": "landmarks/europe/western-europe/germany/leipzig/red-bull-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-thomas-church-leipzig": {
+              "file": "landmarks/europe/western-europe/germany/leipzig/st-thomas-church-leipzig.png",
+              "width": 19,
+              "height": 40
+            },
+            "volkerschlachtdenkmal": {
+              "file": "landmarks/europe/western-europe/germany/leipzig/volkerschlachtdenkmal.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "munich": {
+            "allianz-arena": {
+              "file": "landmarks/europe/western-europe/germany/munich/allianz-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "munich-frauenkirche": {
+              "file": "landmarks/europe/western-europe/germany/munich/munich-frauenkirche.png",
+              "width": 25,
+              "height": 34
+            },
+            "munich-new-town-hall": {
+              "file": "landmarks/europe/western-europe/germany/munich/munich-new-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "nymphenburg-palace": {
+              "file": "landmarks/europe/western-europe/germany/munich/nymphenburg-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "olympiaturm": {
+              "file": "landmarks/europe/western-europe/germany/munich/olympiaturm.png",
+              "width": 13,
+              "height": 45
+            }
+          },
+          "nuremberg": {
+            "germanisches-nationalmuseum": {
+              "file": "landmarks/europe/western-europe/germany/nuremberg/germanisches-nationalmuseum.png",
+              "width": 27,
+              "height": 15
+            },
+            "max-morlock-stadion": {
+              "file": "landmarks/europe/western-europe/germany/nuremberg/max-morlock-stadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "nuremberg-castle": {
+              "file": "landmarks/europe/western-europe/germany/nuremberg/nuremberg-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "nuremberg-frauenkirche": {
+              "file": "landmarks/europe/western-europe/germany/nuremberg/nuremberg-frauenkirche.png",
+              "width": 25,
+              "height": 34
+            },
+            "st-lorenz-church": {
+              "file": "landmarks/europe/western-europe/germany/nuremberg/st-lorenz-church.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "stuttgart": {
+            "fernsehturm-stuttgart": {
+              "file": "landmarks/europe/western-europe/germany/stuttgart/fernsehturm-stuttgart.png",
+              "width": 13,
+              "height": 45
+            },
+            "mercedes-benz-museum": {
+              "file": "landmarks/europe/western-europe/germany/stuttgart/mercedes-benz-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "mhparena": {
+              "file": "landmarks/europe/western-europe/germany/stuttgart/mhparena.png",
+              "width": 44,
+              "height": 27
+            },
+            "neues-schloss-stuttgart": {
+              "file": "landmarks/europe/western-europe/germany/stuttgart/neues-schloss-stuttgart.png",
+              "width": 41,
+              "height": 28
+            },
+            "stuttgart-opera": {
+              "file": "landmarks/europe/western-europe/germany/stuttgart/stuttgart-opera.png",
+              "width": 39,
+              "height": 23
+            }
+          }
+        },
+        "liechtenstein": {
+          "vaduz": {
+            "cathedral-of-st-florin": {
+              "file": "landmarks/europe/western-europe/liechtenstein/vaduz/cathedral-of-st-florin.png",
+              "width": 25,
+              "height": 34
+            },
+            "kunstmuseum-liechtenstein": {
+              "file": "landmarks/europe/western-europe/liechtenstein/vaduz/kunstmuseum-liechtenstein.png",
+              "width": 27,
+              "height": 15
+            },
+            "landtag-of-liechtenstein": {
+              "file": "landmarks/europe/western-europe/liechtenstein/vaduz/landtag-of-liechtenstein.png",
+              "width": 35,
+              "height": 28
+            },
+            "rheinpark-stadion": {
+              "file": "landmarks/europe/western-europe/liechtenstein/vaduz/rheinpark-stadion.png",
+              "width": 29,
+              "height": 16
+            },
+            "vaduz-castle": {
+              "file": "landmarks/europe/western-europe/liechtenstein/vaduz/vaduz-castle.png",
+              "width": 33,
+              "height": 26
+            }
+          }
+        },
+        "luxembourg": {
+          "luxembourg": {
+            "adolphe-bridge": {
+              "file": "landmarks/europe/western-europe/luxembourg/luxembourg/adolphe-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "grand-ducal-palace-luxembourg": {
+              "file": "landmarks/europe/western-europe/luxembourg/luxembourg/grand-ducal-palace-luxembourg.png",
+              "width": 41,
+              "height": 28
+            },
+            "mudam": {
+              "file": "landmarks/europe/western-europe/luxembourg/luxembourg/mudam.png",
+              "width": 27,
+              "height": 15
+            },
+            "notre-dame-cathedral-luxembourg": {
+              "file": "landmarks/europe/western-europe/luxembourg/luxembourg/notre-dame-cathedral-luxembourg.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-de-luxembourg": {
+              "file": "landmarks/europe/western-europe/luxembourg/luxembourg/stade-de-luxembourg.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "monaco": {
+          "monaco": {
+            "monaco-cathedral": {
+              "file": "landmarks/europe/western-europe/monaco/monaco/monaco-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "monte-carlo-casino": {
+              "file": "landmarks/europe/western-europe/monaco/monaco/monte-carlo-casino.png",
+              "width": 41,
+              "height": 28
+            },
+            "oceanographic-museum-of-monaco": {
+              "file": "landmarks/europe/western-europe/monaco/monaco/oceanographic-museum-of-monaco.png",
+              "width": 27,
+              "height": 15
+            },
+            "prince-s-palace-of-monaco": {
+              "file": "landmarks/europe/western-europe/monaco/monaco/prince-s-palace-of-monaco.png",
+              "width": 41,
+              "height": 28
+            },
+            "stade-louis-ii": {
+              "file": "landmarks/europe/western-europe/monaco/monaco/stade-louis-ii.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "netherlands": {
+          "amsterdam": {
+            "johan-cruyff-arena": {
+              "file": "landmarks/europe/western-europe/netherlands/amsterdam/johan-cruyff-arena.png",
+              "width": 29,
+              "height": 16
+            },
+            "magere-brug": {
+              "file": "landmarks/europe/western-europe/netherlands/amsterdam/magere-brug.png",
+              "width": 41,
+              "height": 21
+            },
+            "rijksmuseum": {
+              "file": "landmarks/europe/western-europe/netherlands/amsterdam/rijksmuseum.png",
+              "width": 27,
+              "height": 15
+            },
+            "royal-palace-of-amsterdam": {
+              "file": "landmarks/europe/western-europe/netherlands/amsterdam/royal-palace-of-amsterdam.png",
+              "width": 41,
+              "height": 28
+            },
+            "westerkerk": {
+              "file": "landmarks/europe/western-europe/netherlands/amsterdam/westerkerk.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "rotterdam": {
+            "de-kuip": {
+              "file": "landmarks/europe/western-europe/netherlands/rotterdam/de-kuip.png",
+              "width": 44,
+              "height": 27
+            },
+            "erasmus-bridge": {
+              "file": "landmarks/europe/western-europe/netherlands/rotterdam/erasmus-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "euromast": {
+              "file": "landmarks/europe/western-europe/netherlands/rotterdam/euromast.png",
+              "width": 13,
+              "height": 45
+            },
+            "rotterdam-city-hall": {
+              "file": "landmarks/europe/western-europe/netherlands/rotterdam/rotterdam-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "st-lawrence-church-rotterdam": {
+              "file": "landmarks/europe/western-europe/netherlands/rotterdam/st-lawrence-church-rotterdam.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "the-hague": {
+            "ado-den-haag-stadium": {
+              "file": "landmarks/europe/western-europe/netherlands/the-hague/ado-den-haag-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "binnenhof": {
+              "file": "landmarks/europe/western-europe/netherlands/the-hague/binnenhof.png",
+              "width": 35,
+              "height": 28
+            },
+            "mauritshuis": {
+              "file": "landmarks/europe/western-europe/netherlands/the-hague/mauritshuis.png",
+              "width": 27,
+              "height": 15
+            },
+            "noordeinde-palace": {
+              "file": "landmarks/europe/western-europe/netherlands/the-hague/noordeinde-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "peace-palace": {
+              "file": "landmarks/europe/western-europe/netherlands/the-hague/peace-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "switzerland": {
+          "bern": {
+            "bern-minster": {
+              "file": "landmarks/europe/western-europe/switzerland/bern/bern-minster.png",
+              "width": 25,
+              "height": 34
+            },
+            "federal-palace-of-switzerland": {
+              "file": "landmarks/europe/western-europe/switzerland/bern/federal-palace-of-switzerland.png",
+              "width": 41,
+              "height": 28
+            },
+            "nydegg-church": {
+              "file": "landmarks/europe/western-europe/switzerland/bern/nydegg-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "wankdorf-stadium": {
+              "file": "landmarks/europe/western-europe/switzerland/bern/wankdorf-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "zytglogge": {
+              "file": "landmarks/europe/western-europe/switzerland/bern/zytglogge.png",
+              "width": 13,
+              "height": 44
+            }
+          },
+          "geneva": {
+            "brunswick-monument": {
+              "file": "landmarks/europe/western-europe/switzerland/geneva/brunswick-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "geneva-water-tower": {
+              "file": "landmarks/europe/western-europe/switzerland/geneva/geneva-water-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "palace-of-nations": {
+              "file": "landmarks/europe/western-europe/switzerland/geneva/palace-of-nations.png",
+              "width": 41,
+              "height": 28
+            },
+            "st-pierre-cathedral": {
+              "file": "landmarks/europe/western-europe/switzerland/geneva/st-pierre-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-de-geneve": {
+              "file": "landmarks/europe/western-europe/switzerland/geneva/stade-de-geneve.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "zurich": {
+            "fraumunster": {
+              "file": "landmarks/europe/western-europe/switzerland/zurich/fraumunster.png",
+              "width": 19,
+              "height": 40
+            },
+            "grossmunster": {
+              "file": "landmarks/europe/western-europe/switzerland/zurich/grossmunster.png",
+              "width": 19,
+              "height": 40
+            },
+            "letzigrund": {
+              "file": "landmarks/europe/western-europe/switzerland/zurich/letzigrund.png",
+              "width": 29,
+              "height": 16
+            },
+            "prime-tower": {
+              "file": "landmarks/europe/western-europe/switzerland/zurich/prime-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "zurich-opera-house": {
+              "file": "landmarks/europe/western-europe/switzerland/zurich/zurich-opera-house.png",
+              "width": 39,
+              "height": 23
             }
           }
         }
@@ -2928,7 +5939,7 @@
             "pennybacker-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/austin/pennybacker-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "texas-state-capitol": {
               "file": "landmarks/north-america/northern-america/united-states/austin/texas-state-capitol.png",
@@ -2987,14 +5998,14 @@
             "zakim-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/boston/zakim-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "brooklyn": {
             "brooklyn-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/brooklyn-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "brooklyn-museum": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/brooklyn-museum.png",
@@ -3009,12 +6020,12 @@
             "manhattan-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/manhattan-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "williamsburg-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/williamsburg-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "buffalo": {
@@ -3041,7 +6052,7 @@
             "peace-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/buffalo/peace-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "charlotte": {
@@ -3080,7 +6091,7 @@
             "dusable-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/dusable-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "john-hancock-center-tower": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/john-hancock-center-tower.png",
@@ -3122,7 +6133,7 @@
             "roebling-suspension-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/cincinnati/roebling-suspension-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "cleveland": {
@@ -3198,7 +6209,7 @@
             "margaret-hunt-hill-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/margaret-hunt-hill-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "reunion-tower": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/reunion-tower.png",
@@ -3237,7 +6248,7 @@
             "ambassador-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/detroit/ambassador-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "cathedral-of-the-most-blessed-sacrament": {
               "file": "landmarks/north-america/northern-america/united-states/detroit/cathedral-of-the-most-blessed-sacrament.png",
@@ -3392,7 +6403,7 @@
             "main-street-bridge-jacksonville": {
               "file": "landmarks/north-america/northern-america/united-states/jacksonville/main-street-bridge-jacksonville.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "kansas-city": {
@@ -3468,7 +6479,7 @@
             "sixth-street-viaduct-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/sixth-street-viaduct-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "wilshire-grand-tower": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/wilshire-grand-tower.png",
@@ -3480,7 +6491,7 @@
             "kennedy-bridge-louisville": {
               "file": "landmarks/north-america/northern-america/united-states/louisville/kennedy-bridge-louisville.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "louisville-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/louisville/louisville-cathedral.png",
@@ -3534,7 +6545,7 @@
             "hernando-de-soto-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/memphis/hernando-de-soto-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "memphis-brooks-museum": {
               "file": "landmarks/north-america/northern-america/united-states/memphis/memphis-brooks-museum.png",
@@ -3630,7 +6641,7 @@
             "stone-arch-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/minneapolis/stone-arch-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "us-bank-stadium": {
               "file": "landmarks/north-america/northern-america/united-states/minneapolis/us-bank-stadium.png",
@@ -3657,7 +6668,7 @@
             "shelby-street-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/nashville/shelby-street-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "tennessee-state-capitol": {
               "file": "landmarks/north-america/northern-america/united-states/nashville/tennessee-state-capitol.png",
@@ -3674,7 +6685,7 @@
             "crescent-city-connection-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/new-orleans/crescent-city-connection-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "new-orleans-city-hall-tower": {
               "file": "landmarks/north-america/northern-america/united-states/new-orleans/new-orleans-city-hall-tower.png",
@@ -3701,7 +6712,7 @@
             "brooklyn-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/new-york-city/brooklyn-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "chrysler-building": {
               "file": "landmarks/north-america/northern-america/united-states/new-york-city/chrysler-building.png",
@@ -3755,7 +6766,7 @@
             "ben-franklin-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/ben-franklin-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "cathedral-basilica-of-saints-peter-and-paul": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/cathedral-basilica-of-saints-peter-and-paul.png",
@@ -3829,7 +6840,7 @@
             "pittsburgh-steel-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/pittsburgh/pittsburgh-steel-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "portland": {
@@ -3856,7 +6867,7 @@
             "st-johns-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/portland/st-johns-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "queens": {
@@ -3878,12 +6889,12 @@
             "queensboro-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/queens/queensboro-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "triborough-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/queens/triborough-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             }
           },
           "raleigh": {
@@ -3998,7 +7009,7 @@
             "coronado-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/coronado-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "san-diego-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/san-diego-cathedral.png",
@@ -4074,7 +7085,7 @@
             "aurora-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/seattle/aurora-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "seattle-art-museum": {
               "file": "landmarks/north-america/northern-america/united-states/seattle/seattle-art-museum.png",
@@ -4106,7 +7117,7 @@
             "eads-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/st-louis/eads-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "gateway-arch": {
               "file": "landmarks/north-america/northern-america/united-states/st-louis/gateway-arch.png",
@@ -4138,7 +7149,7 @@
             "sunshine-skyway-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/tampa/sunshine-skyway-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "tampa-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/tampa/tampa-museum-of-art.png",
@@ -4165,7 +7176,7 @@
             "high-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/the-bronx/high-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "kingsbridge-armory-castle": {
               "file": "landmarks/north-america/northern-america/united-states/the-bronx/kingsbridge-armory-castle.png",
@@ -4911,12 +7922,12 @@
             "puente-de-la-mujer": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/puente-de-la-mujer.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-colon": {
               "file": "landmarks/south-america/south-america/argentina/buenos-aires/teatro-colon.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "cordoba": {
@@ -4942,8 +7953,8 @@
             },
             "teatro-del-libertador-san-martin": {
               "file": "landmarks/south-america/south-america/argentina/cordoba/teatro-del-libertador-san-martin.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "mendoza": {
@@ -4969,8 +7980,8 @@
             },
             "teatro-independencia": {
               "file": "landmarks/south-america/south-america/argentina/mendoza/teatro-independencia.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "rosario": {
@@ -4996,8 +8007,8 @@
             },
             "teatro-el-circulo": {
               "file": "landmarks/south-america/south-america/argentina/rosario/teatro-el-circulo.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -5052,8 +8063,8 @@
             },
             "teatro-municipal-de-el-alto": {
               "file": "landmarks/south-america/south-america/bolivia/el-alto/teatro-municipal-de-el-alto.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "la-paz": {
@@ -5079,8 +8090,8 @@
             },
             "teatro-municipal-de-la-paz": {
               "file": "landmarks/south-america/south-america/bolivia/la-paz/teatro-municipal-de-la-paz.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "santa-cruz-de-la-sierra": {
@@ -5106,8 +8117,8 @@
             },
             "teatro-municipal-de-santa-cruz": {
               "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/teatro-municipal-de-santa-cruz.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "sucre": {
@@ -5162,8 +8173,8 @@
             },
             "teatro-da-paz": {
               "file": "landmarks/south-america/south-america/brazil/belem/teatro-da-paz.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "belo-horizonte": {
@@ -5238,8 +8249,8 @@
             },
             "teatro-castro-mendes": {
               "file": "landmarks/south-america/south-america/brazil/campinas/teatro-castro-mendes.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "torre-do-castelo": {
               "file": "landmarks/south-america/south-america/brazil/campinas/torre-do-castelo.png",
@@ -5319,8 +8330,8 @@
             },
             "teatro-municipal": {
               "file": "landmarks/south-america/south-america/brazil/duque-de-caxias/teatro-municipal.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "fortaleza": {
@@ -5342,7 +8353,7 @@
             "ponte-dos-ingleses": {
               "file": "landmarks/south-america/south-america/brazil/fortaleza/ponte-dos-ingleses.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "theatro-jose-de-alencar": {
               "file": "landmarks/south-america/south-america/brazil/fortaleza/theatro-jose-de-alencar.png",
@@ -5373,8 +8384,8 @@
             },
             "teatro-rio-vermelho": {
               "file": "landmarks/south-america/south-america/brazil/goiania/teatro-rio-vermelho.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "guarulhos": {
@@ -5391,17 +8402,17 @@
             "ponte-presidente-dutra": {
               "file": "landmarks/south-america/south-america/brazil/guarulhos/ponte-presidente-dutra.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "ponte-rasa": {
               "file": "landmarks/south-america/south-america/brazil/guarulhos/ponte-rasa.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-guarulhos": {
               "file": "landmarks/south-america/south-america/brazil/guarulhos/teatro-guarulhos.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "joao-pessoa": {
@@ -5427,8 +8438,8 @@
             },
             "teatro-santa-roza": {
               "file": "landmarks/south-america/south-america/brazil/joao-pessoa/teatro-santa-roza.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "maceio": {
@@ -5454,8 +8465,8 @@
             },
             "teatro-deodoro": {
               "file": "landmarks/south-america/south-america/brazil/maceio/teatro-deodoro.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "manaus": {
@@ -5477,7 +8488,7 @@
             "rio-negro-bridge": {
               "file": "landmarks/south-america/south-america/brazil/manaus/rio-negro-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-amazonas": {
               "file": "landmarks/south-america/south-america/brazil/manaus/teatro-amazonas.png",
@@ -5504,12 +8515,12 @@
             "newton-navarro-bridge": {
               "file": "landmarks/south-america/south-america/brazil/natal/newton-navarro-bridge.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-alberto-maranhao": {
               "file": "landmarks/south-america/south-america/brazil/natal/teatro-alberto-maranhao.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "nova-iguacu": {
@@ -5531,12 +8542,12 @@
             "ponte-dos-arcos": {
               "file": "landmarks/south-america/south-america/brazil/nova-iguacu/ponte-dos-arcos.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-nova-iguacu": {
               "file": "landmarks/south-america/south-america/brazil/nova-iguacu/teatro-nova-iguacu.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "osasco": {
@@ -5558,12 +8569,12 @@
             "ponte-metro": {
               "file": "landmarks/south-america/south-america/brazil/osasco/ponte-metro.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-osasco": {
               "file": "landmarks/south-america/south-america/brazil/osasco/teatro-osasco.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "porto-alegre": {
@@ -5584,8 +8595,8 @@
             },
             "teatro-sao-pedro": {
               "file": "landmarks/south-america/south-america/brazil/porto-alegre/teatro-sao-pedro.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "usina-do-gasometro": {
               "file": "landmarks/south-america/south-america/brazil/porto-alegre/usina-do-gasometro.png",
@@ -5607,12 +8618,12 @@
             "ponte-mauricio-de-nassau": {
               "file": "landmarks/south-america/south-america/brazil/recife/ponte-mauricio-de-nassau.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-santa-isabel": {
               "file": "landmarks/south-america/south-america/brazil/recife/teatro-santa-isabel.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "torre-malakoff": {
               "file": "landmarks/south-america/south-america/brazil/recife/torre-malakoff.png",
@@ -5643,8 +8654,8 @@
             },
             "teatro-pedro-ii": {
               "file": "landmarks/south-america/south-america/brazil/ribeirao-preto/teatro-pedro-ii.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "rio-de-janeiro": {
@@ -5719,8 +8730,8 @@
             },
             "teatro-elizabeth-gaspar": {
               "file": "landmarks/south-america/south-america/brazil/sao-bernardo-do-campo/teatro-elizabeth-gaspar.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "sao-jose-dos-campos": {
@@ -5746,8 +8757,8 @@
             },
             "teatro-do-sesi": {
               "file": "landmarks/south-america/south-america/brazil/sao-jose-dos-campos/teatro-do-sesi.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "sao-luis": {
@@ -5773,8 +8784,8 @@
             },
             "teatro-arthur-azevedo": {
               "file": "landmarks/south-america/south-america/brazil/sao-luis/teatro-arthur-azevedo.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "sao-paulo": {
@@ -5827,8 +8838,8 @@
             },
             "teatro-paulo-moura": {
               "file": "landmarks/south-america/south-america/brazil/sorocaba/teatro-paulo-moura.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "teresina": {
@@ -5845,12 +8856,12 @@
             "ponte-estaiada": {
               "file": "landmarks/south-america/south-america/brazil/teresina/ponte-estaiada.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-4-de-setembro": {
               "file": "landmarks/south-america/south-america/brazil/teresina/teatro-4-de-setembro.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "teresina-cathedral": {
               "file": "landmarks/south-america/south-america/brazil/teresina/teresina-cathedral.png",
@@ -5881,8 +8892,8 @@
             },
             "teatro-municipal-de-uberlandia": {
               "file": "landmarks/south-america/south-america/brazil/uberlandia/teatro-municipal-de-uberlandia.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -5910,8 +8921,8 @@
             },
             "teatro-universidad-de-concepcion": {
               "file": "landmarks/south-america/south-america/chile/concepcion/teatro-universidad-de-concepcion.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "santiago": {
@@ -5964,8 +8975,8 @@
             },
             "teatro-municipal-de-vina-del-mar": {
               "file": "landmarks/south-america/south-america/chile/vina-del-mar/teatro-municipal-de-vina-del-mar.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -5993,8 +9004,8 @@
             },
             "teatro-amira-de-la-rosa": {
               "file": "landmarks/south-america/south-america/colombia/barranquilla/teatro-amira-de-la-rosa.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "bogota": {
@@ -6047,8 +9058,8 @@
             },
             "teatro-jorge-isaacs": {
               "file": "landmarks/south-america/south-america/colombia/cali/teatro-jorge-isaacs.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "cartagena": {
@@ -6069,8 +9080,8 @@
             },
             "teatro-heredia": {
               "file": "landmarks/south-america/south-america/colombia/cartagena/teatro-heredia.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "torre-del-reloj": {
               "file": "landmarks/south-america/south-america/colombia/cartagena/torre-del-reloj.png",
@@ -6101,8 +9112,8 @@
             },
             "teatro-zulima": {
               "file": "landmarks/south-america/south-america/colombia/cucuta/teatro-zulima.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "kennedy": {
@@ -6150,8 +9161,8 @@
             },
             "teatro-pablo-tobon-uribe": {
               "file": "landmarks/south-america/south-america/colombia/medellin/teatro-pablo-tobon-uribe.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -6175,12 +9186,12 @@
             "puente-roto": {
               "file": "landmarks/south-america/south-america/ecuador/cuenca/puente-roto.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-carlos-cueva-tamariz": {
               "file": "landmarks/south-america/south-america/ecuador/cuenca/teatro-carlos-cueva-tamariz.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "guayaquil": {
@@ -6206,8 +9217,8 @@
             },
             "teatro-centro-de-arte": {
               "file": "landmarks/south-america/south-america/ecuador/guayaquil/teatro-centro-de-arte.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "quito": {
@@ -6291,8 +9302,8 @@
             },
             "teatro-municipal-de-asuncion": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/teatro-municipal-de-asuncion.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -6320,8 +9331,8 @@
             },
             "teatro-municipal-de-arequipa": {
               "file": "landmarks/south-america/south-america/peru/arequipa/teatro-municipal-de-arequipa.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "callao": {
@@ -6347,8 +9358,8 @@
             },
             "teatro-municipal-del-callao": {
               "file": "landmarks/south-america/south-america/peru/callao/teatro-municipal-del-callao.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "cusco": {
@@ -6486,8 +9497,8 @@
             },
             "teatro-solis": {
               "file": "landmarks/south-america/south-america/uruguay/montevideo/teatro-solis.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           }
         },
@@ -6515,8 +9526,8 @@
             },
             "teatro-juares": {
               "file": "landmarks/south-america/south-america/venezuela/barquisimeto/teatro-juares.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "caracas": {
@@ -6537,8 +9548,8 @@
             },
             "teatro-teresa-carreno": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/teatro-teresa-carreno.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "torres-de-parque-central": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/torres-de-parque-central.png",
@@ -6565,12 +9576,12 @@
             "puente-de-angostura": {
               "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/puente-de-angostura.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-municipal-de-puerto-ordaz": {
               "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/teatro-municipal-de-puerto-ordaz.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "maracaibo": {
@@ -6592,12 +9603,12 @@
             "puente-general-rafael-urdaneta": {
               "file": "landmarks/south-america/south-america/venezuela/maracaibo/puente-general-rafael-urdaneta.png",
               "width": 41,
-              "height": 24
+              "height": 21
             },
             "teatro-baralt": {
               "file": "landmarks/south-america/south-america/venezuela/maracaibo/teatro-baralt.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             }
           },
           "valencia-ve": {
@@ -6618,8 +9629,8 @@
             },
             "teatro-municipal-de-valencia": {
               "file": "landmarks/south-america/south-america/venezuela/valencia-ve/teatro-municipal-de-valencia.png",
-              "width": 27,
-              "height": 15
+              "width": 39,
+              "height": 23
             },
             "valencia-cathedral": {
               "file": "landmarks/south-america/south-america/venezuela/valencia-ve/valencia-cathedral.png",
@@ -6656,7 +9667,7 @@
   "counts": {
     "features": 76,
     "props": 36,
-    "landmarks": 1070,
-    "cities": 284
+    "landmarks": 1619,
+    "cities": 377
   }
 }
