@@ -10449,28 +10449,28 @@
           "novosibirsk": {
             "alexander-nevsky-cathedral-novosibirsk": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/alexander-nevsky-cathedral-novosibirsk.png",
-              "width": 25,
-              "height": 34
+              "width": 17,
+              "height": 25
             },
             "bugrinsky-bridge": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/bugrinsky-bridge.png",
-              "width": 41,
+              "width": 29,
               "height": 21
             },
             "novosibirsk-metro-bridge": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/novosibirsk-metro-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 29,
+              "height": 8
             },
             "novosibirsk-opera-and-ballet-theatre": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/novosibirsk-opera-and-ballet-theatre.png",
-              "width": 39,
-              "height": 23
+              "width": 25,
+              "height": 22
             },
             "st-nicholas-chapel-novosibirsk": {
               "file": "landmarks/europe/eastern-europe/russia/novosibirsk/st-nicholas-chapel-novosibirsk.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 21
             }
           },
           "saint-petersburg": {
