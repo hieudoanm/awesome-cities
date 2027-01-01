@@ -6,7 +6,7 @@ import zlib
 from pathlib import Path
 
 W, H = 180, 60
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def rgba(r, g, b, a=255):

@@ -5,8 +5,8 @@ contracts that the shell, assets, and pipeline must honor.
 
 ## Generator contract
 
-`generate_capitals.py` must satisfy (`draw_awesome_cities.py` is a standalone
-historical scene outside the bundled corpus):
+`scripts/generate_capitals.py` must satisfy (`draw_awesome_cities.py` is a
+standalone historical scene outside the bundled corpus):
 
 1. **Determinism** — identical inputs produce byte-identical PNGs. Any
    randomness is seeded explicitly per scene, never from wall-clock or system

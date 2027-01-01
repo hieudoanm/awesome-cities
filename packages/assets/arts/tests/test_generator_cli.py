@@ -6,7 +6,7 @@ from pathlib import Path
 
 ARTS = Path(__file__).resolve().parent.parent
 CITIES = ARTS / "cities"
-GENERATOR = ARTS / "generate_capitals.py"
+GENERATOR = ARTS / "scripts" / "generate_capitals.py"
 
 
 def run_generator(*args):

@@ -41,7 +41,7 @@ check:
 	@test -f "$(PROVINCES_STATES_CSV)" || { echo "missing $(PROVINCES_STATES_CSV)"; exit 1; }
 
 art:
-	cd "$(ROOT)/packages/assets/arts" && python3 generate_capitals.py
+	cd "$(ROOT)/packages/assets/arts" && python3 scripts/generate_capitals.py
 
 test:
 	swift test

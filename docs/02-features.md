@@ -47,8 +47,8 @@ it. Keyboard and random navigation remain scoped by the active continent filter.
 
 ## Generator pipeline
 
-`packages/assets/arts/generate_capitals.py` writes the bundled corpus directly
-through `struct`/`zlib` — hand-rolled PNG encoding with zero imaging
+`packages/assets/arts/scripts/generate_capitals.py` writes the bundled corpus
+directly through `struct`/`zlib` — hand-rolled PNG encoding with zero imaging
 dependencies. `draw_awesome_cities.py` remains a standalone original London
 scene outside the corpus. This is a deliberate invariant: the pipeline must stay
 auditable and deterministic, and adding a city means extending code or data, not

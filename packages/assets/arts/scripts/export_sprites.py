@@ -16,7 +16,7 @@ from pathlib import Path
 
 import generate_capitals as gen
 
-OUT = Path(__file__).resolve().parent / "sprites"
+OUT = Path(__file__).resolve().parent.parent / "sprites"
 
 # name -> callable drawing onto canvas c at (x, base)
 PROPS = {
