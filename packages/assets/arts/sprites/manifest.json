@@ -4291,28 +4291,28 @@
           "linyi": {
             "linyi-museum": {
               "file": "landmarks/asia/east-asia/china/linyi/linyi-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 11,
+              "width": 27
             },
             "linyi-radio-and-television-tower": {
               "file": "landmarks/asia/east-asia/china/linyi/linyi-radio-and-television-tower.png",
-              "width": 13,
-              "height": 45
+              "height": 39,
+              "width": 13
             },
             "menglianggu-battle-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/linyi/menglianggu-battle-memorial-hall.png",
-              "width": 11,
-              "height": 32
+              "height": 26,
+              "width": 25
             },
             "wang-xizhi-former-residence": {
               "file": "landmarks/asia/east-asia/china/linyi/wang-xizhi-former-residence.png",
-              "width": 27,
-              "height": 15
+              "height": 17,
+              "width": 33
             },
             "yinqueshan-han-tombs-bamboo-slips-museum": {
               "file": "landmarks/asia/east-asia/china/linyi/yinqueshan-han-tombs-bamboo-slips-museum.png",
-              "width": 11,
-              "height": 32
+              "height": 12,
+              "width": 29
             }
           },
           "liupanshui": {
