@@ -8165,30 +8165,30 @@
             }
           },
           "lucknow": {
-            "ambedkar-memorial": {
-              "file": "landmarks/asia/southern-asia/india/lucknow/ambedkar-memorial.png",
-              "width": 11,
-              "height": 32
-            },
             "bara-imambara": {
               "file": "landmarks/asia/southern-asia/india/lucknow/bara-imambara.png",
-              "width": 37,
-              "height": 32
-            },
-            "chota-imambara": {
-              "file": "landmarks/asia/southern-asia/india/lucknow/chota-imambara.png",
-              "width": 37,
-              "height": 32
-            },
-            "hazratganj-clock-tower": {
-              "file": "landmarks/asia/southern-asia/india/lucknow/hazratganj-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 31,
+              "height": 21
             },
             "rumi-darwaza-gate": {
               "file": "landmarks/asia/southern-asia/india/lucknow/rumi-darwaza-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 21,
+              "height": 40
+            },
+            "chota-imambara": {
+              "file": "landmarks/asia/southern-asia/india/lucknow/chota-imambara.png",
+              "width": 33,
+              "height": 32
+            },
+            "ambedkar-memorial": {
+              "file": "landmarks/asia/southern-asia/india/lucknow/ambedkar-memorial.png",
+              "width": 35,
+              "height": 31
+            },
+            "hazratganj-clock-tower": {
+              "file": "landmarks/asia/southern-asia/india/lucknow/hazratganj-clock-tower.png",
+              "width": 11,
+              "height": 41
             }
           },
           "ludhiana": {
