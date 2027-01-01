@@ -8246,29 +8246,29 @@
             }
           },
           "mumbai": {
-            "chhatrapati-shivaji-terminus": {
-              "file": "landmarks/asia/southern-asia/india/mumbai/chhatrapati-shivaji-terminus.png",
-              "width": 33,
-              "height": 37
-            },
             "gateway-of-india": {
               "file": "landmarks/asia/southern-asia/india/mumbai/gateway-of-india.png",
               "width": 35,
               "height": 33
             },
-            "haji-ali-dargah-mosque": {
-              "file": "landmarks/asia/southern-asia/india/mumbai/haji-ali-dargah-mosque.png",
-              "width": 35,
-              "height": 29
+            "chhatrapati-shivaji-terminus": {
+              "file": "landmarks/asia/southern-asia/india/mumbai/chhatrapati-shivaji-terminus.png",
+              "width": 33,
+              "height": 37
             },
             "siddhivinayak-temple": {
               "file": "landmarks/asia/southern-asia/india/mumbai/siddhivinayak-temple.png",
               "width": 27,
               "height": 35
             },
+            "haji-ali-dargah-mosque": {
+              "file": "landmarks/asia/southern-asia/india/mumbai/haji-ali-dargah-mosque.png",
+              "width": 35,
+              "height": 29
+            },
             "wankhede-stadium": {
               "file": "landmarks/asia/southern-asia/india/mumbai/wankhede-stadium.png",
-              "width": 39,
+              "width": 35,
               "height": 24
             }
           },
