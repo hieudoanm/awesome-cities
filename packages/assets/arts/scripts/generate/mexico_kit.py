@@ -66,3 +66,18 @@ def mission_front(c, x, base, adobe):
     c.set(x, base - 6, INK)
     c.fill_rect(x - 1, base - 12, x + 1, base - 10, INK)
     c.line(x - 9, base, x + 9, base, dark)
+
+
+def monumental_arch(c, x, base, stone):
+    """Compact freestanding civic triumphal arch with attic."""
+    dark = shade(stone, 0.55)
+    c.fill_rect(x - 8, base - 12, x + 8, base - 9, stone)
+    c.fill_rect(x - 9, base - 15, x + 9, base - 12, stone)
+    c.fill_rect(x - 7, base - 9, x - 4, base, stone)
+    c.fill_rect(x + 4, base - 9, x + 7, base, stone)
+    # arched void and a little side masonry shadow
+    c.fill_rect(x - 2, base - 7, x + 2, base, INK)
+    c.set(x - 3, base - 8, INK)
+    c.set(x + 3, base - 8, INK)
+    c.line(x - 9, base - 15, x + 9, base - 15, dark)
+    c.line(x - 7, base, x + 7, base, dark)

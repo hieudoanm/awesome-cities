@@ -12353,28 +12353,28 @@
           "leon": {
             "arco-de-la-calzada": {
               "file": "landmarks/north-america/central-america/mexico/leon/arco-de-la-calzada.png",
-              "width": 25,
-              "height": 22
+              "width": 19,
+              "height": 20
             },
             "estadio-leon": {
               "file": "landmarks/north-america/central-america/mexico/leon/estadio-leon.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "forum-cultural-guanajuato": {
               "file": "landmarks/north-america/central-america/mexico/leon/forum-cultural-guanajuato.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 20
             },
             "leon-cathedral": {
               "file": "landmarks/north-america/central-america/mexico/leon/leon-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 26
             },
             "templo-expiatorio": {
               "file": "landmarks/north-america/central-america/mexico/leon/templo-expiatorio.png",
               "width": 19,
-              "height": 40
+              "height": 31
             }
           },
           "leon-de-los-aldama": {
