@@ -11371,28 +11371,28 @@
           "vatican-city": {
             "apostolic-palace": {
               "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/apostolic-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 21,
+              "height": 13
             },
             "sistine-chapel": {
               "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/sistine-chapel.png",
               "width": 19,
-              "height": 40
+              "height": 16
             },
             "st-peter-s-basilica": {
               "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/st-peter-s-basilica.png",
-              "width": 37,
-              "height": 34
+              "width": 29,
+              "height": 31
             },
             "vatican-museums": {
               "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/vatican-museums.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 12
             },
             "vatican-obelisk": {
               "file": "landmarks/europe/southern-europe/vatican-city/vatican-city/vatican-obelisk.png",
-              "width": 13,
-              "height": 35
+              "width": 11,
+              "height": 31
             }
           }
         }
