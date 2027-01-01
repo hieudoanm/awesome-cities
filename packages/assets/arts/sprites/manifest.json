@@ -8383,28 +8383,28 @@
           "new-delhi": {
             "humayun-s-tomb": {
               "file": "landmarks/asia/southern-asia/india/new-delhi/humayun-s-tomb.png",
-              "width": 11,
-              "height": 32
+              "width": 29,
+              "height": 36
             },
             "india-gate": {
               "file": "landmarks/asia/southern-asia/india/new-delhi/india-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 27,
+              "height": 35
             },
             "jama-masjid-delhi": {
               "file": "landmarks/asia/southern-asia/india/new-delhi/jama-masjid-delhi.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 30
             },
             "qutb-minar": {
               "file": "landmarks/asia/southern-asia/india/new-delhi/qutb-minar.png",
-              "width": 7,
-              "height": 41
+              "width": 19,
+              "height": 50
             },
             "red-fort": {
               "file": "landmarks/asia/southern-asia/india/new-delhi/red-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 37,
+              "height": 20
             }
           },
           "patna": {
