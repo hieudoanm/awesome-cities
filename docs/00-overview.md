@@ -2,16 +2,27 @@
 
 ## Vision
 
-Open Pixel Bar puts pixel art in the macOS menu bar: small animated scenes —
-weather, time-of-day, idle companions — rendered crisply at menu-bar scale.
+Open Pixel Bar puts pixel art in the macOS menu bar: a small city skyline —
+crisp, animated, unmistakably pixel-art — living next to the clock. Pick a city,
+and its skyline sits in the menu bar; click it, and a popover offers the rest of
+the collection.
+
+The aesthetic is the product. Every asset obeys the same discipline that the
+generators in `packages/assets/arts` already implement: integer coordinates
+only, opaque RGBA, no anti-aliasing, no scaling artifacts. What the user sees is
+exactly what was authored, pixel for pixel.
 
 ## Scope
 
 - Native macOS menu-bar (`NSStatusItem`) app written in Swift/AppKit
-- Pixel-art scenes sourced from `packages/assets/arts`
-- No network dependency for core rendering; no telemetry
+- A bundled collection of 180×60 pixel-art city skylines — currently ~196 world
+  capitals in `packages/assets/arts/cities/`
+- A generator pipeline (stdlib-only Python) that authors new scenes
+  deterministically — no image editor, no external art dependencies
+- Fully offline: no network access, no telemetry, no accounts
 
 ## Non-goals
 
-- Not an image editor — assets are authored elsewhere and bundled
-- Not a cross-platform app; the menu-bar integration is macOS-specific
+- Not an image editor and not a wallpaper engine — the menu bar is the canvas
+- Not cross-platform: the integration surface is `NSStatusItem` and AppKit
+- No user-imported art in v1; the bundled collection is the content
