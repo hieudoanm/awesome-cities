@@ -10248,28 +10248,28 @@
           "sofia": {
             "alexander-nevsky-cathedral-sofia": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/alexander-nevsky-cathedral-sofia.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 25
             },
             "banya-bashi-mosque": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/banya-bashi-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 22,
+              "height": 23
             },
             "ivan-vazov-national-theatre": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/ivan-vazov-national-theatre.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 16
             },
             "st-george-rotunda-sofia": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/st-george-rotunda-sofia.png",
-              "width": 29,
-              "height": 26
+              "width": 15,
+              "height": 17
             },
             "vasil-levski-national-stadium": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/vasil-levski-national-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             }
           }
         },
