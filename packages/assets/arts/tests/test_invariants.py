@@ -123,11 +123,10 @@ def test_nested_layout():
             assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", part), (
                 f"{rel}: non-slug directory {part}"
             )
-    import importlib.util
+    import sys
 
-    spec = importlib.util.spec_from_file_location("gen", GENERATOR)
-    gen = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(gen)
+    sys.path.insert(0, str(ARTS / "scripts"))
+    import generate_capitals as gen
 
     manifest = json.loads((CITIES / "manifest.json").read_text())
     expected = set()
