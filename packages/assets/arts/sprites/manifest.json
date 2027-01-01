@@ -6926,28 +6926,28 @@
           "medan": {
             "graha-maria-annai-velangkanni": {
               "file": "landmarks/asia/southeast-asia/indonesia/medan/graha-maria-annai-velangkanni.png",
-              "width": 19,
-              "height": 40
+              "height": 23,
+              "width": 17
             },
             "grand-mosque-of-medan": {
               "file": "landmarks/asia/southeast-asia/indonesia/medan/grand-mosque-of-medan.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "maimun-palace": {
               "file": "landmarks/asia/southeast-asia/indonesia/medan/maimun-palace.png",
-              "width": 41,
-              "height": 28
+              "height": 17,
+              "width": 27
             },
             "teladan-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/medan/teladan-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "tjong-a-fie-mansion": {
               "file": "landmarks/asia/southeast-asia/indonesia/medan/tjong-a-fie-mansion.png",
-              "width": 27,
-              "height": 15
+              "height": 22,
+              "width": 27
             }
           },
           "palembang": {
