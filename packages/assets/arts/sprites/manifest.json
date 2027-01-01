@@ -10764,28 +10764,28 @@
           "riga": {
             "freedom-monument-riga": {
               "file": "landmarks/europe/northern-europe/latvia/riga/freedom-monument-riga.png",
-              "width": 11,
-              "height": 32
+              "width": 13,
+              "height": 28
             },
             "nativity-cathedral-riga": {
               "file": "landmarks/europe/northern-europe/latvia/riga/nativity-cathedral-riga.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 26
             },
             "riga-cathedral": {
               "file": "landmarks/europe/northern-europe/latvia/riga/riga-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 25
             },
             "riga-tv-tower": {
               "file": "landmarks/europe/northern-europe/latvia/riga/riga-tv-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 41
             },
             "st-peter-s-church-riga": {
               "file": "landmarks/europe/northern-europe/latvia/riga/st-peter-s-church-riga.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 35
             }
           }
         },
