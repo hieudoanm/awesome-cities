@@ -267,7 +267,9 @@ def instantiated_archetypes():
         if entry["code"] not in lm.target_countries():
             continue
         city_id = entry["id"]
-        bespoke_slugs = {slug for slug, _d, _x in gen.BESPOKE_LANDMARKS.get(city_id, [])}
+        bespoke_slugs = {
+            slug for slug, _d, _x in gen.BESPOKE_LANDMARKS.get(city_id, [])
+        }
         titles = list(lm.CURATED_TITLES.get(city_id, []))
         titles += [t for _r, t in landmarks.get(city_id, [])]
         for title in titles:
