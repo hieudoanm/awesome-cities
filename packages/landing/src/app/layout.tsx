@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     title: 'Awesome Cities — pixel-art skylines in your menu bar',
     description: DESCRIPTION,
     url: 'https://hieudoanm.github.io/awesome-cities/',
-    images: ['/og.png'],
+    images: ['og.png'],
   },
-  twitter: { card: 'summary_large_image', images: ['/og.png'] },
+  twitter: { card: 'summary_large_image', images: ['og.png'] },
 };
 
 // Applies the stored/system theme before first paint so there is no flash.

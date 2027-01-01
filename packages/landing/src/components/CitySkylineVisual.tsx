@@ -1,3 +1,5 @@
+import { BASE } from '@/lib/paths';
+
 // The hero visual is the product itself: real generated pixel-art skylines
 // from packages/assets/arts, scaled with nearest-neighbor interpolation —
 // the same rendering discipline the menu-bar app enforces.
@@ -27,7 +29,7 @@ export const CitySkylineVisual = () => (
         <div className="card-body p-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element -- pixel art must stay unresampled; next/image optimization would destroy exact pixels */}
           <img
-            src={scene.src}
+            src={`${BASE}${scene.src}`}
             alt={`${scene.city} skyline in pixel art`}
             className="w-full [image-rendering:pixelated]"
             width={180}
