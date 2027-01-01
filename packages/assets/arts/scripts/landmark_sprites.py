@@ -12,6 +12,7 @@ for the path mapping so the two trees can never drift apart.
 import random
 
 import generate_capitals as gen
+from export_sprite_manifest import write_manifest
 from export_sprites import OUT, trim, write_png
 from generate_capitals import CURATED_TITLES
 
@@ -167,6 +168,7 @@ def main():
     empty = [c for c, n in stats.items() if n == 0]
     print(f"landmark sprites: {written} written across {len(stats)} cities")
     print(f"unclassified titles skipped: {skipped_unclassified}")
+    write_manifest()
     if empty:
         print(f"cities with zero sprites: {len(empty)} -> {empty[:8]}")
 

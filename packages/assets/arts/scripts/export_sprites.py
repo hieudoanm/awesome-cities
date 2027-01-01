@@ -15,6 +15,7 @@ import zlib
 from pathlib import Path
 
 import generate_capitals as gen
+from export_sprite_manifest import write_manifest
 
 OUT = Path(__file__).resolve().parent.parent / "sprites"
 
@@ -289,6 +290,7 @@ def main():
             cols=8,
         )
     print(f"sprites exported: {count} features, {prop_count} props -> {OUT}")
+    write_manifest()
 
 
 if __name__ == "__main__":
