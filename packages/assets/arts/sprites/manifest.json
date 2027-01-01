@@ -12513,20 +12513,25 @@
             }
           },
           "zapopan": {
+            "arcos-de-zapopan": {
+              "file": "landmarks/north-america/central-america/mexico/zapopan/arcos-de-zapopan.png",
+              "width": 29,
+              "height": 14
+            },
             "basilica-de-zapopan": {
               "file": "landmarks/north-america/central-america/mexico/zapopan/basilica-de-zapopan.png",
-              "width": 37,
-              "height": 34
+              "width": 27,
+              "height": 26
             },
             "centro-cultural-zapopan": {
               "file": "landmarks/north-america/central-america/mexico/zapopan/centro-cultural-zapopan.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 11
             },
             "estadio-akron": {
               "file": "landmarks/north-america/central-america/mexico/zapopan/estadio-akron.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "estadio-jalisco": {
               "file": "landmarks/north-america/central-america/mexico/zapopan/estadio-jalisco.png",
@@ -12536,7 +12541,7 @@
             "templo-de-san-pedro-apostol": {
               "file": "landmarks/north-america/central-america/mexico/zapopan/templo-de-san-pedro-apostol.png",
               "width": 19,
-              "height": 40
+              "height": 24
             }
           }
         },
