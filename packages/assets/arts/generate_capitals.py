@@ -2074,7 +2074,6 @@ def draw_landmark81(c, x, base):
     c.set(x, base - height - 5, rgb(226, 96, 96))
 
 
-
 # Bespoke per-city landmark sprites: hand-authored portraits of specific real
 # buildings with hand-tuned x positions, taking precedence over the generic
 # archetype layer. value: [(slug, draw_fn, x), ...] left-to-right paint order.

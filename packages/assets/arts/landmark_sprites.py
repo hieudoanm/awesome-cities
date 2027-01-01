@@ -21,7 +21,7 @@ def main():
 
     written = 0
     for city_id, sprites in sorted(gen.BESPOKE_LANDMARKS.items()):
-        target_dir = LANDMARKS_ROOT / paths[city_id]
+        target_dir = LANDMARKS_ROOT / paths[city_id] / city_id
         target_dir.mkdir(parents=True, exist_ok=True)
         for slug, draw, _x in sorted(sprites):
             canvas = gen.Canvas()
