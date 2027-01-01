@@ -12631,28 +12631,28 @@
           "ottawa": {
             "canadian-museum-of-history": {
               "file": "landmarks/north-america/northern-america/canada/ottawa/canadian-museum-of-history.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 14
             },
             "chateau-laurier": {
               "file": "landmarks/north-america/northern-america/canada/ottawa/chateau-laurier.png",
-              "width": 33,
+              "width": 31,
               "height": 26
             },
             "national-gallery-of-canada": {
               "file": "landmarks/north-america/northern-america/canada/ottawa/national-gallery-of-canada.png",
               "width": 27,
-              "height": 15
+              "height": 21
             },
             "parliament-hill": {
               "file": "landmarks/north-america/northern-america/canada/ottawa/parliament-hill.png",
-              "width": 35,
-              "height": 28
+              "width": 31,
+              "height": 36
             },
             "peace-tower": {
               "file": "landmarks/north-america/northern-america/canada/ottawa/peace-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 9,
+              "height": 48
             }
           },
           "toronto": {
