@@ -6372,28 +6372,28 @@
           "osaka": {
             "osaka-castle": {
               "file": "landmarks/asia/east-asia/japan/osaka/osaka-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 37,
+              "height": 46
             },
             "shitenno-ji": {
               "file": "landmarks/asia/east-asia/japan/osaka/shitenno-ji.png",
-              "width": 31,
-              "height": 27
+              "width": 35,
+              "height": 49
             },
             "sumiyoshi-taisha": {
               "file": "landmarks/asia/east-asia/japan/osaka/sumiyoshi-taisha.png",
-              "width": 31,
-              "height": 27
+              "width": 35,
+              "height": 21
             },
             "tsutenkaku-tower": {
               "file": "landmarks/asia/east-asia/japan/osaka/tsutenkaku-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 19,
+              "height": 52
             },
             "umeda-sky-building": {
               "file": "landmarks/asia/east-asia/japan/osaka/umeda-sky-building.png",
-              "width": 15,
-              "height": 36
+              "width": 23,
+              "height": 50
             }
           },
           "saitama": {
