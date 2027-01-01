@@ -12822,28 +12822,28 @@
           "manhattan": {
             "chrysler-building": {
               "file": "landmarks/north-america/northern-america/united-states/manhattan/chrysler-building.png",
-              "width": 9,
-              "height": 47
+              "width": 15,
+              "height": 53
             },
             "empire-state-building": {
               "file": "landmarks/north-america/northern-america/united-states/manhattan/empire-state-building.png",
-              "width": 19,
-              "height": 50
+              "width": 17,
+              "height": 54
             },
             "metropolitan-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/manhattan/metropolitan-museum-of-art.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 12
             },
             "one-world-trade-center": {
               "file": "landmarks/north-america/northern-america/united-states/manhattan/one-world-trade-center.png",
               "width": 15,
-              "height": 36
+              "height": 55
             },
             "st-patrick-s-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/manhattan/st-patrick-s-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 32
             }
           },
           "new-york-city": {
