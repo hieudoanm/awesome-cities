@@ -52,8 +52,8 @@ def slugify_title(title):
 
 
 def target_countries():
-    """country code set driven by CLI-ish constant — pilot scope."""
-    return {"VN", "US", "GB"}
+    """country code set — the curated-landmark scope."""
+    return {"VN", "US", "GB", "AU"}
 
 
 def main():
