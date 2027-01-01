@@ -3940,28 +3940,28 @@
           "jiangyin": {
             "huaxi-golden-tower": {
               "file": "landmarks/asia/east-asia/china/jiangyin/huaxi-golden-tower.png",
-              "width": 15,
-              "height": 35
+              "height": 41,
+              "width": 15
             },
             "jiangyin-fortress-museum": {
               "file": "landmarks/asia/east-asia/china/jiangyin/jiangyin-fortress-museum.png",
-              "width": 39,
-              "height": 17
+              "height": 11,
+              "width": 30
             },
             "jiangyin-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/jiangyin/jiangyin-yangtze-river-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 23,
+              "width": 33
             },
             "xingguo-pagoda": {
               "file": "landmarks/asia/east-asia/china/jiangyin/xingguo-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 46,
+              "width": 19
             },
             "xu-xiake-former-residence": {
               "file": "landmarks/asia/east-asia/china/jiangyin/xu-xiake-former-residence.png",
-              "width": 27,
-              "height": 15
+              "height": 17,
+              "width": 33
             }
           },
           "jieyang": {
