@@ -3069,8 +3069,8 @@
             },
             "xingfu-temple": {
               "file": "landmarks/asia/east-asia/china/changshu/xingfu-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 19,
+              "height": 8
             }
           },
           "changzhou": {
@@ -3805,8 +3805,8 @@
           "huai-an": {
             "ciyun-temple": {
               "file": "landmarks/asia/east-asia/china/huai-an/ciyun-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 15,
+              "height": 8
             },
             "huai-an-museum": {
               "file": "landmarks/asia/east-asia/china/huai-an/huai-an-museum.png",
@@ -4939,8 +4939,8 @@
           "qingyuan": {
             "feilai-temple": {
               "file": "landmarks/asia/east-asia/china/qingyuan/feilai-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 17,
+              "height": 8
             },
             "qingyuan-city-wall": {
               "file": "landmarks/asia/east-asia/china/qingyuan/qingyuan-city-wall.png",
