@@ -8030,30 +8030,30 @@
             }
           },
           "jaipur": {
+            "hawa-mahal": {
+              "file": "landmarks/asia/southern-asia/india/jaipur/hawa-mahal.png",
+              "width": 31,
+              "height": 50
+            },
             "amber-fort": {
               "file": "landmarks/asia/southern-asia/india/jaipur/amber-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 35,
+              "height": 24
             },
             "city-palace-jaipur": {
               "file": "landmarks/asia/southern-asia/india/jaipur/city-palace-jaipur.png",
-              "width": 41,
-              "height": 28
-            },
-            "hawa-mahal": {
-              "file": "landmarks/asia/southern-asia/india/jaipur/hawa-mahal.png",
-              "width": 41,
-              "height": 28
+              "width": 31,
+              "height": 25
             },
             "jantar-mantar-jaipur": {
               "file": "landmarks/asia/southern-asia/india/jaipur/jantar-mantar-jaipur.png",
-              "width": 15,
-              "height": 19
+              "width": 31,
+              "height": 31
             },
             "nahargarh-fort": {
               "file": "landmarks/asia/southern-asia/india/jaipur/nahargarh-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 35,
+              "height": 28
             }
           },
           "jamshedpur": {
