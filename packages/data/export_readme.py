@@ -42,14 +42,14 @@ def wiki(name):
 
 def entry(city, country):
     slug, name, prov, cc = city
-    cname = country[1]
     is_capital = (cc, name.lower()) in capital_keys or country[3] == name
     bits = []
     if prov:
         bits.append(prov)
-    bits.append(cname)
     if is_capital:
         bits.append("capital")
+    if not bits:
+        return f"- [{name}]({wiki(name)})"
     return f"- [{name}]({wiki(name)}) — {', '.join(bits)}."
 
 
@@ -87,10 +87,18 @@ for continent in sorted(tree):
     continent_tables.append((continent, len(regions), total))
     section = [f"## {continent}", ""]
     for region in sorted(regions):
-        rows = sorted(regions[region], key=lambda rc: rc[0][1])
+        rows = sorted(regions[region], key=lambda rc: (rc[1][1], rc[0][1].lower()))
         section.append(f"### {region}")
         section.append("")
-        section.extend(entry(c, ct) for c, ct in rows)
+        current_country = None
+        for c, ct in rows:
+            if ct[1] != current_country:
+                current_country = ct[1]
+                if section[-1] != "":
+                    section.append("")
+                section.append(f"#### {current_country}")
+                section.append("")
+            section.append(entry(c, ct))
         section.append("")
     continent_sections.append("\n".join(section).rstrip())
     toc_regions.append(continent)

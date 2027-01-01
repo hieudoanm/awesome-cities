@@ -82,1199 +82,1672 @@ The full directory below is generated from `packages/data/cities.csv` and
 
 ### Eastern Africa
 
-- [Addis Ababa](https://en.wikipedia.org/wiki/Addis_Ababa) — Ethiopia, capital.
-- [Antananarivo](https://en.wikipedia.org/wiki/Antananarivo) — Madagascar,
-  capital.
-- [Asmara](https://en.wikipedia.org/wiki/Asmara) — Eritrea, capital.
-- [Blantyre](https://en.wikipedia.org/wiki/Blantyre) — Malawi.
-- [Bujumbura](https://en.wikipedia.org/wiki/Bujumbura) — Burundi.
-- [Bulawayo](https://en.wikipedia.org/wiki/Bulawayo) — Zimbabwe.
-- [Dar es Salaam](https://en.wikipedia.org/wiki/Dar_es_Salaam) — Tanzania.
-- [Djibouti City](https://en.wikipedia.org/wiki/Djibouti_City) — Djibouti,
-  capital.
-- [Dodoma](https://en.wikipedia.org/wiki/Dodoma) — Tanzania, capital.
-- [Gitega](https://en.wikipedia.org/wiki/Gitega) — Burundi, capital.
-- [Harare](https://en.wikipedia.org/wiki/Harare) — Zimbabwe, capital.
-- [Juba](https://en.wikipedia.org/wiki/Juba) — South Sudan, capital.
-- [Kakamega](https://en.wikipedia.org/wiki/Kakamega) — Kenya.
-- [Kampala](https://en.wikipedia.org/wiki/Kampala) — Uganda, capital.
-- [Kigali](https://en.wikipedia.org/wiki/Kigali) — Rwanda, capital.
-- [Lilongwe](https://en.wikipedia.org/wiki/Lilongwe) — Malawi, capital.
-- [Lusaka](https://en.wikipedia.org/wiki/Lusaka) — Zambia, capital.
-- [Maputo](https://en.wikipedia.org/wiki/Maputo) — Mozambique, capital.
-- [Matola](https://en.wikipedia.org/wiki/Matola) — Mozambique.
-- [Mogadishu](https://en.wikipedia.org/wiki/Mogadishu) — Somalia, capital.
-- [Mombasa](https://en.wikipedia.org/wiki/Mombasa) — Kenya.
-- [Moroni](https://en.wikipedia.org/wiki/Moroni) — Comoros, capital.
-- [Mwanza](https://en.wikipedia.org/wiki/Mwanza) — Tanzania.
-- [Nairobi](https://en.wikipedia.org/wiki/Nairobi) — Kenya, capital.
-- [Nampula](https://en.wikipedia.org/wiki/Nampula) — Mozambique.
-- [Port Louis](https://en.wikipedia.org/wiki/Port_Louis) — Mauritius, capital.
-- [Victoria](https://en.wikipedia.org/wiki/Victoria) — Seychelles, capital.
-- [Zanzibar](https://en.wikipedia.org/wiki/Zanzibar) — Tanzania.
+#### Burundi
+
+- [Bujumbura](https://en.wikipedia.org/wiki/Bujumbura)
+- [Gitega](https://en.wikipedia.org/wiki/Gitega) — capital.
+
+#### Comoros
+
+- [Moroni](https://en.wikipedia.org/wiki/Moroni) — capital.
+
+#### Djibouti
+
+- [Djibouti City](https://en.wikipedia.org/wiki/Djibouti_City) — capital.
+
+#### Eritrea
+
+- [Asmara](https://en.wikipedia.org/wiki/Asmara) — capital.
+
+#### Ethiopia
+
+- [Addis Ababa](https://en.wikipedia.org/wiki/Addis_Ababa) — capital.
+
+#### Kenya
+
+- [Kakamega](https://en.wikipedia.org/wiki/Kakamega)
+- [Mombasa](https://en.wikipedia.org/wiki/Mombasa)
+- [Nairobi](https://en.wikipedia.org/wiki/Nairobi) — capital.
+
+#### Madagascar
+
+- [Antananarivo](https://en.wikipedia.org/wiki/Antananarivo) — capital.
+
+#### Malawi
+
+- [Blantyre](https://en.wikipedia.org/wiki/Blantyre)
+- [Lilongwe](https://en.wikipedia.org/wiki/Lilongwe) — capital.
+
+#### Mauritius
+
+- [Port Louis](https://en.wikipedia.org/wiki/Port_Louis) — capital.
+
+#### Mozambique
+
+- [Maputo](https://en.wikipedia.org/wiki/Maputo) — capital.
+- [Matola](https://en.wikipedia.org/wiki/Matola)
+- [Nampula](https://en.wikipedia.org/wiki/Nampula)
+
+#### Rwanda
+
+- [Kigali](https://en.wikipedia.org/wiki/Kigali) — capital.
+
+#### Seychelles
+
+- [Victoria](https://en.wikipedia.org/wiki/Victoria) — capital.
+
+#### Somalia
+
+- [Mogadishu](https://en.wikipedia.org/wiki/Mogadishu) — capital.
+
+#### South Sudan
+
+- [Juba](https://en.wikipedia.org/wiki/Juba) — capital.
+
+#### Tanzania
+
+- [Dar es Salaam](https://en.wikipedia.org/wiki/Dar_es_Salaam)
+- [Dodoma](https://en.wikipedia.org/wiki/Dodoma) — capital.
+- [Mwanza](https://en.wikipedia.org/wiki/Mwanza)
+- [Zanzibar](https://en.wikipedia.org/wiki/Zanzibar)
+
+#### Uganda
+
+- [Kampala](https://en.wikipedia.org/wiki/Kampala) — capital.
+
+#### Zambia
+
+- [Lusaka](https://en.wikipedia.org/wiki/Lusaka) — capital.
+
+#### Zimbabwe
+
+- [Bulawayo](https://en.wikipedia.org/wiki/Bulawayo)
+- [Harare](https://en.wikipedia.org/wiki/Harare) — capital.
 
 ### Middle Africa
 
-- [Bangui](https://en.wikipedia.org/wiki/Bangui) — Central African Republic,
-  capital.
-- [Brazzaville](https://en.wikipedia.org/wiki/Brazzaville) — Congo, capital.
-- [Bukavu](https://en.wikipedia.org/wiki/Bukavu) — Democratic Republic of the
-  Congo.
-- [Douala](https://en.wikipedia.org/wiki/Douala) — Littoral, Cameroon.
-- [Kananga](https://en.wikipedia.org/wiki/Kananga) — Democratic Republic of the
-  Congo.
-- [Kikolo](https://en.wikipedia.org/wiki/Kikolo) — Angola.
-- [Kinshasa](https://en.wikipedia.org/wiki/Kinshasa) — Democratic Republic of
-  the Congo, capital.
-- [Kisangani](https://en.wikipedia.org/wiki/Kisangani) — Democratic Republic of
-  the Congo.
-- [Kolwezi](https://en.wikipedia.org/wiki/Kolwezi) — Democratic Republic of the
-  Congo.
-- [Libreville](https://en.wikipedia.org/wiki/Libreville) — Gabon, capital.
-- [Luanda](https://en.wikipedia.org/wiki/Luanda) — Angola, capital.
-- [Lubumbashi](https://en.wikipedia.org/wiki/Lubumbashi) — Democratic Republic
-  of the Congo.
-- [Maianga](https://en.wikipedia.org/wiki/Maianga) — Angola.
-- [Malabo](https://en.wikipedia.org/wiki/Malabo) — Equatorial Guinea, capital.
-- [Mbuji-Mayi](https://en.wikipedia.org/wiki/Mbuji-Mayi) — Democratic Republic
-  of the Congo.
-- [Mulenvos](https://en.wikipedia.org/wiki/Mulenvos) — Angola.
-- [N'Djamena](https://en.wikipedia.org/wiki/N'Djamena) — Chad, capital.
-- [Pointe-Noire](https://en.wikipedia.org/wiki/Pointe-Noire) — Congo.
-- [São Tomé](https://en.wikipedia.org/wiki/São_Tomé) — Sao Tome and Principe,
-  capital.
-- [Viana](https://en.wikipedia.org/wiki/Viana) — Angola.
-- [Yaoundé](https://en.wikipedia.org/wiki/Yaoundé) — Cameroon, capital.
+#### Angola
+
+- [Kikolo](https://en.wikipedia.org/wiki/Kikolo)
+- [Luanda](https://en.wikipedia.org/wiki/Luanda) — capital.
+- [Maianga](https://en.wikipedia.org/wiki/Maianga)
+- [Mulenvos](https://en.wikipedia.org/wiki/Mulenvos)
+- [Viana](https://en.wikipedia.org/wiki/Viana)
+
+#### Cameroon
+
+- [Douala](https://en.wikipedia.org/wiki/Douala) — Littoral.
+- [Yaoundé](https://en.wikipedia.org/wiki/Yaoundé) — capital.
+
+#### Central African Republic
+
+- [Bangui](https://en.wikipedia.org/wiki/Bangui) — capital.
+
+#### Chad
+
+- [N'Djamena](https://en.wikipedia.org/wiki/N'Djamena) — capital.
+
+#### Congo
+
+- [Brazzaville](https://en.wikipedia.org/wiki/Brazzaville) — capital.
+- [Pointe-Noire](https://en.wikipedia.org/wiki/Pointe-Noire)
+
+#### Democratic Republic of the Congo
+
+- [Bukavu](https://en.wikipedia.org/wiki/Bukavu)
+- [Kananga](https://en.wikipedia.org/wiki/Kananga)
+- [Kinshasa](https://en.wikipedia.org/wiki/Kinshasa) — capital.
+- [Kisangani](https://en.wikipedia.org/wiki/Kisangani)
+- [Kolwezi](https://en.wikipedia.org/wiki/Kolwezi)
+- [Lubumbashi](https://en.wikipedia.org/wiki/Lubumbashi)
+- [Mbuji-Mayi](https://en.wikipedia.org/wiki/Mbuji-Mayi)
+
+#### Equatorial Guinea
+
+- [Malabo](https://en.wikipedia.org/wiki/Malabo) — capital.
+
+#### Gabon
+
+- [Libreville](https://en.wikipedia.org/wiki/Libreville) — capital.
+
+#### Sao Tome and Principe
+
+- [São Tomé](https://en.wikipedia.org/wiki/São_Tomé) — capital.
 
 ### Northern Africa
 
-- [Agadir](https://en.wikipedia.org/wiki/Agadir) — Morocco.
-- [Alexandria](https://en.wikipedia.org/wiki/Alexandria) — Egypt.
-- [Algiers](https://en.wikipedia.org/wiki/Algiers) — Algeria, capital.
-- [Benghazi](https://en.wikipedia.org/wiki/Benghazi) — Libya.
-- [Cairo](https://en.wikipedia.org/wiki/Cairo) — Egypt, capital.
-- [Casablanca](https://en.wikipedia.org/wiki/Casablanca) — Morocco.
-- [Constantine](https://en.wikipedia.org/wiki/Constantine) — Algeria.
-- [Fes](https://en.wikipedia.org/wiki/Fes) — Morocco.
-- [Giza](https://en.wikipedia.org/wiki/Giza) — Egypt.
-- [Khartoum](https://en.wikipedia.org/wiki/Khartoum) — Sudan, capital.
-- [Khartoum North](https://en.wikipedia.org/wiki/Khartoum_North) — Sudan.
-- [Marrakech](https://en.wikipedia.org/wiki/Marrakech) — Morocco.
-- [Marrakesh](https://en.wikipedia.org/wiki/Marrakesh) — Morocco.
-- [Meknes](https://en.wikipedia.org/wiki/Meknes) — Morocco.
-- [Omdurman](https://en.wikipedia.org/wiki/Omdurman) — Sudan.
-- [Oran](https://en.wikipedia.org/wiki/Oran) — Algeria.
-- [Port Said](https://en.wikipedia.org/wiki/Port_Said) — Egypt.
-- [Rabat](https://en.wikipedia.org/wiki/Rabat) — Morocco, capital.
-- [Salé](https://en.wikipedia.org/wiki/Salé) — Morocco.
-- [Shubrā al Khaymah](https://en.wikipedia.org/wiki/Shubrā_al_Khaymah) — Egypt.
-- [Suez](https://en.wikipedia.org/wiki/Suez) — Egypt.
-- [Tangier](https://en.wikipedia.org/wiki/Tangier) — Morocco.
-- [Tripoli](https://en.wikipedia.org/wiki/Tripoli) — Libya, capital.
-- [Tunis](https://en.wikipedia.org/wiki/Tunis) — Tunisia, capital.
+#### Algeria
+
+- [Algiers](https://en.wikipedia.org/wiki/Algiers) — capital.
+- [Constantine](https://en.wikipedia.org/wiki/Constantine)
+- [Oran](https://en.wikipedia.org/wiki/Oran)
+
+#### Egypt
+
+- [Alexandria](https://en.wikipedia.org/wiki/Alexandria)
+- [Cairo](https://en.wikipedia.org/wiki/Cairo) — capital.
+- [Giza](https://en.wikipedia.org/wiki/Giza)
+- [Port Said](https://en.wikipedia.org/wiki/Port_Said)
+- [Shubrā al Khaymah](https://en.wikipedia.org/wiki/Shubrā_al_Khaymah)
+- [Suez](https://en.wikipedia.org/wiki/Suez)
+
+#### Libya
+
+- [Benghazi](https://en.wikipedia.org/wiki/Benghazi)
+- [Tripoli](https://en.wikipedia.org/wiki/Tripoli) — capital.
+
+#### Morocco
+
+- [Agadir](https://en.wikipedia.org/wiki/Agadir)
+- [Casablanca](https://en.wikipedia.org/wiki/Casablanca)
+- [Fes](https://en.wikipedia.org/wiki/Fes)
+- [Marrakech](https://en.wikipedia.org/wiki/Marrakech)
+- [Marrakesh](https://en.wikipedia.org/wiki/Marrakesh)
+- [Meknes](https://en.wikipedia.org/wiki/Meknes)
+- [Rabat](https://en.wikipedia.org/wiki/Rabat) — capital.
+- [Salé](https://en.wikipedia.org/wiki/Salé)
+- [Tangier](https://en.wikipedia.org/wiki/Tangier)
+
+#### Sudan
+
+- [Khartoum](https://en.wikipedia.org/wiki/Khartoum) — capital.
+- [Khartoum North](https://en.wikipedia.org/wiki/Khartoum_North)
+- [Omdurman](https://en.wikipedia.org/wiki/Omdurman)
+
+#### Tunisia
+
+- [Tunis](https://en.wikipedia.org/wiki/Tunis) — capital.
 
 ### Southern Africa
 
-- [Cape Town](https://en.wikipedia.org/wiki/Cape_Town) — Western Cape, South
-  Africa.
-- [Durban](https://en.wikipedia.org/wiki/Durban) — KwaZulu-Natal, South Africa.
-- [Evaton](https://en.wikipedia.org/wiki/Evaton) — South Africa.
-- [Gaborone](https://en.wikipedia.org/wiki/Gaborone) — Botswana, capital.
-- [Gqeberha](https://en.wikipedia.org/wiki/Gqeberha) — South Africa.
-- [Johannesburg](https://en.wikipedia.org/wiki/Johannesburg) — Gauteng, South
-  Africa.
-- [Maseru](https://en.wikipedia.org/wiki/Maseru) — Lesotho, capital.
-- [Mbabane](https://en.wikipedia.org/wiki/Mbabane) — Eswatini, capital.
-- [Pietermaritzburg](https://en.wikipedia.org/wiki/Pietermaritzburg) — South
-  Africa.
-- [Pretoria](https://en.wikipedia.org/wiki/Pretoria) — South Africa, capital.
-- [Soshanguve](https://en.wikipedia.org/wiki/Soshanguve) — South Africa.
-- [Soweto](https://en.wikipedia.org/wiki/Soweto) — South Africa.
-- [Windhoek](https://en.wikipedia.org/wiki/Windhoek) — Namibia, capital.
+#### Botswana
+
+- [Gaborone](https://en.wikipedia.org/wiki/Gaborone) — capital.
+
+#### Eswatini
+
+- [Mbabane](https://en.wikipedia.org/wiki/Mbabane) — capital.
+
+#### Lesotho
+
+- [Maseru](https://en.wikipedia.org/wiki/Maseru) — capital.
+
+#### Namibia
+
+- [Windhoek](https://en.wikipedia.org/wiki/Windhoek) — capital.
+
+#### South Africa
+
+- [Cape Town](https://en.wikipedia.org/wiki/Cape_Town) — Western Cape.
+- [Durban](https://en.wikipedia.org/wiki/Durban) — KwaZulu-Natal.
+- [Evaton](https://en.wikipedia.org/wiki/Evaton)
+- [Gqeberha](https://en.wikipedia.org/wiki/Gqeberha)
+- [Johannesburg](https://en.wikipedia.org/wiki/Johannesburg) — Gauteng.
+- [Pietermaritzburg](https://en.wikipedia.org/wiki/Pietermaritzburg)
+- [Pretoria](https://en.wikipedia.org/wiki/Pretoria) — capital.
+- [Soshanguve](https://en.wikipedia.org/wiki/Soshanguve)
+- [Soweto](https://en.wikipedia.org/wiki/Soweto)
 
 ### Western Africa
 
-- [Aba](https://en.wikipedia.org/wiki/Aba) — Nigeria.
-- [Abeokuta](https://en.wikipedia.org/wiki/Abeokuta) — Nigeria.
-- [Abidjan](https://en.wikipedia.org/wiki/Abidjan) — Côte d'Ivoire.
-- [Abobo](https://en.wikipedia.org/wiki/Abobo) — Côte d'Ivoire.
-- [Abuja](https://en.wikipedia.org/wiki/Abuja) — Nigeria, capital.
-- [Accra](https://en.wikipedia.org/wiki/Accra) — Ghana, capital.
-- [Akure](https://en.wikipedia.org/wiki/Akure) — Nigeria.
-- [Bamako](https://en.wikipedia.org/wiki/Bamako) — Mali, capital.
-- [Banjul](https://en.wikipedia.org/wiki/Banjul) — Gambia, capital.
-- [Bauchi](https://en.wikipedia.org/wiki/Bauchi) — Nigeria.
-- [Benin City](https://en.wikipedia.org/wiki/Benin_City) — Nigeria.
-- [Bissau](https://en.wikipedia.org/wiki/Bissau) — Guinea-Bissau, capital.
-- [Bobo-Dioulasso](https://en.wikipedia.org/wiki/Bobo-Dioulasso) — Burkina Faso.
-- [Bouaké](https://en.wikipedia.org/wiki/Bouaké) — Côte d'Ivoire.
-- [Camayenne](https://en.wikipedia.org/wiki/Camayenne) — Guinea.
-- [Conakry](https://en.wikipedia.org/wiki/Conakry) — Guinea, capital.
-- [Dakar](https://en.wikipedia.org/wiki/Dakar) — Senegal, capital.
-- [Enugu](https://en.wikipedia.org/wiki/Enugu) — Nigeria.
-- [Freetown](https://en.wikipedia.org/wiki/Freetown) — Sierra Leone, capital.
-- [Ibadan](https://en.wikipedia.org/wiki/Ibadan) — Nigeria.
-- [Ilorin](https://en.wikipedia.org/wiki/Ilorin) — Nigeria.
-- [Jos](https://en.wikipedia.org/wiki/Jos) — Nigeria.
-- [Kaduna](https://en.wikipedia.org/wiki/Kaduna) — Nigeria.
-- [Kano](https://en.wikipedia.org/wiki/Kano) — Nigeria.
-- [Kumasi](https://en.wikipedia.org/wiki/Kumasi) — Ghana.
-- [Lagos](https://en.wikipedia.org/wiki/Lagos) — Lagos, Nigeria.
-- [Lomé](https://en.wikipedia.org/wiki/Lomé) — Togo, capital.
-- [Maiduguri](https://en.wikipedia.org/wiki/Maiduguri) — Nigeria.
-- [Monrovia](https://en.wikipedia.org/wiki/Monrovia) — Liberia, capital.
-- [Niamey](https://en.wikipedia.org/wiki/Niamey) — Niger, capital.
-- [Nouakchott](https://en.wikipedia.org/wiki/Nouakchott) — Mauritania, capital.
-- [Onitsha](https://en.wikipedia.org/wiki/Onitsha) — Nigeria.
-- [Ouagadougou](https://en.wikipedia.org/wiki/Ouagadougou) — Burkina Faso,
-  capital.
-- [Oyo](https://en.wikipedia.org/wiki/Oyo) — Nigeria.
-- [Pikine](https://en.wikipedia.org/wiki/Pikine) — Senegal.
-- [Port Harcourt](https://en.wikipedia.org/wiki/Port_Harcourt) — Nigeria.
-- [Porto-Novo](https://en.wikipedia.org/wiki/Porto-Novo) — Benin, capital.
-- [Praia](https://en.wikipedia.org/wiki/Praia) — Cabo Verde, capital.
-- [Sokoto](https://en.wikipedia.org/wiki/Sokoto) — Nigeria.
-- [Touba](https://en.wikipedia.org/wiki/Touba) — Senegal.
-- [Warri](https://en.wikipedia.org/wiki/Warri) — Nigeria.
-- [Yamoussoukro](https://en.wikipedia.org/wiki/Yamoussoukro) — Côte d'Ivoire,
-  capital.
-- [Zaria](https://en.wikipedia.org/wiki/Zaria) — Nigeria.
+#### Benin
+
+- [Porto-Novo](https://en.wikipedia.org/wiki/Porto-Novo) — capital.
+
+#### Burkina Faso
+
+- [Bobo-Dioulasso](https://en.wikipedia.org/wiki/Bobo-Dioulasso)
+- [Ouagadougou](https://en.wikipedia.org/wiki/Ouagadougou) — capital.
+
+#### Cabo Verde
+
+- [Praia](https://en.wikipedia.org/wiki/Praia) — capital.
+
+#### Côte d'Ivoire
+
+- [Abidjan](https://en.wikipedia.org/wiki/Abidjan)
+- [Abobo](https://en.wikipedia.org/wiki/Abobo)
+- [Bouaké](https://en.wikipedia.org/wiki/Bouaké)
+- [Yamoussoukro](https://en.wikipedia.org/wiki/Yamoussoukro) — capital.
+
+#### Gambia
+
+- [Banjul](https://en.wikipedia.org/wiki/Banjul) — capital.
+
+#### Ghana
+
+- [Accra](https://en.wikipedia.org/wiki/Accra) — capital.
+- [Kumasi](https://en.wikipedia.org/wiki/Kumasi)
+
+#### Guinea
+
+- [Camayenne](https://en.wikipedia.org/wiki/Camayenne)
+- [Conakry](https://en.wikipedia.org/wiki/Conakry) — capital.
+
+#### Guinea-Bissau
+
+- [Bissau](https://en.wikipedia.org/wiki/Bissau) — capital.
+
+#### Liberia
+
+- [Monrovia](https://en.wikipedia.org/wiki/Monrovia) — capital.
+
+#### Mali
+
+- [Bamako](https://en.wikipedia.org/wiki/Bamako) — capital.
+
+#### Mauritania
+
+- [Nouakchott](https://en.wikipedia.org/wiki/Nouakchott) — capital.
+
+#### Niger
+
+- [Niamey](https://en.wikipedia.org/wiki/Niamey) — capital.
+
+#### Nigeria
+
+- [Aba](https://en.wikipedia.org/wiki/Aba)
+- [Abeokuta](https://en.wikipedia.org/wiki/Abeokuta)
+- [Abuja](https://en.wikipedia.org/wiki/Abuja) — capital.
+- [Akure](https://en.wikipedia.org/wiki/Akure)
+- [Bauchi](https://en.wikipedia.org/wiki/Bauchi)
+- [Benin City](https://en.wikipedia.org/wiki/Benin_City)
+- [Enugu](https://en.wikipedia.org/wiki/Enugu)
+- [Ibadan](https://en.wikipedia.org/wiki/Ibadan)
+- [Ilorin](https://en.wikipedia.org/wiki/Ilorin)
+- [Jos](https://en.wikipedia.org/wiki/Jos)
+- [Kaduna](https://en.wikipedia.org/wiki/Kaduna)
+- [Kano](https://en.wikipedia.org/wiki/Kano)
+- [Lagos](https://en.wikipedia.org/wiki/Lagos) — Lagos.
+- [Maiduguri](https://en.wikipedia.org/wiki/Maiduguri)
+- [Onitsha](https://en.wikipedia.org/wiki/Onitsha)
+- [Oyo](https://en.wikipedia.org/wiki/Oyo)
+- [Port Harcourt](https://en.wikipedia.org/wiki/Port_Harcourt)
+- [Sokoto](https://en.wikipedia.org/wiki/Sokoto)
+- [Warri](https://en.wikipedia.org/wiki/Warri)
+- [Zaria](https://en.wikipedia.org/wiki/Zaria)
+
+#### Senegal
+
+- [Dakar](https://en.wikipedia.org/wiki/Dakar) — capital.
+- [Pikine](https://en.wikipedia.org/wiki/Pikine)
+- [Touba](https://en.wikipedia.org/wiki/Touba)
+
+#### Sierra Leone
+
+- [Freetown](https://en.wikipedia.org/wiki/Freetown) — capital.
+
+#### Togo
+
+- [Lomé](https://en.wikipedia.org/wiki/Lomé) — capital.
 
 ## Asia
 
 ### Central Asia
 
-- [Almaty](https://en.wikipedia.org/wiki/Almaty) — Kazakhstan.
-- [Andijon](https://en.wikipedia.org/wiki/Andijon) — Uzbekistan.
-- [Ashgabat](https://en.wikipedia.org/wiki/Ashgabat) — Turkmenistan, capital.
-- [Astana](https://en.wikipedia.org/wiki/Astana) — Kazakhstan, capital.
-- [Bishkek](https://en.wikipedia.org/wiki/Bishkek) — Kyrgyzstan, capital.
-- [Bukhara](https://en.wikipedia.org/wiki/Bukhara) — Uzbekistan.
-- [Dushanbe](https://en.wikipedia.org/wiki/Dushanbe) — Tajikistan, capital.
-- [Namangan](https://en.wikipedia.org/wiki/Namangan) — Uzbekistan.
-- [Osh](https://en.wikipedia.org/wiki/Osh) — Kyrgyzstan.
-- [Samarkand](https://en.wikipedia.org/wiki/Samarkand) — Uzbekistan.
-- [Shymkent](https://en.wikipedia.org/wiki/Shymkent) — Kazakhstan.
-- [Tashkent](https://en.wikipedia.org/wiki/Tashkent) — Uzbekistan, capital.
+#### Kazakhstan
+
+- [Almaty](https://en.wikipedia.org/wiki/Almaty)
+- [Astana](https://en.wikipedia.org/wiki/Astana) — capital.
+- [Shymkent](https://en.wikipedia.org/wiki/Shymkent)
+
+#### Kyrgyzstan
+
+- [Bishkek](https://en.wikipedia.org/wiki/Bishkek) — capital.
+- [Osh](https://en.wikipedia.org/wiki/Osh)
+
+#### Tajikistan
+
+- [Dushanbe](https://en.wikipedia.org/wiki/Dushanbe) — capital.
+
+#### Turkmenistan
+
+- [Ashgabat](https://en.wikipedia.org/wiki/Ashgabat) — capital.
+
+#### Uzbekistan
+
+- [Andijon](https://en.wikipedia.org/wiki/Andijon)
+- [Bukhara](https://en.wikipedia.org/wiki/Bukhara)
+- [Namangan](https://en.wikipedia.org/wiki/Namangan)
+- [Samarkand](https://en.wikipedia.org/wiki/Samarkand)
+- [Tashkent](https://en.wikipedia.org/wiki/Tashkent) — capital.
 
 ### East Asia
 
-- [Adachi](https://en.wikipedia.org/wiki/Adachi) — Japan.
-- [Aihara](https://en.wikipedia.org/wiki/Aihara) — Japan.
-- [Ankang](https://en.wikipedia.org/wiki/Ankang) — China.
-- [Anqing](https://en.wikipedia.org/wiki/Anqing) — China.
-- [Anshan](https://en.wikipedia.org/wiki/Anshan) — China.
-- [Anshun](https://en.wikipedia.org/wiki/Anshun) — China.
-- [Anyang](https://en.wikipedia.org/wiki/Anyang) — China.
-- [Bao'an](https://en.wikipedia.org/wiki/Bao'an) — China.
-- [Baoding](https://en.wikipedia.org/wiki/Baoding) — China.
-- [Baoji](https://en.wikipedia.org/wiki/Baoji) — China.
-- [Baoshan](https://en.wikipedia.org/wiki/Baoshan) — China.
-- [Baotou](https://en.wikipedia.org/wiki/Baotou) — China.
-- [Bayan Nur](https://en.wikipedia.org/wiki/Bayan_Nur) — China.
-- [Bazhong](https://en.wikipedia.org/wiki/Bazhong) — China.
-- [Beijing](https://en.wikipedia.org/wiki/Beijing) — China, capital.
-- [Bengbu](https://en.wikipedia.org/wiki/Bengbu) — China.
-- [Benxi](https://en.wikipedia.org/wiki/Benxi) — China.
-- [Bijie](https://en.wikipedia.org/wiki/Bijie) — China.
-- [Bozhou](https://en.wikipedia.org/wiki/Bozhou) — China.
-- [Bucheon-si](https://en.wikipedia.org/wiki/Bucheon-si) — South Korea.
-- [Busan](https://en.wikipedia.org/wiki/Busan) — South Korea.
-- [Changchun](https://en.wikipedia.org/wiki/Changchun) — China.
-- [Changde](https://en.wikipedia.org/wiki/Changde) — China.
-- [Changning](https://en.wikipedia.org/wiki/Changning) — China.
-- [Changsha](https://en.wikipedia.org/wiki/Changsha) — China.
-- [Changshu](https://en.wikipedia.org/wiki/Changshu) — China.
-- [Changwon](https://en.wikipedia.org/wiki/Changwon) — South Korea.
-- [Changzhi](https://en.wikipedia.org/wiki/Changzhi) — China.
-- [Changzhou](https://en.wikipedia.org/wiki/Changzhou) — China.
-- [Chaozhou](https://en.wikipedia.org/wiki/Chaozhou) — China.
-- [Chengde](https://en.wikipedia.org/wiki/Chengde) — China.
-- [Chengdu](https://en.wikipedia.org/wiki/Chengdu) — Sichuan, China.
-- [Chengtangcun](https://en.wikipedia.org/wiki/Chengtangcun) — China.
-- [Chenzhou](https://en.wikipedia.org/wiki/Chenzhou) — China.
-- [Cheongju-si](https://en.wikipedia.org/wiki/Cheongju-si) — South Korea.
-- [Chiba](https://en.wikipedia.org/wiki/Chiba) — Japan.
-- [Chongqing](https://en.wikipedia.org/wiki/Chongqing) — China.
-- [Chuzhou](https://en.wikipedia.org/wiki/Chuzhou) — China.
-- [Cixi](https://en.wikipedia.org/wiki/Cixi) — China.
-- [Daegu](https://en.wikipedia.org/wiki/Daegu) — South Korea.
-- [Daejeon](https://en.wikipedia.org/wiki/Daejeon) — South Korea.
-- [Dalian](https://en.wikipedia.org/wiki/Dalian) — China.
-- [Dandong](https://en.wikipedia.org/wiki/Dandong) — China.
-- [Daqing](https://en.wikipedia.org/wiki/Daqing) — China.
-- [Datong](https://en.wikipedia.org/wiki/Datong) — China.
-- [Daye](https://en.wikipedia.org/wiki/Daye) — China.
-- [Dazhou](https://en.wikipedia.org/wiki/Dazhou) — China.
-- [Deyang](https://en.wikipedia.org/wiki/Deyang) — China.
-- [Dongguan](https://en.wikipedia.org/wiki/Dongguan) — China.
-- [Dongying](https://en.wikipedia.org/wiki/Dongying) — China.
-- [Edogawe](https://en.wikipedia.org/wiki/Edogawe) — Japan.
-- [Feicheng](https://en.wikipedia.org/wiki/Feicheng) — China.
-- [Fengxiang](https://en.wikipedia.org/wiki/Fengxiang) — China.
-- [Foshan](https://en.wikipedia.org/wiki/Foshan) — China.
-- [Fukuoka](https://en.wikipedia.org/wiki/Fukuoka) — Japan.
-- [Fushun](https://en.wikipedia.org/wiki/Fushun) — China.
-- [Fuyang](https://en.wikipedia.org/wiki/Fuyang) — China.
-- [Fuzhou](https://en.wikipedia.org/wiki/Fuzhou) — China.
-- [Ganzhou](https://en.wikipedia.org/wiki/Ganzhou) — China.
-- [Goyang-si](https://en.wikipedia.org/wiki/Goyang-si) — South Korea.
-- [Guangzhou](https://en.wikipedia.org/wiki/Guangzhou) — Guangdong, China.
-- [Guang’an](https://en.wikipedia.org/wiki/Guang’an) — China.
-- [Guankou](https://en.wikipedia.org/wiki/Guankou) — China.
-- [Guigang](https://en.wikipedia.org/wiki/Guigang) — China.
-- [Guilin](https://en.wikipedia.org/wiki/Guilin) — China.
-- [Guiyang](https://en.wikipedia.org/wiki/Guiyang) — China.
-- [Guli](https://en.wikipedia.org/wiki/Guli) — China.
-- [Gwangju](https://en.wikipedia.org/wiki/Gwangju) — South Korea.
-- [Haikou](https://en.wikipedia.org/wiki/Haikou) — China.
-- [Hamamatsu](https://en.wikipedia.org/wiki/Hamamatsu) — Japan.
-- [Handan](https://en.wikipedia.org/wiki/Handan) — China.
-- [Hangzhou](https://en.wikipedia.org/wiki/Hangzhou) — China.
-- [Hanzhong](https://en.wikipedia.org/wiki/Hanzhong) — China.
-- [Harbin](https://en.wikipedia.org/wiki/Harbin) — China.
-- [Hefei](https://en.wikipedia.org/wiki/Hefei) — China.
-- [Hegang](https://en.wikipedia.org/wiki/Hegang) — China.
-- [Hengyang](https://en.wikipedia.org/wiki/Hengyang) — China.
-- [Heshan](https://en.wikipedia.org/wiki/Heshan) — China.
-- [Heze](https://en.wikipedia.org/wiki/Heze) — China.
-- [Hezhou](https://en.wikipedia.org/wiki/Hezhou) — China.
-- [Hiroshima](https://en.wikipedia.org/wiki/Hiroshima) — Japan.
-- [Hohhot](https://en.wikipedia.org/wiki/Hohhot) — China.
-- [Hondlon](https://en.wikipedia.org/wiki/Hondlon) — China.
-- [Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong) — China.
-- [Huai'an](https://en.wikipedia.org/wiki/Huai'an) — China.
-- [Huaibei](https://en.wikipedia.org/wiki/Huaibei) — China.
-- [Huainan](https://en.wikipedia.org/wiki/Huainan) — China.
-- [Huizhou](https://en.wikipedia.org/wiki/Huizhou) — China.
-- [Huludao](https://en.wikipedia.org/wiki/Huludao) — China.
-- [Huzhou](https://en.wikipedia.org/wiki/Huzhou) — China.
-- [Incheon](https://en.wikipedia.org/wiki/Incheon) — South Korea.
-- [Jiading](https://en.wikipedia.org/wiki/Jiading) — China.
-- [Jiangmen](https://en.wikipedia.org/wiki/Jiangmen) — China.
-- [Jiangyin](https://en.wikipedia.org/wiki/Jiangyin) — China.
-- [Jiaojiang](https://en.wikipedia.org/wiki/Jiaojiang) — China.
-- [Jiaozuo](https://en.wikipedia.org/wiki/Jiaozuo) — China.
-- [Jiaxing](https://en.wikipedia.org/wiki/Jiaxing) — China.
-- [Jieyang](https://en.wikipedia.org/wiki/Jieyang) — China.
-- [Jilin](https://en.wikipedia.org/wiki/Jilin) — China.
-- [Jinan](https://en.wikipedia.org/wiki/Jinan) — China.
-- [Jingzhou](https://en.wikipedia.org/wiki/Jingzhou) — China.
-- [Jing’an](https://en.wikipedia.org/wiki/Jing’an) — China.
-- [Jinhua](https://en.wikipedia.org/wiki/Jinhua) — China.
-- [Jining](https://en.wikipedia.org/wiki/Jining) — China.
-- [Jinjiang](https://en.wikipedia.org/wiki/Jinjiang) — China.
-- [Jinshan](https://en.wikipedia.org/wiki/Jinshan) — China.
-- [Jinzhong](https://en.wikipedia.org/wiki/Jinzhong) — China.
-- [Jinzhou](https://en.wikipedia.org/wiki/Jinzhou) — China.
-- [Jiujiang](https://en.wikipedia.org/wiki/Jiujiang) — China.
-- [Kaifeng](https://en.wikipedia.org/wiki/Kaifeng) — China.
-- [Kawasaki](https://en.wikipedia.org/wiki/Kawasaki) — Japan.
-- [Kitakyushu](https://en.wikipedia.org/wiki/Kitakyushu) — Japan.
-- [Kobe](https://en.wikipedia.org/wiki/Kobe) — Japan.
-- [Kumamoto](https://en.wikipedia.org/wiki/Kumamoto) — Japan.
-- [Kunming](https://en.wikipedia.org/wiki/Kunming) — China.
-- [Kunshan](https://en.wikipedia.org/wiki/Kunshan) — China.
-- [Kyoto](https://en.wikipedia.org/wiki/Kyoto) — Japan.
-- [Laibin](https://en.wikipedia.org/wiki/Laibin) — China.
-- [Laiwu](https://en.wikipedia.org/wiki/Laiwu) — China.
-- [Laiyang](https://en.wikipedia.org/wiki/Laiyang) — China.
-- [Langfang](https://en.wikipedia.org/wiki/Langfang) — China.
-- [Lanzhou](https://en.wikipedia.org/wiki/Lanzhou) — China.
-- [Lhasa](https://en.wikipedia.org/wiki/Lhasa) — China.
-- [Lianjiang](https://en.wikipedia.org/wiki/Lianjiang) — China.
-- [Lianyungang](https://en.wikipedia.org/wiki/Lianyungang) — China.
-- [Liaocheng](https://en.wikipedia.org/wiki/Liaocheng) — China.
-- [Linfen](https://en.wikipedia.org/wiki/Linfen) — China.
-- [Linyi](https://en.wikipedia.org/wiki/Linyi) — China.
-- [Liupanshui](https://en.wikipedia.org/wiki/Liupanshui) — China.
-- [Liuzhou](https://en.wikipedia.org/wiki/Liuzhou) — China.
-- [Longyan](https://en.wikipedia.org/wiki/Longyan) — China.
-- [Luohe](https://en.wikipedia.org/wiki/Luohe) — China.
-- [Luohu District](https://en.wikipedia.org/wiki/Luohu_District) — China.
-- [Luoyang](https://en.wikipedia.org/wiki/Luoyang) — China.
-- [Luzhou](https://en.wikipedia.org/wiki/Luzhou) — China.
-- [Lu’an](https://en.wikipedia.org/wiki/Lu’an) — China.
-- [Lüliang](https://en.wikipedia.org/wiki/Lüliang) — China.
-- [Macau](https://en.wikipedia.org/wiki/Macau) — China.
-- [Maoming](https://en.wikipedia.org/wiki/Maoming) — China.
-- [Ma’anshan](https://en.wikipedia.org/wiki/Ma’anshan) — China.
-- [Meishan](https://en.wikipedia.org/wiki/Meishan) — China.
-- [Meizhou](https://en.wikipedia.org/wiki/Meizhou) — China.
-- [Mianyang](https://en.wikipedia.org/wiki/Mianyang) — China.
-- [Minhang](https://en.wikipedia.org/wiki/Minhang) — China.
-- [Nagoya](https://en.wikipedia.org/wiki/Nagoya) — Japan.
-- [Nanchang](https://en.wikipedia.org/wiki/Nanchang) — China.
-- [Nanchong](https://en.wikipedia.org/wiki/Nanchong) — China.
-- [Nanhai](https://en.wikipedia.org/wiki/Nanhai) — China.
-- [Nanjing](https://en.wikipedia.org/wiki/Nanjing) — China.
-- [Nanning](https://en.wikipedia.org/wiki/Nanning) — China.
-- [Nantong](https://en.wikipedia.org/wiki/Nantong) — China.
-- [Nanyang](https://en.wikipedia.org/wiki/Nanyang) — China.
-- [Neijiang](https://en.wikipedia.org/wiki/Neijiang) — China.
-- [Niigata](https://en.wikipedia.org/wiki/Niigata) — Japan.
-- [Ningbo](https://en.wikipedia.org/wiki/Ningbo) — China.
-- [Okayama](https://en.wikipedia.org/wiki/Okayama) — Japan.
-- [Ordos](https://en.wikipedia.org/wiki/Ordos) — China.
-- [Osaka](https://en.wikipedia.org/wiki/Osaka) — Japan.
-- [Panjin](https://en.wikipedia.org/wiki/Panjin) — China.
-- [Panzhihua](https://en.wikipedia.org/wiki/Panzhihua) — China.
-- [Pingdingshan](https://en.wikipedia.org/wiki/Pingdingshan) — China.
-- [Pingxiang](https://en.wikipedia.org/wiki/Pingxiang) — China.
-- [Pudong](https://en.wikipedia.org/wiki/Pudong) — China.
-- [Puning](https://en.wikipedia.org/wiki/Puning) — China.
-- [Putian](https://en.wikipedia.org/wiki/Putian) — China.
-- [Putuo](https://en.wikipedia.org/wiki/Putuo) — China.
-- [Puxi](https://en.wikipedia.org/wiki/Puxi) — China.
-- [Puyang](https://en.wikipedia.org/wiki/Puyang) — China.
-- [Pyongyang](https://en.wikipedia.org/wiki/Pyongyang) — North Korea, capital.
-- [Qingdao](https://en.wikipedia.org/wiki/Qingdao) — China.
-- [Qingpu](https://en.wikipedia.org/wiki/Qingpu) — China.
-- [Qingshan](https://en.wikipedia.org/wiki/Qingshan) — China.
-- [Qingyang](https://en.wikipedia.org/wiki/Qingyang) — China.
-- [Qingyuan](https://en.wikipedia.org/wiki/Qingyuan) — China.
-- [Qinhuangdao](https://en.wikipedia.org/wiki/Qinhuangdao) — China.
-- [Qinzhou](https://en.wikipedia.org/wiki/Qinzhou) — China.
-- [Qiqihar](https://en.wikipedia.org/wiki/Qiqihar) — China.
-- [Quanzhou](https://en.wikipedia.org/wiki/Quanzhou) — China.
-- [Qujing](https://en.wikipedia.org/wiki/Qujing) — China.
-- [Quzhou](https://en.wikipedia.org/wiki/Quzhou) — China.
-- [Rui’an](https://en.wikipedia.org/wiki/Rui’an) — China.
-- [Sagamihara](https://en.wikipedia.org/wiki/Sagamihara) — Japan.
-- [Saitama](https://en.wikipedia.org/wiki/Saitama) — Japan.
-- [Sakai](https://en.wikipedia.org/wiki/Sakai) — Japan.
-- [Sanhe](https://en.wikipedia.org/wiki/Sanhe) — China.
-- [Sanya](https://en.wikipedia.org/wiki/Sanya) — China.
-- [Sapporo](https://en.wikipedia.org/wiki/Sapporo) — Japan.
-- [Sendai](https://en.wikipedia.org/wiki/Sendai) — Japan.
-- [Seongnam-si](https://en.wikipedia.org/wiki/Seongnam-si) — South Korea.
-- [Seoul](https://en.wikipedia.org/wiki/Seoul) — South Korea, capital.
-- [Setagaya](https://en.wikipedia.org/wiki/Setagaya) — Japan.
-- [Shanghai](https://en.wikipedia.org/wiki/Shanghai) — China.
-- [Shangqiu](https://en.wikipedia.org/wiki/Shangqiu) — China.
-- [Shangrao](https://en.wikipedia.org/wiki/Shangrao) — China.
-- [Shangyu](https://en.wikipedia.org/wiki/Shangyu) — China.
-- [Shantou](https://en.wikipedia.org/wiki/Shantou) — China.
-- [Shaoguan](https://en.wikipedia.org/wiki/Shaoguan) — China.
-- [Shaoxing](https://en.wikipedia.org/wiki/Shaoxing) — China.
-- [Shaoyang](https://en.wikipedia.org/wiki/Shaoyang) — China.
-- [Shenyang](https://en.wikipedia.org/wiki/Shenyang) — China.
-- [Shenzhen](https://en.wikipedia.org/wiki/Shenzhen) — Guangdong, China.
-- [Shijiazhuang](https://en.wikipedia.org/wiki/Shijiazhuang) — China.
-- [Shiyan](https://en.wikipedia.org/wiki/Shiyan) — China.
-- [Shizuishan](https://en.wikipedia.org/wiki/Shizuishan) — China.
-- [Shizuoka](https://en.wikipedia.org/wiki/Shizuoka) — Japan.
-- [Songjiang](https://en.wikipedia.org/wiki/Songjiang) — China.
-- [Suqian](https://en.wikipedia.org/wiki/Suqian) — China.
-- [Suwon](https://en.wikipedia.org/wiki/Suwon) — South Korea.
-- [Suzhou](https://en.wikipedia.org/wiki/Suzhou) — China.
-- [Taicang](https://en.wikipedia.org/wiki/Taicang) — China.
-- [Taiyuan](https://en.wikipedia.org/wiki/Taiyuan) — China.
-- [Taizhou](https://en.wikipedia.org/wiki/Taizhou) — China.
-- [Tai’an](https://en.wikipedia.org/wiki/Tai’an) — China.
-- [Tangshan](https://en.wikipedia.org/wiki/Tangshan) — China.
-- [Tianjin](https://en.wikipedia.org/wiki/Tianjin) — China.
-- [Tianshui](https://en.wikipedia.org/wiki/Tianshui) — China.
-- [Tokyo](https://en.wikipedia.org/wiki/Tokyo) — Japan, capital.
-- [Ulaanbaatar](https://en.wikipedia.org/wiki/Ulaanbaatar) — Mongolia, capital.
-- [Ulan Bator](https://en.wikipedia.org/wiki/Ulan_Bator) — Mongolia.
-- [Ulsan](https://en.wikipedia.org/wiki/Ulsan) — South Korea.
-- [Urumqi](https://en.wikipedia.org/wiki/Urumqi) — China.
-- [Wanxian](https://en.wikipedia.org/wiki/Wanxian) — China.
-- [Wanzhou](https://en.wikipedia.org/wiki/Wanzhou) — China.
-- [Weifang](https://en.wikipedia.org/wiki/Weifang) — China.
-- [Weihai](https://en.wikipedia.org/wiki/Weihai) — China.
-- [Weinan](https://en.wikipedia.org/wiki/Weinan) — China.
-- [Wenzhou](https://en.wikipedia.org/wiki/Wenzhou) — China.
-- [Wuchang](https://en.wikipedia.org/wiki/Wuchang) — China.
-- [Wuchuan](https://en.wikipedia.org/wiki/Wuchuan) — China.
-- [Wuhan](https://en.wikipedia.org/wiki/Wuhan) — China.
-- [Wuhu](https://en.wikipedia.org/wiki/Wuhu) — China.
-- [Wuwei](https://en.wikipedia.org/wiki/Wuwei) — China.
-- [Wuxi](https://en.wikipedia.org/wiki/Wuxi) — China.
-- [Wuzhong](https://en.wikipedia.org/wiki/Wuzhong) — China.
-- [Wuzhou](https://en.wikipedia.org/wiki/Wuzhou) — China.
-- [Xi'an](https://en.wikipedia.org/wiki/Xi'an) — China.
-- [Xiamen](https://en.wikipedia.org/wiki/Xiamen) — China.
-- [Xiangtan](https://en.wikipedia.org/wiki/Xiangtan) — China.
-- [Xiangyang](https://en.wikipedia.org/wiki/Xiangyang) — China.
-- [Xianyang](https://en.wikipedia.org/wiki/Xianyang) — China.
-- [Xiaogan](https://en.wikipedia.org/wiki/Xiaogan) — China.
-- [Xingtai](https://en.wikipedia.org/wiki/Xingtai) — China.
-- [Xining](https://en.wikipedia.org/wiki/Xining) — China.
-- [Xinxiang](https://en.wikipedia.org/wiki/Xinxiang) — China.
-- [Xinyang](https://en.wikipedia.org/wiki/Xinyang) — China.
-- [Xinyi](https://en.wikipedia.org/wiki/Xinyi) — China.
-- [Xinyu](https://en.wikipedia.org/wiki/Xinyu) — China.
-- [Xi’an](https://en.wikipedia.org/wiki/Xi’an) — China.
-- [Xuancheng](https://en.wikipedia.org/wiki/Xuancheng) — China.
-- [Xuchang](https://en.wikipedia.org/wiki/Xuchang) — China.
-- [Xuhui](https://en.wikipedia.org/wiki/Xuhui) — China.
-- [Xuzhou](https://en.wikipedia.org/wiki/Xuzhou) — China.
-- [Yancheng](https://en.wikipedia.org/wiki/Yancheng) — China.
-- [Yangjiang](https://en.wikipedia.org/wiki/Yangjiang) — China.
-- [Yangpu](https://en.wikipedia.org/wiki/Yangpu) — China.
-- [Yangquan](https://en.wikipedia.org/wiki/Yangquan) — China.
-- [Yangzhou](https://en.wikipedia.org/wiki/Yangzhou) — China.
-- [Yantai](https://en.wikipedia.org/wiki/Yantai) — China.
-- [Yibin](https://en.wikipedia.org/wiki/Yibin) — China.
-- [Yichang](https://en.wikipedia.org/wiki/Yichang) — China.
-- [Yichun](https://en.wikipedia.org/wiki/Yichun) — China.
-- [Yinchuan](https://en.wikipedia.org/wiki/Yinchuan) — China.
-- [Yishui](https://en.wikipedia.org/wiki/Yishui) — China.
-- [Yiwu](https://en.wikipedia.org/wiki/Yiwu) — China.
-- [Yixing](https://en.wikipedia.org/wiki/Yixing) — China.
-- [Yokohama](https://en.wikipedia.org/wiki/Yokohama) — Kanagawa, Japan.
-- [Yongzhou](https://en.wikipedia.org/wiki/Yongzhou) — China.
-- [Yueyang](https://en.wikipedia.org/wiki/Yueyang) — China.
-- [Yulin](https://en.wikipedia.org/wiki/Yulin) — China.
-- [Yunfu](https://en.wikipedia.org/wiki/Yunfu) — China.
-- [Zaozhuang](https://en.wikipedia.org/wiki/Zaozhuang) — China.
-- [Zhabei](https://en.wikipedia.org/wiki/Zhabei) — China.
-- [Zhangjiagang](https://en.wikipedia.org/wiki/Zhangjiagang) — China.
-- [Zhangjiakou](https://en.wikipedia.org/wiki/Zhangjiakou) — China.
-- [Zhanjiang](https://en.wikipedia.org/wiki/Zhanjiang) — China.
-- [Zhaoqing](https://en.wikipedia.org/wiki/Zhaoqing) — China.
-- [Zhaotong](https://en.wikipedia.org/wiki/Zhaotong) — China.
-- [Zhengzhou](https://en.wikipedia.org/wiki/Zhengzhou) — China.
-- [Zhenjiang](https://en.wikipedia.org/wiki/Zhenjiang) — China.
-- [Zhongshan](https://en.wikipedia.org/wiki/Zhongshan) — China.
-- [Zhongwei](https://en.wikipedia.org/wiki/Zhongwei) — China.
-- [Zhoushan](https://en.wikipedia.org/wiki/Zhoushan) — China.
-- [Zhu Cheng City](https://en.wikipedia.org/wiki/Zhu_Cheng_City) — China.
-- [Zhuanghe](https://en.wikipedia.org/wiki/Zhuanghe) — China.
-- [Zhuhai](https://en.wikipedia.org/wiki/Zhuhai) — China.
-- [Zhumadian](https://en.wikipedia.org/wiki/Zhumadian) — China.
-- [Zhuzhou](https://en.wikipedia.org/wiki/Zhuzhou) — China.
-- [Zibo](https://en.wikipedia.org/wiki/Zibo) — China.
-- [Zigong](https://en.wikipedia.org/wiki/Zigong) — China.
-- [Ziyang](https://en.wikipedia.org/wiki/Ziyang) — China.
-- [Zoucheng](https://en.wikipedia.org/wiki/Zoucheng) — China.
-- [Zunyi](https://en.wikipedia.org/wiki/Zunyi) — China.
-- [Ōta](https://en.wikipedia.org/wiki/Ōta) — Japan.
+#### China
+
+- [Ankang](https://en.wikipedia.org/wiki/Ankang)
+- [Anqing](https://en.wikipedia.org/wiki/Anqing)
+- [Anshan](https://en.wikipedia.org/wiki/Anshan)
+- [Anshun](https://en.wikipedia.org/wiki/Anshun)
+- [Anyang](https://en.wikipedia.org/wiki/Anyang)
+- [Bao'an](https://en.wikipedia.org/wiki/Bao'an)
+- [Baoding](https://en.wikipedia.org/wiki/Baoding)
+- [Baoji](https://en.wikipedia.org/wiki/Baoji)
+- [Baoshan](https://en.wikipedia.org/wiki/Baoshan)
+- [Baotou](https://en.wikipedia.org/wiki/Baotou)
+- [Bayan Nur](https://en.wikipedia.org/wiki/Bayan_Nur)
+- [Bazhong](https://en.wikipedia.org/wiki/Bazhong)
+- [Beijing](https://en.wikipedia.org/wiki/Beijing) — capital.
+- [Bengbu](https://en.wikipedia.org/wiki/Bengbu)
+- [Benxi](https://en.wikipedia.org/wiki/Benxi)
+- [Bijie](https://en.wikipedia.org/wiki/Bijie)
+- [Bozhou](https://en.wikipedia.org/wiki/Bozhou)
+- [Changchun](https://en.wikipedia.org/wiki/Changchun)
+- [Changde](https://en.wikipedia.org/wiki/Changde)
+- [Changning](https://en.wikipedia.org/wiki/Changning)
+- [Changsha](https://en.wikipedia.org/wiki/Changsha)
+- [Changshu](https://en.wikipedia.org/wiki/Changshu)
+- [Changzhi](https://en.wikipedia.org/wiki/Changzhi)
+- [Changzhou](https://en.wikipedia.org/wiki/Changzhou)
+- [Chaozhou](https://en.wikipedia.org/wiki/Chaozhou)
+- [Chengde](https://en.wikipedia.org/wiki/Chengde)
+- [Chengdu](https://en.wikipedia.org/wiki/Chengdu) — Sichuan.
+- [Chengtangcun](https://en.wikipedia.org/wiki/Chengtangcun)
+- [Chenzhou](https://en.wikipedia.org/wiki/Chenzhou)
+- [Chongqing](https://en.wikipedia.org/wiki/Chongqing)
+- [Chuzhou](https://en.wikipedia.org/wiki/Chuzhou)
+- [Cixi](https://en.wikipedia.org/wiki/Cixi)
+- [Dalian](https://en.wikipedia.org/wiki/Dalian)
+- [Dandong](https://en.wikipedia.org/wiki/Dandong)
+- [Daqing](https://en.wikipedia.org/wiki/Daqing)
+- [Datong](https://en.wikipedia.org/wiki/Datong)
+- [Daye](https://en.wikipedia.org/wiki/Daye)
+- [Dazhou](https://en.wikipedia.org/wiki/Dazhou)
+- [Deyang](https://en.wikipedia.org/wiki/Deyang)
+- [Dongguan](https://en.wikipedia.org/wiki/Dongguan)
+- [Dongying](https://en.wikipedia.org/wiki/Dongying)
+- [Feicheng](https://en.wikipedia.org/wiki/Feicheng)
+- [Fengxiang](https://en.wikipedia.org/wiki/Fengxiang)
+- [Foshan](https://en.wikipedia.org/wiki/Foshan)
+- [Fushun](https://en.wikipedia.org/wiki/Fushun)
+- [Fuyang](https://en.wikipedia.org/wiki/Fuyang)
+- [Fuzhou](https://en.wikipedia.org/wiki/Fuzhou)
+- [Ganzhou](https://en.wikipedia.org/wiki/Ganzhou)
+- [Guangzhou](https://en.wikipedia.org/wiki/Guangzhou) — Guangdong.
+- [Guang’an](https://en.wikipedia.org/wiki/Guang’an)
+- [Guankou](https://en.wikipedia.org/wiki/Guankou)
+- [Guigang](https://en.wikipedia.org/wiki/Guigang)
+- [Guilin](https://en.wikipedia.org/wiki/Guilin)
+- [Guiyang](https://en.wikipedia.org/wiki/Guiyang)
+- [Guli](https://en.wikipedia.org/wiki/Guli)
+- [Haikou](https://en.wikipedia.org/wiki/Haikou)
+- [Handan](https://en.wikipedia.org/wiki/Handan)
+- [Hangzhou](https://en.wikipedia.org/wiki/Hangzhou)
+- [Hanzhong](https://en.wikipedia.org/wiki/Hanzhong)
+- [Harbin](https://en.wikipedia.org/wiki/Harbin)
+- [Hefei](https://en.wikipedia.org/wiki/Hefei)
+- [Hegang](https://en.wikipedia.org/wiki/Hegang)
+- [Hengyang](https://en.wikipedia.org/wiki/Hengyang)
+- [Heshan](https://en.wikipedia.org/wiki/Heshan)
+- [Heze](https://en.wikipedia.org/wiki/Heze)
+- [Hezhou](https://en.wikipedia.org/wiki/Hezhou)
+- [Hohhot](https://en.wikipedia.org/wiki/Hohhot)
+- [Hondlon](https://en.wikipedia.org/wiki/Hondlon)
+- [Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong)
+- [Huai'an](https://en.wikipedia.org/wiki/Huai'an)
+- [Huaibei](https://en.wikipedia.org/wiki/Huaibei)
+- [Huainan](https://en.wikipedia.org/wiki/Huainan)
+- [Huizhou](https://en.wikipedia.org/wiki/Huizhou)
+- [Huludao](https://en.wikipedia.org/wiki/Huludao)
+- [Huzhou](https://en.wikipedia.org/wiki/Huzhou)
+- [Jiading](https://en.wikipedia.org/wiki/Jiading)
+- [Jiangmen](https://en.wikipedia.org/wiki/Jiangmen)
+- [Jiangyin](https://en.wikipedia.org/wiki/Jiangyin)
+- [Jiaojiang](https://en.wikipedia.org/wiki/Jiaojiang)
+- [Jiaozuo](https://en.wikipedia.org/wiki/Jiaozuo)
+- [Jiaxing](https://en.wikipedia.org/wiki/Jiaxing)
+- [Jieyang](https://en.wikipedia.org/wiki/Jieyang)
+- [Jilin](https://en.wikipedia.org/wiki/Jilin)
+- [Jinan](https://en.wikipedia.org/wiki/Jinan)
+- [Jingzhou](https://en.wikipedia.org/wiki/Jingzhou)
+- [Jing’an](https://en.wikipedia.org/wiki/Jing’an)
+- [Jinhua](https://en.wikipedia.org/wiki/Jinhua)
+- [Jining](https://en.wikipedia.org/wiki/Jining)
+- [Jinjiang](https://en.wikipedia.org/wiki/Jinjiang)
+- [Jinshan](https://en.wikipedia.org/wiki/Jinshan)
+- [Jinzhong](https://en.wikipedia.org/wiki/Jinzhong)
+- [Jinzhou](https://en.wikipedia.org/wiki/Jinzhou)
+- [Jiujiang](https://en.wikipedia.org/wiki/Jiujiang)
+- [Kaifeng](https://en.wikipedia.org/wiki/Kaifeng)
+- [Kunming](https://en.wikipedia.org/wiki/Kunming)
+- [Kunshan](https://en.wikipedia.org/wiki/Kunshan)
+- [Laibin](https://en.wikipedia.org/wiki/Laibin)
+- [Laiwu](https://en.wikipedia.org/wiki/Laiwu)
+- [Laiyang](https://en.wikipedia.org/wiki/Laiyang)
+- [Langfang](https://en.wikipedia.org/wiki/Langfang)
+- [Lanzhou](https://en.wikipedia.org/wiki/Lanzhou)
+- [Lhasa](https://en.wikipedia.org/wiki/Lhasa)
+- [Lianjiang](https://en.wikipedia.org/wiki/Lianjiang)
+- [Lianyungang](https://en.wikipedia.org/wiki/Lianyungang)
+- [Liaocheng](https://en.wikipedia.org/wiki/Liaocheng)
+- [Linfen](https://en.wikipedia.org/wiki/Linfen)
+- [Linyi](https://en.wikipedia.org/wiki/Linyi)
+- [Liupanshui](https://en.wikipedia.org/wiki/Liupanshui)
+- [Liuzhou](https://en.wikipedia.org/wiki/Liuzhou)
+- [Longyan](https://en.wikipedia.org/wiki/Longyan)
+- [Luohe](https://en.wikipedia.org/wiki/Luohe)
+- [Luohu District](https://en.wikipedia.org/wiki/Luohu_District)
+- [Luoyang](https://en.wikipedia.org/wiki/Luoyang)
+- [Luzhou](https://en.wikipedia.org/wiki/Luzhou)
+- [Lu’an](https://en.wikipedia.org/wiki/Lu’an)
+- [Lüliang](https://en.wikipedia.org/wiki/Lüliang)
+- [Macau](https://en.wikipedia.org/wiki/Macau)
+- [Maoming](https://en.wikipedia.org/wiki/Maoming)
+- [Ma’anshan](https://en.wikipedia.org/wiki/Ma’anshan)
+- [Meishan](https://en.wikipedia.org/wiki/Meishan)
+- [Meizhou](https://en.wikipedia.org/wiki/Meizhou)
+- [Mianyang](https://en.wikipedia.org/wiki/Mianyang)
+- [Minhang](https://en.wikipedia.org/wiki/Minhang)
+- [Nanchang](https://en.wikipedia.org/wiki/Nanchang)
+- [Nanchong](https://en.wikipedia.org/wiki/Nanchong)
+- [Nanhai](https://en.wikipedia.org/wiki/Nanhai)
+- [Nanjing](https://en.wikipedia.org/wiki/Nanjing)
+- [Nanning](https://en.wikipedia.org/wiki/Nanning)
+- [Nantong](https://en.wikipedia.org/wiki/Nantong)
+- [Nanyang](https://en.wikipedia.org/wiki/Nanyang)
+- [Neijiang](https://en.wikipedia.org/wiki/Neijiang)
+- [Ningbo](https://en.wikipedia.org/wiki/Ningbo)
+- [Ordos](https://en.wikipedia.org/wiki/Ordos)
+- [Panjin](https://en.wikipedia.org/wiki/Panjin)
+- [Panzhihua](https://en.wikipedia.org/wiki/Panzhihua)
+- [Pingdingshan](https://en.wikipedia.org/wiki/Pingdingshan)
+- [Pingxiang](https://en.wikipedia.org/wiki/Pingxiang)
+- [Pudong](https://en.wikipedia.org/wiki/Pudong)
+- [Puning](https://en.wikipedia.org/wiki/Puning)
+- [Putian](https://en.wikipedia.org/wiki/Putian)
+- [Putuo](https://en.wikipedia.org/wiki/Putuo)
+- [Puxi](https://en.wikipedia.org/wiki/Puxi)
+- [Puyang](https://en.wikipedia.org/wiki/Puyang)
+- [Qingdao](https://en.wikipedia.org/wiki/Qingdao)
+- [Qingpu](https://en.wikipedia.org/wiki/Qingpu)
+- [Qingshan](https://en.wikipedia.org/wiki/Qingshan)
+- [Qingyang](https://en.wikipedia.org/wiki/Qingyang)
+- [Qingyuan](https://en.wikipedia.org/wiki/Qingyuan)
+- [Qinhuangdao](https://en.wikipedia.org/wiki/Qinhuangdao)
+- [Qinzhou](https://en.wikipedia.org/wiki/Qinzhou)
+- [Qiqihar](https://en.wikipedia.org/wiki/Qiqihar)
+- [Quanzhou](https://en.wikipedia.org/wiki/Quanzhou)
+- [Qujing](https://en.wikipedia.org/wiki/Qujing)
+- [Quzhou](https://en.wikipedia.org/wiki/Quzhou)
+- [Rui’an](https://en.wikipedia.org/wiki/Rui’an)
+- [Sanhe](https://en.wikipedia.org/wiki/Sanhe)
+- [Sanya](https://en.wikipedia.org/wiki/Sanya)
+- [Shanghai](https://en.wikipedia.org/wiki/Shanghai)
+- [Shangqiu](https://en.wikipedia.org/wiki/Shangqiu)
+- [Shangrao](https://en.wikipedia.org/wiki/Shangrao)
+- [Shangyu](https://en.wikipedia.org/wiki/Shangyu)
+- [Shantou](https://en.wikipedia.org/wiki/Shantou)
+- [Shaoguan](https://en.wikipedia.org/wiki/Shaoguan)
+- [Shaoxing](https://en.wikipedia.org/wiki/Shaoxing)
+- [Shaoyang](https://en.wikipedia.org/wiki/Shaoyang)
+- [Shenyang](https://en.wikipedia.org/wiki/Shenyang)
+- [Shenzhen](https://en.wikipedia.org/wiki/Shenzhen) — Guangdong.
+- [Shijiazhuang](https://en.wikipedia.org/wiki/Shijiazhuang)
+- [Shiyan](https://en.wikipedia.org/wiki/Shiyan)
+- [Shizuishan](https://en.wikipedia.org/wiki/Shizuishan)
+- [Songjiang](https://en.wikipedia.org/wiki/Songjiang)
+- [Suqian](https://en.wikipedia.org/wiki/Suqian)
+- [Suzhou](https://en.wikipedia.org/wiki/Suzhou)
+- [Taicang](https://en.wikipedia.org/wiki/Taicang)
+- [Taiyuan](https://en.wikipedia.org/wiki/Taiyuan)
+- [Taizhou](https://en.wikipedia.org/wiki/Taizhou)
+- [Tai’an](https://en.wikipedia.org/wiki/Tai’an)
+- [Tangshan](https://en.wikipedia.org/wiki/Tangshan)
+- [Tianjin](https://en.wikipedia.org/wiki/Tianjin)
+- [Tianshui](https://en.wikipedia.org/wiki/Tianshui)
+- [Urumqi](https://en.wikipedia.org/wiki/Urumqi)
+- [Wanxian](https://en.wikipedia.org/wiki/Wanxian)
+- [Wanzhou](https://en.wikipedia.org/wiki/Wanzhou)
+- [Weifang](https://en.wikipedia.org/wiki/Weifang)
+- [Weihai](https://en.wikipedia.org/wiki/Weihai)
+- [Weinan](https://en.wikipedia.org/wiki/Weinan)
+- [Wenzhou](https://en.wikipedia.org/wiki/Wenzhou)
+- [Wuchang](https://en.wikipedia.org/wiki/Wuchang)
+- [Wuchuan](https://en.wikipedia.org/wiki/Wuchuan)
+- [Wuhan](https://en.wikipedia.org/wiki/Wuhan)
+- [Wuhu](https://en.wikipedia.org/wiki/Wuhu)
+- [Wuwei](https://en.wikipedia.org/wiki/Wuwei)
+- [Wuxi](https://en.wikipedia.org/wiki/Wuxi)
+- [Wuzhong](https://en.wikipedia.org/wiki/Wuzhong)
+- [Wuzhou](https://en.wikipedia.org/wiki/Wuzhou)
+- [Xi'an](https://en.wikipedia.org/wiki/Xi'an)
+- [Xiamen](https://en.wikipedia.org/wiki/Xiamen)
+- [Xiangtan](https://en.wikipedia.org/wiki/Xiangtan)
+- [Xiangyang](https://en.wikipedia.org/wiki/Xiangyang)
+- [Xianyang](https://en.wikipedia.org/wiki/Xianyang)
+- [Xiaogan](https://en.wikipedia.org/wiki/Xiaogan)
+- [Xingtai](https://en.wikipedia.org/wiki/Xingtai)
+- [Xining](https://en.wikipedia.org/wiki/Xining)
+- [Xinxiang](https://en.wikipedia.org/wiki/Xinxiang)
+- [Xinyang](https://en.wikipedia.org/wiki/Xinyang)
+- [Xinyi](https://en.wikipedia.org/wiki/Xinyi)
+- [Xinyu](https://en.wikipedia.org/wiki/Xinyu)
+- [Xi’an](https://en.wikipedia.org/wiki/Xi’an)
+- [Xuancheng](https://en.wikipedia.org/wiki/Xuancheng)
+- [Xuchang](https://en.wikipedia.org/wiki/Xuchang)
+- [Xuhui](https://en.wikipedia.org/wiki/Xuhui)
+- [Xuzhou](https://en.wikipedia.org/wiki/Xuzhou)
+- [Yancheng](https://en.wikipedia.org/wiki/Yancheng)
+- [Yangjiang](https://en.wikipedia.org/wiki/Yangjiang)
+- [Yangpu](https://en.wikipedia.org/wiki/Yangpu)
+- [Yangquan](https://en.wikipedia.org/wiki/Yangquan)
+- [Yangzhou](https://en.wikipedia.org/wiki/Yangzhou)
+- [Yantai](https://en.wikipedia.org/wiki/Yantai)
+- [Yibin](https://en.wikipedia.org/wiki/Yibin)
+- [Yichang](https://en.wikipedia.org/wiki/Yichang)
+- [Yichun](https://en.wikipedia.org/wiki/Yichun)
+- [Yinchuan](https://en.wikipedia.org/wiki/Yinchuan)
+- [Yishui](https://en.wikipedia.org/wiki/Yishui)
+- [Yiwu](https://en.wikipedia.org/wiki/Yiwu)
+- [Yixing](https://en.wikipedia.org/wiki/Yixing)
+- [Yongzhou](https://en.wikipedia.org/wiki/Yongzhou)
+- [Yueyang](https://en.wikipedia.org/wiki/Yueyang)
+- [Yulin](https://en.wikipedia.org/wiki/Yulin)
+- [Yunfu](https://en.wikipedia.org/wiki/Yunfu)
+- [Zaozhuang](https://en.wikipedia.org/wiki/Zaozhuang)
+- [Zhabei](https://en.wikipedia.org/wiki/Zhabei)
+- [Zhangjiagang](https://en.wikipedia.org/wiki/Zhangjiagang)
+- [Zhangjiakou](https://en.wikipedia.org/wiki/Zhangjiakou)
+- [Zhanjiang](https://en.wikipedia.org/wiki/Zhanjiang)
+- [Zhaoqing](https://en.wikipedia.org/wiki/Zhaoqing)
+- [Zhaotong](https://en.wikipedia.org/wiki/Zhaotong)
+- [Zhengzhou](https://en.wikipedia.org/wiki/Zhengzhou)
+- [Zhenjiang](https://en.wikipedia.org/wiki/Zhenjiang)
+- [Zhongshan](https://en.wikipedia.org/wiki/Zhongshan)
+- [Zhongwei](https://en.wikipedia.org/wiki/Zhongwei)
+- [Zhoushan](https://en.wikipedia.org/wiki/Zhoushan)
+- [Zhu Cheng City](https://en.wikipedia.org/wiki/Zhu_Cheng_City)
+- [Zhuanghe](https://en.wikipedia.org/wiki/Zhuanghe)
+- [Zhuhai](https://en.wikipedia.org/wiki/Zhuhai)
+- [Zhumadian](https://en.wikipedia.org/wiki/Zhumadian)
+- [Zhuzhou](https://en.wikipedia.org/wiki/Zhuzhou)
+- [Zibo](https://en.wikipedia.org/wiki/Zibo)
+- [Zigong](https://en.wikipedia.org/wiki/Zigong)
+- [Ziyang](https://en.wikipedia.org/wiki/Ziyang)
+- [Zoucheng](https://en.wikipedia.org/wiki/Zoucheng)
+- [Zunyi](https://en.wikipedia.org/wiki/Zunyi)
+
+#### Japan
+
+- [Adachi](https://en.wikipedia.org/wiki/Adachi)
+- [Aihara](https://en.wikipedia.org/wiki/Aihara)
+- [Chiba](https://en.wikipedia.org/wiki/Chiba)
+- [Edogawe](https://en.wikipedia.org/wiki/Edogawe)
+- [Fukuoka](https://en.wikipedia.org/wiki/Fukuoka)
+- [Hamamatsu](https://en.wikipedia.org/wiki/Hamamatsu)
+- [Hiroshima](https://en.wikipedia.org/wiki/Hiroshima)
+- [Kawasaki](https://en.wikipedia.org/wiki/Kawasaki)
+- [Kitakyushu](https://en.wikipedia.org/wiki/Kitakyushu)
+- [Kobe](https://en.wikipedia.org/wiki/Kobe)
+- [Kumamoto](https://en.wikipedia.org/wiki/Kumamoto)
+- [Kyoto](https://en.wikipedia.org/wiki/Kyoto)
+- [Nagoya](https://en.wikipedia.org/wiki/Nagoya)
+- [Niigata](https://en.wikipedia.org/wiki/Niigata)
+- [Okayama](https://en.wikipedia.org/wiki/Okayama)
+- [Osaka](https://en.wikipedia.org/wiki/Osaka)
+- [Sagamihara](https://en.wikipedia.org/wiki/Sagamihara)
+- [Saitama](https://en.wikipedia.org/wiki/Saitama)
+- [Sakai](https://en.wikipedia.org/wiki/Sakai)
+- [Sapporo](https://en.wikipedia.org/wiki/Sapporo)
+- [Sendai](https://en.wikipedia.org/wiki/Sendai)
+- [Setagaya](https://en.wikipedia.org/wiki/Setagaya)
+- [Shizuoka](https://en.wikipedia.org/wiki/Shizuoka)
+- [Tokyo](https://en.wikipedia.org/wiki/Tokyo) — capital.
+- [Yokohama](https://en.wikipedia.org/wiki/Yokohama) — Kanagawa.
+- [Ōta](https://en.wikipedia.org/wiki/Ōta)
+
+#### Mongolia
+
+- [Ulaanbaatar](https://en.wikipedia.org/wiki/Ulaanbaatar) — capital.
+- [Ulan Bator](https://en.wikipedia.org/wiki/Ulan_Bator)
+
+#### North Korea
+
+- [Pyongyang](https://en.wikipedia.org/wiki/Pyongyang) — capital.
+
+#### South Korea
+
+- [Bucheon-si](https://en.wikipedia.org/wiki/Bucheon-si)
+- [Busan](https://en.wikipedia.org/wiki/Busan)
+- [Changwon](https://en.wikipedia.org/wiki/Changwon)
+- [Cheongju-si](https://en.wikipedia.org/wiki/Cheongju-si)
+- [Daegu](https://en.wikipedia.org/wiki/Daegu)
+- [Daejeon](https://en.wikipedia.org/wiki/Daejeon)
+- [Goyang-si](https://en.wikipedia.org/wiki/Goyang-si)
+- [Gwangju](https://en.wikipedia.org/wiki/Gwangju)
+- [Incheon](https://en.wikipedia.org/wiki/Incheon)
+- [Seongnam-si](https://en.wikipedia.org/wiki/Seongnam-si)
+- [Seoul](https://en.wikipedia.org/wiki/Seoul) — capital.
+- [Suwon](https://en.wikipedia.org/wiki/Suwon)
+- [Ulsan](https://en.wikipedia.org/wiki/Ulsan)
 
 ### Southeast Asia
 
-- [Antipolo](https://en.wikipedia.org/wiki/Antipolo) — Philippines.
-- [Balikpapan](https://en.wikipedia.org/wiki/Balikpapan) — Indonesia.
-- [Bandar Lampung](https://en.wikipedia.org/wiki/Bandar_Lampung) — Indonesia.
+#### Brunei
+
 - [Bandar Seri Begawan](https://en.wikipedia.org/wiki/Bandar_Seri_Begawan) —
-  Brunei, capital.
-- [Bandung](https://en.wikipedia.org/wiki/Bandung) — Indonesia.
-- [Bangkok](https://en.wikipedia.org/wiki/Bangkok) — Thailand, capital.
-- [Batam](https://en.wikipedia.org/wiki/Batam) — Indonesia.
-- [Bekasi](https://en.wikipedia.org/wiki/Bekasi) — Indonesia.
-- [Biên Hòa](https://en.wikipedia.org/wiki/Biên_Hòa) — Vietnam.
-- [Bogor](https://en.wikipedia.org/wiki/Bogor) — Indonesia.
-- [Budta](https://en.wikipedia.org/wiki/Budta) — Philippines.
-- [Cagayan de Oro](https://en.wikipedia.org/wiki/Cagayan_de_Oro) — Philippines.
-- [Caloocan](https://en.wikipedia.org/wiki/Caloocan) — Philippines.
-- [Can Tho](https://en.wikipedia.org/wiki/Can_Tho) — Vietnam.
-- [Cebu City](https://en.wikipedia.org/wiki/Cebu_City) — Philippines.
-- [Chiang Mai](https://en.wikipedia.org/wiki/Chiang_Mai) — Thailand.
-- [Da Nang](https://en.wikipedia.org/wiki/Da_Nang) — Vietnam.
-- [Davao](https://en.wikipedia.org/wiki/Davao) — Philippines.
-- [Denpasar](https://en.wikipedia.org/wiki/Denpasar) — Indonesia.
-- [Depok](https://en.wikipedia.org/wiki/Depok) — Indonesia.
-- [Dili](https://en.wikipedia.org/wiki/Dili) — Timor-Leste, capital.
-- [General Santos](https://en.wikipedia.org/wiki/General_Santos) — Philippines.
-- [George Town](https://en.wikipedia.org/wiki/George_Town) — Penang, Malaysia.
-- [Hai Phong](https://en.wikipedia.org/wiki/Hai_Phong) — Vietnam.
-- [Haiphong](https://en.wikipedia.org/wiki/Haiphong) — Vietnam.
-- [Hanoi](https://en.wikipedia.org/wiki/Hanoi) — Vietnam, capital.
-- [Ho Chi Minh City](https://en.wikipedia.org/wiki/Ho_Chi_Minh_City) — Vietnam.
-- [Hue](https://en.wikipedia.org/wiki/Hue) — Vietnam.
-- [Ipoh](https://en.wikipedia.org/wiki/Ipoh) — Malaysia.
-- [Jakarta](https://en.wikipedia.org/wiki/Jakarta) — Indonesia, capital.
-- [Jepara](https://en.wikipedia.org/wiki/Jepara) — Indonesia.
-- [Johor Bahru](https://en.wikipedia.org/wiki/Johor_Bahru) — Malaysia.
-- [Kampung Baru Subang](https://en.wikipedia.org/wiki/Kampung_Baru_Subang) —
-  Malaysia.
-- [Khon Kaen](https://en.wikipedia.org/wiki/Khon_Kaen) — Thailand.
-- [Kuala Lumpur](https://en.wikipedia.org/wiki/Kuala_Lumpur) — Malaysia,
   capital.
-- [Luang Prabang](https://en.wikipedia.org/wiki/Luang_Prabang) — Laos.
-- [Makassar](https://en.wikipedia.org/wiki/Makassar) — Indonesia.
-- [Malang](https://en.wikipedia.org/wiki/Malang) — Indonesia.
-- [Malingao](https://en.wikipedia.org/wiki/Malingao) — Philippines.
-- [Mandalay](https://en.wikipedia.org/wiki/Mandalay) — Myanmar.
-- [Manila](https://en.wikipedia.org/wiki/Manila) — Philippines, capital.
-- [Medan](https://en.wikipedia.org/wiki/Medan) — Indonesia.
-- [Nakhon Ratchasima](https://en.wikipedia.org/wiki/Nakhon_Ratchasima) —
-  Thailand.
-- [Nay Pyi Taw](https://en.wikipedia.org/wiki/Nay_Pyi_Taw) — Myanmar.
-- [Naypyidaw](https://en.wikipedia.org/wiki/Naypyidaw) — Myanmar, capital.
-- [Padang](https://en.wikipedia.org/wiki/Padang) — Indonesia.
-- [Palembang](https://en.wikipedia.org/wiki/Palembang) — Indonesia.
-- [Paranaque City](https://en.wikipedia.org/wiki/Paranaque_City) — Philippines.
-- [Pasig City](https://en.wikipedia.org/wiki/Pasig_City) — Philippines.
-- [Pekanbaru](https://en.wikipedia.org/wiki/Pekanbaru) — Indonesia.
-- [Petaling Jaya](https://en.wikipedia.org/wiki/Petaling_Jaya) — Malaysia.
-- [Phnom Penh](https://en.wikipedia.org/wiki/Phnom_Penh) — Cambodia, capital.
-- [Quezon City](https://en.wikipedia.org/wiki/Quezon_City) — Philippines.
-- [Samarinda](https://en.wikipedia.org/wiki/Samarinda) — Indonesia.
-- [Semarang](https://en.wikipedia.org/wiki/Semarang) — Indonesia.
-- [Serang](https://en.wikipedia.org/wiki/Serang) — Indonesia.
-- [Shah Alam](https://en.wikipedia.org/wiki/Shah_Alam) — Malaysia.
-- [Siem Reap](https://en.wikipedia.org/wiki/Siem_Reap) — Cambodia.
-- [Singapore](https://en.wikipedia.org/wiki/Singapore) — Singapore, capital.
-- [South Tangerang](https://en.wikipedia.org/wiki/South_Tangerang) — Indonesia.
-- [Subang Jaya](https://en.wikipedia.org/wiki/Subang_Jaya) — Malaysia.
-- [Surabaya](https://en.wikipedia.org/wiki/Surabaya) — Indonesia.
-- [Taguig](https://en.wikipedia.org/wiki/Taguig) — Philippines.
-- [Takeo](https://en.wikipedia.org/wiki/Takeo) — Cambodia.
-- [Tangerang](https://en.wikipedia.org/wiki/Tangerang) — Indonesia.
-- [Tasikmalaya](https://en.wikipedia.org/wiki/Tasikmalaya) — Indonesia.
-- [Thanh Hóa](https://en.wikipedia.org/wiki/Thanh_Hóa) — Vietnam.
-- [Valenzuela](https://en.wikipedia.org/wiki/Valenzuela) — Philippines.
-- [Vientiane](https://en.wikipedia.org/wiki/Vientiane) — Laos, capital.
-- [Vinh](https://en.wikipedia.org/wiki/Vinh) — Vietnam.
-- [Yangon](https://en.wikipedia.org/wiki/Yangon) — Myanmar.
-- [Zamboanga](https://en.wikipedia.org/wiki/Zamboanga) — Philippines.
+
+#### Cambodia
+
+- [Phnom Penh](https://en.wikipedia.org/wiki/Phnom_Penh) — capital.
+- [Siem Reap](https://en.wikipedia.org/wiki/Siem_Reap)
+- [Takeo](https://en.wikipedia.org/wiki/Takeo)
+
+#### Indonesia
+
+- [Balikpapan](https://en.wikipedia.org/wiki/Balikpapan)
+- [Bandar Lampung](https://en.wikipedia.org/wiki/Bandar_Lampung)
+- [Bandung](https://en.wikipedia.org/wiki/Bandung)
+- [Batam](https://en.wikipedia.org/wiki/Batam)
+- [Bekasi](https://en.wikipedia.org/wiki/Bekasi)
+- [Bogor](https://en.wikipedia.org/wiki/Bogor)
+- [Denpasar](https://en.wikipedia.org/wiki/Denpasar)
+- [Depok](https://en.wikipedia.org/wiki/Depok)
+- [Jakarta](https://en.wikipedia.org/wiki/Jakarta) — capital.
+- [Jepara](https://en.wikipedia.org/wiki/Jepara)
+- [Makassar](https://en.wikipedia.org/wiki/Makassar)
+- [Malang](https://en.wikipedia.org/wiki/Malang)
+- [Medan](https://en.wikipedia.org/wiki/Medan)
+- [Padang](https://en.wikipedia.org/wiki/Padang)
+- [Palembang](https://en.wikipedia.org/wiki/Palembang)
+- [Pekanbaru](https://en.wikipedia.org/wiki/Pekanbaru)
+- [Samarinda](https://en.wikipedia.org/wiki/Samarinda)
+- [Semarang](https://en.wikipedia.org/wiki/Semarang)
+- [Serang](https://en.wikipedia.org/wiki/Serang)
+- [South Tangerang](https://en.wikipedia.org/wiki/South_Tangerang)
+- [Surabaya](https://en.wikipedia.org/wiki/Surabaya)
+- [Tangerang](https://en.wikipedia.org/wiki/Tangerang)
+- [Tasikmalaya](https://en.wikipedia.org/wiki/Tasikmalaya)
+
+#### Laos
+
+- [Luang Prabang](https://en.wikipedia.org/wiki/Luang_Prabang)
+- [Vientiane](https://en.wikipedia.org/wiki/Vientiane) — capital.
+
+#### Malaysia
+
+- [George Town](https://en.wikipedia.org/wiki/George_Town) — Penang.
+- [Ipoh](https://en.wikipedia.org/wiki/Ipoh)
+- [Johor Bahru](https://en.wikipedia.org/wiki/Johor_Bahru)
+- [Kampung Baru Subang](https://en.wikipedia.org/wiki/Kampung_Baru_Subang)
+- [Kuala Lumpur](https://en.wikipedia.org/wiki/Kuala_Lumpur) — capital.
+- [Petaling Jaya](https://en.wikipedia.org/wiki/Petaling_Jaya)
+- [Shah Alam](https://en.wikipedia.org/wiki/Shah_Alam)
+- [Subang Jaya](https://en.wikipedia.org/wiki/Subang_Jaya)
+
+#### Myanmar
+
+- [Mandalay](https://en.wikipedia.org/wiki/Mandalay)
+- [Nay Pyi Taw](https://en.wikipedia.org/wiki/Nay_Pyi_Taw)
+- [Naypyidaw](https://en.wikipedia.org/wiki/Naypyidaw) — capital.
+- [Yangon](https://en.wikipedia.org/wiki/Yangon)
+
+#### Philippines
+
+- [Antipolo](https://en.wikipedia.org/wiki/Antipolo)
+- [Budta](https://en.wikipedia.org/wiki/Budta)
+- [Cagayan de Oro](https://en.wikipedia.org/wiki/Cagayan_de_Oro)
+- [Caloocan](https://en.wikipedia.org/wiki/Caloocan)
+- [Cebu City](https://en.wikipedia.org/wiki/Cebu_City)
+- [Davao](https://en.wikipedia.org/wiki/Davao)
+- [General Santos](https://en.wikipedia.org/wiki/General_Santos)
+- [Malingao](https://en.wikipedia.org/wiki/Malingao)
+- [Manila](https://en.wikipedia.org/wiki/Manila) — capital.
+- [Paranaque City](https://en.wikipedia.org/wiki/Paranaque_City)
+- [Pasig City](https://en.wikipedia.org/wiki/Pasig_City)
+- [Quezon City](https://en.wikipedia.org/wiki/Quezon_City)
+- [Taguig](https://en.wikipedia.org/wiki/Taguig)
+- [Valenzuela](https://en.wikipedia.org/wiki/Valenzuela)
+- [Zamboanga](https://en.wikipedia.org/wiki/Zamboanga)
+
+#### Singapore
+
+- [Singapore](https://en.wikipedia.org/wiki/Singapore) — capital.
+
+#### Thailand
+
+- [Bangkok](https://en.wikipedia.org/wiki/Bangkok) — capital.
+- [Chiang Mai](https://en.wikipedia.org/wiki/Chiang_Mai)
+- [Khon Kaen](https://en.wikipedia.org/wiki/Khon_Kaen)
+- [Nakhon Ratchasima](https://en.wikipedia.org/wiki/Nakhon_Ratchasima)
+
+#### Timor-Leste
+
+- [Dili](https://en.wikipedia.org/wiki/Dili) — capital.
+
+#### Vietnam
+
+- [Biên Hòa](https://en.wikipedia.org/wiki/Biên_Hòa)
+- [Can Tho](https://en.wikipedia.org/wiki/Can_Tho)
+- [Da Nang](https://en.wikipedia.org/wiki/Da_Nang)
+- [Hai Phong](https://en.wikipedia.org/wiki/Hai_Phong)
+- [Haiphong](https://en.wikipedia.org/wiki/Haiphong)
+- [Hanoi](https://en.wikipedia.org/wiki/Hanoi) — capital.
+- [Ho Chi Minh City](https://en.wikipedia.org/wiki/Ho_Chi_Minh_City)
+- [Hue](https://en.wikipedia.org/wiki/Hue)
+- [Thanh Hóa](https://en.wikipedia.org/wiki/Thanh_Hóa)
+- [Vinh](https://en.wikipedia.org/wiki/Vinh)
 
 ### Southern Asia
 
-- [Agra](https://en.wikipedia.org/wiki/Agra) — Uttar Pradesh, India.
-- [Ahmedabad](https://en.wikipedia.org/wiki/Ahmedabad) — Gujarat, India.
-- [Ahvaz](https://en.wikipedia.org/wiki/Ahvaz) — Iran.
-- [Alīgarh](https://en.wikipedia.org/wiki/Alīgarh) — India.
-- [Amritsar](https://en.wikipedia.org/wiki/Amritsar) — Punjab, India.
-- [Arifwala](https://en.wikipedia.org/wiki/Arifwala) — Pakistan.
-- [Aurangabad](https://en.wikipedia.org/wiki/Aurangabad) — India.
-- [Bahawalpur](https://en.wikipedia.org/wiki/Bahawalpur) — Pakistan.
-- [Bannu](https://en.wikipedia.org/wiki/Bannu) — Pakistan.
-- [Bareilly](https://en.wikipedia.org/wiki/Bareilly) — India.
-- [Battagram](https://en.wikipedia.org/wiki/Battagram) — Pakistan.
-- [Bengaluru](https://en.wikipedia.org/wiki/Bengaluru) — Karnataka, India.
-- [Bhayandar](https://en.wikipedia.org/wiki/Bhayandar) — India.
-- [Bhiwandi](https://en.wikipedia.org/wiki/Bhiwandi) — India.
-- [Bhopal](https://en.wikipedia.org/wiki/Bhopal) — Madhya Pradesh, India.
-- [Bhubaneswar](https://en.wikipedia.org/wiki/Bhubaneswar) — India.
-- [Chandigarh](https://en.wikipedia.org/wiki/Chandigarh) — Chandigarh, India.
-- [Chattogram](https://en.wikipedia.org/wiki/Chattogram) — Bangladesh.
-- [Chennai](https://en.wikipedia.org/wiki/Chennai) — Tamil Nadu, India.
-- [Chittagong](https://en.wikipedia.org/wiki/Chittagong) — Bangladesh.
-- [Coimbatore](https://en.wikipedia.org/wiki/Coimbatore) — Tamil Nadu, India.
-- [Delhi](https://en.wikipedia.org/wiki/Delhi) — India.
-- [Dera Ismail Khan](https://en.wikipedia.org/wiki/Dera_Ismail_Khan) — Pakistan.
-- [Dhaka](https://en.wikipedia.org/wiki/Dhaka) — Bangladesh, capital.
-- [Dhanbad](https://en.wikipedia.org/wiki/Dhanbad) — India.
-- [Dhārāvi](https://en.wikipedia.org/wiki/Dhārāvi) — India.
-- [Dombivali](https://en.wikipedia.org/wiki/Dombivali) — India.
-- [Faisalabad](https://en.wikipedia.org/wiki/Faisalabad) — Pakistan.
-- [Faridabad](https://en.wikipedia.org/wiki/Faridabad) — India.
-- [Gazipur](https://en.wikipedia.org/wiki/Gazipur) — Bangladesh.
-- [Ghāziābād](https://en.wikipedia.org/wiki/Ghāziābād) — India.
-- [Gujranwala](https://en.wikipedia.org/wiki/Gujranwala) — Pakistan.
-- [Gurugram](https://en.wikipedia.org/wiki/Gurugram) — India.
-- [Guwahati](https://en.wikipedia.org/wiki/Guwahati) — Assam, India.
-- [Gwalior](https://en.wikipedia.org/wiki/Gwalior) — India.
-- [Herat](https://en.wikipedia.org/wiki/Herat) — Afghanistan.
-- [Howrah](https://en.wikipedia.org/wiki/Howrah) — India.
-- [Hubballi](https://en.wikipedia.org/wiki/Hubballi) — India.
-- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad) — Telangana, India.
-- [Indore](https://en.wikipedia.org/wiki/Indore) — Madhya Pradesh, India.
-- [Isfahan](https://en.wikipedia.org/wiki/Isfahan) — Iran.
-- [Islamabad](https://en.wikipedia.org/wiki/Islamabad) — Pakistan, capital.
-- [Jabalpur](https://en.wikipedia.org/wiki/Jabalpur) — India.
-- [Jaipur](https://en.wikipedia.org/wiki/Jaipur) — Rajasthan, India.
-- [Jalandhar](https://en.wikipedia.org/wiki/Jalandhar) — India.
-- [Jamshedpur](https://en.wikipedia.org/wiki/Jamshedpur) — India.
-- [Jodhpur](https://en.wikipedia.org/wiki/Jodhpur) — India.
-- [Kabul](https://en.wikipedia.org/wiki/Kabul) — Afghanistan, capital.
-- [Kallakurichi](https://en.wikipedia.org/wiki/Kallakurichi) — India.
-- [Kalyān](https://en.wikipedia.org/wiki/Kalyān) — India.
-- [Kanayannur](https://en.wikipedia.org/wiki/Kanayannur) — India.
-- [Kandahar](https://en.wikipedia.org/wiki/Kandahar) — Afghanistan.
-- [Kanpur](https://en.wikipedia.org/wiki/Kanpur) — Uttar Pradesh, India.
-- [Karachi](https://en.wikipedia.org/wiki/Karachi) — Sindh, Pakistan.
-- [Karaj](https://en.wikipedia.org/wiki/Karaj) — Iran.
-- [Kathmandu](https://en.wikipedia.org/wiki/Kathmandu) — Nepal, capital.
-- [Khulna](https://en.wikipedia.org/wiki/Khulna) — Bangladesh.
-- [Kochi](https://en.wikipedia.org/wiki/Kochi) — Kerala, India.
-- [Kolkata](https://en.wikipedia.org/wiki/Kolkata) — West Bengal, India.
-- [Kota](https://en.wikipedia.org/wiki/Kota) — India.
-- [Lahore](https://en.wikipedia.org/wiki/Lahore) — Pakistan.
-- [Lucknow](https://en.wikipedia.org/wiki/Lucknow) — Uttar Pradesh, India.
-- [Ludhiana](https://en.wikipedia.org/wiki/Ludhiana) — Punjab, India.
-- [Madurai](https://en.wikipedia.org/wiki/Madurai) — Tamil Nadu, India.
-- [Malé](https://en.wikipedia.org/wiki/Malé) — Maldives, capital.
-- [Mashhad](https://en.wikipedia.org/wiki/Mashhad) — Razavi Khorasan, Iran.
-- [Meerut](https://en.wikipedia.org/wiki/Meerut) — India.
-- [Morādābād](https://en.wikipedia.org/wiki/Morādābād) — India.
-- [Multan](https://en.wikipedia.org/wiki/Multan) — Pakistan.
-- [Mumbai](https://en.wikipedia.org/wiki/Mumbai) — Maharashtra, India.
-- [Muzaffarābād](https://en.wikipedia.org/wiki/Muzaffarābād) — Pakistan.
-- [Mysuru](https://en.wikipedia.org/wiki/Mysuru) — India.
-- [Nagpur](https://en.wikipedia.org/wiki/Nagpur) — Maharashtra, India.
-- [Najafgarh](https://en.wikipedia.org/wiki/Najafgarh) — India.
-- [Narela](https://en.wikipedia.org/wiki/Narela) — India.
-- [Nashik](https://en.wikipedia.org/wiki/Nashik) — Maharashtra, India.
-- [Navi Mumbai](https://en.wikipedia.org/wiki/Navi_Mumbai) — India.
-- [New Delhi](https://en.wikipedia.org/wiki/New_Delhi) — India, capital.
-- [Nowrangapur](https://en.wikipedia.org/wiki/Nowrangapur) — India.
-- [Patna](https://en.wikipedia.org/wiki/Patna) — Bihar, India.
-- [Peshawar](https://en.wikipedia.org/wiki/Peshawar) — Pakistan.
-- [Pimpri](https://en.wikipedia.org/wiki/Pimpri) — India.
-- [Pimpri-Chinchwad](https://en.wikipedia.org/wiki/Pimpri-Chinchwad) — India.
-- [Pokhara](https://en.wikipedia.org/wiki/Pokhara) — Nepal.
-- [Prayagraj](https://en.wikipedia.org/wiki/Prayagraj) — India.
-- [Pune](https://en.wikipedia.org/wiki/Pune) — Maharashtra, India.
-- [Qom](https://en.wikipedia.org/wiki/Qom) — Iran.
-- [Quetta](https://en.wikipedia.org/wiki/Quetta) — Pakistan.
-- [Raipur](https://en.wikipedia.org/wiki/Raipur) — India.
-- [Rajkot](https://en.wikipedia.org/wiki/Rajkot) — Gujarat, India.
-- [Rajshahi](https://en.wikipedia.org/wiki/Rajshahi) — Bangladesh.
-- [Ranchi](https://en.wikipedia.org/wiki/Ranchi) — India.
-- [Rangpur](https://en.wikipedia.org/wiki/Rangpur) — Bangladesh.
-- [Rasapūdipalem](https://en.wikipedia.org/wiki/Rasapūdipalem) — India.
-- [Rawalpindi](https://en.wikipedia.org/wiki/Rawalpindi) — Pakistan.
-- [Rohini](https://en.wikipedia.org/wiki/Rohini) — India.
-- [Salem](https://en.wikipedia.org/wiki/Salem) — India.
-- [Sargodha](https://en.wikipedia.org/wiki/Sargodha) — Pakistan.
-- [Shiraz](https://en.wikipedia.org/wiki/Shiraz) — Iran.
-- [Shivaji Nagar](https://en.wikipedia.org/wiki/Shivaji_Nagar) — India.
-- [Sholapur](https://en.wikipedia.org/wiki/Sholapur) — India.
-- [Sialkot](https://en.wikipedia.org/wiki/Sialkot) — Pakistan.
+#### Afghanistan
+
+- [Herat](https://en.wikipedia.org/wiki/Herat)
+- [Kabul](https://en.wikipedia.org/wiki/Kabul) — capital.
+- [Kandahar](https://en.wikipedia.org/wiki/Kandahar)
+
+#### Bangladesh
+
+- [Chattogram](https://en.wikipedia.org/wiki/Chattogram)
+- [Chittagong](https://en.wikipedia.org/wiki/Chittagong)
+- [Dhaka](https://en.wikipedia.org/wiki/Dhaka) — capital.
+- [Gazipur](https://en.wikipedia.org/wiki/Gazipur)
+- [Khulna](https://en.wikipedia.org/wiki/Khulna)
+- [Rajshahi](https://en.wikipedia.org/wiki/Rajshahi)
+- [Rangpur](https://en.wikipedia.org/wiki/Rangpur)
+
+#### Bhutan
+
+- [Thimphu](https://en.wikipedia.org/wiki/Thimphu) — capital.
+
+#### India
+
+- [Agra](https://en.wikipedia.org/wiki/Agra) — Uttar Pradesh.
+- [Ahmedabad](https://en.wikipedia.org/wiki/Ahmedabad) — Gujarat.
+- [Alīgarh](https://en.wikipedia.org/wiki/Alīgarh)
+- [Amritsar](https://en.wikipedia.org/wiki/Amritsar) — Punjab.
+- [Aurangabad](https://en.wikipedia.org/wiki/Aurangabad)
+- [Bareilly](https://en.wikipedia.org/wiki/Bareilly)
+- [Bengaluru](https://en.wikipedia.org/wiki/Bengaluru) — Karnataka.
+- [Bhayandar](https://en.wikipedia.org/wiki/Bhayandar)
+- [Bhiwandi](https://en.wikipedia.org/wiki/Bhiwandi)
+- [Bhopal](https://en.wikipedia.org/wiki/Bhopal) — Madhya Pradesh.
+- [Bhubaneswar](https://en.wikipedia.org/wiki/Bhubaneswar)
+- [Chandigarh](https://en.wikipedia.org/wiki/Chandigarh) — Chandigarh.
+- [Chennai](https://en.wikipedia.org/wiki/Chennai) — Tamil Nadu.
+- [Coimbatore](https://en.wikipedia.org/wiki/Coimbatore) — Tamil Nadu.
+- [Delhi](https://en.wikipedia.org/wiki/Delhi)
+- [Dhanbad](https://en.wikipedia.org/wiki/Dhanbad)
+- [Dhārāvi](https://en.wikipedia.org/wiki/Dhārāvi)
+- [Dombivali](https://en.wikipedia.org/wiki/Dombivali)
+- [Faridabad](https://en.wikipedia.org/wiki/Faridabad)
+- [Ghāziābād](https://en.wikipedia.org/wiki/Ghāziābād)
+- [Gurugram](https://en.wikipedia.org/wiki/Gurugram)
+- [Guwahati](https://en.wikipedia.org/wiki/Guwahati) — Assam.
+- [Gwalior](https://en.wikipedia.org/wiki/Gwalior)
+- [Howrah](https://en.wikipedia.org/wiki/Howrah)
+- [Hubballi](https://en.wikipedia.org/wiki/Hubballi)
+- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad) — Telangana.
+- [Indore](https://en.wikipedia.org/wiki/Indore) — Madhya Pradesh.
+- [Jabalpur](https://en.wikipedia.org/wiki/Jabalpur)
+- [Jaipur](https://en.wikipedia.org/wiki/Jaipur) — Rajasthan.
+- [Jalandhar](https://en.wikipedia.org/wiki/Jalandhar)
+- [Jamshedpur](https://en.wikipedia.org/wiki/Jamshedpur)
+- [Jodhpur](https://en.wikipedia.org/wiki/Jodhpur)
+- [Kallakurichi](https://en.wikipedia.org/wiki/Kallakurichi)
+- [Kalyān](https://en.wikipedia.org/wiki/Kalyān)
+- [Kanayannur](https://en.wikipedia.org/wiki/Kanayannur)
+- [Kanpur](https://en.wikipedia.org/wiki/Kanpur) — Uttar Pradesh.
+- [Kochi](https://en.wikipedia.org/wiki/Kochi) — Kerala.
+- [Kolkata](https://en.wikipedia.org/wiki/Kolkata) — West Bengal.
+- [Kota](https://en.wikipedia.org/wiki/Kota)
+- [Lucknow](https://en.wikipedia.org/wiki/Lucknow) — Uttar Pradesh.
+- [Ludhiana](https://en.wikipedia.org/wiki/Ludhiana) — Punjab.
+- [Madurai](https://en.wikipedia.org/wiki/Madurai) — Tamil Nadu.
+- [Meerut](https://en.wikipedia.org/wiki/Meerut)
+- [Morādābād](https://en.wikipedia.org/wiki/Morādābād)
+- [Mumbai](https://en.wikipedia.org/wiki/Mumbai) — Maharashtra.
+- [Mysuru](https://en.wikipedia.org/wiki/Mysuru)
+- [Nagpur](https://en.wikipedia.org/wiki/Nagpur) — Maharashtra.
+- [Najafgarh](https://en.wikipedia.org/wiki/Najafgarh)
+- [Narela](https://en.wikipedia.org/wiki/Narela)
+- [Nashik](https://en.wikipedia.org/wiki/Nashik) — Maharashtra.
+- [Navi Mumbai](https://en.wikipedia.org/wiki/Navi_Mumbai)
+- [New Delhi](https://en.wikipedia.org/wiki/New_Delhi) — capital.
+- [Nowrangapur](https://en.wikipedia.org/wiki/Nowrangapur)
+- [Patna](https://en.wikipedia.org/wiki/Patna) — Bihar.
+- [Pimpri](https://en.wikipedia.org/wiki/Pimpri)
+- [Pimpri-Chinchwad](https://en.wikipedia.org/wiki/Pimpri-Chinchwad)
+- [Prayagraj](https://en.wikipedia.org/wiki/Prayagraj)
+- [Pune](https://en.wikipedia.org/wiki/Pune) — Maharashtra.
+- [Raipur](https://en.wikipedia.org/wiki/Raipur)
+- [Rajkot](https://en.wikipedia.org/wiki/Rajkot) — Gujarat.
+- [Ranchi](https://en.wikipedia.org/wiki/Ranchi)
+- [Rasapūdipalem](https://en.wikipedia.org/wiki/Rasapūdipalem)
+- [Rohini](https://en.wikipedia.org/wiki/Rohini)
+- [Salem](https://en.wikipedia.org/wiki/Salem)
+- [Shivaji Nagar](https://en.wikipedia.org/wiki/Shivaji_Nagar)
+- [Sholapur](https://en.wikipedia.org/wiki/Sholapur)
+- [Srinagar](https://en.wikipedia.org/wiki/Srinagar)
+- [Surat](https://en.wikipedia.org/wiki/Surat) — Gujarat.
+- [Thiruvananthapuram](https://en.wikipedia.org/wiki/Thiruvananthapuram)
+- [Thāne](https://en.wikipedia.org/wiki/Thāne)
+- [Tiruchirappalli](https://en.wikipedia.org/wiki/Tiruchirappalli)
+- [Tirunelveli](https://en.wikipedia.org/wiki/Tirunelveli)
+- [Tiruppur](https://en.wikipedia.org/wiki/Tiruppur)
+- [Vadodara](https://en.wikipedia.org/wiki/Vadodara) — Gujarat.
+- [Varanasi](https://en.wikipedia.org/wiki/Varanasi) — Uttar Pradesh.
+- [Vijayawada](https://en.wikipedia.org/wiki/Vijayawada)
+- [Virār](https://en.wikipedia.org/wiki/Virār)
+- [Visakhapatnam](https://en.wikipedia.org/wiki/Visakhapatnam) — Andhra Pradesh.
+- [Warangal](https://en.wikipedia.org/wiki/Warangal)
+
+#### Iran
+
+- [Ahvaz](https://en.wikipedia.org/wiki/Ahvaz)
+- [Isfahan](https://en.wikipedia.org/wiki/Isfahan)
+- [Karaj](https://en.wikipedia.org/wiki/Karaj)
+- [Mashhad](https://en.wikipedia.org/wiki/Mashhad) — Razavi Khorasan.
+- [Qom](https://en.wikipedia.org/wiki/Qom)
+- [Shiraz](https://en.wikipedia.org/wiki/Shiraz)
+- [Tabriz](https://en.wikipedia.org/wiki/Tabriz)
+- [Tehran](https://en.wikipedia.org/wiki/Tehran) — capital.
+
+#### Maldives
+
+- [Malé](https://en.wikipedia.org/wiki/Malé) — capital.
+
+#### Nepal
+
+- [Kathmandu](https://en.wikipedia.org/wiki/Kathmandu) — capital.
+- [Pokhara](https://en.wikipedia.org/wiki/Pokhara)
+
+#### Pakistan
+
+- [Arifwala](https://en.wikipedia.org/wiki/Arifwala)
+- [Bahawalpur](https://en.wikipedia.org/wiki/Bahawalpur)
+- [Bannu](https://en.wikipedia.org/wiki/Bannu)
+- [Battagram](https://en.wikipedia.org/wiki/Battagram)
+- [Dera Ismail Khan](https://en.wikipedia.org/wiki/Dera_Ismail_Khan)
+- [Faisalabad](https://en.wikipedia.org/wiki/Faisalabad)
+- [Gujranwala](https://en.wikipedia.org/wiki/Gujranwala)
+- [Islamabad](https://en.wikipedia.org/wiki/Islamabad) — capital.
+- [Karachi](https://en.wikipedia.org/wiki/Karachi) — Sindh.
+- [Lahore](https://en.wikipedia.org/wiki/Lahore)
+- [Multan](https://en.wikipedia.org/wiki/Multan)
+- [Muzaffarābād](https://en.wikipedia.org/wiki/Muzaffarābād)
+- [Peshawar](https://en.wikipedia.org/wiki/Peshawar)
+- [Quetta](https://en.wikipedia.org/wiki/Quetta)
+- [Rawalpindi](https://en.wikipedia.org/wiki/Rawalpindi)
+- [Sargodha](https://en.wikipedia.org/wiki/Sargodha)
+- [Sialkot](https://en.wikipedia.org/wiki/Sialkot)
+
+#### Sri Lanka
+
 - [Sri Jayawardenepura Kotte](https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte)
-  — Sri Lanka, capital.
-- [Srinagar](https://en.wikipedia.org/wiki/Srinagar) — India.
-- [Surat](https://en.wikipedia.org/wiki/Surat) — Gujarat, India.
-- [Tabriz](https://en.wikipedia.org/wiki/Tabriz) — Iran.
-- [Tehran](https://en.wikipedia.org/wiki/Tehran) — Iran, capital.
-- [Thimphu](https://en.wikipedia.org/wiki/Thimphu) — Bhutan, capital.
-- [Thiruvananthapuram](https://en.wikipedia.org/wiki/Thiruvananthapuram) —
-  India.
-- [Thāne](https://en.wikipedia.org/wiki/Thāne) — India.
-- [Tiruchirappalli](https://en.wikipedia.org/wiki/Tiruchirappalli) — India.
-- [Tirunelveli](https://en.wikipedia.org/wiki/Tirunelveli) — India.
-- [Tiruppur](https://en.wikipedia.org/wiki/Tiruppur) — India.
-- [Vadodara](https://en.wikipedia.org/wiki/Vadodara) — Gujarat, India.
-- [Varanasi](https://en.wikipedia.org/wiki/Varanasi) — Uttar Pradesh, India.
-- [Vijayawada](https://en.wikipedia.org/wiki/Vijayawada) — India.
-- [Virār](https://en.wikipedia.org/wiki/Virār) — India.
-- [Visakhapatnam](https://en.wikipedia.org/wiki/Visakhapatnam) — Andhra Pradesh,
-  India.
-- [Warangal](https://en.wikipedia.org/wiki/Warangal) — India.
+  — capital.
 
 ### Western Asia
 
-- [Abu Dhabi](https://en.wikipedia.org/wiki/Abu_Dhabi) — United Arab Emirates,
-  capital.
-- [Abū Ghurayb](https://en.wikipedia.org/wiki/Abū_Ghurayb) — Iraq.
-- [Adana](https://en.wikipedia.org/wiki/Adana) — Turkey.
-- [Aden](https://en.wikipedia.org/wiki/Aden) — Yemen.
-- [Al Ain City](https://en.wikipedia.org/wiki/Al_Ain_City) — United Arab
-  Emirates.
-- [Al Mawşil al Jadīdah](https://en.wikipedia.org/wiki/Al_Mawşil_al_Jadīdah) —
-  Iraq.
-- [Al Ḩudaydah](https://en.wikipedia.org/wiki/Al_Ḩudaydah) — Yemen.
-- [Aleppo](https://en.wikipedia.org/wiki/Aleppo) — Syria.
-- [Amman](https://en.wikipedia.org/wiki/Amman) — Jordan, capital.
-- [Ankara](https://en.wikipedia.org/wiki/Ankara) — Turkey, capital.
-- [Antalya](https://en.wikipedia.org/wiki/Antalya) — Turkey.
-- [Baghdad](https://en.wikipedia.org/wiki/Baghdad) — Iraq, capital.
-- [Baku](https://en.wikipedia.org/wiki/Baku) — Azerbaijan, capital.
-- [Basra](https://en.wikipedia.org/wiki/Basra) — Iraq.
-- [Basrah](https://en.wikipedia.org/wiki/Basrah) — Iraq.
-- [Bağcılar](https://en.wikipedia.org/wiki/Bağcılar) — Turkey.
-- [Beirut](https://en.wikipedia.org/wiki/Beirut) — Lebanon, capital.
-- [Buraydah](https://en.wikipedia.org/wiki/Buraydah) — Saudi Arabia.
-- [Bursa](https://en.wikipedia.org/wiki/Bursa) — Turkey.
-- [Damascus](https://en.wikipedia.org/wiki/Damascus) — Syria, capital.
-- [Dammam](https://en.wikipedia.org/wiki/Dammam) — Saudi Arabia.
-- [Diyarbakır](https://en.wikipedia.org/wiki/Diyarbakır) — Turkey.
-- [Doha](https://en.wikipedia.org/wiki/Doha) — Qatar, capital.
-- [Dubai](https://en.wikipedia.org/wiki/Dubai) — United Arab Emirates.
-- [Erbil](https://en.wikipedia.org/wiki/Erbil) — Iraq.
-- [Erzurum](https://en.wikipedia.org/wiki/Erzurum) — Turkey.
-- [Esenyurt](https://en.wikipedia.org/wiki/Esenyurt) — Turkey.
-- [Eskişehir](https://en.wikipedia.org/wiki/Eskişehir) — Turkey.
-- [Gaziantep](https://en.wikipedia.org/wiki/Gaziantep) — Turkey.
-- [Haifa](https://en.wikipedia.org/wiki/Haifa) — Israel.
-- [Homs](https://en.wikipedia.org/wiki/Homs) — Syria.
-- [Ibb](https://en.wikipedia.org/wiki/Ibb) — Yemen.
-- [Istanbul](https://en.wikipedia.org/wiki/Istanbul) — Turkey.
-- [Izmir](https://en.wikipedia.org/wiki/Izmir) — Turkey.
-- [Jeddah](https://en.wikipedia.org/wiki/Jeddah) — Makkah, Saudi Arabia.
-- [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem) — Israel, capital.
-- [Karbala](https://en.wikipedia.org/wiki/Karbala) — Iraq.
-- [Kayseri](https://en.wikipedia.org/wiki/Kayseri) — Turkey.
-- [Kirkuk](https://en.wikipedia.org/wiki/Kirkuk) — Iraq.
-- [Konya](https://en.wikipedia.org/wiki/Konya) — Turkey.
-- [Kuwait City](https://en.wikipedia.org/wiki/Kuwait_City) — Kuwait, capital.
-- [Küçükçekmece](https://en.wikipedia.org/wiki/Küçükçekmece) — Turkey.
-- [Latakia](https://en.wikipedia.org/wiki/Latakia) — Syria.
-- [Madinah](https://en.wikipedia.org/wiki/Madinah) — Saudi Arabia.
-- [Makkah](https://en.wikipedia.org/wiki/Makkah) — Saudi Arabia.
-- [Malatya](https://en.wikipedia.org/wiki/Malatya) — Turkey.
-- [Manama](https://en.wikipedia.org/wiki/Manama) — Bahrain, capital.
-- [Mosul](https://en.wikipedia.org/wiki/Mosul) — Iraq.
-- [Muscat](https://en.wikipedia.org/wiki/Muscat) — Oman, capital.
-- [Nicosia](https://en.wikipedia.org/wiki/Nicosia) — Cyprus, capital.
-- [Ramallah](https://en.wikipedia.org/wiki/Ramallah) — Palestine, capital.
-- [Ra’s Bayrūt](https://en.wikipedia.org/wiki/Ra’s_Bayrūt) — Lebanon.
-- [Riyadh](https://en.wikipedia.org/wiki/Riyadh) — Saudi Arabia, capital.
-- [Sadr City](https://en.wikipedia.org/wiki/Sadr_City) — Iraq.
-- [Sana'a](https://en.wikipedia.org/wiki/Sana'a) — Yemen, capital.
-- [Sanaa](https://en.wikipedia.org/wiki/Sanaa) — Yemen.
-- [Sharjah](https://en.wikipedia.org/wiki/Sharjah) — United Arab Emirates.
-- [Sulaymaniyah](https://en.wikipedia.org/wiki/Sulaymaniyah) — Iraq.
-- [Sulţānah](https://en.wikipedia.org/wiki/Sulţānah) — Saudi Arabia.
-- [Taiz](https://en.wikipedia.org/wiki/Taiz) — Yemen.
-- [Tbilisi](https://en.wikipedia.org/wiki/Tbilisi) — Georgia, capital.
-- [Tel Aviv](https://en.wikipedia.org/wiki/Tel_Aviv) — Israel.
-- [Yerevan](https://en.wikipedia.org/wiki/Yerevan) — Armenia, capital.
-- [Zarqa](https://en.wikipedia.org/wiki/Zarqa) — Jordan.
-- [Çankaya](https://en.wikipedia.org/wiki/Çankaya) — Turkey.
+#### Armenia
+
+- [Yerevan](https://en.wikipedia.org/wiki/Yerevan) — capital.
+
+#### Azerbaijan
+
+- [Baku](https://en.wikipedia.org/wiki/Baku) — capital.
+
+#### Bahrain
+
+- [Manama](https://en.wikipedia.org/wiki/Manama) — capital.
+
+#### Cyprus
+
+- [Nicosia](https://en.wikipedia.org/wiki/Nicosia) — capital.
+
+#### Georgia
+
+- [Tbilisi](https://en.wikipedia.org/wiki/Tbilisi) — capital.
+
+#### Iraq
+
+- [Abū Ghurayb](https://en.wikipedia.org/wiki/Abū_Ghurayb)
+- [Al Mawşil al Jadīdah](https://en.wikipedia.org/wiki/Al_Mawşil_al_Jadīdah)
+- [Baghdad](https://en.wikipedia.org/wiki/Baghdad) — capital.
+- [Basra](https://en.wikipedia.org/wiki/Basra)
+- [Basrah](https://en.wikipedia.org/wiki/Basrah)
+- [Erbil](https://en.wikipedia.org/wiki/Erbil)
+- [Karbala](https://en.wikipedia.org/wiki/Karbala)
+- [Kirkuk](https://en.wikipedia.org/wiki/Kirkuk)
+- [Mosul](https://en.wikipedia.org/wiki/Mosul)
+- [Sadr City](https://en.wikipedia.org/wiki/Sadr_City)
+- [Sulaymaniyah](https://en.wikipedia.org/wiki/Sulaymaniyah)
+
+#### Israel
+
+- [Haifa](https://en.wikipedia.org/wiki/Haifa)
+- [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem) — capital.
+- [Tel Aviv](https://en.wikipedia.org/wiki/Tel_Aviv)
+
+#### Jordan
+
+- [Amman](https://en.wikipedia.org/wiki/Amman) — capital.
+- [Zarqa](https://en.wikipedia.org/wiki/Zarqa)
+
+#### Kuwait
+
+- [Kuwait City](https://en.wikipedia.org/wiki/Kuwait_City) — capital.
+
+#### Lebanon
+
+- [Beirut](https://en.wikipedia.org/wiki/Beirut) — capital.
+- [Ra’s Bayrūt](https://en.wikipedia.org/wiki/Ra’s_Bayrūt)
+
+#### Oman
+
+- [Muscat](https://en.wikipedia.org/wiki/Muscat) — capital.
+
+#### Palestine
+
+- [Ramallah](https://en.wikipedia.org/wiki/Ramallah) — capital.
+
+#### Qatar
+
+- [Doha](https://en.wikipedia.org/wiki/Doha) — capital.
+
+#### Saudi Arabia
+
+- [Buraydah](https://en.wikipedia.org/wiki/Buraydah)
+- [Dammam](https://en.wikipedia.org/wiki/Dammam)
+- [Jeddah](https://en.wikipedia.org/wiki/Jeddah) — Makkah.
+- [Madinah](https://en.wikipedia.org/wiki/Madinah)
+- [Makkah](https://en.wikipedia.org/wiki/Makkah)
+- [Riyadh](https://en.wikipedia.org/wiki/Riyadh) — capital.
+- [Sulţānah](https://en.wikipedia.org/wiki/Sulţānah)
+
+#### Syria
+
+- [Aleppo](https://en.wikipedia.org/wiki/Aleppo)
+- [Damascus](https://en.wikipedia.org/wiki/Damascus) — capital.
+- [Homs](https://en.wikipedia.org/wiki/Homs)
+- [Latakia](https://en.wikipedia.org/wiki/Latakia)
+
+#### Turkey
+
+- [Adana](https://en.wikipedia.org/wiki/Adana)
+- [Ankara](https://en.wikipedia.org/wiki/Ankara) — capital.
+- [Antalya](https://en.wikipedia.org/wiki/Antalya)
+- [Bağcılar](https://en.wikipedia.org/wiki/Bağcılar)
+- [Bursa](https://en.wikipedia.org/wiki/Bursa)
+- [Diyarbakır](https://en.wikipedia.org/wiki/Diyarbakır)
+- [Erzurum](https://en.wikipedia.org/wiki/Erzurum)
+- [Esenyurt](https://en.wikipedia.org/wiki/Esenyurt)
+- [Eskişehir](https://en.wikipedia.org/wiki/Eskişehir)
+- [Gaziantep](https://en.wikipedia.org/wiki/Gaziantep)
+- [Istanbul](https://en.wikipedia.org/wiki/Istanbul)
+- [Izmir](https://en.wikipedia.org/wiki/Izmir)
+- [Kayseri](https://en.wikipedia.org/wiki/Kayseri)
+- [Konya](https://en.wikipedia.org/wiki/Konya)
+- [Küçükçekmece](https://en.wikipedia.org/wiki/Küçükçekmece)
+- [Malatya](https://en.wikipedia.org/wiki/Malatya)
+- [Çankaya](https://en.wikipedia.org/wiki/Çankaya)
+
+#### United Arab Emirates
+
+- [Abu Dhabi](https://en.wikipedia.org/wiki/Abu_Dhabi) — capital.
+- [Al Ain City](https://en.wikipedia.org/wiki/Al_Ain_City)
+- [Dubai](https://en.wikipedia.org/wiki/Dubai)
+- [Sharjah](https://en.wikipedia.org/wiki/Sharjah)
+
+#### Yemen
+
+- [Aden](https://en.wikipedia.org/wiki/Aden)
+- [Al Ḩudaydah](https://en.wikipedia.org/wiki/Al_Ḩudaydah)
+- [Ibb](https://en.wikipedia.org/wiki/Ibb)
+- [Sana'a](https://en.wikipedia.org/wiki/Sana'a) — capital.
+- [Sanaa](https://en.wikipedia.org/wiki/Sanaa)
+- [Taiz](https://en.wikipedia.org/wiki/Taiz)
 
 ## Europe
 
 ### Eastern Europe
 
-- [Bratislava](https://en.wikipedia.org/wiki/Bratislava) — Slovakia, capital.
-- [Brno](https://en.wikipedia.org/wiki/Brno) — Czechia.
-- [Bucharest](https://en.wikipedia.org/wiki/Bucharest) — Romania, capital.
-- [Budapest](https://en.wikipedia.org/wiki/Budapest) — Hungary, capital.
-- [Chelyabinsk](https://en.wikipedia.org/wiki/Chelyabinsk) — Russia.
-- [Chisinau](https://en.wikipedia.org/wiki/Chisinau) — Moldova, capital.
-- [Cluj-Napoca](https://en.wikipedia.org/wiki/Cluj-Napoca) — Romania.
-- [Dnipro](https://en.wikipedia.org/wiki/Dnipro) — Ukraine.
-- [Donetsk](https://en.wikipedia.org/wiki/Donetsk) — Ukraine.
-- [Gdańsk](https://en.wikipedia.org/wiki/Gdańsk) — Pomerania, Poland.
-- [Kazan](https://en.wikipedia.org/wiki/Kazan) — Russia.
-- [Kharkiv](https://en.wikipedia.org/wiki/Kharkiv) — Ukraine.
-- [Kraków](https://en.wikipedia.org/wiki/Kraków) — Lesser Poland, Poland.
-- [Krasnodar](https://en.wikipedia.org/wiki/Krasnodar) — Russia.
-- [Krasnoyarsk](https://en.wikipedia.org/wiki/Krasnoyarsk) — Russia.
-- [Kyiv](https://en.wikipedia.org/wiki/Kyiv) — Ukraine, capital.
-- [Lviv](https://en.wikipedia.org/wiki/Lviv) — Ukraine.
-- [Minsk](https://en.wikipedia.org/wiki/Minsk) — Belarus, capital.
-- [Moscow](https://en.wikipedia.org/wiki/Moscow) — Russia, capital.
-- [Nizhniy Novgorod](https://en.wikipedia.org/wiki/Nizhniy_Novgorod) — Russia.
-- [Nizhny Novgorod](https://en.wikipedia.org/wiki/Nizhny_Novgorod) — Russia.
-- [Novosibirsk](https://en.wikipedia.org/wiki/Novosibirsk) — Russia.
-- [Odesa](https://en.wikipedia.org/wiki/Odesa) — Ukraine.
-- [Omsk](https://en.wikipedia.org/wiki/Omsk) — Russia.
-- [Perm](https://en.wikipedia.org/wiki/Perm) — Russia.
-- [Pest](https://en.wikipedia.org/wiki/Pest) — Hungary.
-- [Plovdiv](https://en.wikipedia.org/wiki/Plovdiv) — Bulgaria.
-- [Prague](https://en.wikipedia.org/wiki/Prague) — Czechia, capital.
-- [Rostov-on-Don](https://en.wikipedia.org/wiki/Rostov-on-Don) — Russia.
-- [Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg) — Russia.
-- [Samara](https://en.wikipedia.org/wiki/Samara) — Russia.
-- [Saratov](https://en.wikipedia.org/wiki/Saratov) — Russia.
-- [Sofia](https://en.wikipedia.org/wiki/Sofia) — Bulgaria, capital.
-- [Tolyatti](https://en.wikipedia.org/wiki/Tolyatti) — Russia.
-- [Tyumen](https://en.wikipedia.org/wiki/Tyumen) — Russia.
-- [Ufa](https://en.wikipedia.org/wiki/Ufa) — Russia.
-- [Vladivostok](https://en.wikipedia.org/wiki/Vladivostok) — Russia.
-- [Volgograd](https://en.wikipedia.org/wiki/Volgograd) — Russia.
-- [Voronezh](https://en.wikipedia.org/wiki/Voronezh) — Russia.
-- [Warsaw](https://en.wikipedia.org/wiki/Warsaw) — Poland, capital.
-- [Wrocław](https://en.wikipedia.org/wiki/Wrocław) — Lower Silesia, Poland.
-- [Yekaterinburg](https://en.wikipedia.org/wiki/Yekaterinburg) — Russia.
-- [Zaporizhzhya](https://en.wikipedia.org/wiki/Zaporizhzhya) — Ukraine.
+#### Belarus
+
+- [Minsk](https://en.wikipedia.org/wiki/Minsk) — capital.
+
+#### Bulgaria
+
+- [Plovdiv](https://en.wikipedia.org/wiki/Plovdiv)
+- [Sofia](https://en.wikipedia.org/wiki/Sofia) — capital.
+
+#### Czechia
+
+- [Brno](https://en.wikipedia.org/wiki/Brno)
+- [Prague](https://en.wikipedia.org/wiki/Prague) — capital.
+
+#### Hungary
+
+- [Budapest](https://en.wikipedia.org/wiki/Budapest) — capital.
+- [Pest](https://en.wikipedia.org/wiki/Pest)
+
+#### Moldova
+
+- [Chisinau](https://en.wikipedia.org/wiki/Chisinau) — capital.
+
+#### Poland
+
+- [Gdańsk](https://en.wikipedia.org/wiki/Gdańsk) — Pomerania.
+- [Kraków](https://en.wikipedia.org/wiki/Kraków) — Lesser Poland.
+- [Warsaw](https://en.wikipedia.org/wiki/Warsaw) — capital.
+- [Wrocław](https://en.wikipedia.org/wiki/Wrocław) — Lower Silesia.
+
+#### Romania
+
+- [Bucharest](https://en.wikipedia.org/wiki/Bucharest) — capital.
+- [Cluj-Napoca](https://en.wikipedia.org/wiki/Cluj-Napoca)
+
+#### Russia
+
+- [Chelyabinsk](https://en.wikipedia.org/wiki/Chelyabinsk)
+- [Kazan](https://en.wikipedia.org/wiki/Kazan)
+- [Krasnodar](https://en.wikipedia.org/wiki/Krasnodar)
+- [Krasnoyarsk](https://en.wikipedia.org/wiki/Krasnoyarsk)
+- [Moscow](https://en.wikipedia.org/wiki/Moscow) — capital.
+- [Nizhniy Novgorod](https://en.wikipedia.org/wiki/Nizhniy_Novgorod)
+- [Nizhny Novgorod](https://en.wikipedia.org/wiki/Nizhny_Novgorod)
+- [Novosibirsk](https://en.wikipedia.org/wiki/Novosibirsk)
+- [Omsk](https://en.wikipedia.org/wiki/Omsk)
+- [Perm](https://en.wikipedia.org/wiki/Perm)
+- [Rostov-on-Don](https://en.wikipedia.org/wiki/Rostov-on-Don)
+- [Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg)
+- [Samara](https://en.wikipedia.org/wiki/Samara)
+- [Saratov](https://en.wikipedia.org/wiki/Saratov)
+- [Tolyatti](https://en.wikipedia.org/wiki/Tolyatti)
+- [Tyumen](https://en.wikipedia.org/wiki/Tyumen)
+- [Ufa](https://en.wikipedia.org/wiki/Ufa)
+- [Vladivostok](https://en.wikipedia.org/wiki/Vladivostok)
+- [Volgograd](https://en.wikipedia.org/wiki/Volgograd)
+- [Voronezh](https://en.wikipedia.org/wiki/Voronezh)
+- [Yekaterinburg](https://en.wikipedia.org/wiki/Yekaterinburg)
+
+#### Slovakia
+
+- [Bratislava](https://en.wikipedia.org/wiki/Bratislava) — capital.
+
+#### Ukraine
+
+- [Dnipro](https://en.wikipedia.org/wiki/Dnipro)
+- [Donetsk](https://en.wikipedia.org/wiki/Donetsk)
+- [Kharkiv](https://en.wikipedia.org/wiki/Kharkiv)
+- [Kyiv](https://en.wikipedia.org/wiki/Kyiv) — capital.
+- [Lviv](https://en.wikipedia.org/wiki/Lviv)
+- [Odesa](https://en.wikipedia.org/wiki/Odesa)
+- [Zaporizhzhya](https://en.wikipedia.org/wiki/Zaporizhzhya)
 
 ### Northern Europe
 
-- [Aarhus](https://en.wikipedia.org/wiki/Aarhus) — Denmark.
-- [Belfast](https://en.wikipedia.org/wiki/Belfast) — Northern Ireland, United
-  Kingdom.
-- [Bergen](https://en.wikipedia.org/wiki/Bergen) — Norway.
-- [Birmingham](https://en.wikipedia.org/wiki/Birmingham) — England, United
-  Kingdom.
-- [Bristol](https://en.wikipedia.org/wiki/Bristol) — England, United Kingdom.
-- [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) — Denmark, capital.
-- [Cork](https://en.wikipedia.org/wiki/Cork) — Ireland.
-- [Dublin](https://en.wikipedia.org/wiki/Dublin) — Ireland, capital.
-- [Edinburgh](https://en.wikipedia.org/wiki/Edinburgh) — Scotland, United
-  Kingdom.
-- [Glasgow](https://en.wikipedia.org/wiki/Glasgow) — Scotland, United Kingdom.
-- [Gothenburg](https://en.wikipedia.org/wiki/Gothenburg) — Sweden.
-- [Helsinki](https://en.wikipedia.org/wiki/Helsinki) — Finland, capital.
-- [Leeds](https://en.wikipedia.org/wiki/Leeds) — England, United Kingdom.
-- [Liverpool](https://en.wikipedia.org/wiki/Liverpool) — England, United
-  Kingdom.
-- [London](https://en.wikipedia.org/wiki/London) — United Kingdom, capital.
-- [Manchester](https://en.wikipedia.org/wiki/Manchester) — England, United
-  Kingdom.
+#### Denmark
+
+- [Aarhus](https://en.wikipedia.org/wiki/Aarhus)
+- [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) — capital.
+
+#### Estonia
+
+- [Tallinn](https://en.wikipedia.org/wiki/Tallinn) — capital.
+
+#### Finland
+
+- [Helsinki](https://en.wikipedia.org/wiki/Helsinki) — capital.
+- [Tampere](https://en.wikipedia.org/wiki/Tampere)
+
+#### Iceland
+
+- [Reykjavik](https://en.wikipedia.org/wiki/Reykjavik) — capital.
+
+#### Ireland
+
+- [Cork](https://en.wikipedia.org/wiki/Cork)
+- [Dublin](https://en.wikipedia.org/wiki/Dublin) — capital.
+
+#### Latvia
+
+- [Riga](https://en.wikipedia.org/wiki/Riga) — capital.
+
+#### Lithuania
+
+- [Vilnius](https://en.wikipedia.org/wiki/Vilnius) — capital.
+
+#### Norway
+
+- [Bergen](https://en.wikipedia.org/wiki/Bergen)
+- [Oslo](https://en.wikipedia.org/wiki/Oslo) — capital.
+
+#### Sweden
+
+- [Gothenburg](https://en.wikipedia.org/wiki/Gothenburg)
+- [Stockholm](https://en.wikipedia.org/wiki/Stockholm) — capital.
+
+#### United Kingdom
+
+- [Belfast](https://en.wikipedia.org/wiki/Belfast) — Northern Ireland.
+- [Birmingham](https://en.wikipedia.org/wiki/Birmingham) — England.
+- [Bristol](https://en.wikipedia.org/wiki/Bristol) — England.
+- [Edinburgh](https://en.wikipedia.org/wiki/Edinburgh) — Scotland.
+- [Glasgow](https://en.wikipedia.org/wiki/Glasgow) — Scotland.
+- [Leeds](https://en.wikipedia.org/wiki/Leeds) — England.
+- [Liverpool](https://en.wikipedia.org/wiki/Liverpool) — England.
+- [London](https://en.wikipedia.org/wiki/London) — capital.
+- [Manchester](https://en.wikipedia.org/wiki/Manchester) — England.
 - [Newcastle upon Tyne](https://en.wikipedia.org/wiki/Newcastle_upon_Tyne) —
-  England, United Kingdom.
-- [Nottingham](https://en.wikipedia.org/wiki/Nottingham) — England, United
-  Kingdom.
-- [Oslo](https://en.wikipedia.org/wiki/Oslo) — Norway, capital.
-- [Reykjavik](https://en.wikipedia.org/wiki/Reykjavik) — Iceland, capital.
-- [Riga](https://en.wikipedia.org/wiki/Riga) — Latvia, capital.
-- [Sheffield](https://en.wikipedia.org/wiki/Sheffield) — England, United
-  Kingdom.
-- [Southampton](https://en.wikipedia.org/wiki/Southampton) — England, United
-  Kingdom.
-- [Stockholm](https://en.wikipedia.org/wiki/Stockholm) — Sweden, capital.
-- [Tallinn](https://en.wikipedia.org/wiki/Tallinn) — Estonia, capital.
-- [Tampere](https://en.wikipedia.org/wiki/Tampere) — Finland.
-- [Vilnius](https://en.wikipedia.org/wiki/Vilnius) — Lithuania, capital.
+  England.
+- [Nottingham](https://en.wikipedia.org/wiki/Nottingham) — England.
+- [Sheffield](https://en.wikipedia.org/wiki/Sheffield) — England.
+- [Southampton](https://en.wikipedia.org/wiki/Southampton) — England.
 
 ### Southern Europe
 
-- [Andorra la Vella](https://en.wikipedia.org/wiki/Andorra_la_Vella) — Andorra,
-  capital.
-- [Athens](https://en.wikipedia.org/wiki/Athens) — Greece, capital.
-- [Barcelona](https://en.wikipedia.org/wiki/Barcelona) — Catalonia, Spain.
-- [Belgrade](https://en.wikipedia.org/wiki/Belgrade) — Serbia, capital.
-- [Bilbao](https://en.wikipedia.org/wiki/Bilbao) — Basque Country, Spain.
-- [Bologna](https://en.wikipedia.org/wiki/Bologna) — Emilia-Romagna, Italy.
-- [Florence](https://en.wikipedia.org/wiki/Florence) — Tuscany, Italy.
-- [Genoa](https://en.wikipedia.org/wiki/Genoa) — Liguria, Italy.
-- [Lisbon](https://en.wikipedia.org/wiki/Lisbon) — Portugal, capital.
-- [Ljubljana](https://en.wikipedia.org/wiki/Ljubljana) — Slovenia, capital.
-- [Madrid](https://en.wikipedia.org/wiki/Madrid) — Spain, capital.
-- [Milan](https://en.wikipedia.org/wiki/Milan) — Lombardy, Italy.
-- [Naples](https://en.wikipedia.org/wiki/Naples) — Campania, Italy.
-- [Novi Sad](https://en.wikipedia.org/wiki/Novi_Sad) — Serbia.
-- [Podgorica](https://en.wikipedia.org/wiki/Podgorica) — Montenegro, capital.
-- [Porto](https://en.wikipedia.org/wiki/Porto) — Portugal.
-- [Rome](https://en.wikipedia.org/wiki/Rome) — Italy, capital.
-- [San Marino](https://en.wikipedia.org/wiki/San_Marino) — San Marino, capital.
-- [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo) — Bosnia and Herzegovina,
-  capital.
-- [Seville](https://en.wikipedia.org/wiki/Seville) — Andalusia, Spain.
-- [Skopje](https://en.wikipedia.org/wiki/Skopje) — North Macedonia, capital.
-- [Split](https://en.wikipedia.org/wiki/Split) — Croatia.
-- [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki) — Greece.
-- [Tirana](https://en.wikipedia.org/wiki/Tirana) — Albania, capital.
-- [Turin](https://en.wikipedia.org/wiki/Turin) — Piedmont, Italy.
-- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Valencian Community,
-  Spain.
-- [Valletta](https://en.wikipedia.org/wiki/Valletta) — Malta, capital.
-- [Vatican City](https://en.wikipedia.org/wiki/Vatican_City) — Vatican City,
-  capital.
-- [Venice](https://en.wikipedia.org/wiki/Venice) — Veneto, Italy.
-- [Zagreb](https://en.wikipedia.org/wiki/Zagreb) — Croatia, capital.
+#### Albania
+
+- [Tirana](https://en.wikipedia.org/wiki/Tirana) — capital.
+
+#### Andorra
+
+- [Andorra la Vella](https://en.wikipedia.org/wiki/Andorra_la_Vella) — capital.
+
+#### Bosnia and Herzegovina
+
+- [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo) — capital.
+
+#### Croatia
+
+- [Split](https://en.wikipedia.org/wiki/Split)
+- [Zagreb](https://en.wikipedia.org/wiki/Zagreb) — capital.
+
+#### Greece
+
+- [Athens](https://en.wikipedia.org/wiki/Athens) — capital.
+- [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki)
+
+#### Italy
+
+- [Bologna](https://en.wikipedia.org/wiki/Bologna) — Emilia-Romagna.
+- [Florence](https://en.wikipedia.org/wiki/Florence) — Tuscany.
+- [Genoa](https://en.wikipedia.org/wiki/Genoa) — Liguria.
+- [Milan](https://en.wikipedia.org/wiki/Milan) — Lombardy.
+- [Naples](https://en.wikipedia.org/wiki/Naples) — Campania.
+- [Rome](https://en.wikipedia.org/wiki/Rome) — capital.
+- [Turin](https://en.wikipedia.org/wiki/Turin) — Piedmont.
+- [Venice](https://en.wikipedia.org/wiki/Venice) — Veneto.
+
+#### Malta
+
+- [Valletta](https://en.wikipedia.org/wiki/Valletta) — capital.
+
+#### Montenegro
+
+- [Podgorica](https://en.wikipedia.org/wiki/Podgorica) — capital.
+
+#### North Macedonia
+
+- [Skopje](https://en.wikipedia.org/wiki/Skopje) — capital.
+
+#### Portugal
+
+- [Lisbon](https://en.wikipedia.org/wiki/Lisbon) — capital.
+- [Porto](https://en.wikipedia.org/wiki/Porto)
+
+#### San Marino
+
+- [San Marino](https://en.wikipedia.org/wiki/San_Marino) — capital.
+
+#### Serbia
+
+- [Belgrade](https://en.wikipedia.org/wiki/Belgrade) — capital.
+- [Novi Sad](https://en.wikipedia.org/wiki/Novi_Sad)
+
+#### Slovenia
+
+- [Ljubljana](https://en.wikipedia.org/wiki/Ljubljana) — capital.
+
+#### Spain
+
+- [Barcelona](https://en.wikipedia.org/wiki/Barcelona) — Catalonia.
+- [Bilbao](https://en.wikipedia.org/wiki/Bilbao) — Basque Country.
+- [Madrid](https://en.wikipedia.org/wiki/Madrid) — capital.
+- [Seville](https://en.wikipedia.org/wiki/Seville) — Andalusia.
+- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Valencian Community.
+
+#### Vatican City
+
+- [Vatican City](https://en.wikipedia.org/wiki/Vatican_City) — capital.
 
 ### Western Europe
 
-- [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam) — Netherlands, capital.
-- [Antwerp](https://en.wikipedia.org/wiki/Antwerp) — Belgium.
-- [Berlin](https://en.wikipedia.org/wiki/Berlin) — Germany, capital.
-- [Bern](https://en.wikipedia.org/wiki/Bern) — Switzerland, capital.
-- [Bordeaux](https://en.wikipedia.org/wiki/Bordeaux) — France.
-- [Brussels](https://en.wikipedia.org/wiki/Brussels) — Belgium, capital.
-- [Cologne](https://en.wikipedia.org/wiki/Cologne) — Germany.
-- [Dresden](https://en.wikipedia.org/wiki/Dresden) — Germany.
-- [Düsseldorf](https://en.wikipedia.org/wiki/Düsseldorf) — Germany.
-- [Frankfurt](https://en.wikipedia.org/wiki/Frankfurt) — Hessen, Germany.
-- [Geneva](https://en.wikipedia.org/wiki/Geneva) — Switzerland.
-- [Ghent](https://en.wikipedia.org/wiki/Ghent) — Belgium.
-- [Graz](https://en.wikipedia.org/wiki/Graz) — Austria.
-- [Hamburg](https://en.wikipedia.org/wiki/Hamburg) — Germany.
-- [Köln](https://en.wikipedia.org/wiki/Köln) — Germany.
-- [Leipzig](https://en.wikipedia.org/wiki/Leipzig) — Germany.
-- [Lille](https://en.wikipedia.org/wiki/Lille) — France.
-- [Luxembourg](https://en.wikipedia.org/wiki/Luxembourg) — Luxembourg, capital.
-- [Lyon](https://en.wikipedia.org/wiki/Lyon) — France.
-- [Marseille](https://en.wikipedia.org/wiki/Marseille) — France.
-- [Monaco](https://en.wikipedia.org/wiki/Monaco) — Monaco, capital.
-- [Munich](https://en.wikipedia.org/wiki/Munich) — Bavaria, Germany.
-- [Nantes](https://en.wikipedia.org/wiki/Nantes) — France.
-- [Nice](https://en.wikipedia.org/wiki/Nice) — France.
-- [Nuremberg](https://en.wikipedia.org/wiki/Nuremberg) — Bavaria, Germany.
-- [Paris](https://en.wikipedia.org/wiki/Paris) — France, capital.
-- [Rotterdam](https://en.wikipedia.org/wiki/Rotterdam) — Netherlands.
-- [Salzburg](https://en.wikipedia.org/wiki/Salzburg) — Austria.
-- [Strasbourg](https://en.wikipedia.org/wiki/Strasbourg) — France.
-- [Stuttgart](https://en.wikipedia.org/wiki/Stuttgart) — Germany.
-- [The Hague](https://en.wikipedia.org/wiki/The_Hague) — Netherlands.
-- [Toulouse](https://en.wikipedia.org/wiki/Toulouse) — France.
-- [Vaduz](https://en.wikipedia.org/wiki/Vaduz) — Liechtenstein, capital.
-- [Vienna](https://en.wikipedia.org/wiki/Vienna) — Austria, capital.
-- [Zurich](https://en.wikipedia.org/wiki/Zurich) — Switzerland.
+#### Austria
+
+- [Graz](https://en.wikipedia.org/wiki/Graz)
+- [Salzburg](https://en.wikipedia.org/wiki/Salzburg)
+- [Vienna](https://en.wikipedia.org/wiki/Vienna) — capital.
+
+#### Belgium
+
+- [Antwerp](https://en.wikipedia.org/wiki/Antwerp)
+- [Brussels](https://en.wikipedia.org/wiki/Brussels) — capital.
+- [Ghent](https://en.wikipedia.org/wiki/Ghent)
+
+#### France
+
+- [Bordeaux](https://en.wikipedia.org/wiki/Bordeaux)
+- [Lille](https://en.wikipedia.org/wiki/Lille)
+- [Lyon](https://en.wikipedia.org/wiki/Lyon)
+- [Marseille](https://en.wikipedia.org/wiki/Marseille)
+- [Nantes](https://en.wikipedia.org/wiki/Nantes)
+- [Nice](https://en.wikipedia.org/wiki/Nice)
+- [Paris](https://en.wikipedia.org/wiki/Paris) — capital.
+- [Strasbourg](https://en.wikipedia.org/wiki/Strasbourg)
+- [Toulouse](https://en.wikipedia.org/wiki/Toulouse)
+
+#### Germany
+
+- [Berlin](https://en.wikipedia.org/wiki/Berlin) — capital.
+- [Cologne](https://en.wikipedia.org/wiki/Cologne)
+- [Dresden](https://en.wikipedia.org/wiki/Dresden)
+- [Düsseldorf](https://en.wikipedia.org/wiki/Düsseldorf)
+- [Frankfurt](https://en.wikipedia.org/wiki/Frankfurt) — Hessen.
+- [Hamburg](https://en.wikipedia.org/wiki/Hamburg)
+- [Köln](https://en.wikipedia.org/wiki/Köln)
+- [Leipzig](https://en.wikipedia.org/wiki/Leipzig)
+- [Munich](https://en.wikipedia.org/wiki/Munich) — Bavaria.
+- [Nuremberg](https://en.wikipedia.org/wiki/Nuremberg) — Bavaria.
+- [Stuttgart](https://en.wikipedia.org/wiki/Stuttgart)
+
+#### Liechtenstein
+
+- [Vaduz](https://en.wikipedia.org/wiki/Vaduz) — capital.
+
+#### Luxembourg
+
+- [Luxembourg](https://en.wikipedia.org/wiki/Luxembourg) — capital.
+
+#### Monaco
+
+- [Monaco](https://en.wikipedia.org/wiki/Monaco) — capital.
+
+#### Netherlands
+
+- [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam) — capital.
+- [Rotterdam](https://en.wikipedia.org/wiki/Rotterdam)
+- [The Hague](https://en.wikipedia.org/wiki/The_Hague)
+
+#### Switzerland
+
+- [Bern](https://en.wikipedia.org/wiki/Bern) — capital.
+- [Geneva](https://en.wikipedia.org/wiki/Geneva)
+- [Zurich](https://en.wikipedia.org/wiki/Zurich)
 
 ## North America
 
 ### Caribbean
 
-- [Basseterre](https://en.wikipedia.org/wiki/Basseterre) — Saint Kitts and
-  Nevis, capital.
-- [Bridgetown](https://en.wikipedia.org/wiki/Bridgetown) — Barbados, capital.
-- [Castries](https://en.wikipedia.org/wiki/Castries) — Saint Lucia, capital.
-- [Havana](https://en.wikipedia.org/wiki/Havana) — Cuba, capital.
-- [Kingston](https://en.wikipedia.org/wiki/Kingston) — Jamaica, capital.
-- [Kingstown](https://en.wikipedia.org/wiki/Kingstown) — Saint Vincent and the
-  Grenadines, capital.
-- [Nassau](https://en.wikipedia.org/wiki/Nassau) — Bahamas, capital.
-- [Port of Spain](https://en.wikipedia.org/wiki/Port_of_Spain) — Trinidad and
-  Tobago, capital.
-- [Port-au-Prince](https://en.wikipedia.org/wiki/Port-au-Prince) — Haiti,
-  capital.
-- [Roseau](https://en.wikipedia.org/wiki/Roseau) — Dominica, capital.
-- [Saint George's](https://en.wikipedia.org/wiki/Saint_George's) — Grenada,
-  capital.
-- [Saint John's](https://en.wikipedia.org/wiki/Saint_John's) — Antigua and
-  Barbuda, capital.
-- [Santiago de Cuba](https://en.wikipedia.org/wiki/Santiago_de_Cuba) — Cuba.
+#### Antigua and Barbuda
+
+- [Saint John's](https://en.wikipedia.org/wiki/Saint_John's) — capital.
+
+#### Bahamas
+
+- [Nassau](https://en.wikipedia.org/wiki/Nassau) — capital.
+
+#### Barbados
+
+- [Bridgetown](https://en.wikipedia.org/wiki/Bridgetown) — capital.
+
+#### Cuba
+
+- [Havana](https://en.wikipedia.org/wiki/Havana) — capital.
+- [Santiago de Cuba](https://en.wikipedia.org/wiki/Santiago_de_Cuba)
+
+#### Dominica
+
+- [Roseau](https://en.wikipedia.org/wiki/Roseau) — capital.
+
+#### Dominican Republic
+
 - [Santiago de los Caballeros](https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros)
-  — Dominican Republic.
-- [Santo Domingo](https://en.wikipedia.org/wiki/Santo_Domingo) — Dominican
-  Republic, capital.
-- [Santo Domingo Este](https://en.wikipedia.org/wiki/Santo_Domingo_Este) —
-  Dominican Republic.
-- [Santo Domingo Oeste](https://en.wikipedia.org/wiki/Santo_Domingo_Oeste) —
-  Dominican Republic.
+- [Santo Domingo](https://en.wikipedia.org/wiki/Santo_Domingo) — capital.
+- [Santo Domingo Este](https://en.wikipedia.org/wiki/Santo_Domingo_Este)
+- [Santo Domingo Oeste](https://en.wikipedia.org/wiki/Santo_Domingo_Oeste)
+
+#### Grenada
+
+- [Saint George's](https://en.wikipedia.org/wiki/Saint_George's) — capital.
+
+#### Haiti
+
+- [Port-au-Prince](https://en.wikipedia.org/wiki/Port-au-Prince) — capital.
+
+#### Jamaica
+
+- [Kingston](https://en.wikipedia.org/wiki/Kingston) — capital.
+
+#### Saint Kitts and Nevis
+
+- [Basseterre](https://en.wikipedia.org/wiki/Basseterre) — capital.
+
+#### Saint Lucia
+
+- [Castries](https://en.wikipedia.org/wiki/Castries) — capital.
+
+#### Saint Vincent and the Grenadines
+
+- [Kingstown](https://en.wikipedia.org/wiki/Kingstown) — capital.
+
+#### Trinidad and Tobago
+
+- [Port of Spain](https://en.wikipedia.org/wiki/Port_of_Spain) — capital.
 
 ### Central America
 
-- [Aguascalientes](https://en.wikipedia.org/wiki/Aguascalientes) — Mexico.
-- [Belmopan](https://en.wikipedia.org/wiki/Belmopan) — Belize, capital.
-- [Cancún](https://en.wikipedia.org/wiki/Cancún) — Quintana Roo, Mexico.
-- [Chihuahua](https://en.wikipedia.org/wiki/Chihuahua) — Mexico.
-- [Ciudad Juárez](https://en.wikipedia.org/wiki/Ciudad_Juárez) — Mexico.
-- [Ciudad Nezahualcoyotl](https://en.wikipedia.org/wiki/Ciudad_Nezahualcoyotl) —
-  Mexico.
-- [Culiacán](https://en.wikipedia.org/wiki/Culiacán) — Mexico.
-- [Ecatepec de Morelos](https://en.wikipedia.org/wiki/Ecatepec_de_Morelos) —
-  Mexico.
-- [Guadalajara](https://en.wikipedia.org/wiki/Guadalajara) — Jalisco, Mexico.
-- [Guatemala City](https://en.wikipedia.org/wiki/Guatemala_City) — Guatemala,
-  capital.
-- [Gustavo Adolfo Madero](https://en.wikipedia.org/wiki/Gustavo_Adolfo_Madero) —
-  Mexico.
-- [Hermosillo](https://en.wikipedia.org/wiki/Hermosillo) — Mexico.
-- [Iztapalapa](https://en.wikipedia.org/wiki/Iztapalapa) — Mexico.
-- [León](https://en.wikipedia.org/wiki/León) — Guanajuato, Mexico.
-- [León de los Aldama](https://en.wikipedia.org/wiki/León_de_los_Aldama) —
-  Mexico.
-- [Managua](https://en.wikipedia.org/wiki/Managua) — Nicaragua, capital.
-- [Mexicali](https://en.wikipedia.org/wiki/Mexicali) — Mexico.
-- [Mexico City](https://en.wikipedia.org/wiki/Mexico_City) — Mexico, capital.
-- [Monterrey](https://en.wikipedia.org/wiki/Monterrey) — Nuevo León, Mexico.
-- [Morelia](https://en.wikipedia.org/wiki/Morelia) — Mexico.
-- [Mérida](https://en.wikipedia.org/wiki/Mérida) — Mexico.
-- [Naucalpan de Juárez](https://en.wikipedia.org/wiki/Naucalpan_de_Juárez) —
-  Mexico.
-- [Panama City](https://en.wikipedia.org/wiki/Panama_City) — Panama, capital.
-- [Puebla](https://en.wikipedia.org/wiki/Puebla) — Puebla, Mexico.
-- [Saltillo](https://en.wikipedia.org/wiki/Saltillo) — Mexico.
-- [San José](https://en.wikipedia.org/wiki/San_José) — Costa Rica, capital.
-- [San Luis Potosí](https://en.wikipedia.org/wiki/San_Luis_Potosí) — Mexico.
-- [San Pedro Sula](https://en.wikipedia.org/wiki/San_Pedro_Sula) — Honduras.
-- [San Salvador](https://en.wikipedia.org/wiki/San_Salvador) — El Salvador,
-  capital.
-- [Santiago de Querétaro](https://en.wikipedia.org/wiki/Santiago_de_Querétaro) —
-  Mexico.
-- [Tegucigalpa](https://en.wikipedia.org/wiki/Tegucigalpa) — Honduras, capital.
-- [Tijuana](https://en.wikipedia.org/wiki/Tijuana) — Baja California, Mexico.
-- [Torreón](https://en.wikipedia.org/wiki/Torreón) — Mexico.
-- [Zapopan](https://en.wikipedia.org/wiki/Zapopan) — Mexico.
-- [Álvaro Obregón](https://en.wikipedia.org/wiki/Álvaro_Obregón) — Mexico.
+#### Belize
+
+- [Belmopan](https://en.wikipedia.org/wiki/Belmopan) — capital.
+
+#### Costa Rica
+
+- [San José](https://en.wikipedia.org/wiki/San_José) — capital.
+
+#### El Salvador
+
+- [San Salvador](https://en.wikipedia.org/wiki/San_Salvador) — capital.
+
+#### Guatemala
+
+- [Guatemala City](https://en.wikipedia.org/wiki/Guatemala_City) — capital.
+
+#### Honduras
+
+- [San Pedro Sula](https://en.wikipedia.org/wiki/San_Pedro_Sula)
+- [Tegucigalpa](https://en.wikipedia.org/wiki/Tegucigalpa) — capital.
+
+#### Mexico
+
+- [Aguascalientes](https://en.wikipedia.org/wiki/Aguascalientes)
+- [Cancún](https://en.wikipedia.org/wiki/Cancún) — Quintana Roo.
+- [Chihuahua](https://en.wikipedia.org/wiki/Chihuahua)
+- [Ciudad Juárez](https://en.wikipedia.org/wiki/Ciudad_Juárez)
+- [Ciudad Nezahualcoyotl](https://en.wikipedia.org/wiki/Ciudad_Nezahualcoyotl)
+- [Culiacán](https://en.wikipedia.org/wiki/Culiacán)
+- [Ecatepec de Morelos](https://en.wikipedia.org/wiki/Ecatepec_de_Morelos)
+- [Guadalajara](https://en.wikipedia.org/wiki/Guadalajara) — Jalisco.
+- [Gustavo Adolfo Madero](https://en.wikipedia.org/wiki/Gustavo_Adolfo_Madero)
+- [Hermosillo](https://en.wikipedia.org/wiki/Hermosillo)
+- [Iztapalapa](https://en.wikipedia.org/wiki/Iztapalapa)
+- [León](https://en.wikipedia.org/wiki/León) — Guanajuato.
+- [León de los Aldama](https://en.wikipedia.org/wiki/León_de_los_Aldama)
+- [Mexicali](https://en.wikipedia.org/wiki/Mexicali)
+- [Mexico City](https://en.wikipedia.org/wiki/Mexico_City) — capital.
+- [Monterrey](https://en.wikipedia.org/wiki/Monterrey) — Nuevo León.
+- [Morelia](https://en.wikipedia.org/wiki/Morelia)
+- [Mérida](https://en.wikipedia.org/wiki/Mérida)
+- [Naucalpan de Juárez](https://en.wikipedia.org/wiki/Naucalpan_de_Juárez)
+- [Puebla](https://en.wikipedia.org/wiki/Puebla) — Puebla.
+- [Saltillo](https://en.wikipedia.org/wiki/Saltillo)
+- [San Luis Potosí](https://en.wikipedia.org/wiki/San_Luis_Potosí)
+- [Santiago de Querétaro](https://en.wikipedia.org/wiki/Santiago_de_Querétaro)
+- [Tijuana](https://en.wikipedia.org/wiki/Tijuana) — Baja California.
+- [Torreón](https://en.wikipedia.org/wiki/Torreón)
+- [Zapopan](https://en.wikipedia.org/wiki/Zapopan)
+- [Álvaro Obregón](https://en.wikipedia.org/wiki/Álvaro_Obregón)
+
+#### Nicaragua
+
+- [Managua](https://en.wikipedia.org/wiki/Managua) — capital.
+
+#### Panama
+
+- [Panama City](https://en.wikipedia.org/wiki/Panama_City) — capital.
 
 ### Northern America
 
-- [Anchorage](https://en.wikipedia.org/wiki/Anchorage) — Alaska, United States.
-- [Atlanta](https://en.wikipedia.org/wiki/Atlanta) — Georgia, United States.
-- [Austin](https://en.wikipedia.org/wiki/Austin) — Texas, United States.
-- [Baltimore](https://en.wikipedia.org/wiki/Baltimore) — Maryland, United
-  States.
-- [Boston](https://en.wikipedia.org/wiki/Boston) — Massachusetts, United States.
-- [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn) — New York, United States.
-- [Buffalo](https://en.wikipedia.org/wiki/Buffalo) — New York, United States.
-- [Calgary](https://en.wikipedia.org/wiki/Calgary) — Alberta, Canada.
-- [Charlotte](https://en.wikipedia.org/wiki/Charlotte) — North Carolina, United
-  States.
-- [Chicago](https://en.wikipedia.org/wiki/Chicago) — Illinois, United States.
-- [Cincinnati](https://en.wikipedia.org/wiki/Cincinnati) — Ohio, United States.
-- [Cleveland](https://en.wikipedia.org/wiki/Cleveland) — Ohio, United States.
-- [Columbus](https://en.wikipedia.org/wiki/Columbus) — Ohio, United States.
-- [Dallas](https://en.wikipedia.org/wiki/Dallas) — Texas, United States.
-- [Denver](https://en.wikipedia.org/wiki/Denver) — Colorado, United States.
-- [Detroit](https://en.wikipedia.org/wiki/Detroit) — Michigan, United States.
-- [Edmonton](https://en.wikipedia.org/wiki/Edmonton) — Alberta, Canada.
-- [Fort Worth](https://en.wikipedia.org/wiki/Fort_Worth) — Texas, United States.
-- [Honolulu](https://en.wikipedia.org/wiki/Honolulu) — Hawaii, United States.
-- [Houston](https://en.wikipedia.org/wiki/Houston) — Texas, United States.
-- [Indianapolis](https://en.wikipedia.org/wiki/Indianapolis) — Indiana, United
-  States.
-- [Jacksonville](https://en.wikipedia.org/wiki/Jacksonville) — Florida, United
-  States.
-- [Kansas City](https://en.wikipedia.org/wiki/Kansas_City) — Missouri, United
-  States.
-- [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) — Nevada, United States.
-- [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) — California, United
-  States.
-- [Louisville](https://en.wikipedia.org/wiki/Louisville) — Kentucky, United
-  States.
-- [Manhattan](https://en.wikipedia.org/wiki/Manhattan) — New York, United
-  States.
-- [Memphis](https://en.wikipedia.org/wiki/Memphis) — Tennessee, United States.
-- [Miami](https://en.wikipedia.org/wiki/Miami) — Florida, United States.
-- [Milwaukee](https://en.wikipedia.org/wiki/Milwaukee) — Wisconsin, United
-  States.
-- [Minneapolis](https://en.wikipedia.org/wiki/Minneapolis) — Minnesota, United
-  States.
-- [Mississauga](https://en.wikipedia.org/wiki/Mississauga) — Canada.
-- [Montreal](https://en.wikipedia.org/wiki/Montreal) — Quebec, Canada.
-- [Nashville](https://en.wikipedia.org/wiki/Nashville) — Tennessee, United
-  States.
-- [New Orleans](https://en.wikipedia.org/wiki/New_Orleans) — Louisiana, United
-  States.
-- [New York City](https://en.wikipedia.org/wiki/New_York_City) — New York,
-  United States.
-- [Orlando](https://en.wikipedia.org/wiki/Orlando) — Florida, United States.
-- [Ottawa](https://en.wikipedia.org/wiki/Ottawa) — Canada, capital.
-- [Philadelphia](https://en.wikipedia.org/wiki/Philadelphia) — Pennsylvania,
-  United States.
-- [Phoenix](https://en.wikipedia.org/wiki/Phoenix) — Arizona, United States.
-- [Pittsburgh](https://en.wikipedia.org/wiki/Pittsburgh) — Pennsylvania, United
-  States.
-- [Portland](https://en.wikipedia.org/wiki/Portland) — Oregon, United States.
-- [Quebec City](https://en.wikipedia.org/wiki/Quebec_City) — Quebec, Canada.
-- [Queens](https://en.wikipedia.org/wiki/Queens) — New York, United States.
-- [Raleigh](https://en.wikipedia.org/wiki/Raleigh) — North Carolina, United
-  States.
-- [Sacramento](https://en.wikipedia.org/wiki/Sacramento) — California, United
-  States.
-- [Salt Lake City](https://en.wikipedia.org/wiki/Salt_Lake_City) — Utah, United
-  States.
-- [San Antonio](https://en.wikipedia.org/wiki/San_Antonio) — Texas, United
-  States.
-- [San Diego](https://en.wikipedia.org/wiki/San_Diego) — California, United
-  States.
-- [San Francisco](https://en.wikipedia.org/wiki/San_Francisco) — California,
-  United States.
-- [San Jose](https://en.wikipedia.org/wiki/San_Jose) — California, United
-  States.
-- [Seattle](https://en.wikipedia.org/wiki/Seattle) — Washington, United States.
-- [St. Louis](https://en.wikipedia.org/wiki/St._Louis) — Missouri, United
-  States.
-- [Tampa](https://en.wikipedia.org/wiki/Tampa) — Florida, United States.
-- [The Bronx](https://en.wikipedia.org/wiki/The_Bronx) — New York, United
-  States.
-- [Toronto](https://en.wikipedia.org/wiki/Toronto) — Ontario, Canada.
-- [Tucson](https://en.wikipedia.org/wiki/Tucson) — Arizona, United States.
-- [Vancouver](https://en.wikipedia.org/wiki/Vancouver) — British Columbia,
-  Canada.
-- [Washington](https://en.wikipedia.org/wiki/Washington) — United States.
-- [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.) — United
-  States, capital.
-- [Winnipeg](https://en.wikipedia.org/wiki/Winnipeg) — Manitoba, Canada.
+#### Canada
+
+- [Calgary](https://en.wikipedia.org/wiki/Calgary) — Alberta.
+- [Edmonton](https://en.wikipedia.org/wiki/Edmonton) — Alberta.
+- [Mississauga](https://en.wikipedia.org/wiki/Mississauga)
+- [Montreal](https://en.wikipedia.org/wiki/Montreal) — Quebec.
+- [Ottawa](https://en.wikipedia.org/wiki/Ottawa) — capital.
+- [Quebec City](https://en.wikipedia.org/wiki/Quebec_City) — Quebec.
+- [Toronto](https://en.wikipedia.org/wiki/Toronto) — Ontario.
+- [Vancouver](https://en.wikipedia.org/wiki/Vancouver) — British Columbia.
+- [Winnipeg](https://en.wikipedia.org/wiki/Winnipeg) — Manitoba.
+
+#### United States
+
+- [Anchorage](https://en.wikipedia.org/wiki/Anchorage) — Alaska.
+- [Atlanta](https://en.wikipedia.org/wiki/Atlanta) — Georgia.
+- [Austin](https://en.wikipedia.org/wiki/Austin) — Texas.
+- [Baltimore](https://en.wikipedia.org/wiki/Baltimore) — Maryland.
+- [Boston](https://en.wikipedia.org/wiki/Boston) — Massachusetts.
+- [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn) — New York.
+- [Buffalo](https://en.wikipedia.org/wiki/Buffalo) — New York.
+- [Charlotte](https://en.wikipedia.org/wiki/Charlotte) — North Carolina.
+- [Chicago](https://en.wikipedia.org/wiki/Chicago) — Illinois.
+- [Cincinnati](https://en.wikipedia.org/wiki/Cincinnati) — Ohio.
+- [Cleveland](https://en.wikipedia.org/wiki/Cleveland) — Ohio.
+- [Columbus](https://en.wikipedia.org/wiki/Columbus) — Ohio.
+- [Dallas](https://en.wikipedia.org/wiki/Dallas) — Texas.
+- [Denver](https://en.wikipedia.org/wiki/Denver) — Colorado.
+- [Detroit](https://en.wikipedia.org/wiki/Detroit) — Michigan.
+- [Fort Worth](https://en.wikipedia.org/wiki/Fort_Worth) — Texas.
+- [Honolulu](https://en.wikipedia.org/wiki/Honolulu) — Hawaii.
+- [Houston](https://en.wikipedia.org/wiki/Houston) — Texas.
+- [Indianapolis](https://en.wikipedia.org/wiki/Indianapolis) — Indiana.
+- [Jacksonville](https://en.wikipedia.org/wiki/Jacksonville) — Florida.
+- [Kansas City](https://en.wikipedia.org/wiki/Kansas_City) — Missouri.
+- [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) — Nevada.
+- [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) — California.
+- [Louisville](https://en.wikipedia.org/wiki/Louisville) — Kentucky.
+- [Manhattan](https://en.wikipedia.org/wiki/Manhattan) — New York.
+- [Memphis](https://en.wikipedia.org/wiki/Memphis) — Tennessee.
+- [Miami](https://en.wikipedia.org/wiki/Miami) — Florida.
+- [Milwaukee](https://en.wikipedia.org/wiki/Milwaukee) — Wisconsin.
+- [Minneapolis](https://en.wikipedia.org/wiki/Minneapolis) — Minnesota.
+- [Nashville](https://en.wikipedia.org/wiki/Nashville) — Tennessee.
+- [New Orleans](https://en.wikipedia.org/wiki/New_Orleans) — Louisiana.
+- [New York City](https://en.wikipedia.org/wiki/New_York_City) — New York.
+- [Orlando](https://en.wikipedia.org/wiki/Orlando) — Florida.
+- [Philadelphia](https://en.wikipedia.org/wiki/Philadelphia) — Pennsylvania.
+- [Phoenix](https://en.wikipedia.org/wiki/Phoenix) — Arizona.
+- [Pittsburgh](https://en.wikipedia.org/wiki/Pittsburgh) — Pennsylvania.
+- [Portland](https://en.wikipedia.org/wiki/Portland) — Oregon.
+- [Queens](https://en.wikipedia.org/wiki/Queens) — New York.
+- [Raleigh](https://en.wikipedia.org/wiki/Raleigh) — North Carolina.
+- [Sacramento](https://en.wikipedia.org/wiki/Sacramento) — California.
+- [Salt Lake City](https://en.wikipedia.org/wiki/Salt_Lake_City) — Utah.
+- [San Antonio](https://en.wikipedia.org/wiki/San_Antonio) — Texas.
+- [San Diego](https://en.wikipedia.org/wiki/San_Diego) — California.
+- [San Francisco](https://en.wikipedia.org/wiki/San_Francisco) — California.
+- [San Jose](https://en.wikipedia.org/wiki/San_Jose) — California.
+- [Seattle](https://en.wikipedia.org/wiki/Seattle) — Washington.
+- [St. Louis](https://en.wikipedia.org/wiki/St._Louis) — Missouri.
+- [Tampa](https://en.wikipedia.org/wiki/Tampa) — Florida.
+- [The Bronx](https://en.wikipedia.org/wiki/The_Bronx) — New York.
+- [Tucson](https://en.wikipedia.org/wiki/Tucson) — Arizona.
+- [Washington](https://en.wikipedia.org/wiki/Washington)
+- [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.) — capital.
 
 ## Oceania
 
 ### Australia and New Zealand
 
-- [Adelaide](https://en.wikipedia.org/wiki/Adelaide) — South Australia,
-  Australia.
-- [Auckland](https://en.wikipedia.org/wiki/Auckland) — New Zealand.
-- [Brisbane](https://en.wikipedia.org/wiki/Brisbane) — Queensland, Australia.
-- [Canberra](https://en.wikipedia.org/wiki/Canberra) — Australia, capital.
-- [Christchurch](https://en.wikipedia.org/wiki/Christchurch) — New Zealand.
-- [Gold Coast](https://en.wikipedia.org/wiki/Gold_Coast) — Queensland,
-  Australia.
-- [Melbourne](https://en.wikipedia.org/wiki/Melbourne) — Victoria, Australia.
-- [Perth](https://en.wikipedia.org/wiki/Perth) — Western Australia, Australia.
-- [Sydney](https://en.wikipedia.org/wiki/Sydney) — New South Wales, Australia.
-- [Wellington](https://en.wikipedia.org/wiki/Wellington) — New Zealand, capital.
+#### Australia
+
+- [Adelaide](https://en.wikipedia.org/wiki/Adelaide) — South Australia.
+- [Brisbane](https://en.wikipedia.org/wiki/Brisbane) — Queensland.
+- [Canberra](https://en.wikipedia.org/wiki/Canberra) — capital.
+- [Gold Coast](https://en.wikipedia.org/wiki/Gold_Coast) — Queensland.
+- [Melbourne](https://en.wikipedia.org/wiki/Melbourne) — Victoria.
+- [Perth](https://en.wikipedia.org/wiki/Perth) — Western Australia.
+- [Sydney](https://en.wikipedia.org/wiki/Sydney) — New South Wales.
+
+#### New Zealand
+
+- [Auckland](https://en.wikipedia.org/wiki/Auckland)
+- [Christchurch](https://en.wikipedia.org/wiki/Christchurch)
+- [Wellington](https://en.wikipedia.org/wiki/Wellington) — capital.
 
 ### Melanesia
 
-- [Honiara](https://en.wikipedia.org/wiki/Honiara) — Solomon Islands, capital.
-- [Port Moresby](https://en.wikipedia.org/wiki/Port_Moresby) — Papua New Guinea,
-  capital.
-- [Port Vila](https://en.wikipedia.org/wiki/Port_Vila) — Vanuatu, capital.
-- [Suva](https://en.wikipedia.org/wiki/Suva) — Fiji, capital.
+#### Fiji
+
+- [Suva](https://en.wikipedia.org/wiki/Suva) — capital.
+
+#### Papua New Guinea
+
+- [Port Moresby](https://en.wikipedia.org/wiki/Port_Moresby) — capital.
+
+#### Solomon Islands
+
+- [Honiara](https://en.wikipedia.org/wiki/Honiara) — capital.
+
+#### Vanuatu
+
+- [Port Vila](https://en.wikipedia.org/wiki/Port_Vila) — capital.
 
 ### Micronesia
 
-- [Majuro](https://en.wikipedia.org/wiki/Majuro) — Marshall Islands, capital.
-- [Ngerulmud](https://en.wikipedia.org/wiki/Ngerulmud) — Palau, capital.
-- [Palikir](https://en.wikipedia.org/wiki/Palikir) — Micronesia, capital.
-- [South Tarawa](https://en.wikipedia.org/wiki/South_Tarawa) — Kiribati,
-  capital.
-- [Yaren](https://en.wikipedia.org/wiki/Yaren) — Nauru, capital.
+#### Kiribati
+
+- [South Tarawa](https://en.wikipedia.org/wiki/South_Tarawa) — capital.
+
+#### Marshall Islands
+
+- [Majuro](https://en.wikipedia.org/wiki/Majuro) — capital.
+
+#### Micronesia
+
+- [Palikir](https://en.wikipedia.org/wiki/Palikir) — capital.
+
+#### Nauru
+
+- [Yaren](https://en.wikipedia.org/wiki/Yaren) — capital.
+
+#### Palau
+
+- [Ngerulmud](https://en.wikipedia.org/wiki/Ngerulmud) — capital.
 
 ### Polynesia
 
-- [Apia](https://en.wikipedia.org/wiki/Apia) — Samoa, capital.
-- [Funafuti](https://en.wikipedia.org/wiki/Funafuti) — Tuvalu, capital.
-- [Nukuʻalofa](https://en.wikipedia.org/wiki/Nukuʻalofa) — Tonga, capital.
+#### Samoa
+
+- [Apia](https://en.wikipedia.org/wiki/Apia) — capital.
+
+#### Tonga
+
+- [Nukuʻalofa](https://en.wikipedia.org/wiki/Nukuʻalofa) — capital.
+
+#### Tuvalu
+
+- [Funafuti](https://en.wikipedia.org/wiki/Funafuti) — capital.
 
 ## South America
 
 ### South America
 
-- [Arequipa](https://en.wikipedia.org/wiki/Arequipa) — Arequipa, Peru.
-- [Asunción](https://en.wikipedia.org/wiki/Asunción) — Paraguay, capital.
-- [Barquisimeto](https://en.wikipedia.org/wiki/Barquisimeto) — Venezuela.
-- [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla) — Atlántico,
-  Colombia.
-- [Belo Horizonte](https://en.wikipedia.org/wiki/Belo_Horizonte) — Minas Gerais,
-  Brazil.
-- [Belém](https://en.wikipedia.org/wiki/Belém) — Brazil.
-- [Bogotá](https://en.wikipedia.org/wiki/Bogotá) — Colombia, capital.
-- [Brasília](https://en.wikipedia.org/wiki/Brasília) — Brazil, capital.
-- [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires) — Argentina,
-  capital.
-- [Cali](https://en.wikipedia.org/wiki/Cali) — Valle del Cauca, Colombia.
-- [Callao](https://en.wikipedia.org/wiki/Callao) — Peru.
-- [Campinas](https://en.wikipedia.org/wiki/Campinas) — Brazil.
-- [Campo Grande](https://en.wikipedia.org/wiki/Campo_Grande) — Brazil.
-- [Caracas](https://en.wikipedia.org/wiki/Caracas) — Venezuela, capital.
-- [Cartagena](https://en.wikipedia.org/wiki/Cartagena) — Bolívar, Colombia.
-- [Ciudad Guayana](https://en.wikipedia.org/wiki/Ciudad_Guayana) — Venezuela.
-- [Cochabamba](https://en.wikipedia.org/wiki/Cochabamba) — Cochabamba, Bolivia.
-- [Concepción](https://en.wikipedia.org/wiki/Concepción) — Biobío, Chile.
-- [Cuenca](https://en.wikipedia.org/wiki/Cuenca) — Azuay, Ecuador.
-- [Curitiba](https://en.wikipedia.org/wiki/Curitiba) — Paraná, Brazil.
-- [Cusco](https://en.wikipedia.org/wiki/Cusco) — Cusco, Peru.
-- [Córdoba](https://en.wikipedia.org/wiki/Córdoba) — Córdoba, Argentina.
-- [Cúcuta](https://en.wikipedia.org/wiki/Cúcuta) — Colombia.
-- [Duque de Caxias](https://en.wikipedia.org/wiki/Duque_de_Caxias) — Brazil.
-- [El Alto](https://en.wikipedia.org/wiki/El_Alto) — Bolivia.
-- [Fortaleza](https://en.wikipedia.org/wiki/Fortaleza) — Ceará, Brazil.
-- [Georgetown](https://en.wikipedia.org/wiki/Georgetown) — Guyana, capital.
-- [Goiânia](https://en.wikipedia.org/wiki/Goiânia) — Brazil.
-- [Guarulhos](https://en.wikipedia.org/wiki/Guarulhos) — Brazil.
-- [Guayaquil](https://en.wikipedia.org/wiki/Guayaquil) — Guayas, Ecuador.
-- [João Pessoa](https://en.wikipedia.org/wiki/João_Pessoa) — Brazil.
-- [Kennedy](https://en.wikipedia.org/wiki/Kennedy) — Colombia.
-- [La Paz](https://en.wikipedia.org/wiki/La_Paz) — Bolivia.
-- [Lima](https://en.wikipedia.org/wiki/Lima) — Peru, capital.
-- [Maceió](https://en.wikipedia.org/wiki/Maceió) — Brazil.
-- [Manaus](https://en.wikipedia.org/wiki/Manaus) — Amazonas, Brazil.
-- [Maracaibo](https://en.wikipedia.org/wiki/Maracaibo) — Zulia, Venezuela.
-- [Medellín](https://en.wikipedia.org/wiki/Medellín) — Antioquia, Colombia.
-- [Mendoza](https://en.wikipedia.org/wiki/Mendoza) — Mendoza, Argentina.
-- [Montevideo](https://en.wikipedia.org/wiki/Montevideo) — Uruguay, capital.
-- [Natal](https://en.wikipedia.org/wiki/Natal) — Brazil.
-- [Nova Iguaçu](https://en.wikipedia.org/wiki/Nova_Iguaçu) — Brazil.
-- [Osasco](https://en.wikipedia.org/wiki/Osasco) — Brazil.
-- [Paramaribo](https://en.wikipedia.org/wiki/Paramaribo) — Suriname, capital.
-- [Porto Alegre](https://en.wikipedia.org/wiki/Porto_Alegre) — Rio Grande do
-  Sul, Brazil.
-- [Quito](https://en.wikipedia.org/wiki/Quito) — Ecuador, capital.
-- [Recife](https://en.wikipedia.org/wiki/Recife) — Pernambuco, Brazil.
-- [Ribeirão Preto](https://en.wikipedia.org/wiki/Ribeirão_Preto) — Brazil.
-- [Rio de Janeiro](https://en.wikipedia.org/wiki/Rio_de_Janeiro) — Rio de
-  Janeiro, Brazil.
-- [Rosario](https://en.wikipedia.org/wiki/Rosario) — Santa Fe, Argentina.
-- [Salvador](https://en.wikipedia.org/wiki/Salvador) — Bahia, Brazil.
+#### Argentina
+
+- [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires) — capital.
+- [Córdoba](https://en.wikipedia.org/wiki/Córdoba) — Córdoba.
+- [Mendoza](https://en.wikipedia.org/wiki/Mendoza) — Mendoza.
+- [Rosario](https://en.wikipedia.org/wiki/Rosario) — Santa Fe.
+
+#### Bolivia
+
+- [Cochabamba](https://en.wikipedia.org/wiki/Cochabamba) — Cochabamba.
+- [El Alto](https://en.wikipedia.org/wiki/El_Alto)
+- [La Paz](https://en.wikipedia.org/wiki/La_Paz)
 - [Santa Cruz de la Sierra](https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra)
-  — Santa Cruz, Bolivia.
-- [Santiago](https://en.wikipedia.org/wiki/Santiago) — Chile, capital.
-- [Sorocaba](https://en.wikipedia.org/wiki/Sorocaba) — Brazil.
-- [Sucre](https://en.wikipedia.org/wiki/Sucre) — Bolivia, capital.
-- [São Bernardo do Campo](https://en.wikipedia.org/wiki/São_Bernardo_do_Campo) —
-  Brazil.
-- [São José dos Campos](https://en.wikipedia.org/wiki/São_José_dos_Campos) —
-  Brazil.
-- [São Luís](https://en.wikipedia.org/wiki/São_Luís) — Brazil.
-- [São Paulo](https://en.wikipedia.org/wiki/São_Paulo) — São Paulo, Brazil.
-- [Teresina](https://en.wikipedia.org/wiki/Teresina) — Brazil.
-- [Trujillo](https://en.wikipedia.org/wiki/Trujillo) — La Libertad, Peru.
-- [Uberlândia](https://en.wikipedia.org/wiki/Uberlândia) — Brazil.
-- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Carabobo, Venezuela.
-- [Viña del Mar](https://en.wikipedia.org/wiki/Viña_del_Mar) — Valparaíso,
-  Chile.
+  — Santa Cruz.
+- [Sucre](https://en.wikipedia.org/wiki/Sucre) — capital.
+
+#### Brazil
+
+- [Belo Horizonte](https://en.wikipedia.org/wiki/Belo_Horizonte) — Minas Gerais.
+- [Belém](https://en.wikipedia.org/wiki/Belém)
+- [Brasília](https://en.wikipedia.org/wiki/Brasília) — capital.
+- [Campinas](https://en.wikipedia.org/wiki/Campinas)
+- [Campo Grande](https://en.wikipedia.org/wiki/Campo_Grande)
+- [Curitiba](https://en.wikipedia.org/wiki/Curitiba) — Paraná.
+- [Duque de Caxias](https://en.wikipedia.org/wiki/Duque_de_Caxias)
+- [Fortaleza](https://en.wikipedia.org/wiki/Fortaleza) — Ceará.
+- [Goiânia](https://en.wikipedia.org/wiki/Goiânia)
+- [Guarulhos](https://en.wikipedia.org/wiki/Guarulhos)
+- [João Pessoa](https://en.wikipedia.org/wiki/João_Pessoa)
+- [Maceió](https://en.wikipedia.org/wiki/Maceió)
+- [Manaus](https://en.wikipedia.org/wiki/Manaus) — Amazonas.
+- [Natal](https://en.wikipedia.org/wiki/Natal)
+- [Nova Iguaçu](https://en.wikipedia.org/wiki/Nova_Iguaçu)
+- [Osasco](https://en.wikipedia.org/wiki/Osasco)
+- [Porto Alegre](https://en.wikipedia.org/wiki/Porto_Alegre) — Rio Grande do
+  Sul.
+- [Recife](https://en.wikipedia.org/wiki/Recife) — Pernambuco.
+- [Ribeirão Preto](https://en.wikipedia.org/wiki/Ribeirão_Preto)
+- [Rio de Janeiro](https://en.wikipedia.org/wiki/Rio_de_Janeiro) — Rio de
+  Janeiro.
+- [Salvador](https://en.wikipedia.org/wiki/Salvador) — Bahia.
+- [Sorocaba](https://en.wikipedia.org/wiki/Sorocaba)
+- [São Bernardo do Campo](https://en.wikipedia.org/wiki/São_Bernardo_do_Campo)
+- [São José dos Campos](https://en.wikipedia.org/wiki/São_José_dos_Campos)
+- [São Luís](https://en.wikipedia.org/wiki/São_Luís)
+- [São Paulo](https://en.wikipedia.org/wiki/São_Paulo) — São Paulo.
+- [Teresina](https://en.wikipedia.org/wiki/Teresina)
+- [Uberlândia](https://en.wikipedia.org/wiki/Uberlândia)
+
+#### Chile
+
+- [Concepción](https://en.wikipedia.org/wiki/Concepción) — Biobío.
+- [Santiago](https://en.wikipedia.org/wiki/Santiago) — capital.
+- [Viña del Mar](https://en.wikipedia.org/wiki/Viña_del_Mar) — Valparaíso.
+
+#### Colombia
+
+- [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla) — Atlántico.
+- [Bogotá](https://en.wikipedia.org/wiki/Bogotá) — capital.
+- [Cali](https://en.wikipedia.org/wiki/Cali) — Valle del Cauca.
+- [Cartagena](https://en.wikipedia.org/wiki/Cartagena) — Bolívar.
+- [Cúcuta](https://en.wikipedia.org/wiki/Cúcuta)
+- [Kennedy](https://en.wikipedia.org/wiki/Kennedy)
+- [Medellín](https://en.wikipedia.org/wiki/Medellín) — Antioquia.
+
+#### Ecuador
+
+- [Cuenca](https://en.wikipedia.org/wiki/Cuenca) — Azuay.
+- [Guayaquil](https://en.wikipedia.org/wiki/Guayaquil) — Guayas.
+- [Quito](https://en.wikipedia.org/wiki/Quito) — capital.
+
+#### Guyana
+
+- [Georgetown](https://en.wikipedia.org/wiki/Georgetown) — capital.
+
+#### Paraguay
+
+- [Asunción](https://en.wikipedia.org/wiki/Asunción) — capital.
+
+#### Peru
+
+- [Arequipa](https://en.wikipedia.org/wiki/Arequipa) — Arequipa.
+- [Callao](https://en.wikipedia.org/wiki/Callao)
+- [Cusco](https://en.wikipedia.org/wiki/Cusco) — Cusco.
+- [Lima](https://en.wikipedia.org/wiki/Lima) — capital.
+- [Trujillo](https://en.wikipedia.org/wiki/Trujillo) — La Libertad.
+
+#### Suriname
+
+- [Paramaribo](https://en.wikipedia.org/wiki/Paramaribo) — capital.
+
+#### Uruguay
+
+- [Montevideo](https://en.wikipedia.org/wiki/Montevideo) — capital.
+
+#### Venezuela
+
+- [Barquisimeto](https://en.wikipedia.org/wiki/Barquisimeto)
+- [Caracas](https://en.wikipedia.org/wiki/Caracas) — capital.
+- [Ciudad Guayana](https://en.wikipedia.org/wiki/Ciudad_Guayana)
+- [Maracaibo](https://en.wikipedia.org/wiki/Maracaibo) — Zulia.
+- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Carabobo.
 
 ## Inclusion criteria
 
