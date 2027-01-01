@@ -11286,28 +11286,28 @@
           "ljubljana": {
             "dragon-bridge-ljubljana": {
               "file": "landmarks/europe/southern-europe/slovenia/ljubljana/dragon-bridge-ljubljana.png",
-              "width": 42,
-              "height": 12
+              "width": 30,
+              "height": 15
             },
             "ljubljana-castle": {
               "file": "landmarks/europe/southern-europe/slovenia/ljubljana/ljubljana-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 29,
+              "height": 23
             },
             "ljubljana-cathedral": {
               "file": "landmarks/europe/southern-europe/slovenia/ljubljana/ljubljana-cathedral.png",
               "width": 25,
-              "height": 34
+              "height": 25
             },
             "stozice-stadium": {
               "file": "landmarks/europe/southern-europe/slovenia/ljubljana/stozice-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "triple-bridge": {
               "file": "landmarks/europe/southern-europe/slovenia/ljubljana/triple-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 27,
+              "height": 7
             }
           }
         },
