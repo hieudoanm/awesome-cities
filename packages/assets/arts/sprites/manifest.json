@@ -10822,28 +10822,28 @@
           "oslo": {
             "akershus-fortress": {
               "file": "landmarks/europe/northern-europe/norway/oslo/akershus-fortress.png",
-              "width": 39,
-              "height": 17
+              "width": 29,
+              "height": 16
             },
             "oslo-city-hall": {
               "file": "landmarks/europe/northern-europe/norway/oslo/oslo-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 23,
+              "height": 22
             },
             "oslo-opera-house": {
               "file": "landmarks/europe/northern-europe/norway/oslo/oslo-opera-house.png",
-              "width": 39,
-              "height": 23
+              "width": 29,
+              "height": 12
             },
             "royal-palace-oslo": {
               "file": "landmarks/europe/northern-europe/norway/oslo/royal-palace-oslo.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 15
             },
             "vigeland-monolith": {
               "file": "landmarks/europe/northern-europe/norway/oslo/vigeland-monolith.png",
               "width": 11,
-              "height": 32
+              "height": 25
             }
           }
         },
