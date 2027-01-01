@@ -1,0 +1,6 @@
+packages:
+  - 'packages/*'
+  - 'packages/apps/*'
+  - 'packages/landing'
+
+minimumReleaseAge: 0

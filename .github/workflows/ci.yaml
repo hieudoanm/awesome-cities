@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: lint and validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: hieudoanm/open.version.manager@master
+        with:
+          node: lts/*
+
+      - name: install pnpm
+        run: npm install --global pnpm@10
+
+      - name: install dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: format check
+        run: pnpm exec prettier --check .
+
+      - name: shell syntax
+        run: |
+          for f in scripts/*.sh; do
+            bash -n "$f" && echo "ok: $f"
+          done

@@ -1,0 +1,1179 @@
+{
+  "width": 180,
+  "height": 60,
+  "pixel_size": 1,
+  "count": 195,
+  "note": "Colored nearest-neighbor pixel-art capital scenes. Uses the common 195-country count: 193 UN member states plus the Holy See/Vatican City and Palestine.",
+  "capitals": [
+    {
+      "country": "Afghanistan",
+      "capital": "Kabul",
+      "file": "kabul.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Albania",
+      "capital": "Tirana",
+      "file": "tirana.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Algeria",
+      "capital": "Algiers",
+      "file": "algiers.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Andorra",
+      "capital": "Andorra la Vella",
+      "file": "andorra-la-vella.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Angola",
+      "capital": "Luanda",
+      "file": "luanda.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "capital": "Saint John's",
+      "file": "saint-john-s.png",
+      "environment": "island"
+    },
+    {
+      "country": "Argentina",
+      "capital": "Buenos Aires",
+      "file": "buenos-aires.png",
+      "environment": "river"
+    },
+    {
+      "country": "Armenia",
+      "capital": "Yerevan",
+      "file": "yerevan.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Australia",
+      "capital": "Canberra",
+      "file": "canberra.png",
+      "environment": "lake"
+    },
+    {
+      "country": "Austria",
+      "capital": "Vienna",
+      "file": "vienna.png",
+      "environment": "river"
+    },
+    {
+      "country": "Azerbaijan",
+      "capital": "Baku",
+      "file": "baku.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Bahamas",
+      "capital": "Nassau",
+      "file": "nassau.png",
+      "environment": "island"
+    },
+    {
+      "country": "Bahrain",
+      "capital": "Manama",
+      "file": "manama.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Bangladesh",
+      "capital": "Dhaka",
+      "file": "dhaka.png",
+      "environment": "river"
+    },
+    {
+      "country": "Barbados",
+      "capital": "Bridgetown",
+      "file": "bridgetown.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Belarus",
+      "capital": "Minsk",
+      "file": "minsk.png",
+      "environment": "river"
+    },
+    {
+      "country": "Belgium",
+      "capital": "Brussels",
+      "file": "brussels.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Belize",
+      "capital": "Belmopan",
+      "file": "belmopan.png",
+      "environment": "forest"
+    },
+    {
+      "country": "Benin",
+      "capital": "Porto-Novo",
+      "file": "porto-novo.png",
+      "environment": "tropical"
+    },
+    {
+      "country": "Bhutan",
+      "capital": "Thimphu",
+      "file": "thimphu.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Bolivia",
+      "capital": "Sucre",
+      "file": "sucre.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "capital": "Sarajevo",
+      "file": "sarajevo.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Botswana",
+      "capital": "Gaborone",
+      "file": "gaborone.png",
+      "environment": "savanna"
+    },
+    {
+      "country": "Brazil",
+      "capital": "Brasília",
+      "file": "brasilia.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "file": "bandar-seri-begawan.png",
+      "environment": "river"
+    },
+    {
+      "country": "Bulgaria",
+      "capital": "Sofia",
+      "file": "sofia.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Burkina Faso",
+      "capital": "Ouagadougou",
+      "file": "ouagadougou.png",
+      "environment": "savanna"
+    },
+    {
+      "country": "Burundi",
+      "capital": "Gitega",
+      "file": "gitega.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Cabo Verde",
+      "capital": "Praia",
+      "file": "praia.png",
+      "environment": "island"
+    },
+    {
+      "country": "Cambodia",
+      "capital": "Phnom Penh",
+      "file": "phnom-penh.png",
+      "environment": "river"
+    },
+    {
+      "country": "Cameroon",
+      "capital": "Yaoundé",
+      "file": "yaounde.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Canada",
+      "capital": "Ottawa",
+      "file": "ottawa.png",
+      "environment": "river"
+    },
+    {
+      "country": "Central African Republic",
+      "capital": "Bangui",
+      "file": "bangui.png",
+      "environment": "river"
+    },
+    {
+      "country": "Chad",
+      "capital": "N'Djamena",
+      "file": "n-djamena.png",
+      "environment": "river"
+    },
+    {
+      "country": "Chile",
+      "capital": "Santiago",
+      "file": "santiago.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "China",
+      "capital": "Beijing",
+      "file": "beijing.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Colombia",
+      "capital": "Bogotá",
+      "file": "bogota.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Comoros",
+      "capital": "Moroni",
+      "file": "moroni.png",
+      "environment": "island"
+    },
+    {
+      "country": "Congo",
+      "capital": "Brazzaville",
+      "file": "brazzaville.png",
+      "environment": "river"
+    },
+    {
+      "country": "Costa Rica",
+      "capital": "San José",
+      "file": "san-jose.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "capital": "Yamoussoukro",
+      "file": "yamoussoukro.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Croatia",
+      "capital": "Zagreb",
+      "file": "zagreb.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Cuba",
+      "capital": "Havana",
+      "file": "havana.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Cyprus",
+      "capital": "Nicosia",
+      "file": "nicosia.png",
+      "environment": "dry"
+    },
+    {
+      "country": "Czechia",
+      "capital": "Prague",
+      "file": "prague.png",
+      "environment": "river"
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "capital": "Kinshasa",
+      "file": "kinshasa.png",
+      "environment": "river"
+    },
+    {
+      "country": "Denmark",
+      "capital": "Copenhagen",
+      "file": "copenhagen.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Djibouti",
+      "capital": "Djibouti City",
+      "file": "djibouti-city.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Dominica",
+      "capital": "Roseau",
+      "file": "roseau.png",
+      "environment": "island"
+    },
+    {
+      "country": "Dominican Republic",
+      "capital": "Santo Domingo",
+      "file": "santo-domingo.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Ecuador",
+      "capital": "Quito",
+      "file": "quito.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Egypt",
+      "capital": "Cairo",
+      "file": "cairo.png",
+      "environment": "river"
+    },
+    {
+      "country": "El Salvador",
+      "capital": "San Salvador",
+      "file": "san-salvador.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Equatorial Guinea",
+      "capital": "Malabo",
+      "file": "malabo.png",
+      "environment": "island"
+    },
+    {
+      "country": "Eritrea",
+      "capital": "Asmara",
+      "file": "asmara.png",
+      "environment": "dry"
+    },
+    {
+      "country": "Estonia",
+      "capital": "Tallinn",
+      "file": "tallinn.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Eswatini",
+      "capital": "Mbabane",
+      "file": "mbabane.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Ethiopia",
+      "capital": "Addis Ababa",
+      "file": "addis-ababa.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Fiji",
+      "capital": "Suva",
+      "file": "suva.png",
+      "environment": "island"
+    },
+    {
+      "country": "Finland",
+      "capital": "Helsinki",
+      "file": "helsinki.png",
+      "environment": "sea"
+    },
+    {
+      "country": "France",
+      "capital": "Paris",
+      "file": "paris.png",
+      "environment": "river"
+    },
+    {
+      "country": "Gabon",
+      "capital": "Libreville",
+      "file": "libreville.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Gambia",
+      "capital": "Banjul",
+      "file": "banjul.png",
+      "environment": "river"
+    },
+    {
+      "country": "Georgia",
+      "capital": "Tbilisi",
+      "file": "tbilisi.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Germany",
+      "capital": "Berlin",
+      "file": "berlin.png",
+      "environment": "river"
+    },
+    {
+      "country": "Ghana",
+      "capital": "Accra",
+      "file": "accra.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Greece",
+      "capital": "Athens",
+      "file": "athens.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Grenada",
+      "capital": "Saint George's",
+      "file": "saint-george-s.png",
+      "environment": "island"
+    },
+    {
+      "country": "Guatemala",
+      "capital": "Guatemala City",
+      "file": "guatemala-city.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Guinea",
+      "capital": "Conakry",
+      "file": "conakry.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Guinea-Bissau",
+      "capital": "Bissau",
+      "file": "bissau.png",
+      "environment": "river"
+    },
+    {
+      "country": "Guyana",
+      "capital": "Georgetown",
+      "file": "georgetown.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Haiti",
+      "capital": "Port-au-Prince",
+      "file": "port-au-prince.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Honduras",
+      "capital": "Tegucigalpa",
+      "file": "tegucigalpa.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Hungary",
+      "capital": "Budapest",
+      "file": "budapest.png",
+      "environment": "river"
+    },
+    {
+      "country": "Iceland",
+      "capital": "Reykjavik",
+      "file": "reykjavik.png",
+      "environment": "sea"
+    },
+    {
+      "country": "India",
+      "capital": "New Delhi",
+      "file": "new-delhi.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Indonesia",
+      "capital": "Jakarta",
+      "file": "jakarta.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Iran",
+      "capital": "Tehran",
+      "file": "tehran.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Iraq",
+      "capital": "Baghdad",
+      "file": "baghdad.png",
+      "environment": "river"
+    },
+    {
+      "country": "Ireland",
+      "capital": "Dublin",
+      "file": "dublin.png",
+      "environment": "river"
+    },
+    {
+      "country": "Israel",
+      "capital": "Jerusalem",
+      "file": "jerusalem.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Italy",
+      "capital": "Rome",
+      "file": "rome.png",
+      "environment": "river"
+    },
+    {
+      "country": "Jamaica",
+      "capital": "Kingston",
+      "file": "kingston.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Japan",
+      "capital": "Tokyo",
+      "file": "tokyo.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Jordan",
+      "capital": "Amman",
+      "file": "amman.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Kazakhstan",
+      "capital": "Astana",
+      "file": "astana.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Kenya",
+      "capital": "Nairobi",
+      "file": "nairobi.png",
+      "environment": "savanna"
+    },
+    {
+      "country": "Kiribati",
+      "capital": "South Tarawa",
+      "file": "south-tarawa.png",
+      "environment": "island"
+    },
+    {
+      "country": "Kuwait",
+      "capital": "Kuwait City",
+      "file": "kuwait-city.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "file": "bishkek.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Laos",
+      "capital": "Vientiane",
+      "file": "vientiane.png",
+      "environment": "river"
+    },
+    {
+      "country": "Latvia",
+      "capital": "Riga",
+      "file": "riga.png",
+      "environment": "river"
+    },
+    {
+      "country": "Lebanon",
+      "capital": "Beirut",
+      "file": "beirut.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Lesotho",
+      "capital": "Maseru",
+      "file": "maseru.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Liberia",
+      "capital": "Monrovia",
+      "file": "monrovia.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Libya",
+      "capital": "Tripoli",
+      "file": "tripoli.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Liechtenstein",
+      "capital": "Vaduz",
+      "file": "vaduz.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Lithuania",
+      "capital": "Vilnius",
+      "file": "vilnius.png",
+      "environment": "river"
+    },
+    {
+      "country": "Luxembourg",
+      "capital": "Luxembourg",
+      "file": "luxembourg.png",
+      "environment": "river"
+    },
+    {
+      "country": "Madagascar",
+      "capital": "Antananarivo",
+      "file": "antananarivo.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Malawi",
+      "capital": "Lilongwe",
+      "file": "lilongwe.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "file": "kuala-lumpur.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Maldives",
+      "capital": "Malé",
+      "file": "male.png",
+      "environment": "island"
+    },
+    {
+      "country": "Mali",
+      "capital": "Bamako",
+      "file": "bamako.png",
+      "environment": "river"
+    },
+    {
+      "country": "Malta",
+      "capital": "Valletta",
+      "file": "valletta.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Marshall Islands",
+      "capital": "Majuro",
+      "file": "majuro.png",
+      "environment": "island"
+    },
+    {
+      "country": "Mauritania",
+      "capital": "Nouakchott",
+      "file": "nouakchott.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Mauritius",
+      "capital": "Port Louis",
+      "file": "port-louis.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Mexico",
+      "capital": "Mexico City",
+      "file": "mexico-city.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Micronesia",
+      "capital": "Palikir",
+      "file": "palikir.png",
+      "environment": "island"
+    },
+    {
+      "country": "Moldova",
+      "capital": "Chisinau",
+      "file": "chisinau.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Monaco",
+      "capital": "Monaco",
+      "file": "monaco.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Mongolia",
+      "capital": "Ulaanbaatar",
+      "file": "ulaanbaatar.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Montenegro",
+      "capital": "Podgorica",
+      "file": "podgorica.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Morocco",
+      "capital": "Rabat",
+      "file": "rabat.png",
+      "environment": "river"
+    },
+    {
+      "country": "Mozambique",
+      "capital": "Maputo",
+      "file": "maputo.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Myanmar",
+      "capital": "Naypyidaw",
+      "file": "naypyidaw.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Namibia",
+      "capital": "Windhoek",
+      "file": "windhoek.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Nauru",
+      "capital": "Yaren",
+      "file": "yaren.png",
+      "environment": "island"
+    },
+    {
+      "country": "Nepal",
+      "capital": "Kathmandu",
+      "file": "kathmandu.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Netherlands",
+      "capital": "Amsterdam",
+      "file": "amsterdam.png",
+      "environment": "canal"
+    },
+    {
+      "country": "New Zealand",
+      "capital": "Wellington",
+      "file": "wellington.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Nicaragua",
+      "capital": "Managua",
+      "file": "managua.png",
+      "environment": "lake"
+    },
+    {
+      "country": "Niger",
+      "capital": "Niamey",
+      "file": "niamey.png",
+      "environment": "river"
+    },
+    {
+      "country": "Nigeria",
+      "capital": "Abuja",
+      "file": "abuja.png",
+      "environment": "savanna"
+    },
+    {
+      "country": "North Korea",
+      "capital": "Pyongyang",
+      "file": "pyongyang.png",
+      "environment": "river"
+    },
+    {
+      "country": "North Macedonia",
+      "capital": "Skopje",
+      "file": "skopje.png",
+      "environment": "river"
+    },
+    {
+      "country": "Norway",
+      "capital": "Oslo",
+      "file": "oslo.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Oman",
+      "capital": "Muscat",
+      "file": "muscat.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Pakistan",
+      "capital": "Islamabad",
+      "file": "islamabad.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Palau",
+      "capital": "Ngerulmud",
+      "file": "ngerulmud.png",
+      "environment": "island"
+    },
+    {
+      "country": "Palestine",
+      "capital": "Ramallah",
+      "file": "ramallah.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Panama",
+      "capital": "Panama City",
+      "file": "panama-city.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Papua New Guinea",
+      "capital": "Port Moresby",
+      "file": "port-moresby.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Paraguay",
+      "capital": "Asunción",
+      "file": "asuncion.png",
+      "environment": "river"
+    },
+    {
+      "country": "Peru",
+      "capital": "Lima",
+      "file": "lima.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Philippines",
+      "capital": "Manila",
+      "file": "manila.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Poland",
+      "capital": "Warsaw",
+      "file": "warsaw.png",
+      "environment": "river"
+    },
+    {
+      "country": "Portugal",
+      "capital": "Lisbon",
+      "file": "lisbon.png",
+      "environment": "river"
+    },
+    {
+      "country": "Qatar",
+      "capital": "Doha",
+      "file": "doha.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Romania",
+      "capital": "Bucharest",
+      "file": "bucharest.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Russia",
+      "capital": "Moscow",
+      "file": "moscow.png",
+      "environment": "river"
+    },
+    {
+      "country": "Rwanda",
+      "capital": "Kigali",
+      "file": "kigali.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "capital": "Basseterre",
+      "file": "basseterre.png",
+      "environment": "island"
+    },
+    {
+      "country": "Saint Lucia",
+      "capital": "Castries",
+      "file": "castries.png",
+      "environment": "island"
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "capital": "Kingstown",
+      "file": "kingstown.png",
+      "environment": "island"
+    },
+    {
+      "country": "Samoa",
+      "capital": "Apia",
+      "file": "apia.png",
+      "environment": "island"
+    },
+    {
+      "country": "San Marino",
+      "capital": "San Marino",
+      "file": "san-marino.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "capital": "São Tomé",
+      "file": "sao-tome.png",
+      "environment": "island"
+    },
+    {
+      "country": "Saudi Arabia",
+      "capital": "Riyadh",
+      "file": "riyadh.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Senegal",
+      "capital": "Dakar",
+      "file": "dakar.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Serbia",
+      "capital": "Belgrade",
+      "file": "belgrade.png",
+      "environment": "river"
+    },
+    {
+      "country": "Seychelles",
+      "capital": "Victoria",
+      "file": "victoria.png",
+      "environment": "island"
+    },
+    {
+      "country": "Sierra Leone",
+      "capital": "Freetown",
+      "file": "freetown.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Singapore",
+      "capital": "Singapore",
+      "file": "singapore.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Slovakia",
+      "capital": "Bratislava",
+      "file": "bratislava.png",
+      "environment": "river"
+    },
+    {
+      "country": "Slovenia",
+      "capital": "Ljubljana",
+      "file": "ljubljana.png",
+      "environment": "river"
+    },
+    {
+      "country": "Solomon Islands",
+      "capital": "Honiara",
+      "file": "honiara.png",
+      "environment": "island"
+    },
+    {
+      "country": "Somalia",
+      "capital": "Mogadishu",
+      "file": "mogadishu.png",
+      "environment": "sea"
+    },
+    {
+      "country": "South Africa",
+      "capital": "Pretoria",
+      "file": "pretoria.png",
+      "environment": "hills"
+    },
+    {
+      "country": "South Korea",
+      "capital": "Seoul",
+      "file": "seoul.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "South Sudan",
+      "capital": "Juba",
+      "file": "juba.png",
+      "environment": "river"
+    },
+    {
+      "country": "Spain",
+      "capital": "Madrid",
+      "file": "madrid.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "file": "sri-jayawardenepura-kotte.png",
+      "environment": "lake"
+    },
+    {
+      "country": "Sudan",
+      "capital": "Khartoum",
+      "file": "khartoum.png",
+      "environment": "river"
+    },
+    {
+      "country": "Suriname",
+      "capital": "Paramaribo",
+      "file": "paramaribo.png",
+      "environment": "river"
+    },
+    {
+      "country": "Sweden",
+      "capital": "Stockholm",
+      "file": "stockholm.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Switzerland",
+      "capital": "Bern",
+      "file": "bern.png",
+      "environment": "river"
+    },
+    {
+      "country": "Syria",
+      "capital": "Damascus",
+      "file": "damascus.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Tajikistan",
+      "capital": "Dushanbe",
+      "file": "dushanbe.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Tanzania",
+      "capital": "Dodoma",
+      "file": "dodoma.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Thailand",
+      "capital": "Bangkok",
+      "file": "bangkok.png",
+      "environment": "river"
+    },
+    {
+      "country": "Timor-Leste",
+      "capital": "Dili",
+      "file": "dili.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Togo",
+      "capital": "Lomé",
+      "file": "lome.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Tonga",
+      "capital": "Nukuʻalofa",
+      "file": "nukualofa.png",
+      "environment": "island"
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "capital": "Port of Spain",
+      "file": "port-of-spain.png",
+      "environment": "harbor"
+    },
+    {
+      "country": "Tunisia",
+      "capital": "Tunis",
+      "file": "tunis.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Turkey",
+      "capital": "Ankara",
+      "file": "ankara.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Turkmenistan",
+      "capital": "Ashgabat",
+      "file": "ashgabat.png",
+      "environment": "desert"
+    },
+    {
+      "country": "Tuvalu",
+      "capital": "Funafuti",
+      "file": "funafuti.png",
+      "environment": "island"
+    },
+    {
+      "country": "Uganda",
+      "capital": "Kampala",
+      "file": "kampala.png",
+      "environment": "hills"
+    },
+    {
+      "country": "Ukraine",
+      "capital": "Kyiv",
+      "file": "kyiv.png",
+      "environment": "river"
+    },
+    {
+      "country": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "file": "abu-dhabi.png",
+      "environment": "sea"
+    },
+    {
+      "country": "United Kingdom",
+      "capital": "London",
+      "file": "london.png",
+      "environment": "river"
+    },
+    {
+      "country": "United States",
+      "capital": "Washington, D.C.",
+      "file": "washington-d-c.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Uruguay",
+      "capital": "Montevideo",
+      "file": "montevideo.png",
+      "environment": "sea"
+    },
+    {
+      "country": "Uzbekistan",
+      "capital": "Tashkent",
+      "file": "tashkent.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Vanuatu",
+      "capital": "Port Vila",
+      "file": "port-vila.png",
+      "environment": "island"
+    },
+    {
+      "country": "Vatican City",
+      "capital": "Vatican City",
+      "file": "vatican-city.png",
+      "environment": "urban"
+    },
+    {
+      "country": "Venezuela",
+      "capital": "Caracas",
+      "file": "caracas.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Vietnam",
+      "capital": "Hanoi",
+      "file": "hanoi.png",
+      "environment": "lake"
+    },
+    {
+      "country": "Yemen",
+      "capital": "Sana'a",
+      "file": "sana-a.png",
+      "environment": "mountain"
+    },
+    {
+      "country": "Zambia",
+      "capital": "Lusaka",
+      "file": "lusaka.png",
+      "environment": "plains"
+    },
+    {
+      "country": "Zimbabwe",
+      "capital": "Harare",
+      "file": "harare.png",
+      "environment": "plains"
+    }
+  ]
+}
