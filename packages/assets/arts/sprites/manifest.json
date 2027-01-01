@@ -5020,28 +5020,28 @@
           "shanghai": {
             "jing-an-temple": {
               "file": "landmarks/asia/east-asia/china/shanghai/jing-an-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 27,
+              "height": 25
             },
             "oriental-pearl-tower": {
               "file": "landmarks/asia/east-asia/china/shanghai/oriental-pearl-tower.png",
-              "width": 11,
-              "height": 42
+              "width": 13,
+              "height": 46
             },
             "shanghai-stadium": {
               "file": "landmarks/asia/east-asia/china/shanghai/shanghai-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 15
             },
             "shanghai-tower": {
               "file": "landmarks/asia/east-asia/china/shanghai/shanghai-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 16,
+              "height": 51
             },
             "yu-garden-temple": {
               "file": "landmarks/asia/east-asia/china/shanghai/yu-garden-temple.png",
-              "width": 27,
-              "height": 37
+              "width": 26,
+              "height": 18
             }
           },
           "shangqiu": {
