@@ -11342,28 +11342,28 @@
           "madrid": {
             "almudena-cathedral": {
               "file": "landmarks/europe/southern-europe/spain/madrid/almudena-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 22
             },
             "museo-del-prado": {
               "file": "landmarks/europe/southern-europe/spain/madrid/museo-del-prado.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 13
             },
             "puerta-de-alcala": {
               "file": "landmarks/europe/southern-europe/spain/madrid/puerta-de-alcala.png",
-              "width": 25,
-              "height": 22
+              "width": 27,
+              "height": 15
             },
             "royal-palace-of-madrid": {
               "file": "landmarks/europe/southern-europe/spain/madrid/royal-palace-of-madrid.png",
-              "width": 41,
-              "height": 28
+              "width": 33,
+              "height": 14
             },
             "santiago-bernabeu-stadium": {
               "file": "landmarks/europe/southern-europe/spain/madrid/santiago-bernabeu-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 13
             }
           }
         },
