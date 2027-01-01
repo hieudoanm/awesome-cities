@@ -7677,28 +7677,28 @@
           "gazipur": {
             "baitur-rauf": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/baitur-rauf.png",
-              "width": 37,
-              "height": 32
+              "width": 15,
+              "height": 8
             },
             "gazipur-central-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-central-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 16,
+              "height": 13
             },
             "gazipur-church": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-church.png",
-              "width": 19,
-              "height": 40
+              "width": 9,
+              "height": 13
             },
             "gazipur-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "masjid-al-mustafa": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/masjid-al-mustafa.png",
-              "width": 37,
-              "height": 32
+              "width": 19,
+              "height": 14
             }
           },
           "khulna": {
@@ -8792,28 +8792,28 @@
           "male": {
             "grand-friday-mosque-male": {
               "file": "landmarks/asia/southern-asia/maldives/male/grand-friday-mosque-male.png",
-              "width": 37,
-              "height": 32
+              "width": 17,
+              "height": 15
             },
             "hukuru-miskiy-mosque": {
               "file": "landmarks/asia/southern-asia/maldives/male/hukuru-miskiy-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 19,
+              "height": 13
             },
             "male-islamic-centre": {
               "file": "landmarks/asia/southern-asia/maldives/male/male-islamic-centre.png",
-              "width": 37,
-              "height": 32
+              "width": 18,
+              "height": 12
             },
             "male-national-stadium": {
               "file": "landmarks/asia/southern-asia/maldives/male/male-national-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "tsunami-monument": {
               "file": "landmarks/asia/southern-asia/maldives/male/tsunami-monument.png",
               "width": 11,
-              "height": 32
+              "height": 13
             }
           }
         },
@@ -9122,28 +9122,28 @@
           "sri-jayawardenepura-kotte": {
             "beddegana-monument": {
               "file": "landmarks/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte/beddegana-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 13,
+              "height": 9
             },
             "dipendranatha-temple": {
               "file": "landmarks/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte/dipendranatha-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 11,
+              "height": 14
             },
             "diyatha-uyana-pagoda": {
               "file": "landmarks/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte/diyatha-uyana-pagoda.png",
-              "width": 27,
-              "height": 37
+              "width": 15,
+              "height": 11
             },
             "jayawardenepura-museum": {
               "file": "landmarks/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte/jayawardenepura-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 7
             },
             "sri-lankan-parliament": {
               "file": "landmarks/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte/sri-lankan-parliament.png",
-              "width": 35,
-              "height": 28
+              "width": 25,
+              "height": 12
             }
           }
         }
