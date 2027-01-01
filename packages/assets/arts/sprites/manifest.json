@@ -8219,30 +8219,30 @@
             }
           },
           "madurai": {
-            "alagar-temple": {
-              "file": "landmarks/asia/southern-asia/india/madurai/alagar-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "gandhi-memorial-museum-madurai": {
-              "file": "landmarks/asia/southern-asia/india/madurai/gandhi-memorial-museum-madurai.png",
-              "width": 27,
-              "height": 15
-            },
-            "madurai-cathedral": {
-              "file": "landmarks/asia/southern-asia/india/madurai/madurai-cathedral.png",
-              "width": 25,
-              "height": 34
-            },
             "meenakshi-temple": {
               "file": "landmarks/asia/southern-asia/india/madurai/meenakshi-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 30,
+              "height": 41
             },
             "thirumalai-nayakkar-palace": {
               "file": "landmarks/asia/southern-asia/india/madurai/thirumalai-nayakkar-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 31,
+              "height": 30
+            },
+            "alagar-temple": {
+              "file": "landmarks/asia/southern-asia/india/madurai/alagar-temple.png",
+              "width": 32,
+              "height": 34
+            },
+            "madurai-cathedral": {
+              "file": "landmarks/asia/southern-asia/india/madurai/madurai-cathedral.png",
+              "width": 27,
+              "height": 40
+            },
+            "gandhi-memorial-museum-madurai": {
+              "file": "landmarks/asia/southern-asia/india/madurai/gandhi-memorial-museum-madurai.png",
+              "width": 33,
+              "height": 23
             }
           },
           "mumbai": {
