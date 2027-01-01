@@ -7061,28 +7061,28 @@
           "tangerang": {
             "al-azhom-grand-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/tangerang/al-azhom-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 21,
+              "width": 23
             },
             "benteng-heritage-museum": {
               "file": "landmarks/asia/southeast-asia/indonesia/tangerang/benteng-heritage-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 11,
+              "width": 23
             },
             "boen-tek-bio-temple": {
               "file": "landmarks/asia/southeast-asia/indonesia/tangerang/boen-tek-bio-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 11,
+              "width": 23
             },
             "tangerang-city-hall": {
               "file": "landmarks/asia/southeast-asia/indonesia/tangerang/tangerang-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 19,
+              "width": 31
             },
             "tangerang-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/tangerang/tangerang-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           }
         },
