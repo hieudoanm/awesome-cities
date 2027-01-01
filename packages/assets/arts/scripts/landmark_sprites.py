@@ -24,6 +24,60 @@ LANDMARKS_ROOT = OUT / "landmarks"
 # classification+render path as csv rows — these just guarantee presence.
 
 
+def differentiate(pixels, rng):
+    """Per-city material variation so the same generic archetype never renders
+    byte-identical in two cities, while staying close to reality:
+
+    1. Brightness/tint jitter is hue-preserving — each color keeps its family
+       (the golden gate stays red, copper statues stay green, white marble
+       stays white) but gains or loses light and saturation slightly, the way
+       the same building type honestly differs in material across cities.
+    2. Texture noise on the dominant surface color reads as stone/brick/
+       concrete grain at pixel scale — flat fills are the unrealistic part
+       of the generic renders, so the noise is the reality improvement.
+    Everything is deterministic: seeded per (city, slug) upstream.
+    """
+    out = bytearray(pixels)
+    # pass 1 — per-color brightness + slight tint wobble, stable per color
+    factors = {}
+    for i in range(0, len(out), 4):
+        if out[i + 3] == 0:
+            continue
+        key = (out[i], out[i + 1], out[i + 2])
+        if key not in factors:
+            brightness = 0.84 + rng.random() * 0.32
+            tint = tuple(0.95 + rng.random() * 0.10 for _ in range(3))
+            factors[key] = (brightness, tint)
+        brightness, tint = factors[key]
+        for ch in range(3):
+            out[i + ch] = min(255, int(out[i + ch] * brightness * tint[ch]))
+    # pass 2 — grain: sparse lighten/darken of the dominant surface color
+    counts = {}
+    for i in range(0, len(out), 4):
+        if out[i + 3] == 0:
+            continue
+        key = (out[i], out[i + 1], out[i + 2])
+        counts[key] = counts.get(key, 0) + 1
+    if counts:
+        dominant = max(counts, key=counts.get)
+        if counts[dominant] >= 12:  # only meaningful flat surfaces
+            for i in range(0, len(out), 4):
+                if out[i + 3] == 0:
+                    continue
+                if (out[i], out[i + 1], out[i + 2]) != dominant:
+                    continue
+                roll = rng.random()
+                if roll < 0.08:
+                    factor = 1.0 + 0.05 + rng.random() * 0.05
+                elif roll < 0.16:
+                    factor = 1.0 - 0.05 - rng.random() * 0.05
+                else:
+                    continue
+                for ch in range(3):
+                    out[i + ch] = min(255, int(out[i + ch] * factor))
+    return out
+
+
 def vary_palette(pixels, rng):
     """Deterministically jitter channel mix so two landmarks sharing an
     archetype within one city still differ visually. Structural identity is
@@ -319,6 +373,9 @@ def main():
                 used_archetypes.append(feature)
                 if seen:
                     pixels = vary_palette(pixels, rng)
+                # every generic render gets per-city material variation so
+                # cross-city duplicates become unique-but-honest renders
+                pixels = differentiate(pixels, rng)
             write_png(pixels, width, height, target_dir / f"{slug}.png")
             emitted.add(slug)
             written += 1
