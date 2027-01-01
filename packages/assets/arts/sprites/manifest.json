@@ -12327,27 +12327,27 @@
             "ermita-de-la-santa-cruz": {
               "file": "landmarks/north-america/central-america/mexico/iztapalapa/ermita-de-la-santa-cruz.png",
               "width": 19,
-              "height": 40
+              "height": 21
             },
             "estadio-neza-86": {
               "file": "landmarks/north-america/central-america/mexico/iztapalapa/estadio-neza-86.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "museo-cabeza-de-juarez": {
               "file": "landmarks/north-america/central-america/mexico/iztapalapa/museo-cabeza-de-juarez.png",
               "width": 27,
-              "height": 15
+              "height": 18
             },
             "museo-de-culturas-populares": {
               "file": "landmarks/north-america/central-america/mexico/iztapalapa/museo-de-culturas-populares.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 11
             },
             "templo-de-san-lucas": {
               "file": "landmarks/north-america/central-america/mexico/iztapalapa/templo-de-san-lucas.png",
-              "width": 19,
-              "height": 40
+              "width": 27,
+              "height": 26
             }
           },
           "leon": {
