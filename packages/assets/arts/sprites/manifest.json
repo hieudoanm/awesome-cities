@@ -10306,28 +10306,28 @@
           "budapest": {
             "buda-castle": {
               "file": "landmarks/europe/eastern-europe/hungary/budapest/buda-castle.png",
-              "width": 33,
+              "width": 37,
               "height": 26
             },
             "fisherman-s-bastion": {
               "file": "landmarks/europe/eastern-europe/hungary/budapest/fisherman-s-bastion.png",
-              "width": 33,
-              "height": 26
+              "width": 37,
+              "height": 37
             },
             "hungarian-parliament": {
               "file": "landmarks/europe/eastern-europe/hungary/budapest/hungarian-parliament.png",
-              "width": 35,
-              "height": 28
+              "width": 37,
+              "height": 32
             },
             "st-stephen-s-basilica": {
               "file": "landmarks/europe/eastern-europe/hungary/budapest/st-stephen-s-basilica.png",
-              "width": 37,
+              "width": 31,
               "height": 34
             },
             "szechenyi-chain-bridge": {
               "file": "landmarks/europe/eastern-europe/hungary/budapest/szechenyi-chain-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 37,
+              "height": 20
             }
           }
         },
