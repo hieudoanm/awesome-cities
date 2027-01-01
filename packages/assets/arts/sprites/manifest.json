@@ -7895,6 +7895,11 @@
             }
           },
           "coimbatore": {
+            "gass-forest-museum": {
+              "file": "landmarks/asia/southern-asia/india/coimbatore/gass-forest-museum.png",
+              "width": 37,
+              "height": 20
+            },
             "marudamalai-temple": {
               "file": "landmarks/asia/southern-asia/india/coimbatore/marudamalai-temple.png",
               "width": 33,
@@ -7905,20 +7910,15 @@
               "width": 29,
               "height": 38
             },
-            "voc-park-stadium": {
-              "file": "landmarks/asia/southern-asia/india/coimbatore/voc-park-stadium.png",
-              "width": 31,
-              "height": 18
-            },
-            "gass-forest-museum": {
-              "file": "landmarks/asia/southern-asia/india/coimbatore/gass-forest-museum.png",
-              "width": 37,
-              "height": 20
-            },
             "vellingiri-hill-temple": {
               "file": "landmarks/asia/southern-asia/india/coimbatore/vellingiri-hill-temple.png",
               "width": 34,
               "height": 26
+            },
+            "voc-park-stadium": {
+              "file": "landmarks/asia/southern-asia/india/coimbatore/voc-park-stadium.png",
+              "width": 31,
+              "height": 18
             }
           },
           "delhi": {
@@ -8332,25 +8332,25 @@
               "width": 25,
               "height": 35
             },
-            "pandavleni-caves": {
-              "file": "landmarks/asia/southern-asia/india/nashik/pandavleni-caves.png",
-              "width": 33,
-              "height": 20
-            },
-            "trimbakeshwar-temple": {
-              "file": "landmarks/asia/southern-asia/india/nashik/trimbakeshwar-temple.png",
-              "width": 34,
-              "height": 35
-            },
             "nashik-stadium": {
               "file": "landmarks/asia/southern-asia/india/nashik/nashik-stadium.png",
               "width": 31,
+              "height": 20
+            },
+            "pandavleni-caves": {
+              "file": "landmarks/asia/southern-asia/india/nashik/pandavleni-caves.png",
+              "width": 33,
               "height": 20
             },
             "sita-gumpha-temple": {
               "file": "landmarks/asia/southern-asia/india/nashik/sita-gumpha-temple.png",
               "width": 27,
               "height": 26
+            },
+            "trimbakeshwar-temple": {
+              "file": "landmarks/asia/southern-asia/india/nashik/trimbakeshwar-temple.png",
+              "width": 34,
+              "height": 35
             }
           },
           "navi-mumbai": {
@@ -8413,16 +8413,6 @@
               "width": 29,
               "height": 26
             },
-            "takht-sri-patna-sahib": {
-              "file": "landmarks/asia/southern-asia/india/patna/takht-sri-patna-sahib.png",
-              "width": 35,
-              "height": 30
-            },
-            "patna-museum": {
-              "file": "landmarks/asia/southern-asia/india/patna/patna-museum.png",
-              "width": 35,
-              "height": 28
-            },
             "mahavir-mandir": {
               "file": "landmarks/asia/southern-asia/india/patna/mahavir-mandir.png",
               "width": 27,
@@ -8432,6 +8422,16 @@
               "file": "landmarks/asia/southern-asia/india/patna/moin-ul-haq-stadium.png",
               "width": 31,
               "height": 20
+            },
+            "patna-museum": {
+              "file": "landmarks/asia/southern-asia/india/patna/patna-museum.png",
+              "width": 35,
+              "height": 28
+            },
+            "takht-sri-patna-sahib": {
+              "file": "landmarks/asia/southern-asia/india/patna/takht-sri-patna-sahib.png",
+              "width": 35,
+              "height": 30
             }
           },
           "pimpri-chinchwad": {
@@ -8624,25 +8624,25 @@
             }
           },
           "vadodara": {
-            "lakshmi-vilas-palace": {
-              "file": "landmarks/asia/southern-asia/india/vadodara/lakshmi-vilas-palace.png",
-              "width": 37,
-              "height": 43
-            },
             "eme-temple-vadodara": {
               "file": "landmarks/asia/southern-asia/india/vadodara/eme-temple-vadodara.png",
               "width": 27,
               "height": 30
             },
-            "sayaji-baug-museum": {
-              "file": "landmarks/asia/southern-asia/india/vadodara/sayaji-baug-museum.png",
-              "width": 29,
-              "height": 28
-            },
             "kirti-mandir-vadodara": {
               "file": "landmarks/asia/southern-asia/india/vadodara/kirti-mandir-vadodara.png",
               "width": 27,
               "height": 36
+            },
+            "lakshmi-vilas-palace": {
+              "file": "landmarks/asia/southern-asia/india/vadodara/lakshmi-vilas-palace.png",
+              "width": 37,
+              "height": 43
+            },
+            "sayaji-baug-museum": {
+              "file": "landmarks/asia/southern-asia/india/vadodara/sayaji-baug-museum.png",
+              "width": 29,
+              "height": 28
             },
             "vadodara-international-stadium": {
               "file": "landmarks/asia/southern-asia/india/vadodara/vadodara-international-stadium.png",
@@ -8877,28 +8877,28 @@
           "faisalabad": {
             "clock-tower-faisalabad": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/clock-tower-faisalabad.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 16
             },
             "gumti-water-fountain": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/gumti-water-fountain.png",
-              "width": 11,
-              "height": 32
+              "width": 7,
+              "height": 10
             },
             "iqbal-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/iqbal-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "lyallpur-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/lyallpur-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 7
             },
             "st-thomas-church-faisalabad": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/st-thomas-church-faisalabad.png",
-              "width": 19,
-              "height": 40
+              "width": 10,
+              "height": 13
             }
           },
           "gujranwala": {
@@ -8931,28 +8931,28 @@
           "islamabad": {
             "faisal-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/faisal-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 27,
+              "height": 24
             },
             "jinnah-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/jinnah-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "lok-virsa-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/lok-virsa-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 9
             },
             "margalla-hills-pavilion": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/margalla-hills-pavilion.png",
-              "width": 27,
-              "height": 37
+              "width": 17,
+              "height": 10
             },
             "pakistan-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/pakistan-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 13,
+              "height": 15
             }
           },
           "karachi": {
@@ -9010,30 +9010,30 @@
             }
           },
           "multan": {
+            "ghanta-ghar-multan": {
+              "file": "landmarks/asia/southern-asia/pakistan/multan/ghanta-ghar-multan.png",
+              "width": 5,
+              "height": 17
+            },
             "multan-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/multan-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "multan-fort-ruins": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/multan-fort-ruins.png",
-              "width": 11,
-              "height": 32
+              "width": 20,
+              "height": 10
             },
             "shah-rukn-e-alam-tomb": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/shah-rukn-e-alam-tomb.png",
-              "width": 11,
-              "height": 32
+              "width": 16,
+              "height": 18
             },
             "shrine-of-bahauddin-zakariya": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/shrine-of-bahauddin-zakariya.png",
-              "width": 31,
-              "height": 27
-            },
-            "tomb-of-shah-rukn-e-alam": {
-              "file": "landmarks/asia/southern-asia/pakistan/multan/tomb-of-shah-rukn-e-alam.png",
               "width": 11,
-              "height": 32
+              "height": 14
             }
           },
           "peshawar": {
@@ -9091,30 +9091,30 @@
             }
           },
           "rawalpindi": {
-            "army-museum-rawalpindi": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/army-museum-rawalpindi.png",
-              "width": 27,
-              "height": 15
-            },
             "ayub-national-park-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/ayub-national-park-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 7,
+              "height": 14
+            },
+            "railway-station-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/railway-station-rawalpindi.png",
+              "width": 21,
+              "height": 11
             },
             "rawalpindi-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/rawalpindi-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "sarafa-bazaar-gate": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/sarafa-bazaar-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 10,
+              "height": 8
             },
             "st-paul-s-church-rawalpindi": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/st-paul-s-church-rawalpindi.png",
-              "width": 19,
-              "height": 40
+              "width": 12,
+              "height": 14
             }
           }
         },
