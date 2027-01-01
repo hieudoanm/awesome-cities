@@ -7536,28 +7536,28 @@
           "hue": {
             "hue-cathedral": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-cathedral.png",
-              "width": 25,
-              "height": 34
+              "height": 22,
+              "width": 19
             },
             "hue-imperial-citadel": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-imperial-citadel.png",
-              "width": 39,
-              "height": 17
+              "height": 22,
+              "width": 29
             },
             "hue-museum-of-royal-fine-arts": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-museum-of-royal-fine-arts.png",
-              "width": 27,
-              "height": 15
+              "height": 15,
+              "width": 29
             },
             "thien-mu-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/thien-mu-pagoda.png",
-              "width": 15,
-              "height": 31
+              "height": 31,
+              "width": 13
             },
             "truong-tien-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/truong-tien-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 10,
+              "width": 32
             }
           }
         }
