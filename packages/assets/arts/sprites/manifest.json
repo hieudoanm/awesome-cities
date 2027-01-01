@@ -11516,28 +11516,28 @@
           "hamburg": {
             "elbphilharmonie": {
               "file": "landmarks/europe/western-europe/germany/hamburg/elbphilharmonie.png",
-              "width": 39,
-              "height": 23
+              "width": 27,
+              "height": 17
             },
             "hamburg-city-hall": {
               "file": "landmarks/europe/western-europe/germany/hamburg/hamburg-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 27,
+              "height": 27
             },
             "heinrich-hertz-tower": {
               "file": "landmarks/europe/western-europe/germany/hamburg/heinrich-hertz-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 7,
+              "height": 39
             },
             "st-michaelis-church": {
               "file": "landmarks/europe/western-europe/germany/hamburg/st-michaelis-church.png",
-              "width": 19,
-              "height": 40
+              "width": 17,
+              "height": 31
             },
             "volksparkstadion": {
               "file": "landmarks/europe/western-europe/germany/hamburg/volksparkstadion.png",
-              "width": 44,
-              "height": 27
+              "width": 29,
+              "height": 12
             }
           },
           "munich": {
