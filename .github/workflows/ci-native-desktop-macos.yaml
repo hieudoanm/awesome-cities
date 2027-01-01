@@ -39,41 +39,10 @@ jobs:
         run: swift --version
 
       - name: Shell and Python syntax
-        run: |
-          for f in scripts/*.sh packages/apps/native/desktop/macos/scripts/*.sh; do
-            bash -n "$f" && echo "ok: $f"
-          done
-          python3 -m py_compile packages/data/scripts/*.py
+        run: scripts/check-syntax.sh
 
       - name: Validate CSV data
-        working-directory: packages/data
-        run: |
-          python3 - <<'PY'
-          import csv
-          from pathlib import Path
-
-          root = Path.cwd()
-          countries = list(csv.DictReader((root / 'csv/countries.csv').open(newline='', encoding='utf-8')))
-          cities = list(csv.DictReader((root / 'csv/cities.csv').open(newline='', encoding='utf-8')))
-          provinces = list(csv.DictReader((root / 'csv/provinces_states.csv').open(newline='', encoding='utf-8')))
-          country_codes = {row['code'] for row in countries}
-          province_keys = {(row['name'], row['country_code']) for row in provinces}
-          missing = {
-              (row['province_state'], row['country_code'])
-              for row in cities
-              if row['province_state']
-          } - province_keys
-
-          assert len(countries) == 195, len(countries)
-          assert len({row['id'] for row in countries}) == len(countries)
-          assert len({row['id'] for row in cities}) == len(cities)
-          assert len({row['id'] for row in provinces}) == len(provinces)
-          assert all(row['country_code'] in country_codes for row in cities)
-          assert all(row['country_code'] in country_codes for row in provinces)
-          assert {row['country_code'] for row in provinces} == country_codes
-          assert not missing, sorted(missing)
-          print(f'validated {len(countries)} countries, {len(cities)} cities, {len(provinces)} provinces/states')
-          PY
+        run: python3 packages/data/scripts/validate_csv.py
 
       - name: Run unit tests
         working-directory: packages/apps/native/desktop/macos
@@ -84,33 +53,10 @@ jobs:
         run: make build
 
       - name: Verify bundle
-        run: |
-          app="packages/apps/native/desktop/macos/build/AwesomeCities.app"
-          test -x "$app/Contents/MacOS/AwesomeCities"
-          archs=$(lipo -archs "$app/Contents/MacOS/AwesomeCities")
-          echo "binary architectures: $archs"
-          echo "$archs" | grep -q x86_64
-          echo "$archs" | grep -q arm64
-          test -f "$app/Contents/Resources/countries.csv"
-          test -f "$app/Contents/Resources/cities.csv"
-          test -f "$app/Contents/Resources/provinces_states.csv"
-          test -f "$app/Contents/Resources/cities/manifest.json"
-          test -f "$app/Contents/Resources/cities/europe/northern-europe/united-kingdom/london.png"
-          expected_pngs=$(find packages/assets/arts/cities -name '*.png' | wc -l | tr -d ' ')
-          bundled_pngs=$(find "$app/Contents/Resources/cities" -name '*.png' | wc -l | tr -d ' ')
-          test "$bundled_pngs" = "$expected_pngs"
-          plutil -lint "$app/Contents/Info.plist"
-          codesign --verify --deep --strict "$app" 2>&1 || true
+        run: packages/apps/native/desktop/macos/scripts/verify-bundle.sh
 
       - name: Package zip and DMG
-        working-directory: packages/apps/native/desktop/macos
-        run: |
-          make package
-          test -s dist/AwesomeCities-macos.zip
-          test -s dist/AwesomeCities-macos.zip.sha256
-          test -s dist/AwesomeCities-macos.dmg
-          test -s dist/AwesomeCities-macos.dmg.sha256
-          ls -lh dist/
+        run: packages/apps/native/desktop/macos/scripts/verify-dist.sh
 
       - name: Upload app artifact
         uses: actions/upload-artifact@v7.0.2
