@@ -9,9 +9,10 @@ recurring maintenance duties that keep the project healthy.
 
 Before tagging any release, on a real machine:
 
-1. fresh install from the zip into `/Applications`
+1. fresh install from the DMG into `/Applications`
 2. launch → skyline appears, crisp at the host scale factor
-3. click → picker opens; switch city; quit; relaunch → selection persists
+3. open the picker with Choose City…/⌘F; search and switch city; quit; relaunch
+   → selection persists
 4. toggle launch-at-login on/off and verify state is honored
 
 ## Dependency cadence
@@ -30,5 +31,5 @@ invariant.
 
 ## Incident surface
 
-Essentially one: a bad release zip. Recovery is re-releasing — there is no user
-data to protect or corrupt (settings are two UserDefaults keys).
+Essentially one: a bad release artifact. Recovery is re-releasing — there is no
+user data to protect or corrupt (settings are two UserDefaults keys).

@@ -6,6 +6,8 @@ Awesome Cities: a native macOS menu-bar app for pixel art.
 
 - `packages/apps/native/desktop/macos` — native macOS menu-bar app (Swift/Xcode)
 - `packages/assets/arts` — pixel-art source assets
+- `packages/data/csv` — canonical CSV corpus; `packages/data` — uv
+  project/scripts/tests
 - `packages/landing` — static landing site → GitHub Pages
 - `docs` — product/engineering notes
 - `scripts` — install / release helpers
@@ -16,6 +18,12 @@ Awesome Cities: a native macOS menu-bar app for pixel art.
 pnpm install         # installs husky hooks
 pnpm lint            # turbo task fan-out (no-op until packages exist)
 scripts/install-local.sh   # build + install the macOS app via xcodebuild
+
+# data package
+uv run --directory packages/data pytest
+uv run --directory packages/data ruff check .
+uv run --project packages/data python packages/data/scripts/export_readme.py
+uv run --project packages/data python packages/data/scripts/generate_provinces_states.py
 ```
 
 ## Conventions

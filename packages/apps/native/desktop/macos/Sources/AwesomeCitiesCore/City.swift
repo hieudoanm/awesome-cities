@@ -6,6 +6,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
     public let file: String
     public let environment: String
     public let continent: String
+    public let region: String
     public let code: String
     public let lat: Double?
     public let lon: Double?
@@ -16,6 +17,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         file: String,
         environment: String,
         continent: String = "Unspecified",
+        region: String = "",
         code: String = "",
         lat: Double? = nil,
         lon: Double? = nil
@@ -25,6 +27,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         self.file = file
         self.environment = environment
         self.continent = continent
+        self.region = region
         self.code = code
         self.lat = lat
         self.lon = lon
@@ -46,6 +49,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         case file
         case environment
         case continent
+        case region
         case code
         case lat
         case lon
@@ -58,6 +62,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         file = try container.decode(String.self, forKey: .file)
         environment = try container.decode(String.self, forKey: .environment)
         continent = try container.decodeIfPresent(String.self, forKey: .continent) ?? "Unspecified"
+        region = try container.decodeIfPresent(String.self, forKey: .region) ?? ""
         code = try container.decodeIfPresent(String.self, forKey: .code) ?? ""
         lat = try container.decodeIfPresent(Double.self, forKey: .lat)
         lon = try container.decodeIfPresent(Double.self, forKey: .lon)

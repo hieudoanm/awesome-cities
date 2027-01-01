@@ -73,6 +73,7 @@ public final class CityStore {
                 file: city.file,
                 environment: city.environment,
                 continent: record.continent,
+                region: record.region,
                 code: record.code,
                 lat: city.lat,
                 lon: city.lon
@@ -105,6 +106,7 @@ public final class CityStore {
         }
         return sourcePackagesURL(fileManager: fileManager)
             .appendingPathComponent("data", isDirectory: true)
+            .appendingPathComponent("csv", isDirectory: true)
             .appendingPathComponent("countries.csv")
             .standardizedFileURL
     }

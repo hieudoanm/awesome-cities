@@ -4,12 +4,10 @@ Pure stdlib: PNGs are decoded with zlib + manual un-filtering so the suite
 itself honors the zero-dependency rule it protects.
 """
 
-import hashlib
 import re
 import struct
-import subprocess
-import sys
 import zlib
+from functools import cache
 from pathlib import Path
 
 ARTS = Path(__file__).resolve().parent.parent
@@ -19,6 +17,7 @@ GENERATOR = ARTS / "generate_capitals.py"
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\.png$")
 
 
+@cache
 def read_png(path):
     """Decode a color-type-6, bit-depth-8 PNG with stdlib only.
 
@@ -93,12 +92,17 @@ def test_transparent_silhouette():
         w, h, rgba = read_png(f)
         alphas = rgba[3::4]
         assert all(a in (0, 255) for a in alphas), f"{f.name}: intermediate alpha"
-        assert alphas[0] == 0 and alphas[w - 1] == 0, f"{f.name}: top corners not transparent"
+        assert alphas[0] == 0 and alphas[w - 1] == 0, (
+            f"{f.name}: top corners not transparent"
+        )
         assert any(a == 0 for a in alphas), f"{f.name}: nothing transparent"
         stride = w * 4
         bottom = rgba[(h - 1) * stride + 3 : h * stride : 4]
         coverage = sum(1 for a in bottom if a == 255) / w
-        assert coverage >= 0.5, f"{f.name}: bottom-row coverage {coverage:.0%}, buildings must touch the bottom"
+        assert coverage >= 0.5, (
+            f"{f.name}: bottom-row coverage {coverage:.0%}, "
+            "buildings must touch the bottom"
+        )
 
 
 def test_slug_naming():
@@ -116,7 +120,9 @@ def test_nested_layout():
         rel = f.relative_to(CITIES)
         assert len(rel.parts) == 4, f"{rel}: expected continent/region/country/city.png"
         for part in rel.parts[:-1]:
-            assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", part), f"{rel}: non-slug directory {part}"
+            assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", part), (
+                f"{rel}: non-slug directory {part}"
+            )
     import importlib.util
 
     spec = importlib.util.spec_from_file_location("gen", GENERATOR)
@@ -138,31 +144,14 @@ def test_nested_layout():
 
 
 def test_corpus_size_matches_cities_csv():
-    """One scene per row in packages/data/cities.csv."""
-    csv_path = ARTS.parent.parent / "data" / "cities.csv"
+    """One scene per row in packages/data/csv/cities.csv."""
+    csv_path = ARTS.parent.parent / "data" / "csv" / "cities.csv"
     rows = csv_path.read_text().strip().splitlines()
     expected = len(rows) - 1  # header
     files = png_files()
-    assert len(files) == expected, f"{len(files)} scenes, expected {expected} from cities.csv"
-
-
-def test_deterministic_regeneration(tmp_path):
-    """Re-rendering a capital reproduces the committed bytes exactly."""
-    import json
-
-    manifest = json.loads((CITIES / "manifest.json").read_text())
-    entry = manifest["capitals"][0]
-    slug = entry["file"]
-    target = CITIES / slug
-    before = hashlib.sha256(target.read_bytes()).hexdigest()
-    subprocess.run(
-        [sys.executable, str(GENERATOR), "--only", entry["capital"], "--force"],
-        check=True,
-        capture_output=True,
-        cwd=ARTS,
+    assert len(files) == expected, (
+        f"{len(files)} scenes, expected {expected} from cities.csv"
     )
-    after = hashlib.sha256(target.read_bytes()).hexdigest()
-    assert before == after, f"{slug}: regeneration not byte-identical"
 
 
 def test_manifest_consistency():

@@ -11,7 +11,7 @@
 │   └─ SettingsStore         (UserDefaults)   │
 ├─────────────────────────────────────────────┤
 │ bundled assets                              │
-│   cities/*.png  →  asset catalog            │
+│   cities/**.png + manifest.json  →  catalog │
 ├─────────────────────────────────────────────┤
 │ packages/assets/arts (build-time only)      │
 │   draw_awesome_cities.py / generate_capitals.py  │
@@ -33,6 +33,6 @@
 
 ## Asset flow
 
-Generator (Python, stdlib) → `cities/*.png` (committed, deterministic) → copied
-into the app bundle at build time → cataloged at runtime by scanning the bundle
-resource directory.
+Generator (Python, stdlib) → nested `cities/**.png` plus `manifest.json`
+(committed, deterministic) → copied into the app bundle at build time →
+cataloged at runtime from the manifest and bundled metadata.

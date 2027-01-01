@@ -9,14 +9,14 @@ the collection.
 
 The aesthetic is the product. Every asset obeys the same discipline that the
 generators in `packages/assets/arts` already implement: integer coordinates
-only, opaque RGBA, no anti-aliasing, no scaling artifacts. What the user sees is
-exactly what was authored, pixel for pixel.
+only, transparent-background RGBA silhouettes, no anti-aliasing, and no scaling
+artifacts. What the user sees is exactly what was authored, pixel for pixel.
 
 ## Scope
 
 - Native macOS menu-bar (`NSStatusItem`) app written in Swift/AppKit
-- A bundled collection of 180×60 pixel-art city skylines — currently ~196 world
-  capitals in `packages/assets/arts/cities/`
+- A bundled collection of 180×60 pixel-art city skylines — 1,024 cities across
+  195 countries in `packages/assets/arts/cities/`
 - A generator pipeline (stdlib-only Python) that authors new scenes
   deterministically — no image editor, no external art dependencies
 - Fully offline: no network access, no telemetry, no accounts

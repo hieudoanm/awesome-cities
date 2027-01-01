@@ -1,8 +1,8 @@
 import AppKit
 
 /// The Touch Bar shows only what concerns the current city: a leading weather
-/// item and the selected city's skyline with its name. The all-cities strip
-/// lives on screen in the bottom bar instead.
+/// item and the selected city's skyline with its name. The persistent bottom
+/// bar follows the same single-city contract.
 @MainActor
 public final class TouchBarController: NSObject, NSTouchBarDelegate {
     private var cachedTouchBar: NSTouchBar?

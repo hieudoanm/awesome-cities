@@ -11,12 +11,14 @@ import subprocess
 from collections import defaultdict
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent
+DATA = Path(__file__).resolve().parent.parent
+CSV_DIR = DATA / "csv"
 ROOT = DATA.parent.parent
 
 
 def load(name):
-    rows = list(csv.reader(open(DATA / name, encoding="utf-8")))
+    with open(CSV_DIR / name, encoding="utf-8") as handle:
+        rows = list(csv.reader(handle))
     return rows[0], [r for r in rows[1:] if r and any(r)]
 
 
@@ -63,13 +65,22 @@ def markdown_table(headers, rows, right_aligned=()):
         cells = []
         for index, cell in enumerate(row):
             value = str(cell)
-            cells.append(value.rjust(widths[index]) if index in right_aligned else value.ljust(widths[index]))
+            cells.append(
+                value.rjust(widths[index])
+                if index in right_aligned
+                else value.ljust(widths[index])
+            )
         return "| " + " | ".join(cells) + " |"
 
     separator = []
     for index, width in enumerate(widths):
-        separator.append(("-" * (width - 1) + ":") if index in right_aligned else "-" * width)
-    return "\n".join([format_row(headers), "| " + " | ".join(separator) + " |"] + [format_row(row) for row in rows])
+        separator.append(
+            ("-" * (width - 1) + ":") if index in right_aligned else "-" * width
+        )
+    return "\n".join(
+        [format_row(headers), "| " + " | ".join(separator) + " |"]
+        + [format_row(row) for row in rows]
+    )
 
 
 # stats
@@ -138,7 +149,7 @@ pixel-art skylines and a native macOS explorer app.
 ## Overview
 
 Awesome Cities combines three complementary artifacts. **The corpus** in
-`packages/data/` is structured CSV data: {n_countries} countries with UN-style
+`packages/data/csv/` is structured CSV data: {n_countries} countries with UN-style
 regions and {n_cities} cities keyed to them. **The art collection** in
 `packages/assets/arts/` holds a pixel-art skyline for every city in the
 corpus, generated deterministically in code — never drawn in an editor —
@@ -157,7 +168,8 @@ art collection keys off the same slugs.
 
 ## Download the app
 
-The macOS explorer is distributed as a zipped `.app` on
+The macOS explorer is distributed as a DMG installer (with a zipped `.app`
+also available) on
 [GitHub Releases](https://github.com/hieudoanm/awesome-cities/releases) —
 early builds are unsigned, so right-click → Open on first launch. The landing
 site at [hieudoanm.github.io/awesome-cities](https://hieudoanm.github.io/awesome-cities/)
@@ -173,8 +185,8 @@ curl -fsSL https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/scr
 
 ## City directory
 
-The full directory below is generated from `packages/data/cities.csv` and
-`packages/data/countries.csv` — do not edit it by hand. Capitals are tagged
+The full directory below is generated from `packages/data/csv/cities.csv` and
+`packages/data/csv/countries.csv` — do not edit it by hand. Capitals are tagged
 `· capital`.
 
 {city_sections}
@@ -193,15 +205,29 @@ A city belongs in the corpus when it:
 
 ## Data & attribution
 
-- `packages/data/countries.csv` — country, capital, continent, region
-- `packages/data/cities.csv` — the city corpus; slugs are stable identifiers
-- `packages/data/provinces_states.csv` — first-level administrative divisions;
+- `packages/data/csv/countries.csv` — country, capital, continent, region
+- `packages/data/csv/cities.csv` — the city corpus; slugs are stable identifiers
+- `packages/data/csv/provinces_states.csv` — first-level administrative divisions;
   incorporates data from the [Countries States Cities Database](https://github.com/dr5hn/countries-states-cities-database),
   used under the [ODC Open Database License (ODbL-1.0)](https://github.com/dr5hn/countries-states-cities-database/blob/master/LICENSE)
   at upstream commit `67ca9cb2f4fbf6d78f632bc3f2a11e3847d3133c`
 - City population ranking beyond the curated capitals and majors uses the
   [GeoNames](https://www.geonames.org/) geographical database, licensed
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- `packages/data/csv/landmarks.csv` — up to five notable places per city,
+  fetched from the [English Wikipedia](https://en.wikipedia.org/) API
+  (geosearch candidates merged with human-curated landmark categories and,
+  for dense cities, links from the city article itself), filtered to places
+  and ranked by Wikipedia sitelink count. Cities with thin Wikipedia coverage
+  are topped up with named tourism/historic features from
+  [OpenStreetMap](https://www.openstreetmap.org/) via the Overpass API.
+  Wikipedia content is licensed
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); OpenStreetMap
+  data is available under the
+  [Open Database License (ODbL)](https://www.openstreetmap.org/copyright) —
+  © OpenStreetMap contributors. Regenerate with
+  `uv run --project packages/data python packages/data/scripts/fetch_landmarks.py`
+  and `uv run --project packages/data python packages/data/scripts/topup_landmarks_osm.py`
 - Pixel-art scenes are original works generated by the pipeline in
   `packages/assets/arts/` — no third-party artwork
 
@@ -209,7 +235,8 @@ A city belongs in the corpus when it:
 
 Awesome Cities is maintained by [@hieudoanm](https://github.com/hieudoanm).
 The README is a generated artifact — edit the CSVs or
-`packages/data/export_readme.py` and regenerate. MIT licensed.
+`packages/data/scripts/export_readme.py` and regenerate with
+`uv run --project packages/data python packages/data/scripts/export_readme.py`. MIT licensed.
 """
 
 (ROOT / "README.md").write_text(readme)

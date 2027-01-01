@@ -10,3 +10,9 @@ pkg/
 test-results/
 playwright-report/
 screenshots/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+.build/
+build/

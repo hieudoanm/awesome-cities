@@ -4,13 +4,17 @@ BUILD_DIR := build
 APP := $(BUILD_DIR)/$(APP_NAME).app
 RESOURCES := $(APP)/Contents/Resources
 CITY_ART := $(ROOT)/packages/assets/arts/cities
-DATA_DIR := $(ROOT)/packages/data
+DATA_DIR := $(ROOT)/packages/data/csv
 COUNTRIES_CSV := $(DATA_DIR)/countries.csv
 CITIES_CSV := $(DATA_DIR)/cities.csv
 PROVINCES_STATES_CSV := $(DATA_DIR)/provinces_states.csv
 ICON_ICNS := Resources/AwesomeCities.icns
+DIST_DIR := dist
+ZIP := $(DIST_DIR)/$(APP_NAME)-macos.zip
+DMG := $(DIST_DIR)/$(APP_NAME)-macos.dmg
+DMG_STAGING := $(DIST_DIR)/dmg-staging
 
-.PHONY: build run clean art check test
+.PHONY: build run clean art check test package zip dmg
 
 build: check
 	swift build -c release
@@ -40,8 +44,33 @@ art:
 test:
 	swift test
 
+package: zip dmg
+
+zip: build
+	mkdir -p "$(DIST_DIR)"
+	rm -f "$(ZIP)"
+	ditto -c -k --sequesterRsrc --keepParent "$(APP)" "$(ZIP)"
+	shasum -a 256 "$(ZIP)" > "$(ZIP).sha256"
+
+dmg: build
+	rm -rf "$(DMG_STAGING)"
+	mkdir -p "$(DMG_STAGING)"
+	rm -f "$(DMG)"
+	cp -R "$(APP)" "$(DMG_STAGING)/"
+	ln -s /Applications "$(DMG_STAGING)/Applications"
+	@if diskutil image create from --help >/dev/null 2>&1; then \
+		diskutil image create from --format UDZO --volumeName "$(APP_NAME)" \
+			"$(DMG_STAGING)" "$(DMG)" >/dev/null 2>&1; \
+	else \
+		hdiutil create -volname "$(APP_NAME)" -srcfolder "$(DMG_STAGING)" \
+			-ov -format UDZO "$(DMG)" >/dev/null; \
+	fi
+	rm -rf "$(DMG_STAGING)"
+	shasum -a 256 "$(DMG)" > "$(DMG).sha256"
+	@echo "packaged $(ZIP) and $(DMG)"
+
 run: build
 	open "$(APP)"
 
 clean:
-	rm -rf .build build
+	rm -rf .build build dist

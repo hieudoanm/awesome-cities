@@ -5,20 +5,23 @@ contracts that the shell, assets, and pipeline must honor.
 
 ## Generator contract
 
-`generate_capitals.py` and `draw_awesome_cities.py` must satisfy:
+`generate_capitals.py` must satisfy (`draw_awesome_cities.py` is a standalone
+historical scene outside the bundled corpus):
 
-1. **Determinism** — identical inputs produce byte-identical PNGs. Any random
-   ness is seeded explicitly per scene, never from wall-clock or system entropy.
+1. **Determinism** — identical inputs produce byte-identical PNGs. Any
+   randomness is seeded explicitly per scene, never from wall-clock or system
+   entropy.
 2. **Stdlib-only** — imports limited to the Python 3 standard library; PNG
    encoding is hand-rolled via `struct` + `zlib` as in the current scripts.
 3. **Invariants** — output obeys every rule in `05-data-model.md` (180×60,
-   opaque, integer coords).
+   transparent-background silhouette, integer coords).
 4. **Idempotence** — re-running the generator over an up-to-date `cities/` tree
    is a no-op diff.
-5. **Corpus-driven** — the render plan derives from `packages/data/cities.csv`
-   joined to `countries.csv`; adding a city to the CSV is sufficient to produce
-   its scene. Non-capital landmark selection must come from the region feature
-   palettes, seeded per city, never from wall-clock randomness.
+5. **Corpus-driven** — the render plan derives from
+   `packages/data/csv/cities.csv` joined to `countries.csv`; adding a city to
+   the CSV is sufficient to produce its scene. Non-capital landmark selection
+   must come from the region feature palettes, seeded per city, never from
+   wall-clock randomness.
 
 ## Shell ↔ asset catalog contract
 
@@ -29,8 +32,8 @@ protocol SceneCatalog {
 }
 ```
 
-- The catalog is populated by scanning bundle resources; missing or corrupt PNGs
-  are skipped, never fatal.
+- The catalog is populated from `manifest.json`; missing or corrupt PNGs are
+  surfaced as load errors or empty artwork rather than fatal errors.
 - `image(for:)` returns images configured for nearest-neighbor scaling
   (interpolation disabled) — callers must not re-enable smoothing.
 

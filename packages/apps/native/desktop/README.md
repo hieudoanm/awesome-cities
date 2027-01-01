@@ -2,16 +2,16 @@
 
 Native desktop applications in the Awesome Cities family.
 
-| Path                 | Application                                                  |
-| -------------------- | ------------------------------------------------------------ |
-| [`macos/`](./macos/) | **AwesomeCities** — macOS city explorer with Touch Bar strip |
+| Path                 | Application                                            |
+| -------------------- | ------------------------------------------------------ |
+| [`macos/`](./macos/) | **AwesomeCities** — macOS city explorer with Touch Bar |
 
 ## AwesomeCities (macOS)
 
-A small windowed AppKit app for exploring the corpus: a scrollable strip of
-pixel-art city skylines in the Touch Bar (or in-window on Macs without one),
-continent and city pickers, and a detail pane rendering the selected scene
-nearest-neighbor with its country metadata.
+A small windowed AppKit app for exploring the corpus: a separate searchable city
+picker with continent filtering, a detail pane rendering the selected scene
+nearest-neighbor with its country metadata, and current-city-only Touch Bar and
+bottom-bar presentations.
 
 Key facts from the implementation:
 
@@ -21,8 +21,9 @@ Key facts from the implementation:
   renderer, CSV decoding). XCTest suite in `Tests/AwesomeCitiesCoreTests`.
 - **Bundling is a Makefile, not Xcode** — `make build` compiles the release
   binary with `swift build`, assembles `build/AwesomeCities.app` by hand
-  (binary, `Info.plist`, `countries.csv`, the full `cities/` art tree, the
-  `.icns`), and adhoc-signs it. `make run` builds and launches.
+  (binary, `Info.plist`, CSV metadata, the full `cities/` art tree, the
+  `.icns`), and adhoc-signs it. `make package` creates distributable zip and DMG
+  artifacts with checksums. `make run` builds and launches.
 - **Offline by construction** — `CityStore` reads only bundle resources (with a
   source-tree fallback for `swift run`); no network, accounts, or telemetry.
 - **macOS 13+**, Apple Silicon and Intel.

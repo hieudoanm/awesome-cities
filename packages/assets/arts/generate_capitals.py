@@ -5,13 +5,14 @@ The renderer uses only integer coordinates and nearest-neighbor pixels. Each out
 a transparent-background RGBA PNG: the skyline silhouette touches the bottom edge and
 everything behind the buildings stays fully transparent.
 """
-from pathlib import Path
+
 import argparse
 import json
 import random
 import struct
 import unicodedata
 import zlib
+from pathlib import Path
 
 W, H = 180, 60
 BASE_Y = H - 1  # buildings touch the bottom edge; no ground strip
@@ -55,14 +56,17 @@ class Canvas:
         self.pixels = bytearray(W * H * 4)
 
     def set(self, x, y, color):
-        x = int(round(x)); y = int(round(y))
+        x = int(round(x))
+        y = int(round(y))
         if 0 <= x < W and 0 <= y < H:
             i = (y * W + x) * 4
-            self.pixels[i:i+4] = bytes(color)
+            self.pixels[i : i + 4] = bytes(color)
 
     def line(self, x0, y0, x1, y1, color):
-        x0 = int(round(x0)); y0 = int(round(y0))
-        x1 = int(round(x1)); y1 = int(round(y1))
+        x0 = int(round(x0))
+        y0 = int(round(y0))
+        x1 = int(round(x1))
+        y1 = int(round(y1))
         dx = abs(x1 - x0)
         sx = 1 if x0 < x1 else -1
         dy = -abs(y1 - y0)
@@ -109,63 +113,161 @@ class Canvas:
                     self.set(x, y, color)
 
     def circle(self, cx, cy, r, color):
-        x = int(r); y = 0; err = 0
+        x = int(r)
+        y = 0
+        err = 0
         while x >= y:
-            for px, py in [(x,y),(y,x),(-y,x),(-x,y),(-x,-y),(-y,-x),(y,-x),(x,-y)]:
+            for px, py in [
+                (x, y),
+                (y, x),
+                (-y, x),
+                (-x, y),
+                (-x, -y),
+                (-y, -x),
+                (y, -x),
+                (x, -y),
+            ]:
                 self.set(cx + px, cy + py, color)
             y += 1
             if err <= 0:
-                err += 2*y + 1
+                err += 2 * y + 1
             if err > 0:
                 x -= 1
-                err -= 2*x + 1
+                err -= 2 * x + 1
 
     def fill_circle(self, cx, cy, r, color):
         for y in range(-int(r), int(r) + 1):
-            span = int((r*r - y*y) ** 0.5)
+            span = int((r * r - y * y) ** 0.5)
             self.line(cx - span, cy + y, cx + span, cy + y, color)
 
     def fill_ellipse(self, cx, cy, rx, ry, color):
         for yy in range(-ry, ry + 1):
             if ry:
-                span = int(rx * ((1 - (yy/ry) ** 2) ** 0.5))
+                span = int(rx * ((1 - (yy / ry) ** 2) ** 0.5))
                 self.line(cx - span, cy + yy, cx + span, cy + yy, color)
 
     def write_png(self, path):
-        raw = b''.join(b'\x00' + self.pixels[y*W*4:(y+1)*W*4] for y in range(H))
+        raw = b"".join(
+            b"\x00" + self.pixels[y * W * 4 : (y + 1) * W * 4] for y in range(H)
+        )
+
         def chunk(tag, payload):
-            return struct.pack('>I', len(payload)) + tag + payload + struct.pack('>I', zlib.crc32(tag + payload) & 0xffffffff)
-        png = b'\x89PNG\r\n\x1a\n'
-        png += chunk(b'IHDR', struct.pack('>IIBBBBB', W, H, 8, 6, 0, 0, 0))
-        png += chunk(b'IDAT', zlib.compress(raw, 9))
-        png += chunk(b'IEND', b'')
+            return (
+                struct.pack(">I", len(payload))
+                + tag
+                + payload
+                + struct.pack(">I", zlib.crc32(tag + payload) & 0xFFFFFFFF)
+            )
+
+        png = b"\x89PNG\r\n\x1a\n"
+        png += chunk(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 6, 0, 0, 0))
+        png += chunk(b"IDAT", zlib.compress(raw, 9))
+        png += chunk(b"IEND", b"")
         Path(path).write_bytes(png)
 
 
 def slugify(name):
-    normalized = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode('ascii')
+    normalized = (
+        unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    )
     out = []
     dash = False
     for ch in normalized.lower():
         if ch.isalnum():
-            out.append(ch); dash = False
+            out.append(ch)
+            dash = False
         elif not dash:
-            out.append('-'); dash = True
-    return ''.join(out).strip('-')
-
-
+            out.append("-")
+            dash = True
+    return "".join(out).strip("-")
 
 
 def building_colors(env):
-    if env in {'desert', 'savanna'}:
-        return [rgb(191, 155, 99), rgb(174, 138, 91), rgb(207, 174, 116)]
-    if env in {'mountain', 'snow'}:
-        return [rgb(133, 153, 159), rgb(154, 170, 173), rgb(111, 136, 145)]
-    return [rgb(103, 137, 157), rgb(126, 153, 169), rgb(91, 121, 147)]
+    if env in {"desert", "savanna", "dry"}:
+        return [
+            rgb(191, 155, 99),
+            rgb(174, 138, 91),
+            rgb(207, 174, 116),
+            rgb(154, 112, 78),
+        ]
+    if env in {"mountain", "snow"}:
+        return [
+            rgb(133, 153, 159),
+            rgb(154, 170, 173),
+            rgb(111, 136, 145),
+            rgb(184, 194, 194),
+        ]
+    if env in {"tropical", "island", "forest"}:
+        return [
+            rgb(91, 137, 132),
+            rgb(111, 151, 139),
+            rgb(78, 119, 116),
+            rgb(139, 163, 148),
+        ]
+    if env in {"hills", "plains"}:
+        return [
+            rgb(112, 139, 128),
+            rgb(134, 151, 136),
+            rgb(99, 125, 121),
+            rgb(151, 159, 143),
+        ]
+    return [
+        rgb(103, 137, 157),
+        rgb(126, 153, 169),
+        rgb(91, 121, 147),
+        rgb(147, 166, 178),
+    ]
+
+
+def draw_roof(c, x, top, bw, color, rng):
+    """Add small roof silhouettes without overwhelming the landmark layer."""
+    right = min(x + bw, W - 1)
+    style = rng.choices(
+        ["flat", "stepped", "pitched", "antenna", "dome"],
+        weights=[46, 18, 16, 12, 8],
+        k=1,
+    )[0]
+    dark = CONCRETE_DARK
+    if style == "flat":
+        if rng.random() < 0.65:
+            c.line(x, top, right, top, dark)
+    elif style == "stepped" and bw >= 6 and top >= 3:
+        inset = 2 if bw >= 8 else 1
+        c.fill_rect(x + inset, top - 2, right - inset, top, color)
+        c.line(x + inset, top - 2, right - inset, top - 2, dark)
+    elif style == "pitched" and bw >= 5 and top >= 4:
+        mid = x + bw // 2
+        c.fill_poly([(x, top), (mid, top - 3), (right, top)], ROOF)
+    elif style == "antenna" and top >= 5:
+        antenna_x = x + bw // 2
+        c.line(antenna_x, top, antenna_x, top - 4, dark)
+        c.set(antenna_x, top - 5, RED)
+    elif style == "dome" and bw >= 7 and top >= 4:
+        mid = x + bw // 2
+        c.fill_ellipse(mid, top, max(2, bw // 3), 3, color)
+        c.line(mid, top - 3, mid, top - 5, GOLD)
+
+
+def window_color(rng):
+    if rng.random() < 0.18:
+        return rgb(255, 214, 124)
+    return GLASS_LIGHT
 
 
 def draw_skyline(c, env, features, rng):
-    modern = bool({'towers','skyscraper','twintowers','needle','mbs','flame','orb_tower','tv_tower'} & set(features))
+    modern = bool(
+        {
+            "towers",
+            "skyscraper",
+            "twintowers",
+            "needle",
+            "mbs",
+            "flame",
+            "orb_tower",
+            "tv_tower",
+        }
+        & set(features)
+    )
     colors = building_colors(env)
     x = 2
     while x < W - 4:
@@ -173,35 +275,181 @@ def draw_skyline(c, env, features, rng):
         bh = rng.randint(10, 24) + (rng.randint(6, 18) if modern else 0)
         top = BASE_Y - bh
         color = rng.choice(colors)
-        c.fill_rect(x, top, min(x + bw, W - 1), BASE_Y, color)
-        if rng.random() < 0.65:
-            c.line(x, top, x + bw, top, CONCRETE_DARK)
+        right = min(x + bw, W - 1)
+        c.fill_rect(x, top, right, BASE_Y, color)
+        draw_roof(c, x, top, bw, color, rng)
         for wx in range(x + 2, x + bw - 1, 3):
             for wy in range(top + 3, BASE_Y - 2, 5):
                 if rng.random() < 0.45:
-                    c.set(wx, wy, GLASS_LIGHT)
+                    c.set(wx, wy, window_color(rng))
         x += bw + rng.randint(1, 4)
 
 
 def draw_tree(c, x, y, palm=False):
     if palm:
-        c.line(x, y, x + 1, y - 8, rgb(121, 82, 50))
-        for dx, dy in [(-5,-2),(-3,-4),(0,-5),(3,-4),(5,-2)]:
-            c.line(x + 1, y - 8, x + dx, y - 8 + dy, DARK_GREEN)
+        trunk = rgb(121, 82, 50)
+        c.line(x, y, x + 1, y - 8, trunk)
+        c.line(x + 1, y, x + 1, y - 8, trunk)
+        for dx, dy, color in [
+            (-6, -1, DARK_GREEN),
+            (-4, -4, GREEN),
+            (0, -5, DARK_GREEN),
+            (4, -4, GREEN),
+            (6, -1, DARK_GREEN),
+        ]:
+            c.line(x + 1, y - 8, x + dx, y - 8 + dy, color)
+            c.line(x + 1, y - 7, x + dx + 1, y - 7 + dy, color)
     else:
-        c.line(x, y, x, y - 5, rgb(104, 69, 43))
-        c.fill_circle(x, y - 7, 4, GREEN)
-        c.fill_circle(x - 2, y - 5, 3, DARK_GREEN)
+        c.fill_rect(x - 1, y - 5, x, y, rgb(104, 69, 43))
+        c.fill_circle(x, y - 8, 4, GREEN)
+        c.fill_circle(x - 3, y - 6, 3, DARK_GREEN)
+        c.fill_circle(x + 3, y - 6, 3, DARK_GREEN)
+        c.set(x - 1, y - 10, rgb(96, 160, 96))
+        c.set(x + 2, y - 8, rgb(96, 160, 96))
+
+
+def draw_bush(c, x, y):
+    c.fill_circle(x - 3, y - 1, 2, DARK_GREEN)
+    c.fill_circle(x, y - 2, 3, GREEN)
+    c.fill_circle(x + 3, y - 1, 2, DARK_GREEN)
+    c.fill_rect(x - 5, y - 1, x + 5, y, DARK_GREEN)
+
+
+def draw_cactus(c, x, y):
+    cactus = rgb(55, 132, 82)
+    c.fill_rect(x - 1, y - 9, x + 1, y, cactus)
+    c.fill_rect(x - 5, y - 6, x - 3, y - 4, cactus)
+    c.line(x - 3, y - 4, x - 1, y - 4, cactus)
+    c.fill_rect(x + 3, y - 7, x + 5, y - 5, cactus)
+    c.line(x + 1, y - 5, x + 3, y - 5, cactus)
+    c.set(x, y - 10, rgb(91, 164, 96))
+
+
+def draw_rock(c, x, y):
+    c.fill_poly(
+        [(x - 5, y), (x - 3, y - 3), (x + 1, y - 4), (x + 5, y)],
+        rgb(126, 119, 105),
+    )
+    c.line(x - 3, y - 2, x + 2, y - 2, rgb(101, 95, 84))
+
+
+def draw_streetlamp(c, x, y):
+    c.line(x, y, x, y - 10, INK)
+    c.line(x, y - 10, x + 3, y - 10, INK)
+    c.fill_rect(x + 2, y - 9, x + 4, y - 8, rgb(255, 214, 124))
+    c.set(x + 3, y - 7, rgb(255, 233, 164))
+
+
+def draw_car(c, x, y, color=None):
+    color = color or RED
+    c.fill_rect(x - 5, y - 3, x + 5, y - 1, color)
+    c.fill_rect(x - 3, y - 5, x + 2, y - 3, color)
+    c.fill_rect(x - 2, y - 5, x + 1, y - 4, GLASS_LIGHT)
+    c.set(x - 3, y, INK)
+    c.set(x + 3, y, INK)
+    c.set(x - 5, y - 2, rgb(255, 226, 128))
+
+
+def draw_boat(c, x, y):
+    hull = rgb(128, 77, 48)
+    c.fill_poly(
+        [(x - 8, y - 2), (x + 8, y - 2), (x + 5, y), (x - 5, y)],
+        hull,
+    )
+    c.line(x, y - 2, x, y - 11, INK)
+    c.set(x + 1, y - 12, RED)
+    c.fill_poly([(x + 1, y - 11), (x + 1, y - 3), (x + 7, y - 3)], WHITE)
+    c.fill_poly([(x - 1, y - 10), (x - 1, y - 3), (x - 6, y - 3)], CLOUD_SHADE)
+
+
+def draw_waves(c, rng):
+    for x in (12, 44, 76, 108, 140, 166):
+        y = H - 2 - (x // 32) % 2
+        length = 4 + rng.randint(0, 3)
+        c.line(x, y, min(W - 1, x + length), y, WATER_LIGHT)
+        if x + 7 < W:
+            c.set(x + 7, min(H - 1, y + 1), WATER_DARK)
+
+
+def artifact_positions(rng, inner_left, inner_right):
+    """Choose deterministic side positions while varying which inner side is used."""
+    positions = [8, 171]
+    if rng.random() < 0.75:
+        positions.append(inner_left if rng.random() < 0.5 else inner_right)
+    return positions
+
+
+def draw_backdrop(c, env, rng):
+    """Distant landforms visible above the skyline without filling the sky."""
+    base = BASE_Y
+    if env in {"mountain", "snow"}:
+        mountain = rgb(104, 128, 139)
+        mountain_dark = rgb(75, 101, 113)
+        for left, peak, height in [(-24, 34, 39), (54, 100, 31), (116, 158, 35)]:
+            c.fill_poly(
+                [(left, base), (peak, base - height), (peak + 54, base)],
+                mountain,
+            )
+            c.fill_poly(
+                [
+                    (peak - 5, base - height + 8),
+                    (peak, base - height),
+                    (peak + 5, base - height + 8),
+                ],
+                WHITE,
+            )
+            c.line(peak, base - height, peak + 22, base - 5, mountain_dark)
+    elif env in {"hills", "forest"}:
+        hill = rgb(68, 114, 82)
+        c.fill_poly([(-20, base), (35, base - 22), (95, base)], hill)
+        c.fill_poly([(70, base), (132, base - 18), (202, base)], rgb(83, 128, 91))
+    elif env in {"desert", "savanna", "dry"}:
+        dune = rgb(205, 166, 94)
+        c.fill_poly([(-15, base), (42, base - 13), (105, base)], dune)
+        c.fill_poly([(82, base), (143, base - 10), (205, base)], rgb(187, 145, 82))
 
 
 def draw_foreground(c, env, rng):
-    # No ground strip: only the edge trees remain, rooted at the bottom edge.
-    if env in {'tropical', 'island', 'sea', 'harbor'}:
-        draw_tree(c, 8, H - 1, True)
-        draw_tree(c, 171, H - 1, True)
-    elif env in {'forest', 'hills', 'mountain', 'plains'}:
-        draw_tree(c, 8, H - 1, False)
-        draw_tree(c, 171, H - 1, False)
+    """Add small environmental artifacts in front of the skyline.
+
+    These details sit between the generic buildings and the landmark layer, so
+    authored landmarks can still overdraw them when they share the same x range.
+    """
+    base = H - 1
+    water_envs = {"river", "canal", "sea", "harbor", "lake"}
+    arid_envs = {"desert", "savanna", "dry"}
+    green_envs = {"forest", "hills", "mountain", "plains", "snow"}
+    tropical_envs = {"tropical", "island"}
+
+    if env in arid_envs:
+        for x in artifact_positions(rng, 28, 150):
+            draw_cactus(c, x, base)
+        draw_rock(c, rng.choice([48, 132]), base)
+        draw_bush(c, rng.choice([35, 145]), base)
+    elif env in tropical_envs:
+        for x in artifact_positions(rng, 27, 153):
+            draw_tree(c, x, base, palm=True)
+        draw_bush(c, rng.choice([48, 132]), base)
+    elif env in green_envs:
+        for x in artifact_positions(rng, 28, 151):
+            draw_tree(c, x, base)
+        draw_bush(c, rng.choice([46, 134]), base)
+    else:
+        draw_tree(c, 8, base)
+        draw_tree(c, 171, base)
+        draw_streetlamp(c, rng.choice([24, 156]), base)
+        if rng.random() < 0.7:
+            draw_car(
+                c,
+                rng.choice([50, 130]),
+                base,
+                rng.choice([RED, BLUE, rgb(224, 165, 53)]),
+            )
+
+    if env in water_envs:
+        if rng.random() < 0.72:
+            draw_boat(c, rng.choice([30, 150]), base)
+        draw_waves(c, rng)
 
 
 def windows(c, x0, y0, x1, y1, step=4, color=GLASS_LIGHT):
@@ -212,173 +460,207 @@ def windows(c, x0, y0, x1, y1, step=4, color=GLASS_LIGHT):
 
 def feature_towers(c, x, base, rng):
     for dx, w, h in [(-14, 9, 26), (-3, 10, 35), (10, 8, 22)]:
-        c.fill_rect(x+dx, base-h, x+dx+w, base, GLASS_DARK)
-        c.fill_rect(x+dx+1, base-h+1, x+dx+w-1, base, GLASS)
-        windows(c, x+dx+2, base-h+4, x+dx+w-2, base-3, 4)
+        c.fill_rect(x + dx, base - h, x + dx + w, base, GLASS_DARK)
+        c.fill_rect(x + dx + 1, base - h + 1, x + dx + w - 1, base, GLASS)
+        windows(c, x + dx + 2, base - h + 4, x + dx + w - 2, base - 3, 4)
 
 
 def feature_skyscraper(c, x, base, rng):
-    c.fill_poly([(x-7,base),(x-5,base-33),(x+5,base-33),(x+7,base)], GLASS_DARK)
-    c.fill_poly([(x-3,base),(x-2,base-35),(x+3,base-35),(x+5,base)], GLASS)
-    c.line(x, base-35, x, base, GLASS_LIGHT)
-    for y in range(base-29, base-2, 5):
-        c.line(x-3, y, x+3, y, GLASS_LIGHT)
+    c.fill_poly(
+        [(x - 7, base), (x - 5, base - 33), (x + 5, base - 33), (x + 7, base)],
+        GLASS_DARK,
+    )
+    c.fill_poly(
+        [(x - 3, base), (x - 2, base - 35), (x + 3, base - 35), (x + 5, base)], GLASS
+    )
+    c.line(x, base - 35, x, base, GLASS_LIGHT)
+    for y in range(base - 29, base - 2, 5):
+        c.line(x - 3, y, x + 3, y, GLASS_LIGHT)
 
 
 def feature_twintowers(c, x, base, rng):
-    for tx in [x-8, x+5]:
-        c.fill_rect(tx, base-34, tx+4, base, CONCRETE)
-        c.line(tx, base-34, tx+2, base-41, CONCRETE_DARK)
-        c.line(tx+4, base-34, tx+2, base-41, CONCRETE_DARK)
-        windows(c, tx+1, base-30, tx+3, base-3, 4, WHITE)
-    c.line(x-5, base-20, x+8, base-20, CONCRETE_DARK)
-    c.line(x-5, base-19, x+8, base-19, CONCRETE_DARK)
+    for tx in [x - 8, x + 5]:
+        c.fill_rect(tx, base - 34, tx + 4, base, CONCRETE)
+        c.line(tx, base - 34, tx + 2, base - 41, CONCRETE_DARK)
+        c.line(tx + 4, base - 34, tx + 2, base - 41, CONCRETE_DARK)
+        windows(c, tx + 1, base - 30, tx + 3, base - 3, 4, WHITE)
+    c.line(x - 5, base - 20, x + 8, base - 20, CONCRETE_DARK)
+    c.line(x - 5, base - 19, x + 8, base - 19, CONCRETE_DARK)
 
 
 def feature_needle(c, x, base, rng):
-    c.line(x, base, x, base-38, CONCRETE_DARK)
-    c.line(x-1, base, x, base-30, CONCRETE)
-    c.line(x+1, base, x, base-30, CONCRETE)
-    c.fill_ellipse(x, base-28, 6, 3, CONCRETE)
-    c.rect(x-4, base-29, x+4, base-27, INK)
-    c.line(x, base-38, x, base-44, CONCRETE_DARK)
+    c.line(x, base, x, base - 38, CONCRETE_DARK)
+    c.line(x - 1, base, x, base - 30, CONCRETE)
+    c.line(x + 1, base, x, base - 30, CONCRETE)
+    c.fill_ellipse(x, base - 28, 6, 3, CONCRETE)
+    c.rect(x - 4, base - 29, x + 4, base - 27, INK)
+    c.line(x, base - 38, x, base - 44, CONCRETE_DARK)
 
 
 def feature_eiffel(c, x, base, rng):
     iron = rgb(91, 76, 68)
-    c.line(x-11, base, x, base-40, iron)
-    c.line(x+11, base, x, base-40, iron)
-    c.line(x-5, base, x, base-30, iron)
-    c.line(x+5, base, x, base-30, iron)
-    for y, half in [(base-8,9),(base-18,6),(base-28,4),(base-35,2)]:
-        c.line(x-half, y, x+half, y, iron)
-    c.line(x-8, base-13, x+8, base-23, iron)
-    c.line(x+8, base-13, x-8, base-23, iron)
-    c.line(x, base-40, x, base-44, iron)
+    c.line(x - 11, base, x, base - 40, iron)
+    c.line(x + 11, base, x, base - 40, iron)
+    c.line(x - 5, base, x, base - 30, iron)
+    c.line(x + 5, base, x, base - 30, iron)
+    for y, half in [(base - 8, 9), (base - 18, 6), (base - 28, 4), (base - 35, 2)]:
+        c.line(x - half, y, x + half, y, iron)
+    c.line(x - 8, base - 13, x + 8, base - 23, iron)
+    c.line(x + 8, base - 13, x - 8, base - 23, iron)
+    c.line(x, base - 40, x, base - 44, iron)
 
 
 def feature_arch(c, x, base, rng):
-    c.fill_rect(x-10, base-14, x-6, base, STONE)
-    c.fill_rect(x+6, base-14, x+10, base, STONE)
-    c.fill_rect(x-12, base-18, x+12, base-14, STONE_DARK)
-    c.fill_rect(x-9, base-21, x+9, base-18, STONE)
-    c.line(x-5, base, x-5, base-9, STONE_DARK)
-    c.line(x+5, base, x+5, base-9, STONE_DARK)
-    c.line(x-5, base-9, x+5, base-9, STONE_DARK)
+    c.fill_rect(x - 10, base - 14, x - 6, base, STONE)
+    c.fill_rect(x + 6, base - 14, x + 10, base, STONE)
+    c.fill_rect(x - 12, base - 18, x + 12, base - 14, STONE_DARK)
+    c.fill_rect(x - 9, base - 21, x + 9, base - 18, STONE)
+    c.line(x - 5, base, x - 5, base - 9, STONE_DARK)
+    c.line(x + 5, base, x + 5, base - 9, STONE_DARK)
+    c.line(x - 5, base - 9, x + 5, base - 9, STONE_DARK)
 
 
 def feature_gate(c, x, base, rng):
-    c.fill_rect(x-15, base-17, x+15, base-14, STONE_DARK)
-    c.fill_rect(x-13, base-20, x+13, base-17, STONE)
-    for dx in [-11,-7,-3,3,7,11]:
-        c.line(x+dx, base-14, x+dx, base, STONE)
-    c.fill_rect(x-15, base, x+15, base, STONE_DARK)
+    c.fill_rect(x - 15, base - 17, x + 15, base - 14, STONE_DARK)
+    c.fill_rect(x - 13, base - 20, x + 13, base - 17, STONE)
+    for dx in [-11, -7, -3, 3, 7, 11]:
+        c.line(x + dx, base - 14, x + dx, base, STONE)
+    c.fill_rect(x - 15, base, x + 15, base, STONE_DARK)
 
 
 def feature_clocktower(c, x, base, rng):
-    c.fill_rect(x-5, base-29, x+5, base, STONE)
-    c.fill_poly([(x-6,base-29),(x,base-40),(x+6,base-29)], ROOF)
-    c.line(x, base-40, x, base-43, ROOF)
-    c.rect(x-4, base-26, x+4, base-19, STONE_DARK)
-    c.fill_circle(x, base-22, 3, rgb(246, 235, 190))
-    c.line(x, base-22, x, base-25, INK)
-    c.line(x, base-22, x+2, base-21, INK)
-    windows(c, x-2, base-15, x+2, base-4, 4, WHITE)
+    c.fill_rect(x - 5, base - 29, x + 5, base, STONE)
+    c.fill_poly([(x - 6, base - 29), (x, base - 40), (x + 6, base - 29)], ROOF)
+    c.line(x, base - 40, x, base - 43, ROOF)
+    c.rect(x - 4, base - 26, x + 4, base - 19, STONE_DARK)
+    c.fill_circle(x, base - 22, 3, rgb(246, 235, 190))
+    c.line(x, base - 22, x, base - 25, INK)
+    c.line(x, base - 22, x + 2, base - 21, INK)
+    windows(c, x - 2, base - 15, x + 2, base - 4, 4, WHITE)
 
 
 def feature_parliament(c, x, base, rng):
-    c.fill_rect(x-17, base-12, x+17, base, STONE)
-    c.fill_rect(x-15, base-15, x+15, base-12, STONE_DARK)
+    c.fill_rect(x - 17, base - 12, x + 17, base, STONE)
+    c.fill_rect(x - 15, base - 15, x + 15, base - 12, STONE_DARK)
     for dx in range(-13, 14, 5):
-        c.line(x+dx, base-11, x+dx, base-4, WHITE)
-    c.fill_rect(x-4, base-22, x+4, base-12, STONE)
-    c.fill_poly([(x-5,base-22),(x,base-28),(x+5,base-22)], ROOF)
+        c.line(x + dx, base - 11, x + dx, base - 4, WHITE)
+    c.fill_rect(x - 4, base - 22, x + 4, base - 12, STONE)
+    c.fill_poly([(x - 5, base - 22), (x, base - 28), (x + 5, base - 22)], ROOF)
 
 
 def feature_wheel(c, x, base, rng):
-    cy = base - 17; r = 16
+    cy = base - 17
+    r = 16
     c.circle(x, cy, r, INK)
-    c.circle(x, cy, r-1, GLASS_DARK)
-    for ex, ey in [(x,cy-r),(x+11,cy-11),(x+r,cy),(x+11,cy+11),(x,cy+r),(x-11,cy+11),(x-r,cy),(x-11,cy-11)]:
+    c.circle(x, cy, r - 1, GLASS_DARK)
+    for ex, ey in [
+        (x, cy - r),
+        (x + 11, cy - 11),
+        (x + r, cy),
+        (x + 11, cy + 11),
+        (x, cy + r),
+        (x - 11, cy + 11),
+        (x - r, cy),
+        (x - 11, cy - 11),
+    ]:
         c.line(x, cy, ex, ey, GLASS_DARK)
-        c.fill_rect(ex-1, ey-1, ex+1, ey+1, RED)
+        c.fill_rect(ex - 1, ey - 1, ex + 1, ey + 1, RED)
     c.fill_circle(x, cy, 2, INK)
-    c.line(x-6, base, x, cy, INK)
-    c.line(x+6, base, x, cy, INK)
+    c.line(x - 6, base, x, cy, INK)
+    c.line(x + 6, base, x, cy, INK)
 
 
 def feature_bridge(c, x, base, rng):
-    c.fill_rect(x-19, base-7, x+19, base-4, BRIDGE_DARK if (BRIDGE_DARK:=rgb(42,91,132)) else INK)
-    c.line(x-20, base-8, x+20, base-8, WATER_DARK)
-    for tx in [x-11, x+11]:
-        c.fill_rect(tx-2, base-22, tx+2, base-4, rgb(176, 210, 222))
-        c.fill_poly([(tx-3,base-22),(tx,base-28),(tx+3,base-22)], BLUE)
-    c.line(x-19, base-8, x-11, base-21, BLUE)
-    c.line(x-11, base-21, x+11, base-21, BLUE)
-    c.line(x+11, base-21, x+19, base-8, BLUE)
-    for dx in [-15,-5,0,5,15]:
-        c.line(x+dx, base-16 if abs(dx)<12 else base-12, x+dx, base-8, BLUE)
+    c.fill_rect(
+        x - 19,
+        base - 7,
+        x + 19,
+        base - 4,
+        BRIDGE_DARK if (BRIDGE_DARK := rgb(42, 91, 132)) else INK,
+    )
+    c.line(x - 20, base - 8, x + 20, base - 8, WATER_DARK)
+    for tx in [x - 11, x + 11]:
+        c.fill_rect(tx - 2, base - 22, tx + 2, base - 4, rgb(176, 210, 222))
+        c.fill_poly([(tx - 3, base - 22), (tx, base - 28), (tx + 3, base - 22)], BLUE)
+    c.line(x - 19, base - 8, x - 11, base - 21, BLUE)
+    c.line(x - 11, base - 21, x + 11, base - 21, BLUE)
+    c.line(x + 11, base - 21, x + 19, base - 8, BLUE)
+    for dx in [-15, -5, 0, 5, 15]:
+        c.line(x + dx, base - 16 if abs(dx) < 12 else base - 12, x + dx, base - 8, BLUE)
 
 
 def feature_cathedral(c, x, base, rng):
-    c.fill_rect(x-11, base-14, x+11, base, STONE)
-    c.fill_poly([(x-12,base-14),(x,base-22),(x+12,base-14)], STONE_DARK)
-    for tx in [x-9, x+5]:
-        c.fill_rect(tx, base-24, tx+4, base, STONE)
-        c.fill_poly([(tx-1,base-24),(tx+2,base-34),(tx+5,base-24)], ROOF)
-    c.circle(x, base-11, 3, GOLD)
-    windows(c, x-6, base-9, x+6, base-4, 5, WHITE)
+    c.fill_rect(x - 11, base - 14, x + 11, base, STONE)
+    c.fill_poly([(x - 12, base - 14), (x, base - 22), (x + 12, base - 14)], STONE_DARK)
+    for tx in [x - 9, x + 5]:
+        c.fill_rect(tx, base - 24, tx + 4, base, STONE)
+        c.fill_poly(
+            [(tx - 1, base - 24), (tx + 2, base - 34), (tx + 5, base - 24)], ROOF
+        )
+    c.circle(x, base - 11, 3, GOLD)
+    windows(c, x - 6, base - 9, x + 6, base - 4, 5, WHITE)
 
 
 def feature_church(c, x, base, rng):
-    c.fill_rect(x-8, base-13, x+8, base, STONE)
-    c.fill_poly([(x-9,base-13),(x,base-20),(x+9,base-13)], ROOF)
-    c.fill_rect(x-2, base-25, x+2, base-13, STONE)
-    c.fill_poly([(x-3,base-25),(x,base-36),(x+3,base-25)], ROOF)
-    c.line(x, base-36, x, base-39, GOLD)
+    c.fill_rect(x - 8, base - 13, x + 8, base, STONE)
+    c.fill_poly([(x - 9, base - 13), (x, base - 20), (x + 9, base - 13)], ROOF)
+    c.fill_rect(x - 2, base - 25, x + 2, base - 13, STONE)
+    c.fill_poly([(x - 3, base - 25), (x, base - 36), (x + 3, base - 25)], ROOF)
+    c.line(x, base - 36, x, base - 39, GOLD)
 
 
 def feature_modern_church(c, x, base, rng):
-    c.fill_poly([(x-10,base),(x-7,base-18),(x-3,base-25),(x,base-38),(x+3,base-25),(x+7,base-18),(x+10,base)], CONCRETE)
-    c.line(x, base-38, x, base, CONCRETE_DARK)
+    c.fill_poly(
+        [
+            (x - 10, base),
+            (x - 7, base - 18),
+            (x - 3, base - 25),
+            (x, base - 38),
+            (x + 3, base - 25),
+            (x + 7, base - 18),
+            (x + 10, base),
+        ],
+        CONCRETE,
+    )
+    c.line(x, base - 38, x, base, CONCRETE_DARK)
     for dx in [-5, 0, 5]:
-        c.line(x+dx, base-12, x+dx, base-3, GLASS_DARK)
+        c.line(x + dx, base - 12, x + dx, base - 3, GLASS_DARK)
 
 
 def feature_dome(c, x, base, rng):
-    c.fill_rect(x-14, base-10, x+14, base, STONE)
+    c.fill_rect(x - 14, base - 10, x + 14, base, STONE)
     for dx in range(-11, 12, 5):
-        c.line(x+dx, base-9, x+dx, base-2, WHITE)
-    c.fill_rect(x-7, base-15, x+7, base-10, STONE_DARK)
-    c.fill_ellipse(x, base-15, 8, 6, DOME if (DOME:=rgb(99,137,151)) else BLUE)
-    c.line(x, base-21, x, base-25, GOLD)
+        c.line(x + dx, base - 9, x + dx, base - 2, WHITE)
+    c.fill_rect(x - 7, base - 15, x + 7, base - 10, STONE_DARK)
+    c.fill_ellipse(x, base - 15, 8, 6, DOME if (DOME := rgb(99, 137, 151)) else BLUE)
+    c.line(x, base - 21, x, base - 25, GOLD)
 
 
 def feature_basilica(c, x, base, rng):
-    c.fill_rect(x-18, base-11, x+18, base, rgb(205, 190, 151))
-    c.fill_rect(x-11, base-15, x+11, base-11, STONE_DARK)
-    c.fill_ellipse(x, base-17, 11, 9, rgb(169, 166, 148))
-    c.fill_rect(x-2, base-29, x+2, base-24, rgb(169, 166, 148))
-    c.line(x, base-29, x, base-33, GOLD)
+    c.fill_rect(x - 18, base - 11, x + 18, base, rgb(205, 190, 151))
+    c.fill_rect(x - 11, base - 15, x + 11, base - 11, STONE_DARK)
+    c.fill_ellipse(x, base - 17, 11, 9, rgb(169, 166, 148))
+    c.fill_rect(x - 2, base - 29, x + 2, base - 24, rgb(169, 166, 148))
+    c.line(x, base - 29, x, base - 33, GOLD)
     for dx in range(-15, 16, 5):
-        c.line(x+dx, base-10, x+dx, base-2, WHITE)
+        c.line(x + dx, base - 10, x + dx, base - 2, WHITE)
 
 
 def feature_mosque(c, x, base, rng):
-    c.fill_rect(x-12, base-10, x+12, base, rgb(212, 199, 163))
-    c.fill_ellipse(x, base-12, 9, 7, rgb(91, 143, 151))
-    c.line(x, base-19, x, base-23, GOLD)
-    for tx in [x-16, x+16]:
-        c.line(tx, base, tx, base-25, rgb(212, 199, 163))
-        c.line(tx-1, base-17, tx+1, base-17, STONE_DARK)
-        c.fill_poly([(tx-2,base-25),(tx,base-30),(tx+2,base-25)], ROOF)
+    c.fill_rect(x - 12, base - 10, x + 12, base, rgb(212, 199, 163))
+    c.fill_ellipse(x, base - 12, 9, 7, rgb(91, 143, 151))
+    c.line(x, base - 19, x, base - 23, GOLD)
+    for tx in [x - 16, x + 16]:
+        c.line(tx, base, tx, base - 25, rgb(212, 199, 163))
+        c.line(tx - 1, base - 17, tx + 1, base - 17, STONE_DARK)
+        c.fill_poly([(tx - 2, base - 25), (tx, base - 30), (tx + 2, base - 25)], ROOF)
 
 
 def feature_minaret(c, x, base, rng):
-    c.fill_rect(x-2, base-30, x+2, base, rgb(210, 194, 155))
-    c.line(x-3, base-19, x+3, base-19, STONE_DARK)
-    c.fill_poly([(x-3,base-30),(x,base-37),(x+3,base-30)], ROOF)
-    c.line(x, base-37, x, base-40, GOLD)
+    c.fill_rect(x - 2, base - 30, x + 2, base, rgb(210, 194, 155))
+    c.line(x - 3, base - 19, x + 3, base - 19, STONE_DARK)
+    c.fill_poly([(x - 3, base - 30), (x, base - 37), (x + 3, base - 30)], ROOF)
+    c.line(x, base - 37, x, base - 40, GOLD)
 
 
 def feature_pagoda(c, x, base, rng):
@@ -386,106 +668,126 @@ def feature_pagoda(c, x, base, rng):
     for level in range(4):
         y = base - level * 8
         half = 13 - level * 2
-        c.fill_rect(x-half+3, y-6, x+half-3, y, colors[level % 2])
-        c.line(x-half, y-6, x+half, y-6, ROOF)
-        c.line(x-half, y-6, x-half+3, y-9, ROOF)
-        c.line(x+half, y-6, x+half-3, y-9, ROOF)
-    c.line(x, base-31, x, base-36, GOLD)
+        c.fill_rect(x - half + 3, y - 6, x + half - 3, y, colors[level % 2])
+        c.line(x - half, y - 6, x + half, y - 6, ROOF)
+        c.line(x - half, y - 6, x - half + 3, y - 9, ROOF)
+        c.line(x + half, y - 6, x + half - 3, y - 9, ROOF)
+    c.line(x, base - 31, x, base - 36, GOLD)
 
 
 def feature_temple(c, x, base, rng):
-    c.fill_rect(x-12, base-7, x+12, base, rgb(180, 87, 56))
-    c.line(x-15, base-7, x+15, base-7, GOLD)
-    c.line(x-15, base-7, x-10, base-11, GOLD)
-    c.line(x+15, base-7, x+10, base-11, GOLD)
-    c.fill_rect(x-8, base-15, x+8, base-7, rgb(197, 108, 62))
-    c.line(x-11, base-15, x+11, base-15, GOLD)
-    c.fill_poly([(x-8,base-15),(x,base-22),(x+8,base-15)], ROOF)
-    c.line(x, base-22, x, base-26, GOLD)
+    c.fill_rect(x - 12, base - 7, x + 12, base, rgb(180, 87, 56))
+    c.line(x - 15, base - 7, x + 15, base - 7, GOLD)
+    c.line(x - 15, base - 7, x - 10, base - 11, GOLD)
+    c.line(x + 15, base - 7, x + 10, base - 11, GOLD)
+    c.fill_rect(x - 8, base - 15, x + 8, base - 7, rgb(197, 108, 62))
+    c.line(x - 11, base - 15, x + 11, base - 15, GOLD)
+    c.fill_poly([(x - 8, base - 15), (x, base - 22), (x + 8, base - 15)], ROOF)
+    c.line(x, base - 22, x, base - 26, GOLD)
 
 
 def feature_castle(c, x, base, rng):
-    c.fill_rect(x-15, base-12, x+15, base, rgb(142, 133, 119))
-    for tx, h in [(x-15, 20), (x+10, 20), (x-3, 16)]:
-        c.fill_rect(tx, base-h, tx+5, base, rgb(142, 133, 119))
-        c.fill_poly([(tx-1,base-h),(tx+2,base-h-6),(tx+6,base-h)], ROOF)
+    c.fill_rect(x - 15, base - 12, x + 15, base, rgb(142, 133, 119))
+    for tx, h in [(x - 15, 20), (x + 10, 20), (x - 3, 16)]:
+        c.fill_rect(tx, base - h, tx + 5, base, rgb(142, 133, 119))
+        c.fill_poly(
+            [(tx - 1, base - h), (tx + 2, base - h - 6), (tx + 6, base - h)], ROOF
+        )
     for dx in range(-14, 15, 5):
-        c.fill_rect(x+dx, base-15, x+dx+2, base-12, rgb(142, 133, 119))
+        c.fill_rect(x + dx, base - 15, x + dx + 2, base - 12, rgb(142, 133, 119))
 
 
 def feature_fort(c, x, base, rng):
-    c.fill_rect(x-17, base-10, x+17, base, rgb(154, 119, 83))
-    c.fill_rect(x-19, base-14, x-12, base, rgb(154, 119, 83))
-    c.fill_rect(x+12, base-14, x+19, base, rgb(154, 119, 83))
+    c.fill_rect(x - 17, base - 10, x + 17, base, rgb(154, 119, 83))
+    c.fill_rect(x - 19, base - 14, x - 12, base, rgb(154, 119, 83))
+    c.fill_rect(x + 12, base - 14, x + 19, base, rgb(154, 119, 83))
     for dx in range(-16, 17, 6):
-        c.fill_rect(x+dx, base-13, x+dx+3, base-10, rgb(154, 119, 83))
+        c.fill_rect(x + dx, base - 13, x + dx + 3, base - 10, rgb(154, 119, 83))
 
 
 def feature_palace(c, x, base, rng):
-    c.fill_rect(x-18, base-12, x+18, base, rgb(205, 181, 130))
-    c.fill_rect(x-20, base-14, x+20, base-12, STONE_DARK)
-    c.fill_rect(x-6, base-18, x+6, base-12, rgb(205, 181, 130))
-    c.fill_ellipse(x, base-18, 7, 5, rgb(98, 132, 145))
-    c.line(x, base-23, x, base-27, GOLD)
+    c.fill_rect(x - 18, base - 12, x + 18, base, rgb(205, 181, 130))
+    c.fill_rect(x - 20, base - 14, x + 20, base - 12, STONE_DARK)
+    c.fill_rect(x - 6, base - 18, x + 6, base - 12, rgb(205, 181, 130))
+    c.fill_ellipse(x, base - 18, 7, 5, rgb(98, 132, 145))
+    c.line(x, base - 23, x, base - 27, GOLD)
     for dx in range(-15, 16, 5):
-        c.line(x+dx, base-10, x+dx, base-3, WHITE)
+        c.line(x + dx, base - 10, x + dx, base - 3, WHITE)
 
 
 def feature_colosseum(c, x, base, rng):
-    c.fill_ellipse(x, base-8, 17, 10, rgb(177, 139, 91))
-    c.fill_ellipse(x, base-8, 13, 6, rgb(133, 96, 64))
-    c.fill_ellipse(x, base-10, 16, 7, rgb(198, 160, 105))
+    c.fill_ellipse(x, base - 8, 17, 10, rgb(177, 139, 91))
+    c.fill_ellipse(x, base - 8, 13, 6, rgb(133, 96, 64))
+    c.fill_ellipse(x, base - 10, 16, 7, rgb(198, 160, 105))
     for dx in range(-12, 13, 6):
-        c.line(x+dx, base-11, x+dx, base-5, rgb(112, 79, 52))
+        c.line(x + dx, base - 11, x + dx, base - 5, rgb(112, 79, 52))
 
 
 def feature_pyramid(c, x, base, rng):
-    c.fill_poly([(x-20,base),(x-5,base-25),(x+10,base)], rgb(207, 166, 92))
-    c.fill_poly([(x-5,base-25),(x+10,base),(x+1,base)], rgb(174, 130, 73))
-    c.fill_poly([(x+7,base),(x+18,base-14),(x+28,base)], rgb(215, 177, 104))
+    c.fill_poly([(x - 20, base), (x - 5, base - 25), (x + 10, base)], rgb(207, 166, 92))
+    c.fill_poly([(x - 5, base - 25), (x + 10, base), (x + 1, base)], rgb(174, 130, 73))
+    c.fill_poly(
+        [(x + 7, base), (x + 18, base - 14), (x + 28, base)], rgb(215, 177, 104)
+    )
 
 
 def feature_kremlin(c, x, base, rng):
-    c.fill_rect(x-18, base-10, x+18, base, rgb(157, 58, 49))
-    for tx in [x-13, x, x+13]:
-        c.fill_rect(tx-3, base-18, tx+3, base, rgb(157, 58, 49))
-        c.fill_poly([(tx-4,base-18),(tx,base-27),(tx+4,base-18)], GREEN)
-        c.fill_circle(tx, base-29, 2, GOLD)
+    c.fill_rect(x - 18, base - 10, x + 18, base, rgb(157, 58, 49))
+    for tx in [x - 13, x, x + 13]:
+        c.fill_rect(tx - 3, base - 18, tx + 3, base, rgb(157, 58, 49))
+        c.fill_poly([(tx - 4, base - 18), (tx, base - 27), (tx + 4, base - 18)], GREEN)
+        c.fill_circle(tx, base - 29, 2, GOLD)
 
 
 def feature_onion(c, x, base, rng):
-    c.fill_rect(x-11, base-10, x+11, base, rgb(202, 172, 120))
-    for tx, col in [(x-8, RED), (x, BLUE), (x+8, GREEN)]:
-        c.fill_rect(tx-2, base-18, tx+2, base-8, rgb(202, 172, 120))
-        c.fill_circle(tx, base-22, 4, col)
-        c.fill_poly([(tx-3,base-22),(tx,base-30),(tx+3,base-22)], col)
-        c.line(tx, base-30, tx, base-33, GOLD)
+    c.fill_rect(x - 11, base - 10, x + 11, base, rgb(202, 172, 120))
+    for tx, col in [(x - 8, RED), (x, BLUE), (x + 8, GREEN)]:
+        c.fill_rect(tx - 2, base - 18, tx + 2, base - 8, rgb(202, 172, 120))
+        c.fill_circle(tx, base - 22, 4, col)
+        c.fill_poly([(tx - 3, base - 22), (tx, base - 30), (tx + 3, base - 22)], col)
+        c.line(tx, base - 30, tx, base - 33, GOLD)
 
 
 def feature_obelisk(c, x, base, rng):
-    c.fill_poly([(x-3,base),(x-2,base-31),(x,base-35),(x+2,base-31),(x+3,base)], CONCRETE)
-    c.line(x, base-34, x, base, CONCRETE_DARK)
-    c.fill_rect(x-6, base, x+6, base, CONCRETE_DARK)
+    c.fill_poly(
+        [
+            (x - 3, base),
+            (x - 2, base - 31),
+            (x, base - 35),
+            (x + 2, base - 31),
+            (x + 3, base),
+        ],
+        CONCRETE,
+    )
+    c.line(x, base - 34, x, base, CONCRETE_DARK)
+    c.fill_rect(x - 6, base, x + 6, base, CONCRETE_DARK)
 
 
 def feature_monument(c, x, base, rng):
-    c.fill_rect(x-5, base-3, x+5, base, STONE_DARK)
-    c.fill_rect(x-3, base-7, x+3, base-3, STONE)
-    c.fill_rect(x-1, base-25, x+1, base-7, CONCRETE)
-    c.fill_circle(x, base-28, 3, GOLD)
+    c.fill_rect(x - 5, base - 3, x + 5, base, STONE_DARK)
+    c.fill_rect(x - 3, base - 7, x + 3, base - 3, STONE)
+    c.fill_rect(x - 1, base - 25, x + 1, base - 7, CONCRETE)
+    c.fill_circle(x, base - 28, 3, GOLD)
 
 
 def feature_statue(c, x, base, rng):
-    c.fill_rect(x-5, base-5, x+5, base, CONCRETE_DARK)
-    c.fill_rect(x-2, base-15, x+2, base-5, rgb(83, 125, 109))
-    c.fill_circle(x, base-18, 3, rgb(83, 125, 109))
-    c.line(x-2, base-13, x-7, base-18, rgb(83, 125, 109))
-    c.line(x+2, base-13, x+6, base-10, rgb(83, 125, 109))
+    c.fill_rect(x - 5, base - 5, x + 5, base, CONCRETE_DARK)
+    c.fill_rect(x - 2, base - 15, x + 2, base - 5, rgb(83, 125, 109))
+    c.fill_circle(x, base - 18, 3, rgb(83, 125, 109))
+    c.line(x - 2, base - 13, x - 7, base - 18, rgb(83, 125, 109))
+    c.line(x + 2, base - 13, x + 6, base - 10, rgb(83, 125, 109))
 
 
 def feature_atomium(c, x, base, rng):
-    pts = [(x,base-33),(x-10,base-23),(x+10,base-23),(x,base-13),(x-10,base-3),(x+10,base-3)]
-    for a, b in [(0,1),(0,2),(1,3),(2,3),(3,4),(3,5),(1,4),(2,5)]:
+    pts = [
+        (x, base - 33),
+        (x - 10, base - 23),
+        (x + 10, base - 23),
+        (x, base - 13),
+        (x - 10, base - 3),
+        (x + 10, base - 3),
+    ]
+    for a, b in [(0, 1), (0, 2), (1, 3), (2, 3), (3, 4), (3, 5), (1, 4), (2, 5)]:
         c.line(*pts[a], *pts[b], CONCRETE_DARK)
     for px, py in pts:
         c.fill_circle(px, py, 4, CONCRETE)
@@ -493,451 +795,675 @@ def feature_atomium(c, x, base, rng):
 
 
 def feature_flame(c, x, base, rng):
-    for dx, h in [(-10,30),(0,39),(10,34)]:
-        c.fill_poly([(x+dx-4,base),(x+dx-2,base-h),(x+dx+2,base-h-3),(x+dx+4,base)], GLASS_DARK)
-        c.line(x+dx, base-h-2, x+dx, base, GLASS_LIGHT)
+    for dx, h in [(-10, 30), (0, 39), (10, 34)]:
+        c.fill_poly(
+            [
+                (x + dx - 4, base),
+                (x + dx - 2, base - h),
+                (x + dx + 2, base - h - 3),
+                (x + dx + 4, base),
+            ],
+            GLASS_DARK,
+        )
+        c.line(x + dx, base - h - 2, x + dx, base, GLASS_LIGHT)
 
 
 def feature_orb_tower(c, x, base, rng):
-    c.line(x, base, x, base-30, CONCRETE_DARK)
-    c.fill_circle(x, base-32, 5, GOLD)
-    c.circle(x, base-32, 5, STONE_DARK)
-    c.line(x, base-37, x, base-41, GOLD)
-    c.fill_rect(x-5, base, x+5, base, CONCRETE_DARK)
+    c.line(x, base, x, base - 30, CONCRETE_DARK)
+    c.fill_circle(x, base - 32, 5, GOLD)
+    c.circle(x, base - 32, 5, STONE_DARK)
+    c.line(x, base - 37, x, base - 41, GOLD)
+    c.fill_rect(x - 5, base, x + 5, base, CONCRETE_DARK)
 
 
 def feature_lotus(c, x, base, rng):
-    c.fill_poly([(x-2,base),(x,base-31),(x+2,base)], rgb(111, 150, 105))
-    c.fill_circle(x, base-32, 5, rgb(185, 80, 112))
-    c.fill_poly([(x-7,base-32),(x,base-39),(x+7,base-32),(x,base-28)], rgb(217, 114, 143))
+    c.fill_poly([(x - 2, base), (x, base - 31), (x + 2, base)], rgb(111, 150, 105))
+    c.fill_circle(x, base - 32, 5, rgb(185, 80, 112))
+    c.fill_poly(
+        [(x - 7, base - 32), (x, base - 39), (x + 7, base - 32), (x, base - 28)],
+        rgb(217, 114, 143),
+    )
 
 
 def feature_mbs(c, x, base, rng):
-    for tx in [x-12, x, x+12]:
-        c.fill_rect(tx-3, base-27, tx+3, base, GLASS)
-        windows(c, tx-1, base-23, tx+1, base-3, 4, WHITE)
-    c.fill_ellipse(x, base-29, 18, 4, rgb(205, 213, 211))
-    c.fill_rect(x-16, base-31, x+16, base-28, rgb(205, 213, 211))
+    for tx in [x - 12, x, x + 12]:
+        c.fill_rect(tx - 3, base - 27, tx + 3, base, GLASS)
+        windows(c, tx - 1, base - 23, tx + 1, base - 3, 4, WHITE)
+    c.fill_ellipse(x, base - 29, 18, 4, rgb(205, 213, 211))
+    c.fill_rect(x - 16, base - 31, x + 16, base - 28, rgb(205, 213, 211))
 
 
 def feature_brasilia(c, x, base, rng):
-    c.fill_rect(x-4, base-30, x+4, base, CONCRETE)
-    c.fill_rect(x-12, base-7, x+12, base, CONCRETE_DARK)
-    c.fill_ellipse(x-15, base-11, 8, 5, CONCRETE)
-    c.fill_ellipse(x+15, base-14, 8, 8, CONCRETE)
-    c.line(x-15, base-16, x-15, base-7, CONCRETE_DARK)
+    c.fill_rect(x - 4, base - 30, x + 4, base, CONCRETE)
+    c.fill_rect(x - 12, base - 7, x + 12, base, CONCRETE_DARK)
+    c.fill_ellipse(x - 15, base - 11, 8, 5, CONCRETE)
+    c.fill_ellipse(x + 15, base - 14, 8, 8, CONCRETE)
+    c.line(x - 15, base - 16, x - 15, base - 7, CONCRETE_DARK)
 
 
 def feature_faisal(c, x, base, rng):
-    c.fill_poly([(x-16,base),(x,base-28),(x+16,base)], WHITE)
-    c.line(x-16, base, x, base-28, CONCRETE_DARK)
-    c.line(x+16, base, x, base-28, CONCRETE_DARK)
-    for tx in [x-21, x+21]:
+    c.fill_poly([(x - 16, base), (x, base - 28), (x + 16, base)], WHITE)
+    c.line(x - 16, base, x, base - 28, CONCRETE_DARK)
+    c.line(x + 16, base, x, base - 28, CONCRETE_DARK)
+    for tx in [x - 21, x + 21]:
         feature_minaret(c, tx, base, rng)
 
 
 def feature_opera(c, x, base, rng):
-    c.fill_poly([(x-18,base),(x-12,base-12),(x-4,base),(x+1,base-18),(x+9,base),(x+14,base-8),(x+18,base)], WHITE)
-    c.line(x-12, base-12, x-4, base, rgb(170, 191, 199))
-    c.line(x+1, base-18, x+9, base, rgb(170, 191, 199))
+    c.fill_poly(
+        [
+            (x - 18, base),
+            (x - 12, base - 12),
+            (x - 4, base),
+            (x + 1, base - 18),
+            (x + 9, base),
+            (x + 14, base - 8),
+            (x + 18, base),
+        ],
+        WHITE,
+    )
+    c.line(x - 12, base - 12, x - 4, base, rgb(170, 191, 199))
+    c.line(x + 1, base - 18, x + 9, base, rgb(170, 191, 199))
 
 
 def feature_cityhall(c, x, base, rng):
-    c.fill_rect(x-14, base-12, x+14, base, BRICK)
-    c.fill_rect(x-3, base-28, x+3, base, BRICK)
-    c.fill_poly([(x-4,base-28),(x,base-35),(x+4,base-28)], GREEN)
-    windows(c, x-10, base-9, x+10, base-3, 5, GOLD)
+    c.fill_rect(x - 14, base - 12, x + 14, base, BRICK)
+    c.fill_rect(x - 3, base - 28, x + 3, base, BRICK)
+    c.fill_poly([(x - 4, base - 28), (x, base - 35), (x + 4, base - 28)], GREEN)
+    windows(c, x - 10, base - 9, x + 10, base - 3, 5, GOLD)
 
 
 def feature_towerhouses(c, x, base, rng):
-    for dx, w, h in [(-14,8,25),(-4,9,32),(7,8,22)]:
-        c.fill_rect(x+dx, base-h, x+dx+w, base, rgb(159, 101, 67))
-        for yy in range(base-h+4, base-2, 5):
-            c.line(x+dx, yy, x+dx+w, yy, WHITE)
+    for dx, w, h in [(-14, 8, 25), (-4, 9, 32), (7, 8, 22)]:
+        c.fill_rect(x + dx, base - h, x + dx + w, base, rgb(159, 101, 67))
+        for yy in range(base - h + 4, base - 2, 5):
+            c.line(x + dx, yy, x + dx + w, yy, WHITE)
 
 
 def feature_steps(c, x, base, rng):
     for i in range(6):
-        c.fill_rect(x-18+i*2, base-i*4, x+18-i*2, base-i*4+2, CONCRETE)
-    c.fill_rect(x-3, base-27, x+3, base-21, STONE)
+        c.fill_rect(
+            x - 18 + i * 2, base - i * 4, x + 18 - i * 2, base - i * 4 + 2, CONCRETE
+        )
+    c.fill_rect(x - 3, base - 27, x + 3, base - 21, STONE)
 
 
 def feature_rock(c, x, base, rng):
-    c.fill_poly([(x-20,base),(x-14,base-12),(x-7,base-19),(x+4,base-23),(x+14,base-12),(x+20,base)], rgb(144, 112, 82))
-    c.line(x-7, base-19, x+4, base-23, rgb(112, 84, 62))
+    c.fill_poly(
+        [
+            (x - 20, base),
+            (x - 14, base - 12),
+            (x - 7, base - 19),
+            (x + 4, base - 23),
+            (x + 14, base - 12),
+            (x + 20, base),
+        ],
+        rgb(144, 112, 82),
+    )
+    c.line(x - 7, base - 19, x + 4, base - 23, rgb(112, 84, 62))
 
 
 def feature_lighthouse(c, x, base, rng):
-    c.fill_poly([(x-5,base),(x-3,base-25),(x+3,base-25),(x+5,base)], WHITE)
-    for y in [base-20, base-12]:
-        c.line(x-4, y, x+4, y, RED)
-    c.fill_rect(x-3, base-29, x+3, base-25, INK)
-    c.fill_circle(x, base-27, 2, YELLOW if (YELLOW:=rgb(255,205,83)) else GOLD)
+    c.fill_poly(
+        [(x - 5, base), (x - 3, base - 25), (x + 3, base - 25), (x + 5, base)], WHITE
+    )
+    for y in [base - 20, base - 12]:
+        c.line(x - 4, y, x + 4, y, RED)
+    c.fill_rect(x - 3, base - 29, x + 3, base - 25, INK)
+    c.fill_circle(x, base - 27, 2, YELLOW if (YELLOW := rgb(255, 205, 83)) else GOLD)
 
 
 def feature_windmill(c, x, base, rng):
-    c.fill_poly([(x-5,base),(x-3,base-18),(x+3,base-18),(x+5,base)], rgb(143, 101, 68))
-    cx, cy = x, base-20
+    c.fill_poly(
+        [(x - 5, base), (x - 3, base - 18), (x + 3, base - 18), (x + 5, base)],
+        rgb(143, 101, 68),
+    )
+    cx, cy = x, base - 20
     c.fill_circle(cx, cy, 2, INK)
-    for x1, y1 in [(cx-10,cy-8),(cx+10,cy+8),(cx+8,cy-10),(cx-8,cy+10)]:
+    for x1, y1 in [
+        (cx - 10, cy - 8),
+        (cx + 10, cy + 8),
+        (cx + 8, cy - 10),
+        (cx - 8, cy + 10),
+    ]:
         c.line(cx, cy, x1, y1, INK)
 
 
 def feature_government(c, x, base, rng):
-    c.fill_rect(x-15, base-15, x+15, base, CONCRETE)
-    c.line(x-15, base-15, x+15, base-15, CONCRETE_DARK)
-    windows(c, x-11, base-11, x+11, base-3, 5, GLASS_LIGHT)
+    c.fill_rect(x - 15, base - 15, x + 15, base, CONCRETE)
+    c.line(x - 15, base - 15, x + 15, base - 15, CONCRETE_DARK)
+    windows(c, x - 11, base - 11, x + 11, base - 3, 5, GLASS_LIGHT)
 
 
 def feature_tower(c, x, base, rng):
-    c.fill_rect(x-5, base-31, x+5, base, STONE)
-    c.fill_rect(x-7, base-34, x+7, base-31, STONE_DARK)
-    windows(c, x-2, base-27, x+2, base-4, 5, WHITE)
+    c.fill_rect(x - 5, base - 31, x + 5, base, STONE)
+    c.fill_rect(x - 7, base - 34, x + 7, base - 31, STONE_DARK)
+    windows(c, x - 2, base - 27, x + 2, base - 4, 5, WHITE)
 
 
 def feature_canalhouses(c, x, base, rng):
-    for i, dx in enumerate([-15,-5,5]):
-        col = [rgb(157,75,63), rgb(190,126,70), rgb(105,126,142)][i]
-        c.fill_rect(x+dx, base-22-i*2, x+dx+9, base, col)
-        c.fill_poly([(x+dx,base-22-i*2),(x+dx+4,base-29-i*2),(x+dx+9,base-22-i*2)], INK)
-        windows(c, x+dx+2, base-17, x+dx+7, base-4, 4, WHITE)
+    for i, dx in enumerate([-15, -5, 5]):
+        col = [rgb(157, 75, 63), rgb(190, 126, 70), rgb(105, 126, 142)][i]
+        c.fill_rect(x + dx, base - 22 - i * 2, x + dx + 9, base, col)
+        c.fill_poly(
+            [
+                (x + dx, base - 22 - i * 2),
+                (x + dx + 4, base - 29 - i * 2),
+                (x + dx + 9, base - 22 - i * 2),
+            ],
+            INK,
+        )
+        windows(c, x + dx + 2, base - 17, x + dx + 7, base - 4, 4, WHITE)
 
 
 def feature_dome_rock(c, x, base, rng):
-    c.fill_poly([(x-12,base),(x-12,base-9),(x-8,base-13),(x+8,base-13),(x+12,base-9),(x+12,base)], rgb(105, 144, 165))
-    c.fill_ellipse(x, base-15, 10, 7, GOLD)
-    c.line(x, base-22, x, base-26, GOLD)
+    c.fill_poly(
+        [
+            (x - 12, base),
+            (x - 12, base - 9),
+            (x - 8, base - 13),
+            (x + 8, base - 13),
+            (x + 12, base - 9),
+            (x + 12, base),
+        ],
+        rgb(105, 144, 165),
+    )
+    c.fill_ellipse(x, base - 15, 10, 7, GOLD)
+    c.line(x, base - 22, x, base - 26, GOLD)
 
 
 def feature_acropolis(c, x, base, rng):
-    c.fill_poly([(x-20,base),(x-13,base-8),(x+12,base-8),(x+20,base)], rgb(135, 112, 84))
-    c.fill_rect(x-13, base-19, x+13, base-16, rgb(216, 203, 166))
+    c.fill_poly(
+        [(x - 20, base), (x - 13, base - 8), (x + 12, base - 8), (x + 20, base)],
+        rgb(135, 112, 84),
+    )
+    c.fill_rect(x - 13, base - 19, x + 13, base - 16, rgb(216, 203, 166))
     for dx in range(-10, 11, 4):
-        c.line(x+dx, base-16, x+dx, base-8, rgb(216, 203, 166))
-    c.fill_poly([(x-14,base-19),(x,base-25),(x+14,base-19)], rgb(216, 203, 166))
+        c.line(x + dx, base - 16, x + dx, base - 8, rgb(216, 203, 166))
+    c.fill_poly(
+        [(x - 14, base - 19), (x, base - 25), (x + 14, base - 19)], rgb(216, 203, 166)
+    )
 
 
 FEATURES = {
-    'acropolis': feature_acropolis,
-    'arch': feature_arch,
-    'atomium': feature_atomium,
-    'basilica': feature_basilica,
-    'brasilia': feature_brasilia,
-    'bridge': feature_bridge,
-    'canalhouses': feature_canalhouses,
-    'castle': feature_castle,
-    'cathedral': feature_cathedral,
-    'church': feature_church,
-    'cityhall': feature_cityhall,
-    'clocktower': feature_clocktower,
-    'colosseum': feature_colosseum,
-    'dome': feature_dome,
-    'dome_rock': feature_dome_rock,
-    'eiffel': feature_eiffel,
-    'faisal': feature_faisal,
-    'flame': feature_flame,
-    'fort': feature_fort,
-    'gate': feature_gate,
-    'government': feature_government,
-    'kremlin': feature_kremlin,
-    'lighthouse': feature_lighthouse,
-    'lotus': feature_lotus,
-    'mbs': feature_mbs,
-    'minaret': feature_minaret,
-    'modern_church': feature_modern_church,
-    'monument': feature_monument,
-    'mosque': feature_mosque,
-    'needle': feature_needle,
-    'obelisk': feature_obelisk,
-    'onion': feature_onion,
-    'opera': feature_opera,
-    'orb_tower': feature_orb_tower,
-    'pagoda': feature_pagoda,
-    'palace': feature_palace,
-    'parliament': feature_parliament,
-    'pyramid': feature_pyramid,
-    'rock': feature_rock,
-    'skyscraper': feature_skyscraper,
-    'statue': feature_statue,
-    'steps': feature_steps,
-    'temple': feature_temple,
-    'tower': feature_tower,
-    'towerhouses': feature_towerhouses,
-    'towers': feature_towers,
-    'twintowers': feature_twintowers,
-    'wheel': feature_wheel,
-    'windmill': feature_windmill,
+    "acropolis": feature_acropolis,
+    "arch": feature_arch,
+    "atomium": feature_atomium,
+    "basilica": feature_basilica,
+    "brasilia": feature_brasilia,
+    "bridge": feature_bridge,
+    "canalhouses": feature_canalhouses,
+    "castle": feature_castle,
+    "cathedral": feature_cathedral,
+    "church": feature_church,
+    "cityhall": feature_cityhall,
+    "clocktower": feature_clocktower,
+    "colosseum": feature_colosseum,
+    "dome": feature_dome,
+    "dome_rock": feature_dome_rock,
+    "eiffel": feature_eiffel,
+    "faisal": feature_faisal,
+    "flame": feature_flame,
+    "fort": feature_fort,
+    "gate": feature_gate,
+    "government": feature_government,
+    "kremlin": feature_kremlin,
+    "lighthouse": feature_lighthouse,
+    "lotus": feature_lotus,
+    "mbs": feature_mbs,
+    "minaret": feature_minaret,
+    "modern_church": feature_modern_church,
+    "monument": feature_monument,
+    "mosque": feature_mosque,
+    "needle": feature_needle,
+    "obelisk": feature_obelisk,
+    "onion": feature_onion,
+    "opera": feature_opera,
+    "orb_tower": feature_orb_tower,
+    "pagoda": feature_pagoda,
+    "palace": feature_palace,
+    "parliament": feature_parliament,
+    "pyramid": feature_pyramid,
+    "rock": feature_rock,
+    "skyscraper": feature_skyscraper,
+    "statue": feature_statue,
+    "steps": feature_steps,
+    "temple": feature_temple,
+    "tower": feature_tower,
+    "towerhouses": feature_towerhouses,
+    "towers": feature_towers,
+    "twintowers": feature_twintowers,
+    "wheel": feature_wheel,
+    "windmill": feature_windmill,
 }
-FEATURES['tv_tower'] = FEATURES['needle']
-FEATURES['spire'] = FEATURES['monument']
-FEATURES['shrine'] = FEATURES['temple']
+FEATURES["tv_tower"] = FEATURES["needle"]
+FEATURES["spire"] = FEATURES["monument"]
+FEATURES["shrine"] = FEATURES["temple"]
 
 # country, capital, foreground environment, representative built forms
 CAPITALS = [
-    ('Afghanistan', 'Kabul', 'mountain', ['palace', 'fort']),
-    ('Albania', 'Tirana', 'mountain', ['clocktower', 'mosque']),
-    ('Algeria', 'Algiers', 'sea', ['fort', 'minaret']),
-    ('Andorra', 'Andorra la Vella', 'mountain', ['church', 'bridge']),
-    ('Angola', 'Luanda', 'sea', ['fort', 'towers']),
-    ('Antigua and Barbuda', 'Saint John\'s', 'island', ['cathedral', 'harbor']),
-    ('Argentina', 'Buenos Aires', 'river', ['obelisk', 'towers']),
-    ('Armenia', 'Yerevan', 'mountain', ['steps', 'monument']),
-    ('Australia', 'Canberra', 'lake', ['parliament', 'monument']),
-    ('Austria', 'Vienna', 'river', ['cathedral', 'palace', 'wheel']),
-    ('Azerbaijan', 'Baku', 'sea', ['flame', 'tower']),
-    ('Bahamas', 'Nassau', 'island', ['fort', 'lighthouse']),
-    ('Bahrain', 'Manama', 'sea', ['towers', 'mosque']),
-    ('Bangladesh', 'Dhaka', 'river', ['government', 'mosque']),
-    ('Barbados', 'Bridgetown', 'harbor', ['parliament', 'bridge']),
-    ('Belarus', 'Minsk', 'river', ['monument', 'church']),
-    ('Belgium', 'Brussels', 'urban', ['atomium', 'cathedral']),
-    ('Belize', 'Belmopan', 'forest', ['parliament']),
-    ('Benin', 'Porto-Novo', 'tropical', ['mosque', 'church']),
-    ('Bhutan', 'Thimphu', 'mountain', ['temple', 'fort']),
-    ('Bolivia', 'Sucre', 'hills', ['cathedral', 'church']),
-    ('Bosnia and Herzegovina', 'Sarajevo', 'mountain', ['mosque', 'bridge']),
-    ('Botswana', 'Gaborone', 'savanna', ['government', 'monument']),
-    ('Brazil', 'Brasília', 'plains', ['brasilia']),
-    ('Brunei', 'Bandar Seri Begawan', 'river', ['mosque', 'palace']),
-    ('Bulgaria', 'Sofia', 'mountain', ['cathedral', 'monument']),
-    ('Burkina Faso', 'Ouagadougou', 'savanna', ['monument', 'mosque']),
-    ('Burundi', 'Gitega', 'hills', ['palace', 'church']),
-    ('Cabo Verde', 'Praia', 'island', ['fort', 'lighthouse']),
-    ('Cambodia', 'Phnom Penh', 'river', ['temple', 'palace']),
-    ('Cameroon', 'Yaoundé', 'hills', ['monument', 'cathedral']),
-    ('Canada', 'Ottawa', 'river', ['parliament', 'clocktower']),
-    ('Central African Republic', 'Bangui', 'river', ['monument', 'cathedral']),
-    ('Chad', 'N\'Djamena', 'river', ['mosque', 'monument']),
-    ('Chile', 'Santiago', 'mountain', ['towers', 'palace']),
-    ('China', 'Beijing', 'urban', ['temple', 'gate', 'pagoda']),
-    ('Colombia', 'Bogotá', 'mountain', ['church', 'towers']),
-    ('Comoros', 'Moroni', 'island', ['mosque']),
-    ('Congo', 'Brazzaville', 'river', ['tower', 'monument']),
-    ('Costa Rica', 'San José', 'mountain', ['church', 'theater']),
-    ('Côte d\'Ivoire', 'Yamoussoukro', 'plains', ['basilica']),
-    ('Croatia', 'Zagreb', 'urban', ['cathedral', 'tower']),
-    ('Cuba', 'Havana', 'sea', ['dome', 'fort']),
-    ('Cyprus', 'Nicosia', 'dry', ['mosque', 'cathedral']),
-    ('Czechia', 'Prague', 'river', ['castle', 'clocktower', 'bridge']),
-    ('Democratic Republic of the Congo', 'Kinshasa', 'river', ['monument', 'towers']),
-    ('Denmark', 'Copenhagen', 'harbor', ['palace', 'church', 'bridge']),
-    ('Djibouti', 'Djibouti City', 'sea', ['mosque', 'lighthouse']),
-    ('Dominica', 'Roseau', 'island', ['church', 'fort']),
-    ('Dominican Republic', 'Santo Domingo', 'sea', ['cathedral', 'lighthouse']),
-    ('Ecuador', 'Quito', 'mountain', ['cathedral', 'church']),
-    ('Egypt', 'Cairo', 'river', ['pyramid', 'minaret', 'tower']),
-    ('El Salvador', 'San Salvador', 'mountain', ['monument', 'cathedral']),
-    ('Equatorial Guinea', 'Malabo', 'island', ['cathedral', 'towers']),
-    ('Eritrea', 'Asmara', 'dry', ['cathedral', 'tower']),
-    ('Estonia', 'Tallinn', 'sea', ['castle', 'church']),
-    ('Eswatini', 'Mbabane', 'hills', ['government', 'church']),
-    ('Ethiopia', 'Addis Ababa', 'mountain', ['cathedral', 'monument']),
-    ('Fiji', 'Suva', 'island', ['parliament', 'church']),
-    ('Finland', 'Helsinki', 'sea', ['cathedral', 'church']),
-    ('France', 'Paris', 'river', ['eiffel', 'arch', 'dome']),
-    ('Gabon', 'Libreville', 'sea', ['towers', 'church']),
-    ('Gambia', 'Banjul', 'river', ['arch', 'mosque']),
-    ('Georgia', 'Tbilisi', 'mountain', ['bridge', 'church', 'fort']),
-    ('Germany', 'Berlin', 'river', ['gate', 'needle', 'cathedral']),
-    ('Ghana', 'Accra', 'sea', ['arch', 'lighthouse']),
-    ('Greece', 'Athens', 'hills', ['acropolis']),
-    ('Grenada', 'Saint George\'s', 'island', ['fort', 'church']),
-    ('Guatemala', 'Guatemala City', 'mountain', ['cathedral', 'monument']),
-    ('Guinea', 'Conakry', 'sea', ['mosque', 'monument']),
-    ('Guinea-Bissau', 'Bissau', 'river', ['fort', 'church']),
-    ('Guyana', 'Georgetown', 'sea', ['church', 'lighthouse']),
-    ('Haiti', 'Port-au-Prince', 'hills', ['cathedral', 'monument']),
-    ('Honduras', 'Tegucigalpa', 'mountain', ['cathedral', 'church']),
-    ('Hungary', 'Budapest', 'river', ['parliament', 'bridge', 'castle']),
-    ('Iceland', 'Reykjavik', 'sea', ['modern_church']),
-    ('India', 'New Delhi', 'plains', ['arch', 'government', 'minaret']),
-    ('Indonesia', 'Jakarta', 'urban', ['monument', 'towers']),
-    ('Iran', 'Tehran', 'mountain', ['arch', 'tower']),
-    ('Iraq', 'Baghdad', 'river', ['monument', 'mosque']),
-    ('Ireland', 'Dublin', 'river', ['monument', 'bridge']),
-    ('Israel', 'Jerusalem', 'hills', ['dome_rock', 'fort']),
-    ('Italy', 'Rome', 'river', ['colosseum', 'dome']),
-    ('Jamaica', 'Kingston', 'harbor', ['government', 'church']),
-    ('Japan', 'Tokyo', 'urban', ['needle', 'pagoda', 'towers']),
-    ('Jordan', 'Amman', 'desert', ['acropolis', 'mosque']),
-    ('Kazakhstan', 'Astana', 'plains', ['orb_tower', 'towers']),
-    ('Kenya', 'Nairobi', 'savanna', ['tower', 'towers']),
-    ('Kiribati', 'South Tarawa', 'island', ['church']),
-    ('Kuwait', 'Kuwait City', 'sea', ['orb_tower', 'towers']),
-    ('Kyrgyzstan', 'Bishkek', 'mountain', ['monument', 'government']),
-    ('Laos', 'Vientiane', 'river', ['arch', 'temple']),
-    ('Latvia', 'Riga', 'river', ['church', 'cathedral']),
-    ('Lebanon', 'Beirut', 'sea', ['mosque', 'towers']),
-    ('Lesotho', 'Maseru', 'mountain', ['government', 'church']),
-    ('Liberia', 'Monrovia', 'sea', ['monument', 'church']),
-    ('Libya', 'Tripoli', 'sea', ['fort', 'arch']),
-    ('Liechtenstein', 'Vaduz', 'mountain', ['castle']),
-    ('Lithuania', 'Vilnius', 'river', ['cathedral', 'tower']),
-    ('Luxembourg', 'Luxembourg', 'river', ['fort', 'bridge', 'palace']),
-    ('Madagascar', 'Antananarivo', 'hills', ['palace']),
-    ('Malawi', 'Lilongwe', 'plains', ['government', 'monument']),
-    ('Malaysia', 'Kuala Lumpur', 'urban', ['twintowers', 'needle']),
-    ('Maldives', 'Malé', 'island', ['mosque']),
-    ('Mali', 'Bamako', 'river', ['monument', 'mosque']),
-    ('Malta', 'Valletta', 'harbor', ['fort', 'dome']),
-    ('Marshall Islands', 'Majuro', 'island', ['church']),
-    ('Mauritania', 'Nouakchott', 'desert', ['mosque', 'monument']),
-    ('Mauritius', 'Port Louis', 'harbor', ['fort', 'mountain']),
-    ('Mexico', 'Mexico City', 'mountain', ['monument', 'cathedral', 'towers']),
-    ('Micronesia', 'Palikir', 'island', ['government']),
-    ('Moldova', 'Chisinau', 'urban', ['cathedral', 'arch']),
-    ('Monaco', 'Monaco', 'harbor', ['palace', 'towers']),
-    ('Mongolia', 'Ulaanbaatar', 'mountain', ['temple', 'monument']),
-    ('Montenegro', 'Podgorica', 'mountain', ['bridge', 'clocktower']),
-    ('Morocco', 'Rabat', 'river', ['minaret', 'fort']),
-    ('Mozambique', 'Maputo', 'sea', ['fort', 'dome']),
-    ('Myanmar', 'Naypyidaw', 'plains', ['pagoda', 'government']),
-    ('Namibia', 'Windhoek', 'desert', ['church', 'fort']),
-    ('Nauru', 'Yaren', 'island', ['government']),
-    ('Nepal', 'Kathmandu', 'mountain', ['pagoda', 'temple']),
-    ('Netherlands', 'Amsterdam', 'canal', ['canalhouses', 'windmill']),
-    ('New Zealand', 'Wellington', 'harbor', ['government', 'towers']),
-    ('Nicaragua', 'Managua', 'lake', ['cathedral', 'monument']),
-    ('Niger', 'Niamey', 'river', ['mosque', 'monument']),
-    ('Nigeria', 'Abuja', 'savanna', ['rock', 'mosque']),
-    ('North Korea', 'Pyongyang', 'river', ['monument', 'arch', 'tower']),
-    ('North Macedonia', 'Skopje', 'river', ['bridge', 'statue', 'fort']),
-    ('Norway', 'Oslo', 'harbor', ['opera', 'cityhall']),
-    ('Oman', 'Muscat', 'sea', ['mosque', 'fort']),
-    ('Pakistan', 'Islamabad', 'mountain', ['faisal']),
-    ('Palau', 'Ngerulmud', 'island', ['government']),
-    ('Palestine', 'Ramallah', 'hills', ['monument', 'church']),
-    ('Panama', 'Panama City', 'sea', ['towers', 'bridge']),
-    ('Papua New Guinea', 'Port Moresby', 'harbor', ['government', 'hills']),
-    ('Paraguay', 'Asunción', 'river', ['palace', 'church']),
-    ('Peru', 'Lima', 'desert', ['cathedral', 'monument']),
-    ('Philippines', 'Manila', 'sea', ['fort', 'monument']),
-    ('Poland', 'Warsaw', 'river', ['palace', 'monument', 'skyscraper']),
-    ('Portugal', 'Lisbon', 'river', ['tower', 'bridge']),
-    ('Qatar', 'Doha', 'sea', ['towers', 'skyscraper']),
-    ('Romania', 'Bucharest', 'urban', ['palace', 'arch']),
-    ('Russia', 'Moscow', 'river', ['kremlin', 'onion']),
-    ('Rwanda', 'Kigali', 'hills', ['government', 'dome']),
-    ('Saint Kitts and Nevis', 'Basseterre', 'island', ['church', 'fort']),
-    ('Saint Lucia', 'Castries', 'island', ['cathedral', 'fort']),
-    ('Saint Vincent and the Grenadines', 'Kingstown', 'island', ['church', 'fort']),
-    ('Samoa', 'Apia', 'island', ['government', 'church']),
-    ('San Marino', 'San Marino', 'mountain', ['castle']),
-    ('Sao Tome and Principe', 'São Tomé', 'island', ['cathedral', 'fort']),
-    ('Saudi Arabia', 'Riyadh', 'desert', ['skyscraper', 'fort']),
-    ('Senegal', 'Dakar', 'sea', ['statue', 'mosque']),
-    ('Serbia', 'Belgrade', 'river', ['fort', 'basilica']),
-    ('Seychelles', 'Victoria', 'island', ['clocktower', 'church']),
-    ('Sierra Leone', 'Freetown', 'sea', ['monument', 'church']),
-    ('Singapore', 'Singapore', 'harbor', ['mbs', 'towers']),
-    ('Slovakia', 'Bratislava', 'river', ['castle', 'bridge']),
-    ('Slovenia', 'Ljubljana', 'river', ['castle', 'bridge']),
-    ('Solomon Islands', 'Honiara', 'island', ['church']),
-    ('Somalia', 'Mogadishu', 'sea', ['lighthouse', 'mosque']),
-    ('South Africa', 'Pretoria', 'hills', ['monument', 'palace']),
-    ('South Korea', 'Seoul', 'mountain', ['palace', 'needle', 'towers']),
-    ('South Sudan', 'Juba', 'river', ['monument', 'church']),
-    ('Spain', 'Madrid', 'urban', ['palace', 'gate']),
-    ('Sri Lanka', 'Sri Jayawardenepura Kotte', 'lake', ['parliament', 'temple']),
-    ('Sudan', 'Khartoum', 'river', ['bridge', 'mosque', 'tower']),
-    ('Suriname', 'Paramaribo', 'river', ['fort', 'church']),
-    ('Sweden', 'Stockholm', 'harbor', ['cityhall', 'bridge', 'palace']),
-    ('Switzerland', 'Bern', 'river', ['clocktower', 'bridge']),
-    ('Syria', 'Damascus', 'desert', ['mosque', 'fort']),
-    ('Tajikistan', 'Dushanbe', 'mountain', ['monument', 'palace']),
-    ('Tanzania', 'Dodoma', 'hills', ['mosque', 'government']),
-    ('Thailand', 'Bangkok', 'river', ['temple', 'palace', 'pagoda']),
-    ('Timor-Leste', 'Dili', 'sea', ['statue', 'church']),
-    ('Togo', 'Lomé', 'sea', ['monument', 'church']),
-    ('Tonga', 'Nukuʻalofa', 'island', ['palace', 'church']),
-    ('Trinidad and Tobago', 'Port of Spain', 'harbor', ['towers', 'church']),
-    ('Tunisia', 'Tunis', 'sea', ['mosque', 'arch']),
-    ('Turkey', 'Ankara', 'hills', ['monument', 'fort']),
-    ('Turkmenistan', 'Ashgabat', 'desert', ['monument', 'palace']),
-    ('Tuvalu', 'Funafuti', 'island', ['church']),
-    ('Uganda', 'Kampala', 'hills', ['mosque', 'church']),
-    ('Ukraine', 'Kyiv', 'river', ['monument', 'church', 'dome']),
-    ('United Arab Emirates', 'Abu Dhabi', 'sea', ['mosque', 'towers']),
-    ('United Kingdom', 'London', 'river', ['wheel', 'clocktower', 'bridge']),
-    ('United States', 'Washington, D.C.', 'urban', ['obelisk', 'dome']),
-    ('Uruguay', 'Montevideo', 'sea', ['gate', 'tower']),
-    ('Uzbekistan', 'Tashkent', 'plains', ['tv_tower', 'mosque']),
-    ('Vanuatu', 'Port Vila', 'island', ['church', 'government']),
-    ('Vatican City', 'Vatican City', 'urban', ['basilica', 'obelisk']),
-    ('Venezuela', 'Caracas', 'mountain', ['towers', 'obelisk']),
-    ('Vietnam', 'Hanoi', 'lake', ['temple', 'tower']),
-    ('Yemen', 'Sana\'a', 'mountain', ['towerhouses', 'minaret']),
-    ('Zambia', 'Lusaka', 'plains', ['monument', 'government']),
-    ('Zimbabwe', 'Harare', 'plains', ['monument', 'tower']),
+    ("Afghanistan", "Kabul", "mountain", ["palace", "fort"]),
+    ("Albania", "Tirana", "mountain", ["clocktower", "mosque"]),
+    ("Algeria", "Algiers", "sea", ["fort", "minaret"]),
+    ("Andorra", "Andorra la Vella", "mountain", ["church", "bridge"]),
+    ("Angola", "Luanda", "sea", ["fort", "towers"]),
+    ("Antigua and Barbuda", "Saint John's", "island", ["cathedral", "harbor"]),
+    ("Argentina", "Buenos Aires", "river", ["obelisk", "towers"]),
+    ("Armenia", "Yerevan", "mountain", ["steps", "monument"]),
+    ("Australia", "Canberra", "lake", ["parliament", "monument"]),
+    ("Austria", "Vienna", "river", ["cathedral", "palace", "wheel"]),
+    ("Azerbaijan", "Baku", "sea", ["flame", "tower"]),
+    ("Bahamas", "Nassau", "island", ["fort", "lighthouse"]),
+    ("Bahrain", "Manama", "sea", ["towers", "mosque"]),
+    ("Bangladesh", "Dhaka", "river", ["government", "mosque"]),
+    ("Barbados", "Bridgetown", "harbor", ["parliament", "bridge"]),
+    ("Belarus", "Minsk", "river", ["monument", "church"]),
+    ("Belgium", "Brussels", "urban", ["atomium", "cathedral"]),
+    ("Belize", "Belmopan", "forest", ["parliament"]),
+    ("Benin", "Porto-Novo", "tropical", ["mosque", "church"]),
+    ("Bhutan", "Thimphu", "mountain", ["temple", "fort"]),
+    ("Bolivia", "Sucre", "hills", ["cathedral", "church"]),
+    ("Bosnia and Herzegovina", "Sarajevo", "mountain", ["mosque", "bridge"]),
+    ("Botswana", "Gaborone", "savanna", ["government", "monument"]),
+    ("Brazil", "Brasília", "plains", ["brasilia"]),
+    ("Brunei", "Bandar Seri Begawan", "river", ["mosque", "palace"]),
+    ("Bulgaria", "Sofia", "mountain", ["cathedral", "monument"]),
+    ("Burkina Faso", "Ouagadougou", "savanna", ["monument", "mosque"]),
+    ("Burundi", "Gitega", "hills", ["palace", "church"]),
+    ("Cabo Verde", "Praia", "island", ["fort", "lighthouse"]),
+    ("Cambodia", "Phnom Penh", "river", ["temple", "palace"]),
+    ("Cameroon", "Yaoundé", "hills", ["monument", "cathedral"]),
+    ("Canada", "Ottawa", "river", ["parliament", "clocktower"]),
+    ("Central African Republic", "Bangui", "river", ["monument", "cathedral"]),
+    ("Chad", "N'Djamena", "river", ["mosque", "monument"]),
+    ("Chile", "Santiago", "mountain", ["towers", "palace"]),
+    ("China", "Beijing", "urban", ["temple", "gate", "pagoda"]),
+    ("Colombia", "Bogotá", "mountain", ["church", "towers"]),
+    ("Comoros", "Moroni", "island", ["mosque"]),
+    ("Congo", "Brazzaville", "river", ["tower", "monument"]),
+    ("Costa Rica", "San José", "mountain", ["church", "theater"]),
+    ("Côte d'Ivoire", "Yamoussoukro", "plains", ["basilica"]),
+    ("Croatia", "Zagreb", "urban", ["cathedral", "tower"]),
+    ("Cuba", "Havana", "sea", ["dome", "fort"]),
+    ("Cyprus", "Nicosia", "dry", ["mosque", "cathedral"]),
+    ("Czechia", "Prague", "river", ["castle", "clocktower", "bridge"]),
+    ("Democratic Republic of the Congo", "Kinshasa", "river", ["monument", "towers"]),
+    ("Denmark", "Copenhagen", "harbor", ["palace", "church", "bridge"]),
+    ("Djibouti", "Djibouti City", "sea", ["mosque", "lighthouse"]),
+    ("Dominica", "Roseau", "island", ["church", "fort"]),
+    ("Dominican Republic", "Santo Domingo", "sea", ["cathedral", "lighthouse"]),
+    ("Ecuador", "Quito", "mountain", ["cathedral", "church"]),
+    ("Egypt", "Cairo", "river", ["pyramid", "minaret", "tower"]),
+    ("El Salvador", "San Salvador", "mountain", ["monument", "cathedral"]),
+    ("Equatorial Guinea", "Malabo", "island", ["cathedral", "towers"]),
+    ("Eritrea", "Asmara", "dry", ["cathedral", "tower"]),
+    ("Estonia", "Tallinn", "sea", ["castle", "church"]),
+    ("Eswatini", "Mbabane", "hills", ["government", "church"]),
+    ("Ethiopia", "Addis Ababa", "mountain", ["cathedral", "monument"]),
+    ("Fiji", "Suva", "island", ["parliament", "church"]),
+    ("Finland", "Helsinki", "sea", ["cathedral", "church"]),
+    ("France", "Paris", "river", ["eiffel", "arch", "dome"]),
+    ("Gabon", "Libreville", "sea", ["towers", "church"]),
+    ("Gambia", "Banjul", "river", ["arch", "mosque"]),
+    ("Georgia", "Tbilisi", "mountain", ["bridge", "church", "fort"]),
+    ("Germany", "Berlin", "river", ["gate", "needle", "cathedral"]),
+    ("Ghana", "Accra", "sea", ["arch", "lighthouse"]),
+    ("Greece", "Athens", "hills", ["acropolis"]),
+    ("Grenada", "Saint George's", "island", ["fort", "church"]),
+    ("Guatemala", "Guatemala City", "mountain", ["cathedral", "monument"]),
+    ("Guinea", "Conakry", "sea", ["mosque", "monument"]),
+    ("Guinea-Bissau", "Bissau", "river", ["fort", "church"]),
+    ("Guyana", "Georgetown", "sea", ["church", "lighthouse"]),
+    ("Haiti", "Port-au-Prince", "hills", ["cathedral", "monument"]),
+    ("Honduras", "Tegucigalpa", "mountain", ["cathedral", "church"]),
+    ("Hungary", "Budapest", "river", ["parliament", "bridge", "castle"]),
+    ("Iceland", "Reykjavik", "sea", ["modern_church"]),
+    ("India", "New Delhi", "plains", ["arch", "government", "minaret"]),
+    ("Indonesia", "Jakarta", "urban", ["monument", "towers"]),
+    ("Iran", "Tehran", "mountain", ["arch", "tower"]),
+    ("Iraq", "Baghdad", "river", ["monument", "mosque"]),
+    ("Ireland", "Dublin", "river", ["monument", "bridge"]),
+    ("Israel", "Jerusalem", "hills", ["dome_rock", "fort"]),
+    ("Italy", "Rome", "river", ["colosseum", "dome"]),
+    ("Jamaica", "Kingston", "harbor", ["government", "church"]),
+    ("Japan", "Tokyo", "urban", ["needle", "pagoda", "towers"]),
+    ("Jordan", "Amman", "desert", ["acropolis", "mosque"]),
+    ("Kazakhstan", "Astana", "plains", ["orb_tower", "towers"]),
+    ("Kenya", "Nairobi", "savanna", ["tower", "towers"]),
+    ("Kiribati", "South Tarawa", "island", ["church"]),
+    ("Kuwait", "Kuwait City", "sea", ["orb_tower", "towers"]),
+    ("Kyrgyzstan", "Bishkek", "mountain", ["monument", "government"]),
+    ("Laos", "Vientiane", "river", ["arch", "temple"]),
+    ("Latvia", "Riga", "river", ["church", "cathedral"]),
+    ("Lebanon", "Beirut", "sea", ["mosque", "towers"]),
+    ("Lesotho", "Maseru", "mountain", ["government", "church"]),
+    ("Liberia", "Monrovia", "sea", ["monument", "church"]),
+    ("Libya", "Tripoli", "sea", ["fort", "arch"]),
+    ("Liechtenstein", "Vaduz", "mountain", ["castle"]),
+    ("Lithuania", "Vilnius", "river", ["cathedral", "tower"]),
+    ("Luxembourg", "Luxembourg", "river", ["fort", "bridge", "palace"]),
+    ("Madagascar", "Antananarivo", "hills", ["palace"]),
+    ("Malawi", "Lilongwe", "plains", ["government", "monument"]),
+    ("Malaysia", "Kuala Lumpur", "urban", ["twintowers", "needle"]),
+    ("Maldives", "Malé", "island", ["mosque"]),
+    ("Mali", "Bamako", "river", ["monument", "mosque"]),
+    ("Malta", "Valletta", "harbor", ["fort", "dome"]),
+    ("Marshall Islands", "Majuro", "island", ["church"]),
+    ("Mauritania", "Nouakchott", "desert", ["mosque", "monument"]),
+    ("Mauritius", "Port Louis", "harbor", ["fort", "mountain"]),
+    ("Mexico", "Mexico City", "mountain", ["monument", "cathedral", "towers"]),
+    ("Micronesia", "Palikir", "island", ["government"]),
+    ("Moldova", "Chisinau", "urban", ["cathedral", "arch"]),
+    ("Monaco", "Monaco", "harbor", ["palace", "towers"]),
+    ("Mongolia", "Ulaanbaatar", "mountain", ["temple", "monument"]),
+    ("Montenegro", "Podgorica", "mountain", ["bridge", "clocktower"]),
+    ("Morocco", "Rabat", "river", ["minaret", "fort"]),
+    ("Mozambique", "Maputo", "sea", ["fort", "dome"]),
+    ("Myanmar", "Naypyidaw", "plains", ["pagoda", "government"]),
+    ("Namibia", "Windhoek", "desert", ["church", "fort"]),
+    ("Nauru", "Yaren", "island", ["government"]),
+    ("Nepal", "Kathmandu", "mountain", ["pagoda", "temple"]),
+    ("Netherlands", "Amsterdam", "canal", ["canalhouses", "windmill"]),
+    ("New Zealand", "Wellington", "harbor", ["government", "towers"]),
+    ("Nicaragua", "Managua", "lake", ["cathedral", "monument"]),
+    ("Niger", "Niamey", "river", ["mosque", "monument"]),
+    ("Nigeria", "Abuja", "savanna", ["rock", "mosque"]),
+    ("North Korea", "Pyongyang", "river", ["monument", "arch", "tower"]),
+    ("North Macedonia", "Skopje", "river", ["bridge", "statue", "fort"]),
+    ("Norway", "Oslo", "harbor", ["opera", "cityhall"]),
+    ("Oman", "Muscat", "sea", ["mosque", "fort"]),
+    ("Pakistan", "Islamabad", "mountain", ["faisal"]),
+    ("Palau", "Ngerulmud", "island", ["government"]),
+    ("Palestine", "Ramallah", "hills", ["monument", "church"]),
+    ("Panama", "Panama City", "sea", ["towers", "bridge"]),
+    ("Papua New Guinea", "Port Moresby", "harbor", ["government", "hills"]),
+    ("Paraguay", "Asunción", "river", ["palace", "church"]),
+    ("Peru", "Lima", "desert", ["cathedral", "monument"]),
+    ("Philippines", "Manila", "sea", ["fort", "monument"]),
+    ("Poland", "Warsaw", "river", ["palace", "monument", "skyscraper"]),
+    ("Portugal", "Lisbon", "river", ["tower", "bridge"]),
+    ("Qatar", "Doha", "sea", ["towers", "skyscraper"]),
+    ("Romania", "Bucharest", "urban", ["palace", "arch"]),
+    ("Russia", "Moscow", "river", ["kremlin", "onion"]),
+    ("Rwanda", "Kigali", "hills", ["government", "dome"]),
+    ("Saint Kitts and Nevis", "Basseterre", "island", ["church", "fort"]),
+    ("Saint Lucia", "Castries", "island", ["cathedral", "fort"]),
+    ("Saint Vincent and the Grenadines", "Kingstown", "island", ["church", "fort"]),
+    ("Samoa", "Apia", "island", ["government", "church"]),
+    ("San Marino", "San Marino", "mountain", ["castle"]),
+    ("Sao Tome and Principe", "São Tomé", "island", ["cathedral", "fort"]),
+    ("Saudi Arabia", "Riyadh", "desert", ["skyscraper", "fort"]),
+    ("Senegal", "Dakar", "sea", ["statue", "mosque"]),
+    ("Serbia", "Belgrade", "river", ["fort", "basilica"]),
+    ("Seychelles", "Victoria", "island", ["clocktower", "church"]),
+    ("Sierra Leone", "Freetown", "sea", ["monument", "church"]),
+    ("Singapore", "Singapore", "harbor", ["mbs", "towers"]),
+    ("Slovakia", "Bratislava", "river", ["castle", "bridge"]),
+    ("Slovenia", "Ljubljana", "river", ["castle", "bridge"]),
+    ("Solomon Islands", "Honiara", "island", ["church"]),
+    ("Somalia", "Mogadishu", "sea", ["lighthouse", "mosque"]),
+    ("South Africa", "Pretoria", "hills", ["monument", "palace"]),
+    ("South Korea", "Seoul", "mountain", ["palace", "needle", "towers"]),
+    ("South Sudan", "Juba", "river", ["monument", "church"]),
+    ("Spain", "Madrid", "urban", ["palace", "gate"]),
+    ("Sri Lanka", "Sri Jayawardenepura Kotte", "lake", ["parliament", "temple"]),
+    ("Sudan", "Khartoum", "river", ["bridge", "mosque", "tower"]),
+    ("Suriname", "Paramaribo", "river", ["fort", "church"]),
+    ("Sweden", "Stockholm", "harbor", ["cityhall", "bridge", "palace"]),
+    ("Switzerland", "Bern", "river", ["clocktower", "bridge"]),
+    ("Syria", "Damascus", "desert", ["mosque", "fort"]),
+    ("Tajikistan", "Dushanbe", "mountain", ["monument", "palace"]),
+    ("Tanzania", "Dodoma", "hills", ["mosque", "government"]),
+    ("Thailand", "Bangkok", "river", ["temple", "palace", "pagoda"]),
+    ("Timor-Leste", "Dili", "sea", ["statue", "church"]),
+    ("Togo", "Lomé", "sea", ["monument", "church"]),
+    ("Tonga", "Nukuʻalofa", "island", ["palace", "church"]),
+    ("Trinidad and Tobago", "Port of Spain", "harbor", ["towers", "church"]),
+    ("Tunisia", "Tunis", "sea", ["mosque", "arch"]),
+    ("Turkey", "Ankara", "hills", ["monument", "fort"]),
+    ("Turkmenistan", "Ashgabat", "desert", ["monument", "palace"]),
+    ("Tuvalu", "Funafuti", "island", ["church"]),
+    ("Uganda", "Kampala", "hills", ["mosque", "church"]),
+    ("Ukraine", "Kyiv", "river", ["monument", "church", "dome"]),
+    ("United Arab Emirates", "Abu Dhabi", "sea", ["mosque", "towers"]),
+    ("United Kingdom", "London", "river", ["wheel", "clocktower", "bridge"]),
+    ("United States", "Washington, D.C.", "urban", ["obelisk", "dome"]),
+    ("Uruguay", "Montevideo", "sea", ["gate", "tower"]),
+    ("Uzbekistan", "Tashkent", "plains", ["tv_tower", "mosque"]),
+    ("Vanuatu", "Port Vila", "island", ["church", "government"]),
+    ("Vatican City", "Vatican City", "urban", ["basilica", "obelisk"]),
+    ("Venezuela", "Caracas", "mountain", ["towers", "obelisk"]),
+    ("Vietnam", "Hanoi", "lake", ["temple", "tower"]),
+    ("Yemen", "Sana'a", "mountain", ["towerhouses", "minaret"]),
+    ("Zambia", "Lusaka", "plains", ["monument", "government"]),
+    ("Zimbabwe", "Harare", "plains", ["monument", "tower"]),
 ]
 
 # A few entries intentionally use broad civic forms when a capital has no globally
 # recognizable skyline symbol at this tiny resolution.
 ALIASES = {
-    'harbor': 'fort',
-    'theater': 'dome',
-    'mountain': 'rock',
-    'hills': 'rock',
+    "harbor": "fort",
+    "theater": "dome",
+    "mountain": "rock",
+    "hills": "rock",
 }
 
 CONTINENT_ORDER = [
-    'Europe',
-    'Asia',
-    'Africa',
-    'North America',
-    'South America',
-    'Oceania',
+    "Europe",
+    "Asia",
+    "Africa",
+    "North America",
+    "South America",
+    "Oceania",
 ]
 
 CONTINENT_COUNTRIES = {
-    'Europe': {
-        'Albania', 'Andorra', 'Austria', 'Belarus', 'Belgium',
-        'Bosnia and Herzegovina', 'Bulgaria', 'Croatia', 'Czechia', 'Denmark',
-        'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Hungary',
-        'Iceland', 'Ireland', 'Italy', 'Latvia', 'Liechtenstein', 'Lithuania',
-        'Luxembourg', 'Malta', 'Moldova', 'Monaco', 'Montenegro', 'Netherlands',
-        'North Macedonia', 'Norway', 'Poland', 'Portugal', 'Romania', 'Russia',
-        'San Marino', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'Sweden',
-        'Switzerland', 'Ukraine', 'United Kingdom', 'Vatican City',
+    "Europe": {
+        "Albania",
+        "Andorra",
+        "Austria",
+        "Belarus",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Bulgaria",
+        "Croatia",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Moldova",
+        "Monaco",
+        "Montenegro",
+        "Netherlands",
+        "North Macedonia",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Russia",
+        "San Marino",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Ukraine",
+        "United Kingdom",
+        "Vatican City",
     },
-    'Asia': {
-        'Afghanistan', 'Armenia', 'Azerbaijan', 'Bahrain', 'Bangladesh',
-        'Bhutan', 'Brunei', 'Cambodia', 'China', 'Cyprus', 'Georgia', 'India',
-        'Indonesia', 'Iran', 'Iraq', 'Israel', 'Japan', 'Jordan', 'Kazakhstan',
-        'Kuwait', 'Kyrgyzstan', 'Laos', 'Lebanon', 'Malaysia', 'Maldives',
-        'Mongolia', 'Myanmar', 'Nepal', 'North Korea', 'Oman', 'Pakistan',
-        'Palestine', 'Philippines', 'Qatar', 'Saudi Arabia', 'Singapore',
-        'South Korea', 'Sri Lanka', 'Syria', 'Tajikistan', 'Thailand',
-        'Timor-Leste', 'Turkey', 'Turkmenistan', 'United Arab Emirates',
-        'Uzbekistan', 'Vietnam', 'Yemen',
+    "Asia": {
+        "Afghanistan",
+        "Armenia",
+        "Azerbaijan",
+        "Bahrain",
+        "Bangladesh",
+        "Bhutan",
+        "Brunei",
+        "Cambodia",
+        "China",
+        "Cyprus",
+        "Georgia",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Israel",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Lebanon",
+        "Malaysia",
+        "Maldives",
+        "Mongolia",
+        "Myanmar",
+        "Nepal",
+        "North Korea",
+        "Oman",
+        "Pakistan",
+        "Palestine",
+        "Philippines",
+        "Qatar",
+        "Saudi Arabia",
+        "Singapore",
+        "South Korea",
+        "Sri Lanka",
+        "Syria",
+        "Tajikistan",
+        "Thailand",
+        "Timor-Leste",
+        "Turkey",
+        "Turkmenistan",
+        "United Arab Emirates",
+        "Uzbekistan",
+        "Vietnam",
+        "Yemen",
     },
-    'Africa': {
-        'Algeria', 'Angola', 'Benin', 'Botswana', 'Burkina Faso', 'Burundi',
-        'Cabo Verde', 'Cameroon', 'Central African Republic', 'Chad', 'Comoros',
-        'Congo', 'Democratic Republic of the Congo', 'Côte d\'Ivoire', 'Djibouti',
-        'Egypt', 'Equatorial Guinea', 'Eritrea', 'Eswatini', 'Ethiopia', 'Gabon',
-        'Gambia', 'Ghana', 'Guinea', 'Guinea-Bissau', 'Kenya', 'Lesotho',
-        'Liberia', 'Libya', 'Madagascar', 'Malawi', 'Mali', 'Mauritania',
-        'Mauritius', 'Morocco', 'Mozambique', 'Namibia', 'Niger', 'Nigeria',
-        'Rwanda', 'Sao Tome and Principe', 'Senegal', 'Seychelles',
-        'Sierra Leone', 'Somalia', 'South Africa', 'South Sudan', 'Sudan',
-        'Tanzania', 'Togo', 'Tunisia', 'Uganda', 'Zambia', 'Zimbabwe',
+    "Africa": {
+        "Algeria",
+        "Angola",
+        "Benin",
+        "Botswana",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cameroon",
+        "Central African Republic",
+        "Chad",
+        "Comoros",
+        "Congo",
+        "Democratic Republic of the Congo",
+        "Côte d'Ivoire",
+        "Djibouti",
+        "Egypt",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Eswatini",
+        "Ethiopia",
+        "Gabon",
+        "Gambia",
+        "Ghana",
+        "Guinea",
+        "Guinea-Bissau",
+        "Kenya",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Madagascar",
+        "Malawi",
+        "Mali",
+        "Mauritania",
+        "Mauritius",
+        "Morocco",
+        "Mozambique",
+        "Namibia",
+        "Niger",
+        "Nigeria",
+        "Rwanda",
+        "Sao Tome and Principe",
+        "Senegal",
+        "Seychelles",
+        "Sierra Leone",
+        "Somalia",
+        "South Africa",
+        "South Sudan",
+        "Sudan",
+        "Tanzania",
+        "Togo",
+        "Tunisia",
+        "Uganda",
+        "Zambia",
+        "Zimbabwe",
     },
-    'North America': {
-        'Antigua and Barbuda', 'Bahamas', 'Barbados', 'Belize', 'Canada',
-        'Costa Rica', 'Cuba', 'Dominica', 'Dominican Republic', 'El Salvador',
-        'Grenada', 'Guatemala', 'Haiti', 'Honduras', 'Jamaica', 'Mexico',
-        'Nicaragua', 'Panama', 'Saint Kitts and Nevis', 'Saint Lucia',
-        'Saint Vincent and the Grenadines', 'Trinidad and Tobago', 'United States',
+    "North America": {
+        "Antigua and Barbuda",
+        "Bahamas",
+        "Barbados",
+        "Belize",
+        "Canada",
+        "Costa Rica",
+        "Cuba",
+        "Dominica",
+        "Dominican Republic",
+        "El Salvador",
+        "Grenada",
+        "Guatemala",
+        "Haiti",
+        "Honduras",
+        "Jamaica",
+        "Mexico",
+        "Nicaragua",
+        "Panama",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Trinidad and Tobago",
+        "United States",
     },
-    'South America': {
-        'Argentina', 'Bolivia', 'Brazil', 'Chile', 'Colombia', 'Ecuador',
-        'Guyana', 'Paraguay', 'Peru', 'Suriname', 'Uruguay', 'Venezuela',
+    "South America": {
+        "Argentina",
+        "Bolivia",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Ecuador",
+        "Guyana",
+        "Paraguay",
+        "Peru",
+        "Suriname",
+        "Uruguay",
+        "Venezuela",
     },
-    'Oceania': {
-        'Australia', 'Fiji', 'Kiribati', 'Marshall Islands', 'Micronesia',
-        'Nauru', 'New Zealand', 'Palau', 'Papua New Guinea', 'Samoa',
-        'Solomon Islands', 'Tonga', 'Tuvalu', 'Vanuatu',
+    "Oceania": {
+        "Australia",
+        "Fiji",
+        "Kiribati",
+        "Marshall Islands",
+        "Micronesia",
+        "Nauru",
+        "New Zealand",
+        "Palau",
+        "Papua New Guinea",
+        "Samoa",
+        "Solomon Islands",
+        "Tonga",
+        "Tuvalu",
+        "Vanuatu",
     },
 }
 
@@ -975,9 +1501,9 @@ def positions_for(count):
 
 
 def render_capital(country, capital, env, feature_names):
-    slug = slugify(capital)
-    rng = random.Random(f'{country}:{capital}')
+    rng = random.Random(f"{country}:{capital}")
     c = Canvas()
+    draw_backdrop(c, env, rng)
     draw_skyline(c, env, feature_names, rng)
     draw_foreground(c, env, rng)
 
@@ -987,7 +1513,7 @@ def render_capital(country, capital, env, feature_names):
         if canonical not in features:
             features.append(canonical)
     positions = positions_for(len(features))
-    for feature, x in zip(features, positions):
+    for feature, x in zip(features, positions, strict=False):
         FEATURES[feature](c, x, BASE_Y, rng)
 
     return c
@@ -996,74 +1522,77 @@ def render_capital(country, capital, env, feature_names):
 def validate_capitals():
     errors = []
     if len(CAPITALS) != 195:
-        errors.append(f'expected 195 capitals, found {len(CAPITALS)}')
+        errors.append(f"expected 195 capitals, found {len(CAPITALS)}")
     countries = [row[0] for row in CAPITALS]
     capitals = [row[1] for row in CAPITALS]
     if len(countries) != len(set(countries)):
-        errors.append('duplicate countries in CAPITALS')
+        errors.append("duplicate countries in CAPITALS")
     if len(capitals) != len(set(capitals)):
-        errors.append('duplicate capitals in CAPITALS')
+        errors.append("duplicate capitals in CAPITALS")
     expected_countries = set(countries)
     mapped_countries = set(COUNTRY_TO_CONTINENT)
     if expected_countries != mapped_countries:
         missing = sorted(expected_countries - mapped_countries)
         unexpected = sorted(mapped_countries - expected_countries)
-        errors.append(f'continent mapping mismatch missing={missing} unexpected={unexpected}')
-    for country, capital, env, feature_names in CAPITALS:
+        errors.append(
+            f"continent mapping mismatch missing={missing} unexpected={unexpected}"
+        )
+    for country, capital, _env, feature_names in CAPITALS:
         for feature in feature_names:
             canonical = canonical_feature(feature)
             if canonical not in FEATURES:
-                errors.append(f'{country}/{capital}: unknown feature {feature}')
+                errors.append(f"{country}/{capital}: unknown feature {feature}")
     if errors:
-        raise SystemExit('\n'.join(errors))
+        raise SystemExit("\n".join(errors))
 
 
-
-DATA_DIR = (ROOT / '..' / '..' / 'data').resolve()
+DATA_DIR = (ROOT / ".." / ".." / "data" / "csv").resolve()
 
 # Feature palettes for procedurally composed non-capital scenes. The first pick is
 # the region's cultural flavour; modern towers join often because every corpus city
 # is a major urban agglomeration. Only canonical FEATURES keys may appear here.
 REGION_FEATURES = {
-    'Western Europe': ['cathedral', 'castle', 'clocktower', 'palace', 'bridge'],
-    'Northern Europe': ['church', 'castle', 'clocktower', 'bridge', 'windmill'],
-    'Southern Europe': ['cathedral', 'basilica', 'castle', 'dome', 'fort'],
-    'Eastern Europe': ['onion', 'church', 'castle', 'cathedral', 'monument'],
-    'Western Asia': ['mosque', 'minaret', 'fort', 'dome', 'skyscraper'],
-    'Central Asia': ['mosque', 'minaret', 'dome', 'monument'],
-    'Southern Asia': ['temple', 'mosque', 'dome', 'minaret', 'monument'],
-    'East Asia': ['pagoda', 'gate', 'temple', 'skyscraper', 'towers'],
-    'Southeast Asia': ['pagoda', 'temple', 'towers', 'monument'],
-    'Northern Africa': ['mosque', 'minaret', 'fort', 'dome'],
-    'Western Africa': ['mosque', 'minaret', 'monument', 'towers'],
-    'Eastern Africa': ['mosque', 'church', 'monument', 'towers'],
-    'Middle Africa': ['church', 'monument', 'towers'],
-    'Southern Africa': ['church', 'monument', 'towers', 'skyscraper'],
-    'Caribbean': ['church', 'fort', 'monument'],
-    'Central America': ['cathedral', 'church', 'monument', 'pyramid'],
-    'South America': ['cathedral', 'church', 'monument', 'skyscraper'],
-    'Northern America': ['skyscraper', 'towers', 'twintowers', 'church'],
-    'Australia and New Zealand': ['towers', 'skyscraper', 'bridge', 'church'],
-    'Melanesia': ['church', 'towers', 'monument'],
-    'Micronesia': ['church', 'towers'],
-    'Polynesia': ['church', 'towers'],
+    "Western Europe": ["cathedral", "castle", "clocktower", "palace", "bridge"],
+    "Northern Europe": ["church", "castle", "clocktower", "bridge", "windmill"],
+    "Southern Europe": ["cathedral", "basilica", "castle", "dome", "fort"],
+    "Eastern Europe": ["onion", "church", "castle", "cathedral", "monument"],
+    "Western Asia": ["mosque", "minaret", "fort", "dome", "skyscraper"],
+    "Central Asia": ["mosque", "minaret", "dome", "monument"],
+    "Southern Asia": ["temple", "mosque", "dome", "minaret", "monument"],
+    "East Asia": ["pagoda", "gate", "temple", "skyscraper", "towers"],
+    "Southeast Asia": ["pagoda", "temple", "towers", "monument"],
+    "Northern Africa": ["mosque", "minaret", "fort", "dome"],
+    "Western Africa": ["mosque", "minaret", "monument", "towers"],
+    "Eastern Africa": ["mosque", "church", "monument", "towers"],
+    "Middle Africa": ["church", "monument", "towers"],
+    "Southern Africa": ["church", "monument", "towers", "skyscraper"],
+    "Caribbean": ["church", "fort", "monument"],
+    "Central America": ["cathedral", "church", "monument", "pyramid"],
+    "South America": ["cathedral", "church", "monument", "skyscraper"],
+    "Northern America": ["skyscraper", "towers", "twintowers", "church"],
+    "Australia and New Zealand": ["towers", "skyscraper", "bridge", "church"],
+    "Melanesia": ["church", "towers", "monument"],
+    "Micronesia": ["church", "towers"],
+    "Polynesia": ["church", "towers"],
 }
 
 
 def load_countries():
     """countries.csv rows keyed by ISO code: name/code/capital/continent/region."""
     import csv
+
     rows = {}
-    with open(DATA_DIR / 'countries.csv', newline='', encoding='utf-8') as fh:
+    with open(DATA_DIR / "countries.csv", newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
-            rows[row['code']] = row
+            rows[row["code"]] = row
     return rows
 
 
 def load_cities():
     """cities.csv rows in file order: id/name/province_state/country_code."""
     import csv
-    with open(DATA_DIR / 'cities.csv', newline='', encoding='utf-8') as fh:
+
+    with open(DATA_DIR / "cities.csv", newline="", encoding="utf-8") as fh:
         return list(csv.DictReader(fh))
 
 
@@ -1073,10 +1602,17 @@ def authored_by_country():
 
 
 def procedural_features(region, rng):
-    palette = REGION_FEATURES.get(region, ['towers', 'monument', 'church'])
-    picks = rng.sample(palette, k=min(len(palette), rng.randint(1, 2)))
+    palette = REGION_FEATURES.get(region, ["towers", "monument", "church"])
+    modern_features = {"towers", "skyscraper", "twintowers"}
+    cultural_palette = [
+        feature for feature in palette if feature not in modern_features
+    ]
+    picks = rng.sample(
+        cultural_palette or palette,
+        k=min(len(cultural_palette or palette), rng.randint(1, 2)),
+    )
     if rng.random() < 0.65:
-        picks.append(rng.choice(['towers', 'skyscraper']))
+        picks.append(rng.choice(["towers", "skyscraper"]))
     return picks
 
 
@@ -1090,21 +1626,28 @@ def build_corpus():
 
     errors = []
     for code, row in countries.items():
-        if row['name'] not in authored:
-            errors.append(f"countries.csv row has no authored capital: {row['name']} ({code})")
+        if row["name"] not in authored:
+            errors.append(
+                f"countries.csv row has no authored capital: {row['name']} ({code})"
+            )
     for country in authored:
-        if country not in {row['name'] for row in countries.values()}:
-            errors.append(f'authored capital country missing from countries.csv: {country}')
+        if country not in {row["name"] for row in countries.values()}:
+            errors.append(
+                f"authored capital country missing from countries.csv: {country}"
+            )
     if errors:
-        raise SystemExit('\n'.join(sorted(errors)))
+        raise SystemExit("\n".join(sorted(errors)))
 
     plan = []
     for city in cities:
-        country = countries.get(city['country_code'])
+        country = countries.get(city["country_code"])
         if country is None:
-            raise SystemExit(f"city {city['id']} references unknown country code {city['country_code']}")
-        authored_row = authored[country['name']]
-        is_capital = city['name'] == country['capital']
+            raise SystemExit(
+                f"city {city['id']} references unknown country code "
+                f"{city['country_code']}"
+            )
+        authored_row = authored[country["name"]]
+        is_capital = city["name"] == country["capital"]
         rng = random.Random(f"{country['name']}:{city['name']}")
         if is_capital:
             env = authored_row[2]
@@ -1113,88 +1656,155 @@ def build_corpus():
             # National-climate heuristic: non-capital scenes inherit the capital's
             # environment; landmarks come from the region palette, seeded per city.
             env = authored_row[2]
-            feature_names = procedural_features(country['region'], rng)
-        path = Path(slugify(country['continent'])) / slugify(country['region']) / slugify(country['name']) / f"{city['id']}.png"
-        plan.append({
-            'country': country['name'],
-            'city': city['name'],
-            'code': country['code'],
-            'continent': country['continent'],
-            'region': country['region'],
-            'is_capital': is_capital,
-            'lat': float(city['lat']),
-            'lon': float(city['lon']),
-            'env': env,
-            'features': feature_names,
-            'path': path,
-            'sort': (order[country['continent']], country['region'], country['name'], not is_capital, city['name'].lower()),
-        })
-    plan.sort(key=lambda row: row['sort'])
+            feature_names = procedural_features(country["region"], rng)
+        path = (
+            Path(slugify(country["continent"]))
+            / slugify(country["region"])
+            / slugify(country["name"])
+            / f"{city['id']}.png"
+        )
+        plan.append(
+            {
+                "country": country["name"],
+                "city": city["name"],
+                "code": country["code"],
+                "continent": country["continent"],
+                "region": country["region"],
+                "is_capital": is_capital,
+                "lat": float(city["lat"]),
+                "lon": float(city["lon"]),
+                "env": env,
+                "features": feature_names,
+                "path": path,
+                "sort": (
+                    order[country["continent"]],
+                    country["region"],
+                    country["name"],
+                    not is_capital,
+                    city["name"].lower(),
+                ),
+            }
+        )
+    plan.sort(key=lambda row: row["sort"])
     return plan
 
-def write_manifest(rows):
+
+def write_manifest(rows, out_dir):
     manifest = {
-        'width': W,
-        'height': H,
-        'pixel_size': 1,
-        'count': len(rows),
-        'note': 'Colored nearest-neighbor pixel-art city scenes. Capitals are hand-authored in the CAPITALS table; non-capital scenes are composed procedurally from region feature palettes. Entries are keyed for the Swift shell: capital carries the city display name, is_capital marks true national capitals.',
-        'capitals': rows,
+        "width": W,
+        "height": H,
+        "pixel_size": 1,
+        "count": len(rows),
+        "note": (
+            "Colored nearest-neighbor pixel-art city scenes. Capitals are "
+            "hand-authored in the CAPITALS table; non-capital scenes are "
+            "composed procedurally from region feature palettes. Entries are "
+            "keyed for the Swift shell: capital carries the city display name, "
+            "is_capital marks true national capitals."
+        ),
+        "capitals": rows,
     }
-    (OUT_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+    (out_dir / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
+    )
+
+
+def select_entry(value, plan):
+    """Resolve a --only selector as city or country:city, rejecting ambiguity."""
+    if ":" in value:
+        country_selector, city_selector = value.split(":", 1)
+        matches = [
+            entry
+            for entry in plan
+            if slugify(entry["country"]) == slugify(country_selector)
+            and slugify(entry["city"]) == slugify(city_selector)
+        ]
+    else:
+        matches = [entry for entry in plan if slugify(entry["city"]) == slugify(value)]
+
+    if not matches:
+        raise SystemExit(f"unknown city selector: {value}")
+    if len(matches) > 1:
+        choices = ", ".join(f"{entry['country']}:{entry['city']}" for entry in matches)
+        raise SystemExit(f"ambiguous city selector {value}; use one of: {choices}")
+    return matches[0]
+
+
+def manifest_row(entry):
+    rel = entry["path"]
+    return {
+        "country": entry["country"],
+        "capital": entry["city"],
+        "file": str(rel),
+        "environment": entry["env"],
+        "continent": entry["continent"],
+        "code": entry["code"],
+        "region": entry["region"],
+        "is_capital": entry["is_capital"],
+        "lat": entry["lat"],
+        "lon": entry["lon"],
+    }
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--force', action='store_true', help='overwrite existing PNG files')
-    parser.add_argument('--only', help='render one city by exact city name or slug')
+    parser.add_argument(
+        "--force", action="store_true", help="overwrite existing PNG files"
+    )
+    parser.add_argument(
+        "--only",
+        help="render one city by city name/slug or country:city selector",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=OUT_DIR,
+        help="asset output directory (default: packages/assets/arts/cities)",
+    )
     args = parser.parse_args()
 
     validate_capitals()
     plan = build_corpus()
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir = args.output_dir
+    out_dir.mkdir(parents=True, exist_ok=True)
+    selected_entry = select_entry(args.only, plan) if args.only else None
 
     rows = []
     rendered = 0
     skipped = 0
-    selected = slugify(args.only) if args.only else None
 
     for entry in plan:
-        rel = entry['path']
-        path = OUT_DIR / rel
-        rows.append({
-            'country': entry['country'],
-            'capital': entry['city'],
-            'file': str(rel),
-            'environment': entry['env'],
-            'continent': entry['continent'],
-            'code': entry['code'],
-            'region': entry['region'],
-            'is_capital': entry['is_capital'],
-            'lat': entry['lat'],
-            'lon': entry['lon'],
-        })
-        if selected and slugify(entry['city']) != selected:
+        rel = entry["path"]
+        path = out_dir / rel
+        rows.append(manifest_row(entry))
+        if selected_entry and entry is not selected_entry:
             continue
         if path.exists() and not args.force:
             skipped += 1
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
-        canvas = render_capital(entry['country'], entry['city'], entry['env'], entry['features'])
+        canvas = render_capital(
+            entry["country"], entry["city"], entry["env"], entry["features"]
+        )
         canvas.write_png(path)
         rendered += 1
 
-    write_manifest(rows)
+    write_manifest(rows, out_dir)
 
-    expected = len(rows) if not selected else 1
-    existing = sum(1 for row in rows if (OUT_DIR / row['file']).exists())
-    if selected:
-        existing = sum(1 for row in rows if slugify(row['capital']) == selected and (OUT_DIR / row['file']).exists())
-    print(f'rendered={rendered} skipped={skipped} assets={existing}/{expected} out={OUT_DIR}')
-    if not selected and existing != expected:
-        missing = [row['file'] for row in rows if not (OUT_DIR / row['file']).exists()]
-        raise SystemExit('missing assets: ' + ', '.join(missing[:10]))
+    expected = len(rows) if selected_entry is None else 1
+    if selected_entry is None:
+        existing = sum(1 for row in rows if (out_dir / row["file"]).exists())
+    else:
+        selected_file = str(selected_entry["path"])
+        existing = int((out_dir / selected_file).exists())
+    print(
+        f"rendered={rendered} skipped={skipped} "
+        f"assets={existing}/{expected} out={out_dir}"
+    )
+    if existing != expected:
+        missing = [row["file"] for row in rows if not (out_dir / row["file"]).exists()]
+        raise SystemExit("missing assets: " + ", ".join(missing[:10]))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

@@ -17,20 +17,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let cityNameLabel = NSTextField(labelWithString: "")
     private let weatherLabel = NSTextField(labelWithString: "")
     private let weatherIconView = NSImageView()
-    private lazy var bottomStrip = TouchBarCityStrip(cityStore: cityStore, selection: selection)
+    private let currentCityBar = CurrentCityBarView()
     private var bottomBarWindow: BottomBarWindow?
     private var weatherTask: Task<Void, Never>?
     private var statusItem: NSStatusItem?
     private var currentWeather: WeatherCondition?
-    private let continentPopup = NSPopUpButton(frame: .zero, pullsDown: false)
-    private let cityPopup = NSPopUpButton(frame: .zero, pullsDown: false)
-    private let titleLabel = NSTextField(labelWithString: "AwesomeCities Capitals")
+    private let chooseCityButton = NSButton(title: "Choose City…", target: nil, action: nil)
+    private lazy var cityPickerController = CityPickerWindowController(
+        cityStore: cityStore,
+        selection: selection
+    )
+    private let titleLabel = NSTextField(labelWithString: "AwesomeCities")
 
     func applicationDidFinishLaunching(_: Notification) {
         NSApp.setActivationPolicy(.regular)
         installMenu()
-        configureContinentPopup()
-        configureGroupedCityPopup()
 
         let mainWindow = TouchBarWindow(
             contentRect: NSRect(x: 0, y: 0, width: 640, height: 430),
@@ -66,7 +67,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             self?.selection.selectRandom()
         }
 
-        bottomStrip.onSelectCity = { [weak self] index in
+        cityPickerController.onSelectCity = { [weak self] index in
             self?.selection.select(index: index)
         }
         installBottomBar()
@@ -146,49 +147,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.activate(ignoringOtherApps: true)
     }
 
-    private func configureContinentPopup() {
-        continentPopup.removeAllItems()
-        continentPopup.addItem(withTitle: "All Continents")
-        continentPopup.addItems(withTitles: selection.availableContinents)
-        continentPopup.target = self
-        continentPopup.action = #selector(selectContinent(_:))
-        continentPopup.font = .systemFont(ofSize: 13)
-        continentPopup.widthAnchor.constraint(equalToConstant: 170).isActive = true
-    }
-
-    private func configureGroupedCityPopup() {
-        cityPopup.removeAllItems()
-        guard let menu = cityPopup.menu else { return }
-        for continent in selection.availableContinents {
-            let header = NSMenuItem(title: continent, action: nil, keyEquivalent: "")
-            header.isEnabled = false
-            header.attributedTitle = NSAttributedString(
-                string: continent.uppercased(),
-                attributes: [
-                    .font: NSFont.systemFont(ofSize: 11, weight: .bold),
-                    .foregroundColor: NSColor.secondaryLabelColor,
-                ]
-            )
-            menu.addItem(header)
-            for (index, city) in cityStore.cities.enumerated() where city.continent == continent {
-                let item = NSMenuItem(title: "  \(city.displayName)", action: nil, keyEquivalent: "")
-                item.representedObject = index
-                item.toolTip = "\(city.capital), \(city.country) — \(continent)"
-                menu.addItem(item)
-            }
-        }
-        cityPopup.target = self
-        cityPopup.action = #selector(selectPopupCity(_:))
-        cityPopup.font = .systemFont(ofSize: 13)
-        cityPopup.widthAnchor.constraint(equalToConstant: 360).isActive = true
-        cityPopup.isEnabled = !cityStore.cities.isEmpty
-    }
-
     private func makeContentView() -> NSView {
         titleLabel.font = .systemFont(ofSize: 28, weight: .bold)
         titleLabel.alignment = .center
 
-        let pickerRow = NSStackView(views: [continentPopup, cityPopup])
+        chooseCityButton.target = self
+        chooseCityButton.action = #selector(showCityPicker)
+        chooseCityButton.widthAnchor.constraint(equalToConstant: 190).isActive = true
+        let pickerRow = NSStackView(views: [chooseCityButton])
         pickerRow.orientation = .horizontal
         pickerRow.spacing = 10
 
@@ -225,22 +191,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func render() {
         let city = selection.selectedCity
+        let image = city.flatMap { cityStore.image(for: $0) }
         detailView.render(
             city: city,
-            image: city.flatMap { cityStore.image(for: $0) },
+            image: image,
             positionText: selection.positionText
         )
-        if let item = cityPopup.itemArray.first(where: {
-            ($0.representedObject as? Int) == selection.selectedIndex
-        }) {
-            cityPopup.select(item)
-        }
-        if let selectedContinent = selection.selectedContinent,
-           let continentIndex = selection.availableContinents.firstIndex(of: selectedContinent)
-        {
-            continentPopup.selectItem(at: continentIndex + 1)
-        } else {
-            continentPopup.selectItem(at: 0)
+        if cityPickerController.window?.isVisible == true {
+            cityPickerController.reloadData()
         }
 
         if let city {
@@ -253,12 +211,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             cityNameLabel.stringValue = ""
         }
         touchBarController.render()
-        bottomStrip.render()
+        currentCityBar.render(city: city, image: image, weather: currentWeather)
         refreshWeather()
     }
 
     private func installBottomBar() {
-        let bar = BottomBarWindow(contentView: bottomStrip)
+        let bar = BottomBarWindow(contentView: currentCityBar)
         bar.orderFrontRegardless()
         bottomBarWindow = bar
     }
@@ -295,6 +253,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             weatherIconView.image = nil
         }
         touchBarController.renderWeather(condition)
+        currentCityBar.render(
+            city: selection.selectedCity,
+            image: selection.selectedCity.flatMap { cityStore.image(for: $0) },
+            weather: condition
+        )
         updateStatusItem()
     }
 
@@ -321,6 +284,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     private func handleKeyDown(_ event: NSEvent) -> NSEvent? {
+        let modifiers = event.modifierFlags.intersection([.command, .option, .control, .shift])
+        if window?.isKeyWindow == true, modifiers == [.command], event.keyCode == 3 {
+            showCityPicker()
+            return nil
+        }
         guard window?.isKeyWindow == true,
               event.modifierFlags.intersection([.command, .option, .control]).isEmpty
         else { return event }
@@ -356,20 +324,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.mainMenu = mainMenu
     }
 
-    @objc private func selectContinent(_ sender: NSPopUpButton) {
-        let index = sender.indexOfSelectedItem
-        guard index > 0 else {
-            selection.selectContinent(nil)
-            return
-        }
-        let continentIndex = index - 1
-        guard selection.availableContinents.indices.contains(continentIndex) else { return }
-        selection.selectContinent(selection.availableContinents[continentIndex])
-    }
-
-    @objc private func selectPopupCity(_ sender: NSPopUpButton) {
-        guard let index = sender.selectedItem?.representedObject as? Int else { return }
-        selection.select(index: index)
+    @objc private func showCityPicker() {
+        cityPickerController.show()
+        NSApp.activate(ignoringOtherApps: true)
     }
 
     @objc private func quitApplication() {

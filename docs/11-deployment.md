@@ -4,10 +4,10 @@
 
 Direct download — no App Store. `scripts/release.sh <version>`:
 
-1. builds the app in Release configuration via `xcodebuild`
+1. builds the app in Release configuration via SwiftPM/Make
 2. zips `AwesomeCities.app` with `ditto --sequesterRsrc` (preserving the bundle
-   exactly)
-3. publishes a GitHub release with the zip and its SHA-256
+   exactly) and creates a DMG installer image with an `/Applications` symlink
+3. publishes a GitHub release with both artifacts and their SHA-256 checksums
 
 ## Code signing reality
 
@@ -18,14 +18,14 @@ is not a defect, but the landing page and README must say it rather than let
 users discover it.
 
 If an Apple Developer account is wired in later, signing and notarization become
-a CI step — the scripts are structured so the zip step doesn't change.
+a CI step — the scripts are structured so the packaging step doesn't change.
 
 ## CI topology
 
-| Workflow  | Purpose                                                                                                                                     |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ci.yaml` | format/lint validation + generator determinism tests (once Phase 5 lands) — runs on every push, no macOS runner needed for the Python parts |
-| release   | macOS runner: xcodebuild archive → zip → `gh release` — triggered manually or on tags                                                       |
+| Workflow                       | Purpose                                                                                            |
+| ------------------------------ | -------------------------------------------------------------------------------------------------- |
+| `ci-native-desktop-macos.yaml` | validate CSVs/scripts, run Swift tests, build the app, and package zip/DMG artifacts on pushes/PRs |
+| `ci-release.yaml`              | download a successful native artifact and publish it as a manually dispatched GitHub release       |
 
 ## Landing site
 

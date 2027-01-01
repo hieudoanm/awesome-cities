@@ -9,21 +9,36 @@ including Retina 2× backing where 1 point = 4 physical pixels exactly.
 
 ## City collection
 
-~196 world-capital skylines, one PNG per city in `packages/assets/arts/cities/`
-(`amsterdam.png`, `tokyo.png`, …). Each scene composes shared primitives — sky
-gradient bands, sun/moon, clouds, water, foreground silhouettes — with
-city-specific landmarks drawn by the generator.
+1,024 city skylines across 195 countries, one PNG per city in the nested
+`packages/assets/arts/cities/<continent>/<region>/<country>/` tree. Each scene
+composes a transparent-background skyline silhouette with city-specific or
+regionally appropriate landmarks plus environmental artifacts — trees, palms,
+cacti, boats, cars, street lamps, waves, hills, dunes, or distant mountains.
 
-## Picker popover
+## Searchable picker window
 
-Clicking the menu-bar item opens a popover with a scrollable grid of scene
-thumbnails labelled by city name. Selection is immediate: the menu-bar image
-swaps without restart.
+The main window's **Choose City…** button (or ⌘F) opens a separate picker window
+for the 1,024-city corpus. It searches case- and diacritic-insensitively across
+city, country, region, continent, ISO code, and filename. Cascading popup
+filters narrow results by continent, then region, then country: selecting a
+continent restricts the region list, and selecting a region restricts the
+country list. Rows show the pixel-art skyline and selection is immediate;
+double-clicking closes the picker.
+
+## Current-city bars
+
+The Touch Bar and persistent bottom bar deliberately avoid another long list:
+each shows only the selected city. The bottom bar is a transparent panel: the
+skyline, enlarged to 270×90, floats bottom-aligned so the artwork touches the
+Dock, with the city name and current temperature in a row directly above the
+image rather than overlaid on it. Keyboard and random navigation remain scoped
+by the active continent filter.
 
 ## Generator pipeline
 
-`packages/assets/arts/draw_awesome_cities.py` (the original London scene) and
-`generate_capitals.py` (the capitals collection) write PNGs directly through
-`struct`/`zlib` — hand-rolled PNG encoding with zero imaging dependencies. This
-is a deliberate invariant: the pipeline must stay auditable and deterministic,
-and adding a city means writing drawing code, not drawing pixels in an editor.
+`packages/assets/arts/generate_capitals.py` writes the bundled corpus directly
+through `struct`/`zlib` — hand-rolled PNG encoding with zero imaging
+dependencies. `draw_awesome_cities.py` remains a standalone original London
+scene outside the corpus. This is a deliberate invariant: the pipeline must stay
+auditable and deterministic, and adding a city means extending code or data, not
+drawing pixels in an editor.

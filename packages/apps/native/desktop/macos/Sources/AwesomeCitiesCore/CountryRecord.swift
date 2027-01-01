@@ -6,13 +6,22 @@ public struct CountryRecord: Equatable, Hashable, Sendable {
     public let code: String
     public let capital: String
     public let continent: String
+    public let region: String
 
-    public init(id: String, name: String, code: String, capital: String, continent: String) {
+    public init(
+        id: String,
+        name: String,
+        code: String,
+        capital: String,
+        continent: String,
+        region: String = ""
+    ) {
         self.id = id
         self.name = name
         self.code = code
         self.capital = capital
         self.continent = continent
+        self.region = region
     }
 
     public var capitalKey: String {
@@ -38,12 +47,14 @@ public enum CountriesCSV {
                 }
                 return row[index]
             }
+            let region = columns["region"].flatMap { row.indices.contains($0) ? row[$0] : nil } ?? ""
             return CountryRecord(
                 id: try value("id"),
                 name: try value("name"),
                 code: try value("code"),
                 capital: try value("capital"),
-                continent: try value("continent")
+                continent: try value("continent"),
+                region: region
             )
         }
     }

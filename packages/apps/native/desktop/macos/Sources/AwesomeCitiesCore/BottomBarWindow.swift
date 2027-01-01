@@ -1,12 +1,12 @@
 import AppKit
 
-/// The persistent bottom bar: a borderless, non-activating panel pinned to the
-/// bottom edge of the screen so the city skylines sit directly on top of the
-/// Dock. It stays visible when the main window closes and survives space
-/// switches; clicks land without activating the app.
+/// The persistent bottom bar: a transparent, borderless, non-activating panel
+/// pinned to the bottom edge of the screen so the selected city skyline floats
+/// directly on top of the Dock. It stays visible when the main window closes
+/// and survives space switches; clicks land without activating the app.
 @MainActor
 public final class BottomBarWindow: NSPanel {
-    public static let barHeight: CGFloat = 38
+    public static let barHeight: CGFloat = 110
 
     public init(contentView: NSView) {
         super.init(
@@ -15,8 +15,8 @@ public final class BottomBarWindow: NSPanel {
             backing: .buffered,
             defer: false
         )
-        isOpaque = true
-        backgroundColor = NSColor(calibratedWhite: 0.08, alpha: 1)
+        isOpaque = false
+        backgroundColor = .clear
         level = .floating
         collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle]
         isMovable = false

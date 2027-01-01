@@ -1,23 +1,15 @@
 ## Awesome Cities
 
-Trackpad edges as volume and brightness dials. Slide the left or right edge of
-your MacBook trackpad for volume; slide the top or bottom edge for brightness.
-With headphones, the left edge drives the left channel and the right edge the
-right channel. Gestures only ever start inside the edge margins — normal
-trackpad use is never intercepted.
+AwesomeCities is a native macOS city explorer with bundled offline pixel-art
+skylines, city/country metadata, and Touch Bar city navigation.
 
 ### Assets
 
-- `awesome-cities-macos-arm64.dmg` — macOS Apple Silicon, macOS 14 or newer.
-- `awesome-cities-macos-x86_64.dmg` — macOS Intel, macOS 14 or newer.
+- `AwesomeCities-macos.dmg` — macOS installer image, macOS 13 or newer. Open the
+  image, then drag `AwesomeCities.app` to `Applications`. Early builds are
+  ad-hoc signed: right-click → Open on first launch.
+- `AwesomeCities-macos.zip` — zipped `.app` archive with the same build.
+- `*.sha256` — checksums for verifying the release artifacts.
 
-  Open the dmg, move `Awesome Cities.app` to `/Applications`. Early builds are
-  unsigned: right-click → Open on first launch.
-
-- `awesome-cities-windows-x86_64.exe` — Windows x86_64 **preview,
-  control-only**. Volume/brightness control is implemented, but trackpad capture
-  is not: precision touchpads never expose raw contacts to user-mode Windows
-  apps, so gestures do not work yet — see `docs/13-research-appendix.md` for the
-  driver project that would change that. Shipped so the build is verifiable, not
-  because it is useful yet.
-- `*.sha256` — checksums for verification.
+The app is offline after installation: city artwork and metadata are bundled in
+the app package rather than downloaded at runtime.

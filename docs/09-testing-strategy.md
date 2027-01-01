@@ -4,10 +4,11 @@
 
 The generator is where correctness lives, and it is eminently testable:
 
-- **Determinism test** — run the generator twice into temp directories; assert
-  byte-identical trees. This is the single most important test in the repo.
+- **Determinism test** — render the complete corpus into a temp directory and
+  assert every PNG plus `manifest.json` is byte-identical to the committed tree.
 - **Invariant tests** — decode each output PNG and assert: dimensions 180×60,
-  color type RGBA, every alpha byte = 255, no palette/indexed color.
+  color type RGBA, alpha only 0 or 255, transparent background, no
+  palette/indexed color.
 - **Slug tests** — file names match `^[a-z0-9]+(-[a-z0-9]+)*\.png$`.
 
 These run in CI on every push — they require only Python 3, no Xcode.

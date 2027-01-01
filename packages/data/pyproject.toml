@@ -1,0 +1,22 @@
+[project]
+name = "awesome-cities-data"
+version = "0.0.1"
+description = "Machine-readable country, city, administrative, and landmark data pipelines for Awesome Cities"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/export_readme.py" = ["E501"]

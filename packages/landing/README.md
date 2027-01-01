@@ -25,5 +25,5 @@ blue in the light theme, red in the dark theme
 rounded buttons, no shadows, no outline buttons. Theme toggle persists to
 `localStorage` and is applied before first paint by an inline script.
 
-Downloads are served from GitHub Releases (`AwesomeCities-macos.zip`) — the app is a zipped .app bundle;
-nothing binary lives in this package.
+Downloads are served from GitHub Releases (`AwesomeCities-macos.zip`) — the app
+is a zipped .app bundle; nothing binary lives in this package.

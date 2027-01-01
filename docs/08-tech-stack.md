@@ -18,8 +18,8 @@
 
 - pnpm workspace + Turborepo for task fan-out
 - Prettier + lint-staged + husky + commitlint (Conventional Commits)
-- GitHub Actions for CI and release packaging; releases distributed as a zip of
-  the signed `.app` via `scripts/release.sh`
+- GitHub Actions for CI and release packaging; releases distributed as zip and
+  DMG builds of the signed `.app` via `scripts/release.sh`
 
 ## Dependency policy
 

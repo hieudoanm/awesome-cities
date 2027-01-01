@@ -5,8 +5,8 @@ Maintenance and release helpers for Awesome Cities.
 | Script             | What it does                                                              |
 | ------------------ | ------------------------------------------------------------------------- |
 | `install.sh`       | Install the latest GitHub release into `/Applications` (curl-installable) |
-| `install-local.sh` | Build the macOS app from this checkout with `xcodebuild` and install it   |
-| `release.sh`       | Package the `.app` as a zip + checksum and publish a GitHub release       |
+| `install-local.sh` | Build the macOS app from this checkout with SwiftPM/Make and install it   |
+| `release.sh`       | Package the `.app` as zip/DMG + checksums and publish a GitHub release    |
 
-The app itself lives in `packages/apps/native/desktop/macos` — these scripts
-fail with a clear message until the Xcode project is scaffolded there.
+The app itself lives in `packages/apps/native/desktop/macos` and builds as
+`build/AwesomeCities.app`.
