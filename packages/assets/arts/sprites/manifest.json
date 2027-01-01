@@ -5371,28 +5371,28 @@
           "taizhou": {
             "guangxiao-temple-taizhou": {
               "file": "landmarks/asia/east-asia/china/taizhou/guangxiao-temple-taizhou.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 36
             },
             "mei-lanfang-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/taizhou/mei-lanfang-memorial-hall.png",
-              "width": 11,
-              "height": 32
+              "height": 17,
+              "width": 29
             },
             "memorial-hall-of-the-birthplace-of-the-pla-navy": {
               "file": "landmarks/asia/east-asia/china/taizhou/memorial-hall-of-the-birthplace-of-the-pla-navy.png",
-              "width": 11,
-              "height": 32
+              "height": 22,
+              "width": 26
             },
             "taizhou-museum": {
               "file": "landmarks/asia/east-asia/china/taizhou/taizhou-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 13,
+              "width": 27
             },
             "wanghai-tower": {
               "file": "landmarks/asia/east-asia/china/taizhou/wanghai-tower.png",
-              "width": 15,
-              "height": 35
+              "height": 29,
+              "width": 27
             }
           },
           "tangshan": {
