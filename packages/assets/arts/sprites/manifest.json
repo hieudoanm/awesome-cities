@@ -11630,28 +11630,28 @@
           "monaco": {
             "monaco-cathedral": {
               "file": "landmarks/europe/western-europe/monaco/monaco/monaco-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 23
             },
             "monte-carlo-casino": {
               "file": "landmarks/europe/western-europe/monaco/monaco/monte-carlo-casino.png",
-              "width": 41,
-              "height": 28
+              "width": 19,
+              "height": 18
             },
             "oceanographic-museum-of-monaco": {
               "file": "landmarks/europe/western-europe/monaco/monaco/oceanographic-museum-of-monaco.png",
-              "width": 27,
+              "width": 21,
               "height": 15
             },
             "prince-s-palace-of-monaco": {
               "file": "landmarks/europe/western-europe/monaco/monaco/prince-s-palace-of-monaco.png",
-              "width": 41,
-              "height": 28
+              "width": 27,
+              "height": 19
             },
             "stade-louis-ii": {
               "file": "landmarks/europe/western-europe/monaco/monaco/stade-louis-ii.png",
               "width": 29,
-              "height": 16
+              "height": 12
             }
           }
         },
