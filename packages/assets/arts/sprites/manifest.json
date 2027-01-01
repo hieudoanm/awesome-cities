@@ -6733,28 +6733,28 @@
           "bandar-seri-begawan": {
             "hassanal-bolkiah-stadium": {
               "file": "landmarks/asia/southeast-asia/brunei/bandar-seri-begawan/hassanal-bolkiah-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "istana-nurul-iman": {
               "file": "landmarks/asia/southeast-asia/brunei/bandar-seri-begawan/istana-nurul-iman.png",
-              "width": 41,
-              "height": 28
+              "height": 17,
+              "width": 31
             },
             "jame-asr-hassanil-bolkiah-mosque": {
               "file": "landmarks/asia/southeast-asia/brunei/bandar-seri-begawan/jame-asr-hassanil-bolkiah-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 26,
+              "width": 35
             },
             "kampong-ayer-stilt-village": {
               "file": "landmarks/asia/southeast-asia/brunei/bandar-seri-begawan/kampong-ayer-stilt-village.png",
-              "width": 27,
-              "height": 19
+              "height": 14,
+              "width": 29
             },
             "omar-ali-saifuddien-mosque": {
               "file": "landmarks/asia/southeast-asia/brunei/bandar-seri-begawan/omar-ali-saifuddien-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 27,
+              "width": 29
             }
           }
         },
