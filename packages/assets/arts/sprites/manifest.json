@@ -8440,25 +8440,25 @@
               "width": 30,
               "height": 17
             },
-            "saint-patrick-s-churchyard": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/saint-patrick-s-churchyard.png",
-              "width": 31,
-              "height": 30
-            },
-            "dilawar-khan-s-tomb-and-mosque": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/dilawar-khan-s-tomb-and-mosque.png",
-              "width": 27,
-              "height": 25
-            },
-            "pimpri-chinchwad-stadium": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-stadium.png",
-              "width": 31,
-              "height": 19
-            },
-            "pimpri-chinchwad-temple": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-temple.png",
+            "morya-gosavi-ganpati-mandir": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/morya-gosavi-ganpati-mandir.png",
               "width": 23,
               "height": 30
+            },
+            "bhakti-shakti-flag-mast": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/bhakti-shakti-flag-mast.png",
+              "width": 25,
+              "height": 38
+            },
+            "chapekar-wada": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/chapekar-wada.png",
+              "width": 31,
+              "height": 17
+            },
+            "durga-tekdi-temple": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/durga-tekdi-temple.png",
+              "width": 33,
+              "height": 31
             }
           },
           "pune": {
