@@ -46,8 +46,9 @@ def entry(city, country):
     if prov:
         bits.append(prov)
     bits.append(cname)
-    tag = " · capital" if is_capital else ""
-    return f"- [{name}]({wiki(name)}) — {', '.join(bits)}.{tag}"
+    if is_capital:
+        bits.append("capital")
+    return f"- [{name}]({wiki(name)}) — {', '.join(bits)}."
 
 
 # stats
