@@ -7868,30 +7868,30 @@
             }
           },
           "chennai": {
-            "chepauk-stadium": {
-              "file": "landmarks/asia/southern-asia/india/chennai/chepauk-stadium.png",
+            "kapaleeshwarar-temple": {
+              "file": "landmarks/asia/southern-asia/india/chennai/kapaleeshwarar-temple.png",
               "width": 29,
-              "height": 16
+              "height": 38
             },
             "fort-st-george-india": {
               "file": "landmarks/asia/southern-asia/india/chennai/fort-st-george-india.png",
-              "width": 39,
-              "height": 17
-            },
-            "kapaleeshwarar-temple": {
-              "file": "landmarks/asia/southern-asia/india/chennai/kapaleeshwarar-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "marina-lighthouse": {
-              "file": "landmarks/asia/southern-asia/india/chennai/marina-lighthouse.png",
-              "width": 11,
-              "height": 30
+              "width": 37,
+              "height": 25
             },
             "santhome-basilica": {
               "file": "landmarks/asia/southern-asia/india/chennai/santhome-basilica.png",
-              "width": 37,
-              "height": 34
+              "width": 27,
+              "height": 42
+            },
+            "marina-lighthouse": {
+              "file": "landmarks/asia/southern-asia/india/chennai/marina-lighthouse.png",
+              "width": 27,
+              "height": 42
+            },
+            "chepauk-stadium": {
+              "file": "landmarks/asia/southern-asia/india/chennai/chepauk-stadium.png",
+              "width": 31,
+              "height": 20
             }
           },
           "coimbatore": {
