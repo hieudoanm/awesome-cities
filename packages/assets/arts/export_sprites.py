@@ -37,6 +37,9 @@ PROPS = {
     "jeepney": lambda c, x, y: gen.draw_jeepney(c, x, y),
     "tram": lambda c, x, y: gen.draw_tram(c, x, y),
     "pickup": lambda c, x, y: gen.draw_pickup(c, x, y),
+    "motorcycle": lambda c, x, y: gen.draw_motorcycle(c, x, y),
+    "airplane": lambda c, x, y: gen.draw_airplane(c, x, y),
+    "helicopter": lambda c, x, y: gen.draw_helicopter(c, x, y),
     "phonebox": lambda c, x, y: gen.draw_phonebox(c, x, y),
     "postbox": lambda c, x, y: gen.draw_postbox(c, x, y),
     "hydrant": lambda c, x, y: gen.draw_hydrant(c, x, y),
@@ -93,9 +96,136 @@ def render_one(draw, rng_seed):
     return trim(canvas)
 
 
+# props grouped by kind so the catalog stays navigable as it grows
+PROP_CATEGORIES = {
+    "vehicles": [
+        "airplane",
+        "bicycle",
+        "boat",
+        "bus",
+        "car",
+        "doubledecker",
+        "helicopter",
+        "jeepney",
+        "motorcycle",
+        "pickup",
+        "scooter",
+        "taxi",
+        "tram",
+        "tuktuk",
+    ],
+    "nature": ["bush", "cactus", "palm_tree", "rock", "tree"],
+    "street-furniture": [
+        "hydrant",
+        "lantern",
+        "phonebox",
+        "postbox",
+        "streetlamp",
+        "trafficlight",
+        "vendingmachine",
+    ],
+}
+all_props = sorted(n for names in PROP_CATEGORIES.values() for n in names)
+assert all_props == sorted(PROPS), "PROP_CATEGORIES must partition PROPS exactly"
+
+
+def prop_subfolder(name):
+    for category, names in PROP_CATEGORIES.items():
+        if name in names:
+            return category
+    raise KeyError(name)
+
+
+def read_png(path):
+    """Minimal decoder for the PNGs this pipeline writes: 8-bit RGBA, no
+    interlacing, filter bytes per scanline. Enough to composite sheets
+    without third-party imaging libraries."""
+    data = Path(path).read_bytes()
+    pos = 8
+    width = height = 0
+    idat = bytearray()
+    while pos < len(data):
+        length = struct.unpack(">I", data[pos : pos + 4])[0]
+        tag = data[pos + 4 : pos + 8]
+        payload = data[pos + 8 : pos + 8 + length]
+        if tag == b"IHDR":
+            width, height, depth, ctype, _comp, _filt, interlace = struct.unpack(
+                ">IIBBBBB", payload
+            )
+            assert depth == 8 and ctype == 6 and interlace == 0
+        elif tag == b"IDAT":
+            idat += payload
+        pos += 12 + length
+    raw = zlib.decompress(bytes(idat))
+    stride = width * 4
+    pixels = bytearray(width * height * 4)
+    prev = bytearray(stride)
+    off = 0
+    for y in range(height):
+        ftype = raw[off]
+        line = bytearray(raw[off + 1 : off + 1 + stride])
+        off += 1 + stride
+        if ftype == 1:  # sub
+            for i in range(4, stride):
+                line[i] = (line[i] + line[i - 4]) & 0xFF
+        elif ftype == 2:  # up
+            for i in range(stride):
+                line[i] = (line[i] + prev[i]) & 0xFF
+        elif ftype == 3:  # average
+            for i in range(stride):
+                a = line[i - 4] if i >= 4 else 0
+                line[i] = (line[i] + (a + prev[i]) // 2) & 0xFF
+        elif ftype == 4:  # paeth
+            for i in range(stride):
+                a = line[i - 4] if i >= 4 else 0
+                b = prev[i]
+                cc = prev[i - 4] if i >= 4 else 0
+                pp = a + b - cc
+                pa, pb, pc = abs(pp - a), abs(pp - b), abs(pp - cc)
+                pred = a if pa <= pb and pa <= pc else (b if pb <= pc else cc)
+                line[i] = (line[i] + pred) & 0xFF
+        pixels[y * stride : (y + 1) * stride] = line
+        prev = line
+    return pixels, width, height
+
+
+def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(32, 34, 40, 255)):
+    """Nearest-neighbor upscale + grid paste of sprite PNGs into one sheet."""
+    loaded = []
+    for png in entries:
+        pixels, w, h = read_png(png)
+        sw, sh = w * scale, h * scale
+        big = bytearray(sw * sh * 4)
+        for y in range(sh):
+            for x in range(sw):
+                si = ((y // scale) * w + (x // scale)) * 4
+                di = (y * sw + x) * 4
+                big[di : di + 4] = pixels[si : si + 4]
+        loaded.append((png.stem, big, sw, sh))
+    rows = (len(loaded) + cols - 1) // cols
+    cw = max(s[2] for s in loaded) + pad
+    chh = max(s[3] for s in loaded) + pad + 8
+    width, height = cols * cw + pad, rows * chh + pad
+    sheet = bytearray(width * height * 4)
+    for i in range(width * height):
+        sheet[i * 4 : i * 4 + 4] = bytes(bg)
+    for idx, (_name, big, sw, sh) in enumerate(loaded):
+        ox = pad + (idx % cols) * cw + (cw - pad - sw) // 2
+        oy = pad + (idx // cols) * chh + (chh - 8 - pad - sh) // 2
+        for y in range(sh):
+            for x in range(sw):
+                si = (y * sw + x) * 4
+                if big[si + 3] == 0:
+                    continue
+                di = ((oy + y) * width + (ox + x)) * 4
+                sheet[di : di + 4] = big[si : si + 4]
+    write_png(sheet, width, height, path)
+
+
 def main():
     (OUT / "features").mkdir(parents=True, exist_ok=True)
-    (OUT / "props").mkdir(parents=True, exist_ok=True)
+    for category in PROP_CATEGORIES:
+        (OUT / "props" / category).mkdir(parents=True, exist_ok=True)
 
     count = 0
     for name in sorted(gen.FEATURES):
@@ -109,7 +239,6 @@ def main():
 
     prop_count = 0
     for name, draw in sorted(PROPS.items()):
-        canvas = gen.Canvas()
 
         def invoke(c, x, base, _rng, draw=draw):
             draw(c, x, base)
@@ -119,9 +248,20 @@ def main():
             print(f"  WARNING empty prop: {name}")
             continue
         pixels, width, height = result
-        write_png(pixels, width, height, OUT / "props" / f"{name}.png")
+        write_png(
+            pixels, width, height, OUT / "props" / prop_subfolder(name) / f"{name}.png"
+        )
         prop_count += 1
 
+    compose_sheet(
+        sorted((OUT / "features").glob("*.png")), OUT / "features.png", cols=9
+    )
+    for category in PROP_CATEGORIES:
+        compose_sheet(
+            sorted((OUT / "props" / category).glob("*.png")),
+            OUT / f"props-{category}.png",
+            cols=8,
+        )
     print(f"sprites exported: {count} features, {prop_count} props -> {OUT}")
 
 

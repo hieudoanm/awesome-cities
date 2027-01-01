@@ -309,14 +309,12 @@ def draw_skyline(c, env, features, rng):
         # windows: aligned storeys with a per-building vertical phase, denser
         # fill, and an occasional fully-lit column for sparkle
         lit_column = rng.randint(0, 2) if bw >= 6 else -1
-        column_index = 0
-        for wx in range(x + 2, x + bw - 1, 3):
+        for column_index, wx in enumerate(range(x + 2, x + bw - 1, 3)):
             for wy in range(top + 3, BASE_Y - 2, 4):
                 if column_index == lit_column or rng.random() < 0.55:
                     c.set(wx, wy, window_color(rng))
                     if rng.random() < 0.2:
                         c.set(wx, wy + 1, window_color(rng))
-            column_index += 1
         x += bw + rng.randint(1, 4)
 
 
@@ -336,11 +334,13 @@ def draw_tree(c, x, y, palm=False):
             c.line(x + 1, y - 7, x + dx + 1, y - 7 + dy, color)
     else:
         c.fill_rect(x - 1, y - 5, x, y, rgb(104, 69, 43))
+        c.line(x - 1, y - 2, x, y - 4, rgb(80, 51, 30))
         c.fill_circle(x, y - 8, 4, GREEN)
         c.fill_circle(x - 3, y - 6, 3, DARK_GREEN)
         c.fill_circle(x + 3, y - 6, 3, DARK_GREEN)
-        c.set(x - 1, y - 10, rgb(96, 160, 96))
-        c.set(x + 2, y - 8, rgb(96, 160, 96))
+        c.fill_circle(x, y - 5, 2, rgb(38, 96, 60))
+        for hx, hy in [(-1, -10), (2, -8), (-3, -7), (1, -11)]:
+            c.set(x + hx, y + hy, rgb(96, 160, 96))
 
 
 def draw_bush(c, x, y):
@@ -358,6 +358,10 @@ def draw_cactus(c, x, y):
     c.fill_rect(x + 3, y - 7, x + 5, y - 5, cactus)
     c.line(x + 1, y - 5, x + 3, y - 5, cactus)
     c.set(x, y - 10, rgb(91, 164, 96))
+    c.set(x, y - 11, rgb(226, 96, 122))
+    for sy in (y - 8, y - 5, y - 2):
+        c.set(x - 2, sy, rgb(91, 164, 96))
+        c.set(x + 2, sy, rgb(91, 164, 96))
 
 
 def draw_rock(c, x, y):
@@ -366,23 +370,33 @@ def draw_rock(c, x, y):
         rgb(126, 119, 105),
     )
     c.line(x - 3, y - 2, x + 2, y - 2, rgb(101, 95, 84))
+    c.line(x - 2, y - 3, x + 1, y - 3, rgb(158, 150, 134))
+    c.line(x - 1, y - 2, x - 1, y - 1, rgb(101, 95, 84))
 
 
 def draw_streetlamp(c, x, y):
     c.line(x, y, x, y - 10, INK)
     c.line(x, y - 10, x + 3, y - 10, INK)
+    c.set(x, y - 1, INK)
     c.fill_rect(x + 2, y - 9, x + 4, y - 8, rgb(255, 214, 124))
     c.set(x + 3, y - 7, rgb(255, 233, 164))
+    c.set(x + 3, y - 6, rgb(255, 233, 164))
+    c.set(x + 3, y - 10, INK)
 
 
 def draw_car(c, x, y, color=None):
     color = color or RED
     c.fill_rect(x - 5, y - 3, x + 5, y - 1, color)
     c.fill_rect(x - 3, y - 5, x + 2, y - 3, color)
-    c.fill_rect(x - 2, y - 5, x + 1, y - 4, GLASS_LIGHT)
-    c.set(x - 3, y, INK)
-    c.set(x + 3, y, INK)
-    c.set(x - 5, y - 2, rgb(255, 226, 128))
+    c.fill_rect(x - 2, y - 5, x, y - 4, GLASS_LIGHT)
+    c.set(x + 1, y - 4, GLASS_LIGHT)
+    c.line(x - 5, y - 2, x + 5, y - 2, SAND_DARK)
+    for wx in (x - 3, x + 3):
+        c.set(wx, y, INK)
+        c.set(wx, y - 1, INK)
+        c.set(wx + (1 if wx < x else -1), y, INK)
+    c.set(x - 5, y - 3, rgb(255, 226, 128))
+    c.set(x + 5, y - 3, rgb(196, 42, 48))
 
 
 def draw_boat(c, x, y):
@@ -391,10 +405,15 @@ def draw_boat(c, x, y):
         [(x - 8, y - 2), (x + 8, y - 2), (x + 5, y), (x - 5, y)],
         hull,
     )
+    c.line(x - 7, y - 2, x + 7, y - 2, rgb(96, 55, 32))
+    c.line(x - 5, y - 1, x + 5, y - 1, rgb(96, 55, 32))
     c.line(x, y - 2, x, y - 11, INK)
     c.set(x + 1, y - 12, RED)
+    c.line(x + 1, y - 12, x + 3, y - 11, RED)
     c.fill_poly([(x + 1, y - 11), (x + 1, y - 3), (x + 7, y - 3)], WHITE)
     c.fill_poly([(x - 1, y - 10), (x - 1, y - 3), (x - 6, y - 3)], CLOUD_SHADE)
+    c.line(x - 1, y - 6, x - 5, y - 4, rgb(226, 232, 240))
+    c.line(x + 1, y - 7, x + 5, y - 4, rgb(226, 232, 240))
 
 
 def draw_bus(c, x, y, color=None):
@@ -403,9 +422,13 @@ def draw_bus(c, x, y, color=None):
     for wx in range(x - 5, x + 5, 3):
         c.fill_rect(wx, y - 5, wx + 1, y - 4, GLASS_LIGHT)
     c.line(x - 7, y - 3, x + 7, y - 3, SAND_DARK)
-    c.set(x - 5, y, INK)
-    c.set(x + 5, y, INK)
+    c.line(x + 4, y - 6, x + 4, y - 1, INK)
+    for wx in (x - 5, x + 5):
+        c.set(wx, y, INK)
+        c.set(wx + (1 if wx < x else -1), y, INK)
+        c.set(wx, y - 1, INK)
     c.set(x + 7, y - 2, rgb(255, 226, 128))
+    c.set(x - 7, y - 2, rgb(196, 42, 48))
 
 
 def draw_doubledecker(c, x, y):
@@ -553,6 +576,64 @@ def draw_lantern(c, x, y):
     c.set(x + 3, y - 4, rgb(245, 196, 66))
 
 
+def draw_airplane(c, x, y):
+    """Jet airliner in side view, nose right; y is the fuselage center line."""
+    body = rgb(236, 240, 244)
+    belly = rgb(178, 190, 200)
+    fin = rgb(196, 55, 55)
+    c.fill_rect(x - 7, y - 1, x + 6, y, body)
+    c.line(x - 7, y, x + 6, y, belly)
+    c.set(x + 7, y - 1, body)
+    c.set(x - 8, y - 1, body)
+    c.set(x + 6, y - 2, GLASS_DARK)
+    c.set(x + 5, y - 2, GLASS_DARK)
+    for wx in range(x - 4, x + 4, 2):
+        c.set(wx, y - 1, GLASS_DARK)
+    c.fill_poly([(x - 8, y - 1), (x - 8, y - 4), (x - 5, y - 1)], fin)
+    c.fill_poly([(x - 1, y), (x - 6, y + 3), (x - 2, y + 3), (x + 2, y)], body)
+    c.set(x - 4, y + 3, belly)
+    c.fill_poly([(x - 1, y - 1), (x - 4, y - 3), (x - 2, y - 3), (x + 1, y - 1)], body)
+
+
+def draw_helicopter(c, x, y):
+    """Light helicopter, nose right; y is the skid line."""
+    body = rgb(214, 84, 60)
+    dark = rgb(31, 42, 55)
+    c.fill_rect(x - 4, y - 5, x + 2, y - 2, body)
+    c.fill_rect(x + 1, y - 5, x + 2, y - 3, GLASS_LIGHT)
+    c.set(x + 3, y - 4, GLASS_LIGHT)
+    c.set(x - 5, y - 4, body)
+    c.set(x - 5, y - 3, body)
+    c.line(x - 5, y - 4, x - 10, y - 5, body)
+    c.line(x - 5, y - 3, x - 10, y - 4, body)
+    c.line(x - 10, y - 3, x - 10, y - 7, dark)
+    c.line(x - 11, y - 6, x - 9, y - 6, dark)
+    c.set(x - 10, y - 8, dark)
+    c.line(x - 1, y - 6, x - 1, y - 7, dark)
+    c.line(x - 7, y - 8, x + 5, y - 8, dark)
+    c.line(x - 3, y - 1, x - 3, y, dark)
+    c.line(x + 1, y - 1, x + 1, y, dark)
+    c.line(x - 5, y, x + 3, y, dark)
+    c.line(x - 4, y - 2, x + 2, y - 2, shade(body, 0.7))
+
+
+def draw_motorcycle(c, x, y):
+    frame = rgb(196, 55, 55)
+    for wx in (x - 3, x + 3):
+        c.set(wx, y, INK)
+        c.set(wx, y - 1, INK)
+        inner = wx - 1 if wx > x else wx + 1
+        c.set(inner, y, INK)
+    c.line(x - 3, y - 1, x, y - 3, INK)
+    c.line(x + 3, y - 1, x + 1, y - 4, INK)
+    c.fill_rect(x - 1, y - 3, x + 1, y - 2, frame)
+    c.set(x + 1, y - 5, INK)
+    c.set(x + 2, y - 5, INK)
+    c.fill_rect(x - 1, y - 6, x, y - 4, rgb(40, 48, 60))
+    c.fill_circle(x, y - 8, 1, rgb(232, 238, 242))
+    c.line(x - 3, y - 2, x - 4, y - 3, rgb(160, 168, 176))
+
+
 VEHICLE_DRAW = {
     "car": draw_car,
     "bus": draw_bus,
@@ -565,6 +646,7 @@ VEHICLE_DRAW = {
     "jeepney": draw_jeepney,
     "tram": draw_tram,
     "pickup": draw_pickup,
+    "motorcycle": draw_motorcycle,
 }
 
 STREET_DRAW = {
@@ -686,7 +768,11 @@ def feature_towers(c, x, base, rng):
             c.set(crown_x, base - h - 7, RED)
         else:
             c.fill_poly(
-                [(x + dx + 1, base - h), (crown_x, base - h - 4), (x + dx + w - 1, base - h)],
+                [
+                    (x + dx + 1, base - h),
+                    (crown_x, base - h - 4),
+                    (x + dx + w - 1, base - h),
+                ],
                 GLASS_DARK,
             )
 
@@ -1869,17 +1955,17 @@ DATA_DIR = (ROOT / ".." / ".." / "data" / "csv").resolve()
 # and phone box), Tokyo (vending machine) or New York (yellow taxi, hydrant).
 COUNTRY_VEHICLES = {
     "GB": ["doubledecker", "taxi", "car"],
-    "US": ["taxi", "car", "pickup"],
+    "US": ["taxi", "car", "motorcycle", "pickup"],
     "CA": ["car", "pickup"],
     "MX": ["bus", "pickup", "taxi"],
-    "TH": ["tuktuk", "scooter"],
+    "TH": ["tuktuk", "motorcycle", "scooter"],
     "KH": ["tuktuk", "scooter"],
     "LA": ["tuktuk", "scooter"],
-    "VN": ["scooter", "scooter", "bicycle"],
-    "ID": ["scooter", "tuktuk"],
+    "VN": ["scooter", "motorcycle", "bicycle"],
+    "ID": ["scooter", "motorcycle", "tuktuk"],
     "MY": ["scooter", "car"],
     "PH": ["jeepney", "scooter"],
-    "IN": ["rickshaw", "scooter", "bus"],
+    "IN": ["rickshaw", "motorcycle", "scooter", "bus"],
     "PK": ["rickshaw", "bus"],
     "BD": ["rickshaw", "bus"],
     "LK": ["tuktuk", "bus"],
@@ -1890,7 +1976,7 @@ COUNTRY_VEHICLES = {
     "NL": ["bicycle", "tram", "car"],
     "DK": ["bicycle", "car"],
     "BE": ["tram", "bicycle"],
-    "IT": ["scooter", "car"],
+    "IT": ["scooter", "motorcycle", "car"],
     "GR": ["scooter", "car"],
     "ES": ["scooter", "car", "bus"],
     "PT": ["scooter", "tram"],
@@ -1910,7 +1996,7 @@ COUNTRY_VEHICLES = {
     "QA": ["car", "pickup"],
     "EG": ["bus", "tuktuk", "car"],
     "MA": ["car", "bus", "scooter"],
-    "BR": ["bus", "car", "scooter"],
+    "BR": ["bus", "car", "motorcycle", "scooter"],
     "AR": ["bus", "car"],
 }
 
@@ -1923,7 +2009,7 @@ REGION_VEHICLES = {
     "Central Asia": ["bus", "car"],
     "Southern Asia": ["rickshaw", "bus", "scooter"],
     "East Asia": ["bus", "bicycle", "taxi"],
-    "Southeast Asia": ["scooter", "tuktuk", "bus"],
+    "Southeast Asia": ["scooter", "motorcycle", "tuktuk", "bus"],
     "Northern Africa": ["bus", "car", "pickup"],
     "Western Africa": ["bus", "pickup"],
     "Eastern Africa": ["bus", "pickup"],
@@ -1998,6 +2084,14 @@ def draw_sprites(c, code, region, env, rng):
         x = rng.choice([19, 26, 154, 161])
         if street in STREET_DRAW:
             STREET_DRAW[street](c, x, base)
+
+    # aircraft cross the sky: an airliner high up or a lower helicopter —
+    # mutually exclusive so the small canvas stays readable
+    roll = rng.random()
+    if roll < 0.30:
+        draw_airplane(c, rng.choice([34, 60, 118, 146]), rng.choice([12, 15, 18]))
+    elif roll < 0.42:
+        draw_helicopter(c, rng.choice([44, 90, 136]), rng.choice([24, 28]))
 
 
 # Hand-authored landmark picks for famous non-capital cities. Wikipedia

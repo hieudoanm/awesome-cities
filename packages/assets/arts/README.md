@@ -10,6 +10,8 @@ in code, never in an image editor**.
 | `generate_capitals.py`   | City-scene generator: one skyline per row of `packages/data/csv/cities.csv`. Capitals use the hand-authored `CAPITALS` table; non-capitals lead with landmark archetypes classified from `landmarks.csv` titles (multilingual keyword rules) plus the curated `CITY_LANDMARKS` icons table, with street-life sprites per country/region |
 | `draw_awesome_cities.py` | Standalone original London scene. It writes `london-classic.png` beside the script for reference and is not part of the bundled corpus                                                                                                                                                                                                  |
 | `cities/`                | Generated 180×60 transparent-background RGBA silhouettes grouped as `<continent>/<region>/<country>/<city>.png`, plus the `manifest.json` catalog                                                                                                                                                                                       |
+| `export_sprites.py`      | Exports every scene primitive as a standalone trimmed PNG: archetypes to `sprites/features/`, street props to `sprites/props/<category>/`, plus the contact sheets below. Pure stdlib — includes its own minimal PNG decoder for compositing sheets                                                                                     |
+| `landmark_sprites.py`    | Hand-authored portraits of specific real buildings (pilot: Ho Chi Minh City's five). Output mirrors the `cities/` taxonomy at `sprites/landmarks/<continent>/<region>/<country>/<city>/<landmark>.png`                                                                                                                                  |
 | `tests/`                 | Invariant, manifest/schema, CLI, and byte-identical regeneration tests                                                                                                                                                                                                                                                                  |
 
 ## Commands
@@ -28,6 +30,40 @@ python3 generate_capitals.py --only united-arab-emirates:dubai --output-dir /tmp
 form when a city name is ambiguous (for example, `spain:valencia` versus
 `venezuela:valencia`). `--output-dir` renders into a separate tree for tests or
 review without touching committed assets.
+
+## Sprite catalog
+
+Every primitive the scenes compose is also exported as a standalone transparent
+PNG under `sprites/`, trimmed to its bounding box — reusable for documentation,
+the landing page, or eyeballing one piece at a time while authoring. Regenerate
+with `python3 export_sprites.py` (and `python3 landmark_sprites.py` for the
+bespoke city landmarks).
+
+### Landmark archetypes — `sprites/features/` (54)
+
+![landmark archetypes](sprites/features.png)
+
+### Street props — `sprites/props/`
+
+| Category                | Sprites                                          |
+| ----------------------- | ------------------------------------------------ |
+| `vehicles/` (11)        | ![vehicles](sprites/props-vehicles.png)          |
+| `nature/` (5)           | ![nature](sprites/props-nature.png)              |
+| `street-furniture/` (7) | ![furniture](sprites/props-street-furniture.png) |
+
+### Bespoke city landmarks — `sprites/landmarks/`
+
+Hand-authored portraits of specific real buildings, filed in the same
+`<continent>/<region>/<country>/<city>/` taxonomy as the scenes. Pilot set — Ho
+Chi Minh City:
+
+| Sprite                          | Building                                                             |
+| ------------------------------- | -------------------------------------------------------------------- |
+| `independence-palace`           | Independence/Reunification Palace — white lattice modernist slab     |
+| `notre-dame-cathedral-basilica` | Notre-Dame Cathedral Basilica of Saigon — red-brick twin towers      |
+| `ben-thanh-market`              | Ben Thanh Market — clock tower over the arched market hall           |
+| `bitexco-financial-tower`       | Bitexco Financial Tower — tapering glass shaft, cantilevered helipad |
+| `landmark-81`                   | Landmark 81 — stepped supertall tier cluster                         |
 
 ## Rules
 
