@@ -10941,27 +10941,27 @@
             "andorra-national-stadium": {
               "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/andorra-national-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "casa-de-la-vall": {
               "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/casa-de-la-vall.png",
-              "width": 35,
-              "height": 28
+              "width": 21,
+              "height": 21
             },
             "esglesia-de-sant-andreu": {
               "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/esglesia-de-sant-andreu.png",
-              "width": 19,
-              "height": 40
+              "width": 17,
+              "height": 20
             },
             "pont-de-paris": {
               "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/pont-de-paris.png",
-              "width": 41,
-              "height": 21
+              "width": 27,
+              "height": 22
             },
             "sant-esteve-church": {
               "file": "landmarks/europe/southern-europe/andorra/andorra-la-vella/sant-esteve-church.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 23
             }
           }
         },
