@@ -10219,28 +10219,28 @@
           "minsk": {
             "church-of-saints-simon-and-helena": {
               "file": "landmarks/europe/eastern-europe/belarus/minsk/church-of-saints-simon-and-helena.png",
-              "width": 19,
-              "height": 40
+              "width": 25,
+              "height": 25
             },
             "holy-spirit-cathedral-minsk": {
               "file": "landmarks/europe/eastern-europe/belarus/minsk/holy-spirit-cathedral-minsk.png",
               "width": 25,
-              "height": 34
+              "height": 26
             },
             "island-of-tears-chapel": {
               "file": "landmarks/europe/eastern-europe/belarus/minsk/island-of-tears-chapel.png",
-              "width": 19,
-              "height": 40
+              "width": 14,
+              "height": 20
             },
             "minsk-arena": {
               "file": "landmarks/europe/eastern-europe/belarus/minsk/minsk-arena.png",
-              "width": 29,
-              "height": 16
+              "width": 27,
+              "height": 12
             },
             "national-library-of-belarus": {
               "file": "landmarks/europe/eastern-europe/belarus/minsk/national-library-of-belarus.png",
-              "width": 15,
-              "height": 36
+              "width": 19,
+              "height": 30
             }
           }
         },
