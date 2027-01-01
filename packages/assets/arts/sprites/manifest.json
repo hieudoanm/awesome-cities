@@ -7733,28 +7733,28 @@
           "thimphu": {
             "buddha-dordenma-statue": {
               "file": "landmarks/asia/southern-asia/bhutan/thimphu/buddha-dordenma-statue.png",
-              "width": 15,
-              "height": 26
+              "width": 33,
+              "height": 30
             },
             "changlimithang-stadium": {
               "file": "landmarks/asia/southern-asia/bhutan/thimphu/changlimithang-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 34,
+              "height": 18
             },
             "memorial-chorten-thimphu": {
               "file": "landmarks/asia/southern-asia/bhutan/thimphu/memorial-chorten-thimphu.png",
-              "width": 11,
-              "height": 32
+              "width": 21,
+              "height": 37
             },
             "tashichho-dzong": {
               "file": "landmarks/asia/southern-asia/bhutan/thimphu/tashichho-dzong.png",
-              "width": 39,
-              "height": 17
+              "width": 35,
+              "height": 39
             },
             "thimphu-clocktower": {
               "file": "landmarks/asia/southern-asia/bhutan/thimphu/thimphu-clocktower.png",
-              "width": 13,
-              "height": 44
+              "width": 15,
+              "height": 37
             }
           }
         },
