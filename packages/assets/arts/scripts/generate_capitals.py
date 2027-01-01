@@ -7795,7 +7795,6 @@ def draw_national_museum_gd(c, x, base):
     stone-and-timber range, external wooden gallery, shingle roof."""
     stone = rgb(186, 172, 148)
     timber = rgb(140, 104, 66)
-    dark = rgb(144, 132, 110)
     width = 22
     x0 = x - width // 2
     # stone ground floor + timber upper
@@ -8189,7 +8188,6 @@ def draw_kingstown_market_vc(c, x, base):
     floor arcade open to the street, upper jalousied timber tier."""
     stone = rgb(188, 176, 156)
     timber = rgb(150, 110, 70)
-    dark = rgb(146, 134, 114)
     width = 20
     x0 = x - width // 2
     # stone arcade ground floor — open arches
@@ -8275,6 +8273,146 @@ def draw_botanic_gatehouse_vc(c, x, base):
 
 
 BESPOKE_LANDMARKS = {
+    "toronto": [
+        ("cn-tower", draw_cn_tower, 20),
+        ("rogers-centre", draw_rogers_centre, 56),
+        ("casa-loma", draw_casa_loma, 92),
+        ("toronto-city-hall", draw_toronto_city_hall, 128),
+        ("royal-ontario-museum", draw_royal_ontario_museum, 160),
+    ],
+    "guatemala-city": [
+        ("palacio-nacional-de-la-cultura", draw_palacio_nacional_gt, 20),
+        ("catedral-metropolitana-de-guatemala", draw_catedral_guatemala, 56),
+        ("torre-del-reformador", draw_torre_reformador, 92),
+        ("mapa-en-relieve", draw_mapa_en_relieve, 128),
+        ("teatro-nacional-miguel-angel-asturias", draw_teatro_nacional_gt, 160),
+    ],
+    "belmopan": [
+        ("national-assembly-of-belize", draw_belize_assembly, 20),
+        ("independence-plaza", draw_independence_plaza_bz, 56),
+        ("st-paul-s-anglican-cathedral-belmopan", draw_st_pauls_belmopan, 92),
+        ("belmopan-civic-center", draw_civic_center_bz, 128),
+        ("guanacaste-park-monument-tree", draw_guanacaste_park, 160),
+    ],
+    "san-salvador": [
+        ("monumento-al-divino-salvador-del-mundo", draw_divino_salvador, 20),
+        ("catedral-metropolitana-de-san-salvador", draw_catedral_san_salvador, 56),
+        ("palacio-nacional-de-el-salvador", draw_palacio_nacional_sv, 92),
+        ("teatro-nacional-de-san-salvador", draw_teatro_nacional_sv, 128),
+        ("iglesia-el-rosario", draw_iglesia_rosario, 160),
+    ],
+    "tegucigalpa": [
+        ("basilica-de-suyapa", draw_basilica_suyapa, 20),
+        ("catedral-de-san-miguel-arcangel", draw_catedral_tegucigalpa, 56),
+        ("palacio-legislativo-de-honduras", draw_palacio_legislativo_hn, 92),
+        ("cristo-de-el-picacho", draw_cristo_picacho, 128),
+        ("teatro-nacional-manuel-bonilla", draw_teatro_bonilla, 160),
+    ],
+    "managua": [
+        ("antigua-catedral-de-managua", draw_vieja_catedral_ni, 20),
+        ("catedral-metropolitana-de-managua", draw_nueva_catedral_ni, 56),
+        ("palacio-de-la-cultura-managua", draw_palacio_cultura_ni, 92),
+        ("teatro-nacional-ruben-dario", draw_teatro_ruben_dario, 128),
+        ("monumento-a-ruben-dario", draw_monumento_dario, 160),
+    ],
+    "san-jose": [
+        ("teatro-nacional-de-costa-rica", draw_teatro_nacional_cr, 20),
+        ("catedral-metropolitana-de-san-jose", draw_catedral_san_jose_cr, 56),
+        ("museo-nacional-de-costa-rica", draw_museo_nacional_cr, 92),
+        ("edificio-metalico", draw_edificio_metalico, 128),
+        ("estadio-nacional-de-costa-rica", draw_estadio_nacional_cr, 160),
+    ],
+    "panama-city": [
+        ("biomuseo", draw_biomuseo, 20),
+        ("f-f-tower", draw_ff_tower, 56),
+        ("catedral-basilica-santa-maria-la-antigua", draw_catedral_panama, 92),
+        ("torre-de-panama-viejo", draw_panama_viejo, 128),
+        ("panama-canal-administration-building", draw_canal_admin, 160),
+    ],
+    "kingston": [
+        ("devon-house", draw_devon_house, 20),
+        ("holy-trinity-cathedral-kingston", draw_holy_trinity_jm, 56),
+        ("ward-theatre", draw_ward_theatre, 92),
+        ("national-heroes-park-monument", draw_heroes_monument_jm, 128),
+        ("bob-marley-museum", draw_bob_marley_museum, 160),
+    ],
+    "port-au-prince": [
+        ("marche-en-fer", draw_marche_en_fer, 20),
+        ("cathedrale-notre-dame-de-port-au-prince", draw_cathedrale_pap, 56),
+        ("palais-national", draw_palais_national_ht, 92),
+        ("mupanah", draw_mupanah, 128),
+        ("monument-aux-vertieres", draw_monument_vertieres, 160),
+    ],
+    "santo-domingo": [
+        ("alcazar-de-colon", draw_alcazar_colon, 20),
+        ("catedral-primada-de-america", draw_catedral_primada, 56),
+        ("faro-a-colon", draw_faro_colon, 92),
+        ("fortaleza-ozama", draw_fortaleza_ozama, 128),
+        ("panteon-nacional-de-la-republica-dominicana", draw_panteon_nacional_do, 160),
+    ],
+    "nassau": [
+        ("queen-s-staircase", draw_queens_staircase, 20),
+        ("fort-fincastle", draw_fort_fincastle, 56),
+        ("parliament-square-nassau", draw_parliament_nassau, 92),
+        ("government-house-nassau", draw_government_house_bs, 128),
+        ("atlantis-royal-towers", draw_atlantis_towers, 160),
+    ],
+    "port-of-spain": [
+        ("red-house-trinidad", draw_red_house_tt, 20),
+        ("queen-s-royal-college", draw_queens_royal_college, 56),
+        ("national-academy-for-the-performing-arts-trinidad", draw_napa_tt, 92),
+        ("cathedral-of-the-immaculate-conception-port-of-spain", draw_cathedral_conception_tt, 128),
+        ("whitehall", draw_magnificent_seven, 160),
+    ],
+    "bridgetown": [
+        ("parliament-buildings-barbados", draw_parliament_barbados, 20),
+        ("st-michael-s-cathedral-barbados", draw_st_michaels_bb, 56),
+        ("independence-arch-bridgetown", draw_independence_arch_bb, 92),
+        ("chamberlain-bridge", draw_chamberlain_bridge_bb, 128),
+        ("garrison-savannah-clock-tower", draw_garrison_clocktower_bb, 160),
+    ],
+    "saint-john-s": [
+        ("st-john-s-cathedral-antigua", draw_st_johns_cathedral_ag, 20),
+        ("museum-of-antigua-and-barbuda", draw_museum_antigua, 56),
+        ("government-house-antigua", draw_government_house_ag, 92),
+        ("fort-james-antigua", draw_fort_james_ag, 128),
+        ("cathedral-of-the-holy-family", draw_cathedral_holy_family_ag, 160),
+    ],
+    "roseau": [
+        ("roseau-cathedral", draw_roseau_cathedral, 20),
+        ("dominica-museum", draw_dominica_museum, 56),
+        ("fort-young", draw_fort_young_dm, 92),
+        ("roseau-bayfront-bandstand", draw_bayfront_roseau, 128),
+        ("morne-bruce-cross", draw_morne_bruce_cross, 160),
+    ],
+    "saint-george-s": [
+        ("fort-george-grenada", draw_fort_george_gd, 20),
+        ("cathedral-of-the-immaculate-conception-grenada", draw_cathedral_grenada, 56),
+        ("st-george-s-market-square", draw_market_square_gd, 92),
+        ("grenada-national-museum", draw_national_museum_gd, 128),
+        ("sendall-tunnel", draw_sendall_tunnel_gd, 160),
+    ],
+    "basseterre": [
+        ("berkeley-memorial", draw_berkeley_memorial, 20),
+        ("independence-square-basseterre", draw_independence_square_kn, 56),
+        ("st-george-s-anglican-church-basseterre", draw_st_georges_basseterre, 92),
+        ("immaculate-conception-cathedral-basseterre", draw_immaculate_conception_kn, 128),
+        ("national-museum-basseterre", draw_treasury_basseterre, 160),
+    ],
+    "castries": [
+        ("cathedral-basilica-of-the-immaculate-conception-castries", draw_castries_cathedral, 20),
+        ("derek-walcott-square", draw_derek_walcott_square, 56),
+        ("castries-market", draw_castries_market, 92),
+        ("government-house-saint-lucia", draw_government_house_lc, 128),
+        ("morne-fortune-battery", draw_morne_fortune_lc, 160),
+    ],
+    "kingstown": [
+        ("st-george-s-cathedral-kingstown", draw_st_georges_kingstown, 20),
+        ("cathedral-of-the-assumption-kingstown", draw_cathedral_assumption_vc, 56),
+        ("kingstown-market-building", draw_kingstown_market_vc, 92),
+        ("kingstown-methodist-church", draw_methodist_kingstown, 128),
+        ("botanic-gardens-gatehouse-kingstown", draw_botanic_gatehouse_vc, 160),
+    ],
     "dallas": [
         ("reunion-tower", draw_reunion_tower, 90),
     ],
@@ -8365,34 +8503,6 @@ BESPOKE_LANDMARKS = {
         ("vailima-robert-louis-stevenson-museum", draw_robert_louis_stevenson, 95),
         ("apia-clock-tower", draw_apia_clocktower, 130),
         ("bahai-house-of-worship-samoa", draw_bahai_samoa, 162),
-    ],
-    "dubai": [
-        ("burj-khalifa", draw_burj_khalifa, 22),
-        ("burj-al-arab", draw_burj_al_arab, 58),
-        ("dubai-frame", draw_dubai_frame, 95),
-        ("cayan-tower", draw_cayan_tower, 130),
-        ("emirates-towers", draw_emirates_towers, 162),
-    ],
-    "astana": [
-        ("bayterek-tower", draw_bayterek, 22),
-        ("khan-shatyr", draw_khan_shatyr, 58),
-        ("palace-of-peace-and-reconciliation", draw_palace_of_peace, 95),
-        ("hazrat-sultan-mosque", draw_hazrat_sultan, 130),
-        ("ak-orda-presidential-palace", draw_akorda, 162),
-    ],
-    "delhi": [
-        ("india-gate", draw_india_gate, 22),
-        ("lotus-temple", draw_lotus_temple, 58),
-        ("humayun-s-tomb", draw_humayuns_tomb, 95),
-        ("qutub-minar", draw_qutub_minar, 130),
-        ("red-fort", draw_red_fort, 162),
-    ],
-    "tokyo": [
-        ("tokyo-tower", draw_tokyo_tower, 22),
-        ("tokyo-skytree", draw_tokyo_skytree, 58),
-        ("senso-ji-pagoda", draw_sensoji_pagoda, 95),
-        ("mode-gakuen-cocoon-tower", draw_cocoon_tower, 130),
-        ("tokyo-metropolitan-government-building", draw_metropolitan_government, 162),
     ],
     "paris": [
         ("eiffel-tower", draw_eiffel_tower, 22),
@@ -8712,7 +8822,6 @@ CITY_LANDMARKS = {
     "saint-petersburg": ["onion", "palace"],
     # asia
     "istanbul": ["mosque", "minaret"],
-    "dubai": ["needle", "skyscraper"],
     "osaka": ["castle", "towers"],
     "kyoto": ["pagoda", "temple"],
     "nagoya": ["castle"],
@@ -9376,6 +9485,146 @@ def procedural_features(region, rng):
 
 
 CURATED_TITLES = {
+    "toronto": [
+        "CN Tower",
+        "Rogers Centre",
+        "Casa Loma",
+        "Toronto City Hall",
+        "Royal Ontario Museum",
+    ],
+    "guatemala-city": [
+        "Palacio Nacional de la Cultura",
+        "Catedral Metropolitana de Guatemala",
+        "Torre del Reformador",
+        "Mapa en Relieve",
+        "Teatro Nacional Miguel Ángel Asturias",
+    ],
+    "belmopan": [
+        "National Assembly of Belize",
+        "Independence Plaza",
+        "St Paul's Anglican Cathedral Belmopan",
+        "Belmopan Civic Center",
+        "Guanacaste Park Monument Tree",
+    ],
+    "san-salvador": [
+        "Monumento al Divino Salvador del Mundo",
+        "Catedral Metropolitana de San Salvador",
+        "Palacio Nacional de El Salvador",
+        "Teatro Nacional de San Salvador",
+        "Iglesia El Rosario",
+    ],
+    "tegucigalpa": [
+        "Basílica de Suyapa",
+        "Catedral de San Miguel Arcángel",
+        "Palacio Legislativo de Honduras",
+        "Cristo de El Picacho",
+        "Teatro Nacional Manuel Bonilla",
+    ],
+    "managua": [
+        "Antigua Catedral de Managua",
+        "Catedral Metropolitana de Managua",
+        "Palacio de la Cultura Managua",
+        "Teatro Nacional Rubén Darío",
+        "Monumento a Rubén Darío",
+    ],
+    "san-jose": [
+        "Teatro Nacional de Costa Rica",
+        "Catedral Metropolitana de San José",
+        "Museo Nacional de Costa Rica",
+        "Edificio Metálico",
+        "Estadio Nacional de Costa Rica",
+    ],
+    "panama-city": [
+        "Biomuseo",
+        "F&F Tower",
+        "Catedral Basílica Santa María la Antigua",
+        "Torre de Panamá Viejo",
+        "Panama Canal Administration Building",
+    ],
+    "kingston": [
+        "Devon House",
+        "Holy Trinity Cathedral Kingston",
+        "Ward Theatre",
+        "National Heroes Park Monument",
+        "Bob Marley Museum",
+    ],
+    "port-au-prince": [
+        "Marché en Fer",
+        "Cathédrale Notre-Dame de Port-au-Prince",
+        "Palais National",
+        "MUPANAH",
+        "Monument aux Vertières",
+    ],
+    "santo-domingo": [
+        "Alcázar de Colón",
+        "Catedral Primada de América",
+        "Faro a Colón",
+        "Fortaleza Ozama",
+        "Panteón Nacional de la República Dominicana",
+    ],
+    "nassau": [
+        "Queen's Staircase",
+        "Fort Fincastle",
+        "Parliament Square Nassau",
+        "Government House Nassau",
+        "Atlantis Royal Towers",
+    ],
+    "port-of-spain": [
+        "Red House Trinidad",
+        "Queen's Royal College",
+        "National Academy for the Performing Arts Trinidad",
+        "Cathedral of the Immaculate Conception Port of Spain",
+        "Whitehall",
+    ],
+    "bridgetown": [
+        "Parliament Buildings Barbados",
+        "St. Michael's Cathedral Barbados",
+        "Independence Arch Bridgetown",
+        "Chamberlain Bridge",
+        "Garrison Savannah Clock Tower",
+    ],
+    "saint-john-s": [
+        "St. John's Cathedral Antigua",
+        "Museum of Antigua and Barbuda",
+        "Government House Antigua",
+        "Fort James Antigua",
+        "Cathedral of the Holy Family",
+    ],
+    "roseau": [
+        "Roseau Cathedral",
+        "Dominica Museum",
+        "Fort Young",
+        "Roseau Bayfront Bandstand",
+        "Morne Bruce Cross",
+    ],
+    "saint-george-s": [
+        "Fort George Grenada",
+        "Cathedral of the Immaculate Conception Grenada",
+        "St. George's Market Square",
+        "Grenada National Museum",
+        "Sendall Tunnel",
+    ],
+    "basseterre": [
+        "Berkeley Memorial",
+        "Independence Square Basseterre",
+        "St. George's Anglican Church Basseterre",
+        "Immaculate Conception Cathedral Basseterre",
+        "National Museum Basseterre",
+    ],
+    "castries": [
+        "Cathedral Basilica of the Immaculate Conception Castries",
+        "Derek Walcott Square",
+        "Castries Market",
+        "Government House Saint Lucia",
+        "Morne Fortuné Battery",
+    ],
+    "kingstown": [
+        "St. George's Cathedral Kingstown",
+        "Cathedral of the Assumption Kingstown",
+        "Kingstown Market Building",
+        "Kingstown Methodist Church",
+        "Botanic Gardens Gatehouse Kingstown",
+    ],
     "athens": [
         "Acropolis of Athens",
         "Panathenaic Stadium",
@@ -10041,13 +10290,6 @@ CURATED_TITLES = {
         "Zaporizhzhia City Hall",
         "Khortytsia Memorial",
     ],
-    "tokyo": [
-        "Tokyo Skytree",
-        "Tokyo Tower",
-        "Senso-ji",
-        "Meiji Shrine",
-        "Tokyo Metropolitan Government Building",
-    ],
     "osaka": [
         "Osaka Castle",
         "Tsutenkaku Tower",
@@ -10663,13 +10905,6 @@ CURATED_TITLES = {
         "Santhome Basilica",
         "Marina Lighthouse",
         "Chepauk Stadium",
-    ],
-    "delhi": [
-        "India Gate",
-        "Qutb Minar",
-        "Red Fort",
-        "Humayun's Tomb",
-        "Jama Masjid Delhi",
     ],
     "new-delhi": [
         "India Gate",
@@ -11392,13 +11627,6 @@ CURATED_TITLES = {
         "Taiz Museum",
         "Al-Shuhada Stadium Taiz",
     ],
-    "dubai": [
-        "Burj Khalifa",
-        "Burj Al Arab Tower",
-        "Dubai Frame",
-        "Jumeirah Mosque",
-        "Al Maktoum Stadium",
-    ],
     "abu-dhabi": [
         "Sheikh Zayed Grand Mosque",
         "Emirates Palace",
@@ -11524,13 +11752,6 @@ CURATED_TITLES = {
         "Central Mosque Almaty",
         "Kazakh Museum of Musical Instruments",
         "Almaty Central Stadium",
-    ],
-    "astana": [
-        "Bayterek Tower",
-        "Hazret Sultan Mosque",
-        "Nur-Astana Mosque",
-        "Palace of Peace Pyramid",
-        "Astana Arena",
     ],
     "shymkent": [
         "Ordabasy Mosque",
