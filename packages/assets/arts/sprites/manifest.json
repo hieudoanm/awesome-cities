@@ -8275,28 +8275,28 @@
           "nagpur": {
             "deekshabhoomi-stupa": {
               "file": "landmarks/asia/southern-asia/india/nagpur/deekshabhoomi-stupa.png",
-              "width": 29,
-              "height": 26
+              "width": 31,
+              "height": 35
             },
             "nagpur-central-museum": {
               "file": "landmarks/asia/southern-asia/india/nagpur/nagpur-central-museum.png",
-              "width": 27,
-              "height": 15
-            },
-            "orange-city-cathedral": {
-              "file": "landmarks/asia/southern-asia/india/nagpur/orange-city-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 29,
+              "height": 20
             },
             "sitabuldi-fort": {
               "file": "landmarks/asia/southern-asia/india/nagpur/sitabuldi-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 32,
+              "height": 28
+            },
+            "orange-city-cathedral": {
+              "file": "landmarks/asia/southern-asia/india/nagpur/orange-city-cathedral.png",
+              "width": 27,
+              "height": 38
             },
             "vidarbha-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/india/nagpur/vidarbha-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 22
             }
           },
           "najafgarh": {
