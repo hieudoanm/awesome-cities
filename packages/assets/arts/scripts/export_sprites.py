@@ -286,7 +286,7 @@ def main():
     for category in PROP_CATEGORIES:
         compose_sheet(
             sorted((OUT / "props" / category).glob("*.png")),
-            OUT / f"props-{category}.png",
+            OUT / "props" / f"{category}.png",
             cols=8,
         )
     print(f"sprites exported: {count} features, {prop_count} props -> {OUT}")

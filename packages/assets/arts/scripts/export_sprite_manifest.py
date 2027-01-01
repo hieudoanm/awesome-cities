@@ -61,6 +61,9 @@ def scan():
 
     for png in sorted(SPRITES.glob("*.png")):
         manifest["sheets"][png.stem] = entry(png)
+    # category contact sheets live next to their sprite subfolders
+    for png in sorted((SPRITES / "props").glob("*.png")):
+        manifest["sheets"][f"props-{png.stem}"] = entry(png)
 
     counts = {
         "features": len(manifest["features"]),

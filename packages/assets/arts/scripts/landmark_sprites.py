@@ -87,6 +87,16 @@ def target_countries():
         "US",
         "VN",
         "WS",
+        "FJ",
+        "FM",
+        "KI",
+        "MH",
+        "NR",
+        "NZ",
+        "SB",
+        "TO",
+        "TV",
+        "VU",
         "ZA",
     }
 

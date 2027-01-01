@@ -4454,9 +4454,121 @@
               "height": 25
             }
           }
+        },
+        "new-zealand": {
+          "auckland": {
+            "auckland-harbour-bridge": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/auckland-harbour-bridge.png",
+              "width": 41,
+              "height": 23
+            },
+            "auckland-war-memorial-museum": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/auckland-war-memorial-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "eden-park": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/eden-park.png",
+              "width": 29,
+              "height": 16
+            },
+            "holy-trinity-cathedral-auckland": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/holy-trinity-cathedral-auckland.png",
+              "width": 25,
+              "height": 34
+            },
+            "sky-tower": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/sky-tower.png",
+              "width": 13,
+              "height": 45
+            }
+          },
+          "christchurch": {
+            "canterbury-museum": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/christchurch/canterbury-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "cardboard-cathedral": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/christchurch/cardboard-cathedral.png",
+              "width": 19,
+              "height": 40
+            },
+            "christ-church-cathedral-christchurch": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/christchurch/christ-church-cathedral-christchurch.png",
+              "width": 25,
+              "height": 34
+            },
+            "christchurch-art-gallery": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/christchurch/christchurch-art-gallery.png",
+              "width": 27,
+              "height": 15
+            },
+            "christchurch-town-hall": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/christchurch/christchurch-town-hall.png",
+              "width": 29,
+              "height": 35
+            }
+          },
+          "wellington": {
+            "beehive": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/wellington/beehive.png",
+              "width": 29,
+              "height": 26
+            },
+            "museum-of-new-zealand-te-papa-tongarewa": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/wellington/museum-of-new-zealand-te-papa-tongarewa.png",
+              "width": 27,
+              "height": 15
+            },
+            "sacred-heart-cathedral-wellington": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/wellington/sacred-heart-cathedral-wellington.png",
+              "width": 25,
+              "height": 34
+            },
+            "wellington-cathedral-of-st-paul": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/wellington/wellington-cathedral-of-st-paul.png",
+              "width": 25,
+              "height": 34
+            },
+            "wellington-regional-stadium": {
+              "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/wellington/wellington-regional-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
         }
       },
       "melanesia": {
+        "fiji": {
+          "suva": {
+            "anz-national-stadium": {
+              "file": "landmarks/oceania/melanesia/fiji/suva/anz-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "fiji-museum": {
+              "file": "landmarks/oceania/melanesia/fiji/suva/fiji-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "holy-trinity-cathedral-suva": {
+              "file": "landmarks/oceania/melanesia/fiji/suva/holy-trinity-cathedral-suva.png",
+              "width": 25,
+              "height": 34
+            },
+            "sacred-heart-cathedral-suva": {
+              "file": "landmarks/oceania/melanesia/fiji/suva/sacred-heart-cathedral-suva.png",
+              "width": 25,
+              "height": 34
+            },
+            "suva-city-hall": {
+              "file": "landmarks/oceania/melanesia/fiji/suva/suva-city-hall.png",
+              "width": 29,
+              "height": 35
+            }
+          }
+        },
         "papua-new-guinea": {
           "port-moresby": {
             "bisini-parade-sports-complex": {
@@ -4485,9 +4597,178 @@
               "height": 14
             }
           }
+        },
+        "solomon-islands": {
+          "honiara": {
+            "guadalcanal-american-memorial": {
+              "file": "landmarks/oceania/melanesia/solomon-islands/honiara/guadalcanal-american-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "holy-cross-cathedral-honiara": {
+              "file": "landmarks/oceania/melanesia/solomon-islands/honiara/holy-cross-cathedral-honiara.png",
+              "width": 25,
+              "height": 34
+            },
+            "honiara-central-market": {
+              "file": "landmarks/oceania/melanesia/solomon-islands/honiara/honiara-central-market.png",
+              "width": 27,
+              "height": 15
+            },
+            "lawson-tama-stadium": {
+              "file": "landmarks/oceania/melanesia/solomon-islands/honiara/lawson-tama-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-museum-of-solomon-islands": {
+              "file": "landmarks/oceania/melanesia/solomon-islands/honiara/national-museum-of-solomon-islands.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "vanuatu": {
+          "port-vila": {
+            "korman-stadium": {
+              "file": "landmarks/oceania/melanesia/vanuatu/port-vila/korman-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-museum-of-vanuatu": {
+              "file": "landmarks/oceania/melanesia/vanuatu/port-vila/national-museum-of-vanuatu.png",
+              "width": 27,
+              "height": 15
+            },
+            "parliament-house-of-vanuatu": {
+              "file": "landmarks/oceania/melanesia/vanuatu/port-vila/parliament-house-of-vanuatu.png",
+              "width": 35,
+              "height": 28
+            },
+            "port-vila-central-market": {
+              "file": "landmarks/oceania/melanesia/vanuatu/port-vila/port-vila-central-market.png",
+              "width": 27,
+              "height": 15
+            },
+            "sacred-heart-cathedral-port-vila": {
+              "file": "landmarks/oceania/melanesia/vanuatu/port-vila/sacred-heart-cathedral-port-vila.png",
+              "width": 25,
+              "height": 34
+            }
+          }
         }
       },
       "micronesia": {
+        "kiribati": {
+          "south-tarawa": {
+            "bairiki-national-stadium": {
+              "file": "landmarks/oceania/micronesia/kiribati/south-tarawa/bairiki-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "betio-memorial": {
+              "file": "landmarks/oceania/micronesia/kiribati/south-tarawa/betio-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "kiribati-parliament-library": {
+              "file": "landmarks/oceania/micronesia/kiribati/south-tarawa/kiribati-parliament-library.png",
+              "width": 35,
+              "height": 28
+            },
+            "maneaba-ni-maungatabu": {
+              "file": "landmarks/oceania/micronesia/kiribati/south-tarawa/maneaba-ni-maungatabu.png",
+              "width": 35,
+              "height": 28
+            },
+            "sacred-heart-cathedral-tarawa": {
+              "file": "landmarks/oceania/micronesia/kiribati/south-tarawa/sacred-heart-cathedral-tarawa.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "marshall-islands": {
+          "majuro": {
+            "alele-museum": {
+              "file": "landmarks/oceania/micronesia/marshall-islands/majuro/alele-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "cathedral-of-the-assumption-majuro": {
+              "file": "landmarks/oceania/micronesia/marshall-islands/majuro/cathedral-of-the-assumption-majuro.png",
+              "width": 25,
+              "height": 34
+            },
+            "majuro-peace-park-memorial": {
+              "file": "landmarks/oceania/micronesia/marshall-islands/majuro/majuro-peace-park-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "marshall-islands-capitol": {
+              "file": "landmarks/oceania/micronesia/marshall-islands/majuro/marshall-islands-capitol.png",
+              "width": 45,
+              "height": 27
+            },
+            "marshall-islands-national-stadium": {
+              "file": "landmarks/oceania/micronesia/marshall-islands/majuro/marshall-islands-national-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "micronesia": {
+          "palikir": {
+            "immaculate-heart-of-mary-cathedral-palikir": {
+              "file": "landmarks/oceania/micronesia/micronesia/palikir/immaculate-heart-of-mary-cathedral-palikir.png",
+              "width": 25,
+              "height": 34
+            },
+            "kolonia-church-bell-tower": {
+              "file": "landmarks/oceania/micronesia/micronesia/palikir/kolonia-church-bell-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "nan-madol": {
+              "file": "landmarks/oceania/micronesia/micronesia/palikir/nan-madol.png",
+              "width": 11,
+              "height": 32
+            },
+            "palikir-capitol": {
+              "file": "landmarks/oceania/micronesia/micronesia/palikir/palikir-capitol.png",
+              "width": 45,
+              "height": 27
+            },
+            "pohnpei-state-stadium": {
+              "file": "landmarks/oceania/micronesia/micronesia/palikir/pohnpei-state-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "nauru": {
+          "yaren": {
+            "christ-the-king-cathedral": {
+              "file": "landmarks/oceania/micronesia/nauru/yaren/christ-the-king-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "denigomodu-church": {
+              "file": "landmarks/oceania/micronesia/nauru/yaren/denigomodu-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "nauru-national-stadium": {
+              "file": "landmarks/oceania/micronesia/nauru/yaren/nauru-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "parliament-house-of-nauru": {
+              "file": "landmarks/oceania/micronesia/nauru/yaren/parliament-house-of-nauru.png",
+              "width": 35,
+              "height": 28
+            }
+          }
+        },
         "palau": {
           "ngerulmud": {
             "bai-ra-rengarairrai": {
@@ -4545,6 +4826,64 @@
               "file": "landmarks/oceania/polynesia/samoa/apia/vailima-robert-louis-stevenson-museum.png",
               "width": 25,
               "height": 14
+            }
+          }
+        },
+        "tonga": {
+          "nukualofa": {
+            "basilica-of-st-anthony-of-padua": {
+              "file": "landmarks/oceania/polynesia/tonga/nukualofa/basilica-of-st-anthony-of-padua.png",
+              "width": 37,
+              "height": 34
+            },
+            "centenary-church-of-tonga": {
+              "file": "landmarks/oceania/polynesia/tonga/nukualofa/centenary-church-of-tonga.png",
+              "width": 19,
+              "height": 40
+            },
+            "royal-palace-tonga": {
+              "file": "landmarks/oceania/polynesia/tonga/nukualofa/royal-palace-tonga.png",
+              "width": 41,
+              "height": 28
+            },
+            "royal-tombs-of-tonga": {
+              "file": "landmarks/oceania/polynesia/tonga/nukualofa/royal-tombs-of-tonga.png",
+              "width": 11,
+              "height": 32
+            },
+            "teufaiva-sport-stadium": {
+              "file": "landmarks/oceania/polynesia/tonga/nukualofa/teufaiva-sport-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "tuvalu": {
+          "funafuti": {
+            "funafuti-falekaupule": {
+              "file": "landmarks/oceania/polynesia/tuvalu/funafuti/funafuti-falekaupule.png",
+              "width": 27,
+              "height": 19
+            },
+            "funafuti-stadium": {
+              "file": "landmarks/oceania/polynesia/tuvalu/funafuti/funafuti-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "funafuti-town-hall": {
+              "file": "landmarks/oceania/polynesia/tuvalu/funafuti/funafuti-town-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "teone-church": {
+              "file": "landmarks/oceania/polynesia/tuvalu/funafuti/teone-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "tuvalu-parliament-house": {
+              "file": "landmarks/oceania/polynesia/tuvalu/funafuti/tuvalu-parliament-house.png",
+              "width": 35,
+              "height": 28
             }
           }
         }
@@ -6299,17 +6638,17 @@
       "height": 1563
     },
     "props-nature": {
-      "file": "props-nature.png",
+      "file": "props/nature.png",
       "width": 390,
       "height": 124
     },
     "props-street-furniture": {
-      "file": "props-street-furniture.png",
+      "file": "props/street-furniture.png",
       "width": 318,
       "height": 130
     },
     "props-vehicles": {
-      "file": "props-vehicles.png",
+      "file": "props/vehicles.png",
       "width": 486,
       "height": 112
     }
@@ -6317,7 +6656,7 @@
   "counts": {
     "features": 76,
     "props": 36,
-    "landmarks": 1011,
-    "cities": 272
+    "landmarks": 1070,
+    "cities": 284
   }
 }

@@ -46,11 +46,11 @@ with `python3 scripts/export_sprites.py` (and
 
 ### Street props — `sprites/props/`
 
-| Category                | Sprites                                          |
-| ----------------------- | ------------------------------------------------ |
-| `vehicles/` (11)        | ![vehicles](sprites/props-vehicles.png)          |
-| `nature/` (5)           | ![nature](sprites/props-nature.png)              |
-| `street-furniture/` (7) | ![furniture](sprites/props-street-furniture.png) |
+| Category                 | Sprites                                          |
+| ------------------------ | ------------------------------------------------ |
+| `vehicles/` (14)         | ![vehicles](sprites/props/vehicles.png)          |
+| `nature/` (10)           | ![nature](sprites/props/nature.png)              |
+| `street-furniture/` (12) | ![furniture](sprites/props/street-furniture.png) |
 
 ### Bespoke city landmarks — `sprites/landmarks/`
 
