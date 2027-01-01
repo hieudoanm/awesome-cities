@@ -12984,28 +12984,28 @@
           "san-diego": {
             "california-tower-san-diego": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/california-tower-san-diego.png",
-              "width": 15,
-              "height": 35
+              "width": 9,
+              "height": 43
             },
             "coronado-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/coronado-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 29,
+              "height": 10
             },
             "san-diego-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/san-diego-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 22
             },
             "san-diego-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/san-diego-museum-of-art.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 26
             },
             "san-diego-stadium": {
               "file": "landmarks/north-america/northern-america/united-states/san-diego/san-diego-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 19
             }
           },
           "the-bronx": {
