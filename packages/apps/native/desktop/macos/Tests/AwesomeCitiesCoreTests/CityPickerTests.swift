@@ -91,7 +91,8 @@ final class CityPickerFilterTests: XCTestCase {
         environment: "river",
         continent: "Europe",
         region: "Northern Europe",
-        code: "GB"
+        code: "GB",
+        timezone: "Europe/London"
     )
     private static let paris = City(
         country: "France",
@@ -179,12 +180,14 @@ final class CurrentCityBarViewTests: XCTestCase {
         let image = NSImage(size: NSSize(width: 1, height: 1))
         view.render(city: CityPickerFilterTests.londonFixture, image: image)
 
-        XCTAssertEqual(view.testCityText, "London")
+        XCTAssertTrue(view.testCityText.hasPrefix("London · "))
         XCTAssertTrue(view.testImagePresent)
+        XCTAssertFalse(view.testBadgeHidden)
 
         view.render(city: nil, image: nil)
         XCTAssertEqual(view.testCityText, "")
         XCTAssertFalse(view.testImagePresent)
+        XCTAssertTrue(view.testBadgeHidden)
     }
 
     func testBarShowsTemperatureInsteadOfCountry() {
@@ -192,8 +195,37 @@ final class CurrentCityBarViewTests: XCTestCase {
         let image = NSImage(size: NSSize(width: 1, height: 1))
         let weather = WeatherCondition(temperatureC: 18.4, weatherCode: 1)
         view.render(city: CityPickerFilterTests.londonFixture, image: image, weather: weather)
-        XCTAssertEqual(view.testCityText, "London · 18°")
+        XCTAssertTrue(view.testCityText.hasPrefix("London · 18° · "))
         XCTAssertFalse(view.testCityText.contains("United Kingdom"))
+    }
+
+    func testBadgeTextComposesTimeInCityTimezone() {
+        // 2025-01-15 12:30 UTC — London winter is UTC+0, Ho Chi Minh UTC+7
+        let now = Date(timeIntervalSince1970: 1_736_944_200)
+        let london = CityPickerFilterTests.londonFixture
+        let weather = WeatherCondition(temperatureC: 18.4, weatherCode: 1)
+        XCTAssertEqual(
+            CurrentCityBarView.badgeText(city: london, weather: weather, now: now),
+            "London · 18° · 12:30"
+        )
+        let hcmc = City(
+            country: "Vietnam", capital: "Ho Chi Minh City", file: "ho-chi-minh-city.png",
+            environment: "river", timezone: "Asia/Ho_Chi_Minh"
+        )
+        XCTAssertEqual(
+            CurrentCityBarView.badgeText(city: hcmc, weather: nil, now: now),
+            "Ho Chi Minh City · 19:30"
+        )
+    }
+
+    func testBadgeTextOmitsTimeWhenTimezoneUnknown() {
+        let city = City(
+            country: "X", capital: "Nowhere", file: "nowhere.png", environment: "plains"
+        )
+        XCTAssertEqual(
+            CurrentCityBarView.badgeText(city: city, weather: nil, now: Date()),
+            "Nowhere"
+        )
     }
 }
 

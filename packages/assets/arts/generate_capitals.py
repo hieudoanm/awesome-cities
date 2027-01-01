@@ -9,6 +9,7 @@ everything behind the buildings stays fully transparent.
 import argparse
 import json
 import random
+import re
 import struct
 import unicodedata
 import zlib
@@ -362,6 +363,189 @@ def draw_boat(c, x, y):
     c.fill_poly([(x - 1, y - 10), (x - 1, y - 3), (x - 6, y - 3)], CLOUD_SHADE)
 
 
+
+def draw_bus(c, x, y, color=None):
+    color = color or rgb(219, 128, 43)
+    c.fill_rect(x - 7, y - 6, x + 7, y - 1, color)
+    for wx in range(x - 5, x + 5, 3):
+        c.fill_rect(wx, y - 5, wx + 1, y - 4, GLASS_LIGHT)
+    c.line(x - 7, y - 3, x + 7, y - 3, SAND_DARK)
+    c.set(x - 5, y, INK)
+    c.set(x + 5, y, INK)
+    c.set(x + 7, y - 2, rgb(255, 226, 128))
+
+
+def draw_doubledecker(c, x, y):
+    red = rgb(196, 42, 48)
+    c.fill_rect(x - 7, y - 8, x + 7, y - 1, red)
+    for wx in range(x - 5, x + 5, 3):
+        c.fill_rect(wx, y - 7, wx + 1, y - 6, GLASS_LIGHT)
+        c.fill_rect(wx, y - 4, wx + 1, y - 3, GLASS_LIGHT)
+    c.line(x - 7, y - 5, x + 7, y - 5, WHITE)
+    c.set(x - 5, y, INK)
+    c.set(x + 5, y, INK)
+    c.set(x + 7, y - 2, rgb(255, 226, 128))
+
+
+def draw_taxi(c, x, y, color=None):
+    color = color or rgb(242, 201, 57)
+    draw_car(c, x, y, color)
+    c.fill_rect(x - 1, y - 6, x + 1, y - 6, INK)
+    for dx in (-4, -1, 2, 4):
+        c.set(x + dx, y - 2, INK)
+
+
+def draw_tuktuk(c, x, y, body=None):
+    body = body or rgb(49, 116, 173)
+    roof = rgb(240, 189, 65)
+    c.fill_rect(x - 3, y - 6, x + 3, y - 5, roof)
+    c.set(x - 4, y - 5, roof)
+    c.set(x + 4, y - 5, roof)
+    c.fill_rect(x - 3, y - 4, x + 3, y - 1, body)
+    c.fill_rect(x + 1, y - 4, x + 3, y - 3, GLASS_LIGHT)
+    c.set(x - 2, y, INK)
+    c.set(x + 2, y, INK)
+    c.set(x, y, INK)
+
+
+def draw_scooter(c, x, y):
+    c.set(x - 3, y, INK)
+    c.set(x + 3, y, INK)
+    c.line(x - 2, y - 1, x + 2, y - 1, INK)
+    c.line(x + 2, y - 1, x + 3, y - 4, INK)
+    c.fill_rect(x - 2, y - 4, x, y - 2, rgb(28, 62, 122))
+    c.fill_circle(x, y - 6, 1, rgb(222, 80, 62))
+    c.line(x + 1, y - 3, x + 3, y - 4, rgb(28, 62, 122))
+
+
+def draw_bicycle(c, x, y):
+    c.set(x - 3, y, INK)
+    c.set(x - 3, y - 1, INK)
+    c.set(x + 3, y, INK)
+    c.set(x + 3, y - 1, INK)
+    c.line(x - 3, y - 1, x, y - 3, INK)
+    c.line(x + 3, y - 1, x, y - 3, INK)
+    c.line(x, y - 3, x + 3, y - 1, INK)
+    c.fill_rect(x - 1, y - 6, x, y - 4, rgb(62, 92, 128))
+    c.fill_circle(x, y - 7, 1, rgb(226, 178, 132))
+
+
+def draw_jeepney(c, x, y):
+    silver = rgb(196, 204, 208)
+    c.fill_rect(x - 8, y - 5, x + 8, y - 1, silver)
+    for wx in range(x - 6, x + 6, 3):
+        c.fill_rect(wx, y - 4, wx + 1, y - 3, GLASS_DARK)
+    c.line(x - 8, y - 2, x + 8, y - 2, rgb(214, 48, 49))
+    c.line(x - 8, y - 6, x + 8, y - 6, rgb(45, 112, 178))
+    c.set(x - 6, y, INK)
+    c.set(x + 6, y, INK)
+    c.set(x + 8, y - 3, rgb(255, 226, 128))
+
+
+def draw_tram(c, x, y, color=None):
+    color = color or rgb(228, 175, 55)
+    c.fill_rect(x - 8, y - 7, x + 8, y - 1, color)
+    for wx in range(x - 6, x + 6, 4):
+        c.fill_rect(wx, y - 6, wx + 2, y - 4, GLASS_LIGHT)
+    c.line(x - 8, y - 2, x + 8, y - 2, INK)
+    c.line(x, y - 8, x + 3, y - 11, INK)
+    c.set(x - 5, y, INK)
+    c.set(x + 5, y, INK)
+
+
+def draw_pickup(c, x, y, color=None):
+    color = color or rgb(232, 236, 238)
+    c.fill_rect(x - 6, y - 3, x + 6, y - 1, color)
+    c.fill_rect(x + 1, y - 5, x + 5, y - 3, color)
+    c.fill_rect(x + 2, y - 5, x + 4, y - 4, GLASS_LIGHT)
+    c.line(x - 6, y - 3, x, y - 3, CONCRETE_DARK)
+    c.set(x - 4, y, INK)
+    c.set(x + 4, y, INK)
+
+
+def draw_phonebox(c, x, y):
+    red = rgb(176, 32, 40)
+    c.fill_rect(x - 2, y - 9, x + 2, y, red)
+    c.set(x - 1, y - 10, red)
+    c.set(x, y - 10, red)
+    c.set(x + 1, y - 10, red)
+    c.set(x, y - 11, red)
+    for wy in (y - 7, y - 5, y - 3):
+        c.fill_rect(x - 1, wy, x + 1, wy, rgb(238, 231, 213))
+    c.line(x, y - 8, x, y - 1, red)
+
+
+def draw_postbox(c, x, y, color=None):
+    color = color or rgb(196, 42, 48)
+    c.fill_rect(x - 1, y - 5, x + 1, y, color)
+    c.set(x - 1, y - 6, color)
+    c.set(x, y - 6, color)
+    c.set(x + 1, y - 6, color)
+    c.line(x - 1, y - 4, x + 1, y - 4, INK)
+    c.set(x, y - 2, rgb(255, 230, 150))
+
+
+def draw_hydrant(c, x, y):
+    red = rgb(210, 60, 48)
+    c.fill_rect(x - 1, y - 3, x + 1, y, red)
+    c.set(x, y - 4, red)
+    c.set(x - 2, y - 2, red)
+    c.set(x + 2, y - 2, red)
+    c.set(x, y - 5, rgb(240, 210, 90))
+
+
+def draw_vendingmachine(c, x, y):
+    body = rgb(228, 232, 238)
+    c.fill_rect(x - 2, y - 8, x + 2, y, body)
+    c.fill_rect(x - 1, y - 7, x + 1, y - 3, rgb(178, 224, 240))
+    for wy in (y - 6, y - 4):
+        c.line(x - 1, wy, x + 1, wy, rgb(240, 250, 252))
+    c.line(x - 2, y - 2, x + 2, y - 2, INK)
+    c.set(x + 2, y - 7, rgb(224, 60, 60))
+
+
+def draw_trafficlight(c, x, y):
+    c.line(x, y, x, y - 8, INK)
+    c.fill_rect(x - 1, y - 11, x + 1, y - 8, INK)
+    c.set(x, y - 10, rgb(232, 70, 56))
+    c.set(x, y - 9, rgb(245, 196, 66))
+    c.set(x, y - 8, rgb(90, 200, 110))
+
+
+def draw_lantern(c, x, y):
+    c.line(x, y, x, y - 9, INK)
+    c.line(x, y - 9, x + 3, y - 9, INK)
+    c.line(x + 3, y - 9, x + 3, y - 8, INK)
+    c.fill_ellipse(x + 3, y - 6, 2, 2, rgb(224, 60, 52))
+    c.set(x + 3, y - 4, rgb(245, 196, 66))
+
+
+VEHICLE_DRAW = {
+    "car": draw_car,
+    "bus": draw_bus,
+    "doubledecker": draw_doubledecker,
+    "taxi": draw_taxi,
+    "tuktuk": lambda c, x, y: draw_tuktuk(c, x, y, rgb(49, 116, 173)),
+    "rickshaw": lambda c, x, y: draw_tuktuk(c, x, y, rgb(60, 60, 64)),
+    "scooter": draw_scooter,
+    "bicycle": draw_bicycle,
+    "jeepney": draw_jeepney,
+    "tram": draw_tram,
+    "pickup": draw_pickup,
+}
+
+STREET_DRAW = {
+    "streetlamp": draw_streetlamp,
+    "phonebox": draw_phonebox,
+    "postbox_red": lambda c, x, y: draw_postbox(c, x, y, rgb(196, 42, 48)),
+    "postbox_yellow": lambda c, x, y: draw_postbox(c, x, y, rgb(240, 196, 60)),
+    "postbox_blue": lambda c, x, y: draw_postbox(c, x, y, rgb(50, 84, 160)),
+    "hydrant": draw_hydrant,
+    "vendingmachine": draw_vendingmachine,
+    "trafficlight": draw_trafficlight,
+    "lantern": draw_lantern,
+}
+
 def draw_waves(c, rng):
     for x in (12, 44, 76, 108, 140, 166):
         y = H - 2 - (x // 32) % 2
@@ -437,14 +621,6 @@ def draw_foreground(c, env, rng):
     else:
         draw_tree(c, 8, base)
         draw_tree(c, 171, base)
-        draw_streetlamp(c, rng.choice([24, 156]), base)
-        if rng.random() < 0.7:
-            draw_car(
-                c,
-                rng.choice([50, 130]),
-                base,
-                rng.choice([RED, BLUE, rgb(224, 165, 53)]),
-            )
 
     if env in water_envs:
         if rng.random() < 0.72:
@@ -913,6 +1089,34 @@ def feature_lighthouse(c, x, base, rng):
     c.fill_circle(x, base - 27, 2, YELLOW if (YELLOW := rgb(255, 205, 83)) else GOLD)
 
 
+
+def feature_stadium(c, x, base, rng):
+    c.fill_ellipse(x, base - 3, 14, 4, CONCRETE)
+    c.fill_ellipse(x, base - 4, 11, 3, rgb(78, 148, 82))
+    c.line(x, base - 5, x, base - 1, WHITE)
+    c.fill_circle(x, base - 3, 1, WHITE)
+    for fx in (x - 13, x + 13):
+        c.line(fx, base - 5, fx, base - 14, INK)
+        c.fill_rect(fx - 1, base - 15, fx + 1, base - 14, rgb(238, 240, 226))
+
+
+def feature_museum(c, x, base, rng):
+    width = 11
+    top = base - 10
+    c.fill_rect(x - 13, base - 1, x + 13, base, CONCRETE_DARK)
+    c.fill_rect(x - 12, base - 2, x + 12, base - 2, CONCRETE)
+    c.fill_rect(x - width, top + 2, x + width, base - 3, STONE)
+    for cx in range(x - width + 2, x + width - 1, 4):
+        c.line(cx, top + 3, cx, base - 3, STONE_DARK)
+    c.fill_poly(
+        [(x - width - 1, top + 2), (x + width + 1, top + 2), (x, top - 4)],
+        STONE,
+    )
+    c.line(x - width - 1, top + 2, x, top - 4, STONE_DARK)
+    c.line(x + width + 1, top + 2, x, top - 4, STONE_DARK)
+    c.set(x, top - 2, GOLD)
+
+
 def feature_windmill(c, x, base, rng):
     c.fill_poly(
         [(x - 5, base), (x - 3, base - 18), (x + 3, base - 18), (x + 5, base)],
@@ -1015,6 +1219,7 @@ FEATURES = {
     "modern_church": feature_modern_church,
     "monument": feature_monument,
     "mosque": feature_mosque,
+    "museum": feature_museum,
     "needle": feature_needle,
     "obelisk": feature_obelisk,
     "onion": feature_onion,
@@ -1027,6 +1232,7 @@ FEATURES = {
     "rock": feature_rock,
     "skyscraper": feature_skyscraper,
     "statue": feature_statue,
+    "stadium": feature_stadium,
     "steps": feature_steps,
     "temple": feature_temple,
     "tower": feature_tower,
@@ -1500,7 +1706,7 @@ def positions_for(count):
     return [28, 70, 112, 154][:count]
 
 
-def render_capital(country, capital, env, feature_names):
+def render_capital(country, capital, env, feature_names, region="", code=""):
     rng = random.Random(f"{country}:{capital}")
     c = Canvas()
     draw_backdrop(c, env, rng)
@@ -1515,6 +1721,8 @@ def render_capital(country, capital, env, feature_names):
     positions = positions_for(len(features))
     for feature, x in zip(features, positions, strict=False):
         FEATURES[feature](c, x, BASE_Y, rng)
+
+    draw_sprites(c, code, region, env, rng)
 
     return c
 
@@ -1547,6 +1755,264 @@ def validate_capitals():
 
 
 DATA_DIR = (ROOT / ".." / ".." / "data" / "csv").resolve()
+
+
+# Street-life sprites: vehicles and street furniture chosen per country with a
+# regional fallback, so a scene reads as Bangkok (tuktuk), London (double-decker
+# and phone box), Tokyo (vending machine) or New York (yellow taxi, hydrant).
+COUNTRY_VEHICLES = {
+    "GB": ["doubledecker", "taxi", "car"],
+    "US": ["taxi", "car", "pickup"],
+    "CA": ["car", "pickup"],
+    "MX": ["bus", "pickup", "taxi"],
+    "TH": ["tuktuk", "scooter"],
+    "KH": ["tuktuk", "scooter"],
+    "LA": ["tuktuk", "scooter"],
+    "VN": ["scooter", "scooter", "bicycle"],
+    "ID": ["scooter", "tuktuk"],
+    "MY": ["scooter", "car"],
+    "PH": ["jeepney", "scooter"],
+    "IN": ["rickshaw", "scooter", "bus"],
+    "PK": ["rickshaw", "bus"],
+    "BD": ["rickshaw", "bus"],
+    "LK": ["tuktuk", "bus"],
+    "NP": ["rickshaw", "bus"],
+    "JP": ["taxi", "bicycle", "car"],
+    "KR": ["taxi", "bus", "car"],
+    "CN": ["bus", "bicycle", "scooter"],
+    "NL": ["bicycle", "tram", "car"],
+    "DK": ["bicycle", "car"],
+    "BE": ["tram", "bicycle"],
+    "IT": ["scooter", "car"],
+    "GR": ["scooter", "car"],
+    "ES": ["scooter", "car", "bus"],
+    "PT": ["scooter", "tram"],
+    "DE": ["tram", "car", "bus"],
+    "AT": ["tram", "car"],
+    "CH": ["tram", "car"],
+    "PL": ["tram", "car", "bus"],
+    "CZ": ["tram", "car"],
+    "HU": ["tram", "bus"],
+    "HR": ["tram", "car"],
+    "RS": ["tram", "bus"],
+    "FR": ["car", "scooter", "bus"],
+    "AU": ["car", "pickup", "bus"],
+    "NZ": ["car", "bus"],
+    "AE": ["car", "pickup"],
+    "SA": ["pickup", "car"],
+    "QA": ["car", "pickup"],
+    "EG": ["bus", "tuktuk", "car"],
+    "MA": ["car", "bus", "scooter"],
+    "BR": ["bus", "car", "scooter"],
+    "AR": ["bus", "car"],
+}
+
+REGION_VEHICLES = {
+    "Western Europe": ["car", "tram", "bus"],
+    "Northern Europe": ["car", "bicycle", "bus"],
+    "Southern Europe": ["scooter", "car", "bus"],
+    "Eastern Europe": ["tram", "bus", "car"],
+    "Western Asia": ["car", "pickup"],
+    "Central Asia": ["bus", "car"],
+    "Southern Asia": ["rickshaw", "bus", "scooter"],
+    "East Asia": ["bus", "bicycle", "taxi"],
+    "Southeast Asia": ["scooter", "tuktuk", "bus"],
+    "Northern Africa": ["bus", "car", "pickup"],
+    "Western Africa": ["bus", "pickup"],
+    "Eastern Africa": ["bus", "pickup"],
+    "Middle Africa": ["bus", "pickup"],
+    "Southern Africa": ["bus", "car"],
+    "Caribbean": ["bus", "car"],
+    "Central America": ["bus", "pickup"],
+    "South America": ["bus", "car"],
+    "Northern America": ["taxi", "car", "pickup"],
+    "Australia and New Zealand": ["car", "pickup", "bus"],
+    "Melanesia": ["car", "pickup"],
+    "Micronesia": ["car"],
+    "Polynesia": ["car"],
+}
+
+COUNTRY_STREET = {
+    "GB": ["phonebox", "postbox_red", "streetlamp"],
+    "IE": ["postbox_red", "streetlamp"],
+    "US": ["hydrant", "postbox_blue", "trafficlight"],
+    "CA": ["postbox_red", "trafficlight"],
+    "JP": ["vendingmachine", "trafficlight", "streetlamp"],
+    "KR": ["vendingmachine", "trafficlight"],
+    "CN": ["lantern", "trafficlight"],
+    "HK": ["trafficlight", "streetlamp"],
+    "TW": ["lantern", "trafficlight"],
+    "DE": ["postbox_yellow", "trafficlight"],
+    "FR": ["streetlamp", "trafficlight"],
+    "IT": ["streetlamp", "postbox_red"],
+    "ES": ["postbox_yellow", "streetlamp"],
+    "AU": ["postbox_red", "streetlamp"],
+    "NZ": ["postbox_red", "streetlamp"],
+}
+
+REGION_STREET = {
+    "Western Europe": ["postbox_yellow", "trafficlight", "streetlamp"],
+    "Northern Europe": ["streetlamp", "trafficlight"],
+    "Southern Europe": ["streetlamp", "postbox_yellow"],
+    "Eastern Europe": ["streetlamp", "trafficlight"],
+    "Western Asia": ["streetlamp", "trafficlight"],
+    "Central Asia": ["streetlamp"],
+    "Southern Asia": ["streetlamp", "trafficlight"],
+    "East Asia": ["lantern", "trafficlight"],
+    "Southeast Asia": ["streetlamp", "trafficlight"],
+    "Northern Africa": ["streetlamp"],
+    "Western Africa": ["streetlamp"],
+    "Eastern Africa": ["streetlamp"],
+    "Middle Africa": ["streetlamp"],
+    "Southern Africa": ["trafficlight", "streetlamp"],
+    "Caribbean": ["streetlamp"],
+    "Central America": ["streetlamp", "trafficlight"],
+    "South America": ["trafficlight", "streetlamp"],
+    "Northern America": ["hydrant", "trafficlight", "streetlamp"],
+    "Australia and New Zealand": ["postbox_red", "streetlamp"],
+    "Melanesia": ["streetlamp"],
+    "Micronesia": ["streetlamp"],
+    "Polynesia": ["streetlamp"],
+}
+
+
+def draw_sprites(c, code, region, env, rng):
+    """Street-level vehicle + furniture in front of the landmark layer."""
+    base = BASE_Y
+    vehicles = COUNTRY_VEHICLES.get(code) or REGION_VEHICLES.get(region) or ["car"]
+    streets = COUNTRY_STREET.get(code) or REGION_STREET.get(region) or ["streetlamp"]
+    canal_only = env == "canal"
+    if not canal_only and rng.random() < 0.85:
+        vehicle = rng.choice(vehicles)
+        x = rng.choice([44, 52, 128, 136])
+        VEHICLE_DRAW[vehicle](c, x, base)
+    if rng.random() < 0.75:
+        street = rng.choice(streets)
+        x = rng.choice([19, 26, 154, 161])
+        if street in STREET_DRAW:
+            STREET_DRAW[street](c, x, base)
+
+
+# Real-world landmark titles from packages/data/csv/landmarks.csv (Wikipedia
+# geosearch around each city center) are classified into visual archetypes so
+# non-capital scenes show the city's actual cathedral, stadium, or bridge
+# rather than a generic regional silhouette. Rules are ordered: specific world
+# landmarks first, then civic/religious classes, with catch-alls last.
+LANDMARK_RULES = [
+    ("eiffel", "eiffel"),
+    ("statue of liberty", "statue"),
+    ("christ the redeemer", "statue"),
+    ("colosseum", "colosseum"),
+    ("coliseum", "colosseum"),
+    ("atomium", "atomium"),
+    ("kremlin", "kremlin"),
+    ("dome of the rock", "dome_rock"),
+    ("acropolis", "acropolis"),
+    ("parthenon", "acropolis"),
+    ("marina bay sands", "mbs"),
+    ("opera house", "opera"),
+    ("space needle", "needle"),
+    ("cn tower", "needle"),
+    ("big ben", "clocktower"),
+    ("elizabeth tower", "clocktower"),
+    ("london eye", "wheel"),
+    ("ferris wheel", "wheel"),
+    ("golden gate", "bridge"),
+    ("gateway arch", "arch"),
+    ("arc de triomphe", "arch"),
+    ("triumphal arch", "arch"),
+    ("parliament", "parliament"),
+    ("city hall", "cityhall"),
+    ("town hall", "cityhall"),
+    ("clock tower", "clocktower"),
+    ("bell tower", "clocktower"),
+    ("belfry", "clocktower"),
+    ("minaret", "minaret"),
+    ("mosque", "mosque"),
+    ("masjid", "mosque"),
+    ("cathedral", "cathedral"),
+    ("basilica", "basilica"),
+    ("pagoda", "pagoda"),
+    ("church", "church"),
+    ("chapel", "church"),
+    ("abbey", "church"),
+    ("monastery", "church"),
+    ("convent", "church"),
+    ("synagogue", "dome"),
+    ("temple", "temple"),
+    ("shrine", "temple"),
+    ("castle", "castle"),
+    ("palace", "palace"),
+    ("citadel", "fort"),
+    ("fortress", "fort"),
+    ("fort", "fort"),
+    ("bridge", "bridge"),
+    ("lighthouse", "lighthouse"),
+    ("windmill", "windmill"),
+    ("pyramid", "pyramid"),
+    ("obelisk", "obelisk"),
+    ("stadium", "stadium"),
+    ("arena", "stadium"),
+    ("opera", "opera"),
+    ("museum", "museum"),
+    ("gallery", "museum"),
+    ("theatre", "museum"),
+    ("theater", "museum"),
+    ("memorial", "monument"),
+    ("monument", "monument"),
+    ("statue", "statue"),
+    ("mausoleum", "dome"),
+    ("arch", "arch"),
+    ("gate", "gate"),
+    ("wheel", "wheel"),
+    ("tv tower", "needle"),
+    ("television tower", "needle"),
+    ("skyscraper", "skyscraper"),
+    ("tower", "tower"),
+]
+
+LANDMARK_PATTERNS = [
+    (re.compile(r"\b" + re.escape(keyword) + r"\b"), feature)
+    for keyword, feature in LANDMARK_RULES
+]
+
+
+def classify_landmark(title):
+    """Map a Wikipedia landmark title to a canonical FEATURES key, or None."""
+    text = title.lower()
+    for pattern, feature in LANDMARK_PATTERNS:
+        if pattern.search(text):
+            return feature
+    return None
+
+
+def load_landmarks():
+    """landmarks.csv rows keyed by city_id, sorted by rank."""
+    import csv
+
+    rows = {}
+    path = DATA_DIR / "landmarks.csv"
+    if not path.exists():
+        return rows
+    with open(path, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            rows.setdefault(row["city_id"], []).append((int(row["rank"]), row["title"]))
+    for city_rows in rows.values():
+        city_rows.sort()
+    return rows
+
+
+def landmark_features(titles, limit=2):
+    """Distinct classified archetypes from ranked landmark titles."""
+    picks = []
+    for _rank, title in titles:
+        feature = classify_landmark(title)
+        if feature and feature not in picks:
+            picks.append(feature)
+        if len(picks) >= limit:
+            break
+    return picks
+
 
 # Feature palettes for procedurally composed non-capital scenes. The first pick is
 # the region's cultural flavour; modern towers join often because every corpus city
@@ -1621,6 +2087,7 @@ def build_corpus():
     render plan: one row per city with env, features, and nested output path."""
     countries = load_countries()
     cities = load_cities()
+    landmarks = load_landmarks()
     authored = authored_by_country()
     order = {continent: index for index, continent in enumerate(CONTINENT_ORDER)}
 
@@ -1649,13 +2116,25 @@ def build_corpus():
         authored_row = authored[country["name"]]
         is_capital = city["name"] == country["capital"]
         rng = random.Random(f"{country['name']}:{city['name']}")
+        classified = landmark_features(landmarks.get(city["id"], []))
+        env = authored_row[2]
         if is_capital:
-            env = authored_row[2]
-            feature_names = authored_row[3]
+            # Hand-authored scenes stay primary; one extra real landmark may
+            # join when it differs from the authored forms and there is room.
+            feature_names = list(authored_row[3])
+            canonical = {canonical_feature(name) for name in feature_names}
+            extras = [f for f in classified if f not in canonical]
+            if extras and len(feature_names) < 4:
+                feature_names.append(extras[0])
+        elif classified:
+            # The city's real landmarks lead; a modern tower joins often because
+            # every corpus city is a major urban agglomeration.
+            feature_names = list(classified)
+            if rng.random() < 0.6 and len(feature_names) < 3:
+                feature_names.append(rng.choice(["towers", "skyscraper"]))
         else:
-            # National-climate heuristic: non-capital scenes inherit the capital's
-            # environment; landmarks come from the region palette, seeded per city.
-            env = authored_row[2]
+            # Fallback for cities without classifiable landmarks: regional
+            # palette seeded per city.
             feature_names = procedural_features(country["region"], rng)
         path = (
             Path(slugify(country["continent"]))
@@ -1673,6 +2152,7 @@ def build_corpus():
                 "is_capital": is_capital,
                 "lat": float(city["lat"]),
                 "lon": float(city["lon"]),
+                "timezone": city.get("timezone", ""),
                 "env": env,
                 "features": feature_names,
                 "path": path,
@@ -1697,8 +2177,10 @@ def write_manifest(rows, out_dir):
         "count": len(rows),
         "note": (
             "Colored nearest-neighbor pixel-art city scenes. Capitals are "
-            "hand-authored in the CAPITALS table; non-capital scenes are "
-            "composed procedurally from region feature palettes. Entries are "
+            "hand-authored in the CAPITALS table and may add one classified "
+            "real landmark; non-capital scenes lead with landmark archetypes "
+            "classified from landmarks.csv titles, falling back to regional "
+            "palettes, plus country/region street-life sprites. Entries are "
             "keyed for the Swift shell: capital carries the city display name, "
             "is_capital marks true national capitals."
         ),
@@ -1743,6 +2225,7 @@ def manifest_row(entry):
         "is_capital": entry["is_capital"],
         "lat": entry["lat"],
         "lon": entry["lon"],
+        "timezone": entry["timezone"],
     }
 
 
@@ -1784,7 +2267,12 @@ def main():
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
         canvas = render_capital(
-            entry["country"], entry["city"], entry["env"], entry["features"]
+            entry["country"],
+            entry["city"],
+            entry["env"],
+            entry["features"],
+            region=entry["region"],
+            code=entry["code"],
         )
         canvas.write_png(path)
         rendered += 1

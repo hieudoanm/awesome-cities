@@ -3,7 +3,9 @@ name = "awesome-cities-data"
 version = "0.0.1"
 description = "Machine-readable country, city, administrative, and landmark data pipelines for Awesome Cities"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "timezonefinder>=9.3.0",
+]
 
 [dependency-groups]
 dev = ["pytest==9.2.0", "ruff==0.17.8"]
