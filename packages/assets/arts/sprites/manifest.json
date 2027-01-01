@@ -5479,28 +5479,28 @@
           "wanzhou": {
             "chongqing-three-gorges-immigration-memorial": {
               "file": "landmarks/asia/east-asia/china/wanzhou/chongqing-three-gorges-immigration-memorial.png",
-              "width": 11,
-              "height": 32
+              "height": 14,
+              "width": 29
             },
             "ciyun-temple-wanzhou": {
               "file": "landmarks/asia/east-asia/china/wanzhou/ciyun-temple-wanzhou.png",
-              "width": 31,
-              "height": 27
+              "height": 20,
+              "width": 33
             },
             "second-wanzhou-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/wanzhou/second-wanzhou-yangtze-river-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 24,
+              "width": 33
             },
             "tianshengcheng-fortress-ruins": {
               "file": "landmarks/asia/east-asia/china/wanzhou/tianshengcheng-fortress-ruins.png",
-              "width": 11,
-              "height": 32
+              "height": 15,
+              "width": 29
             },
             "xishan-clock-tower": {
               "file": "landmarks/asia/east-asia/china/wanzhou/xishan-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "height": 34,
+              "width": 11
             }
           },
           "weifang": {
