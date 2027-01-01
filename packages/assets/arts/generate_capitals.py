@@ -2,7 +2,8 @@
 """Generate 180x60 colored pixel-art scenes for the awesome-cities corpus.
 
 The renderer uses only integer coordinates and nearest-neighbor pixels. Each output is
-an opaque RGBA PNG with no anti-aliasing or scaling artifacts.
+a transparent-background RGBA PNG: the skyline silhouette touches the bottom edge and
+everything behind the buildings stays fully transparent.
 """
 from pathlib import Path
 import argparse
@@ -13,7 +14,7 @@ import unicodedata
 import zlib
 
 W, H = 180, 60
-BASE_Y = 52
+BASE_Y = H - 1  # buildings touch the bottom edge; no ground strip
 ROOT = Path(__file__).resolve().parent
 OUT_DIR = ROOT / "cities"
 
@@ -153,64 +154,6 @@ def slugify(name):
     return ''.join(out).strip('-')
 
 
-SKIES = {
-    'temperate': (rgb(111, 187, 239), rgb(149, 211, 248), rgb(191, 232, 252)),
-    'tropical': (rgb(80, 184, 229), rgb(117, 210, 240), rgb(174, 235, 247)),
-    'desert': (rgb(103, 179, 225), rgb(154, 211, 237), rgb(220, 229, 211)),
-    'cold': (rgb(126, 174, 216), rgb(165, 205, 232), rgb(213, 235, 244)),
-    'dry': (rgb(114, 184, 229), rgb(163, 213, 238), rgb(216, 231, 218)),
-}
-
-
-def env_kind(env):
-    if env in {'sea', 'island', 'harbor', 'tropical', 'canal'}:
-        return 'tropical'
-    if env in {'desert', 'savanna'}:
-        return 'desert'
-    if env in {'snow', 'cold'}:
-        return 'cold'
-    if env in {'mountain', 'hills', 'plains'}:
-        return 'dry'
-    return 'temperate'
-
-
-def draw_sky(c, env, rng):
-    a, b, d = SKIES[env_kind(env)]
-    c.fill_rect(0, 0, W - 1, 18, a)
-    c.fill_rect(0, 19, W - 1, 36, b)
-    c.fill_rect(0, 37, W - 1, BASE_Y, d)
-    sun_x = rng.choice([18, 29, 145, 160])
-    sun_y = rng.choice([7, 9, 11])
-    c.fill_circle(sun_x, sun_y, 5, SUN_EDGE)
-    c.fill_circle(sun_x, sun_y, 4, SUN)
-    for base_x, base_y, width in [(rng.randint(4, 18), rng.randint(5, 10), 15), (rng.randint(88, 126), rng.randint(5, 13), 19)]:
-        c.fill_rect(base_x, base_y + 2, base_x + width, base_y + 4, CLOUD)
-        c.fill_circle(base_x + 4, base_y + 2, 3, CLOUD)
-        c.fill_circle(base_x + 9, base_y + 1, 4, CLOUD)
-        c.fill_circle(base_x + 14, base_y + 2, 3, CLOUD)
-        c.line(base_x + 1, base_y + 5, base_x + width - 1, base_y + 5, CLOUD_SHADE)
-    for _ in range(2):
-        bx = rng.randint(30, 150); by = rng.randint(8, 18)
-        c.line(bx - 2, by, bx, by - 1, INK)
-        c.line(bx, by - 1, bx + 2, by, INK)
-
-
-def draw_terrain(c, env, rng):
-    if env == 'mountain' or env == 'snow':
-        colors = [rgb(104, 129, 142), rgb(126, 151, 158)]
-        for i in range(2):
-            base = BASE_Y
-            x0 = -30 + i * 72 + rng.randint(-8, 8)
-            peak = rng.randint(18, 29)
-            c.fill_poly([(x0, base), (x0 + 45, peak), (x0 + 95, base)], colors[i])
-            c.fill_poly([(x0+36,peak+5),(x0+45,peak),(x0+55,peak+5),(x0+49,peak+8),(x0+43,peak+6)], WHITE)
-    elif env in {'hills', 'forest'}:
-        c.fill_poly([(0, BASE_Y), (28, 40), (58, BASE_Y)], rgb(103, 151, 111))
-        c.fill_poly([(45, BASE_Y), (91, 37), (139, BASE_Y)], rgb(83, 132, 99))
-        c.fill_poly([(113, BASE_Y), (151, 42), (190, BASE_Y)], rgb(103, 151, 111))
-    elif env in {'desert', 'savanna'}:
-        c.fill_poly([(0, BASE_Y), (35, 44), (80, BASE_Y)], rgb(219, 190, 126))
-        c.fill_poly([(76, BASE_Y), (128, 42), (188, BASE_Y)], rgb(205, 172, 105))
 
 
 def building_colors(env):
@@ -240,13 +183,6 @@ def draw_skyline(c, env, features, rng):
         x += bw + rng.randint(1, 4)
 
 
-def draw_water(c, y0=BASE_Y):
-    c.fill_rect(0, y0, W - 1, H - 1, WATER)
-    for x in range(0, W, 17):
-        c.line(x, y0 + 4, x + 5, y0 + 4, WATER_LIGHT)
-        c.line(x + 8, y0 + 6, x + 14, y0 + 6, WATER_DARK)
-
-
 def draw_tree(c, x, y, palm=False):
     if palm:
         c.line(x, y, x + 1, y - 8, rgb(121, 82, 50))
@@ -259,32 +195,13 @@ def draw_tree(c, x, y, palm=False):
 
 
 def draw_foreground(c, env, rng):
-    if env in {'river', 'lake', 'canal'}:
-        draw_water(c)
-        c.line(0, BASE_Y, W - 1, BASE_Y, WATER_DARK)
-    elif env in {'sea', 'island', 'harbor', 'tropical'}:
-        c.fill_rect(0, BASE_Y, W - 1, 54, rgb(205, 183, 126))
-        draw_water(c, 55)
-    elif env in {'desert', 'savanna'}:
-        c.fill_rect(0, BASE_Y, W - 1, H - 1, SAND)
-        c.line(0, BASE_Y + 4, W - 1, BASE_Y + 4, SAND_DARK)
-        for x in range(8, W, 31):
-            c.line(x, BASE_Y + 2 + (x % 3), x + 8, BASE_Y + 2 + (x % 3), SAND_DARK)
-    elif env == 'snow':
-        c.fill_rect(0, BASE_Y, W - 1, H - 1, rgb(232, 241, 245))
-        for x in range(0, W, 27):
-            c.line(x, BASE_Y + 5, x + 8, BASE_Y + 5, rgb(183, 205, 216))
-    else:
-        c.fill_rect(0, BASE_Y, W - 1, H - 1, rgb(75, 139, 86))
-        c.fill_rect(0, BASE_Y + 5, W - 1, H - 1, rgb(91, 99, 105))
-        for x in range(3, W, 16):
-            c.line(x, BASE_Y + 7, x + 5, BASE_Y + 7, rgb(224, 213, 145))
+    # No ground strip: only the edge trees remain, rooted at the bottom edge.
     if env in {'tropical', 'island', 'sea', 'harbor'}:
-        draw_tree(c, 8, 57, True)
-        draw_tree(c, 171, 57, True)
+        draw_tree(c, 8, H - 1, True)
+        draw_tree(c, 171, H - 1, True)
     elif env in {'forest', 'hills', 'mountain', 'plains'}:
-        draw_tree(c, 8, 56, False)
-        draw_tree(c, 171, 56, False)
+        draw_tree(c, 8, H - 1, False)
+        draw_tree(c, 171, H - 1, False)
 
 
 def windows(c, x0, y0, x1, y1, step=4, color=GLASS_LIGHT):
@@ -1061,8 +978,6 @@ def render_capital(country, capital, env, feature_names):
     slug = slugify(capital)
     rng = random.Random(f'{country}:{capital}')
     c = Canvas()
-    draw_sky(c, env, rng)
-    draw_terrain(c, env, rng)
     draw_skyline(c, env, feature_names, rng)
     draw_foreground(c, env, rng)
 
@@ -1075,15 +990,6 @@ def render_capital(country, capital, env, feature_names):
     for feature, x in zip(features, positions):
         FEATURES[feature](c, x, BASE_Y, rng)
 
-    # A few tiny foreground sparkles/birds keep each deterministic scene lively without
-    # introducing anti-aliasing or extra colors.
-    for _ in range(3):
-        x = rng.randint(12, 168)
-        y = rng.randint(53, 58)
-        if env in {'river', 'lake', 'sea', 'harbor', 'island', 'tropical', 'canal'}:
-            c.set(x, y, WATER_LIGHT)
-        elif env in {'desert', 'savanna'}:
-            c.set(x, y, SAND_DARK)
     return c
 
 

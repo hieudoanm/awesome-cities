@@ -6,6 +6,8 @@ hand-edit README.md; edit the data or this script and regenerate.
 """
 
 import csv
+import shutil
+import subprocess
 from collections import defaultdict
 from pathlib import Path
 
@@ -51,6 +53,25 @@ def entry(city, country):
     return f"- [{name}]({wiki(name)}) — {', '.join(bits)}."
 
 
+def markdown_table(headers, rows, right_aligned=()):
+    widths = [len(str(header)) for header in headers]
+    for row in rows:
+        for index, cell in enumerate(row):
+            widths[index] = max(widths[index], len(str(cell)))
+
+    def format_row(row):
+        cells = []
+        for index, cell in enumerate(row):
+            value = str(cell)
+            cells.append(value.rjust(widths[index]) if index in right_aligned else value.ljust(widths[index]))
+        return "| " + " | ".join(cells) + " |"
+
+    separator = []
+    for index, width in enumerate(widths):
+        separator.append(("-" * (width - 1) + ":") if index in right_aligned else "-" * width)
+    return "\n".join([format_row(headers), "| " + " | ".join(separator) + " |"] + [format_row(row) for row in rows])
+
+
 # stats
 n_cities = len(cities)
 n_countries = len(countries)
@@ -63,7 +84,7 @@ toc_regions = []
 for continent in sorted(tree):
     regions = tree[continent]
     total = sum(len(v) for v in regions.values())
-    continent_tables.append(f"| {continent} | {len(regions)} | {total} |")
+    continent_tables.append((continent, len(regions), total))
     section = [f"## {continent}", ""]
     for region in sorted(regions):
         rows = sorted(regions[region], key=lambda rc: rc[0][1])
@@ -90,6 +111,8 @@ toc = "\n".join(
     ]
 )
 
+city_sections = "\n\n".join(continent_sections)
+
 readme = f"""# Awesome Cities [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 ![cities](https://img.shields.io/badge/cities-{n_cities}-2dd4bf) ![countries](https://img.shields.io/badge/countries-{n_countries}-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-cities)](https://github.com/hieudoanm/awesome-cities/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-cities?style=flat)](https://github.com/hieudoanm/awesome-cities)
@@ -111,7 +134,8 @@ Awesome Cities combines three complementary artifacts. **The corpus** in
 regions and {n_cities} cities keyed to them. **The art collection** in
 `packages/assets/arts/` holds a pixel-art skyline for every city in the
 corpus, generated deterministically in code — never drawn in an editor —
-at exactly 180×60 opaque pixels, grouped by continent, region, and country. **The
+at exactly 180×60 pixels — transparent-background silhouettes,
+grouped by continent, region, and country. **The
 app** in `packages/apps/` is a native macOS explorer: a Touch Bar strip of
 skylines, pickers, and a detail pane, fully offline.
 
@@ -121,9 +145,7 @@ art collection keys off the same slugs.
 
 ## At a glance
 
-|                  |                    |                     |                          |
-| ---------------- | ------------------ | ------------------- | ------------------------ |
-| **{n_cities}** cities | **{n_countries}** countries | **{region_count}** regions | **{n_cities}** city skylines |
+{markdown_table(("", "", "", ""), [(f"**{n_cities}** cities", f"**{n_countries}** countries", f"**{region_count}** regions", f"**{n_cities}** city skylines")])}
 
 ## Download the app
 
@@ -139,9 +161,7 @@ curl -fsSL https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/scr
 
 ## Explore regions
 
-| Continent | Regions | Cities |
-| --------- | ------: | -----: |
-{chr(10).join(continent_tables)}
+{markdown_table(("Continent", "Regions", "Cities"), continent_tables, right_aligned={1, 2})}
 
 ## City directory
 
@@ -149,7 +169,7 @@ The full directory below is generated from `packages/data/cities.csv` and
 `packages/data/countries.csv` — do not edit it by hand. Capitals are tagged
 `· capital`.
 
-{chr(10).join(continent_sections)}
+{city_sections}
 
 ## Inclusion criteria
 
@@ -185,4 +205,10 @@ The README is a generated artifact — edit the CSVs or
 """
 
 (ROOT / "README.md").write_text(readme)
+if shutil.which("pnpm"):
+    subprocess.run(
+        ["pnpm", "exec", "prettier", "--write", "README.md"],
+        cwd=ROOT,
+        check=True,
+    )
 print(f"README generated — {n_cities} cities, {len(readme.splitlines())} lines")

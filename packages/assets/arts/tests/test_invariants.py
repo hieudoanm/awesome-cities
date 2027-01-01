@@ -77,14 +77,28 @@ def png_files():
     return sorted(CITIES.glob("*/*/*/*.png"))
 
 
-def test_dimensions_and_alpha():
+def test_dimensions():
     files = png_files()
     assert files, "no city PNGs found"
     for f in files:
         w, h, rgba = read_png(f)
         assert (w, h) == (180, 60), f"{f.name}: {w}x{h}, expected 180x60"
+
+
+def test_transparent_silhouette():
+    """Scenes are transparent-background silhouettes: the sky/background stays
+    fully transparent, alpha is only ever 0 or 255 (no anti-aliasing), the top
+    corners are always empty, and buildings touch the bottom edge."""
+    for f in png_files():
+        w, h, rgba = read_png(f)
         alphas = rgba[3::4]
-        assert all(a == 255 for a in alphas), f"{f.name}: non-opaque pixels"
+        assert all(a in (0, 255) for a in alphas), f"{f.name}: intermediate alpha"
+        assert alphas[0] == 0 and alphas[w - 1] == 0, f"{f.name}: top corners not transparent"
+        assert any(a == 0 for a in alphas), f"{f.name}: nothing transparent"
+        stride = w * 4
+        bottom = rgba[(h - 1) * stride + 3 : h * stride : 4]
+        coverage = sum(1 for a in bottom if a == 255) / w
+        assert coverage >= 0.5, f"{f.name}: bottom-row coverage {coverage:.0%}, buildings must touch the bottom"
 
 
 def test_slug_naming():

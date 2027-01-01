@@ -4,13 +4,17 @@
 
 The single content type. Invariants enforced by the generator:
 
-| Property    | Value                                                |
-| ----------- | ---------------------------------------------------- |
-| Dimensions  | 180 × 60 px exactly                                  |
-| Format      | PNG, RGBA, 8 bits per channel                        |
-| Alpha       | fully opaque (a = 255 for every pixel)               |
-| Coordinates | integer-only drawing; no anti-aliasing               |
-| Palette     | flat RGBA constants declared in the generator source |
+| Property    | Value                                                     |
+| ----------- | --------------------------------------------------------- |
+| Dimensions  | 180 × 60 px exactly                                       |
+| Format      | PNG, RGBA, 8 bits per channel                             |
+| Alpha       | 0 or 255 only — transparent background, opaque silhouette |
+| Coordinates | integer-only drawing; no anti-aliasing                    |
+| Palette     | flat RGBA constants declared in the generator source      |
+
+Buildings touch the bottom edge of the frame; there is no sky, terrain, or
+ground strip — everything behind the silhouette stays fully transparent so
+scenes composite cleanly onto any surface (Touch Bar, cards, dark mode).
 
 File layout: scenes group as `<continent>/<region>/<country>/<city>.png` — four
 lowercase ASCII slug levels, hyphen-separated, diacritics folded (`unicodedata`

@@ -34,10 +34,10 @@ Awesome Cities combines three complementary artifacts. **The corpus** in
 `packages/data/` is structured CSV data: 195 countries with UN-style regions and
 1024 cities keyed to them. **The art collection** in `packages/assets/arts/`
 holds a pixel-art skyline for every city in the corpus, generated
-deterministically in code — never drawn in an editor — at exactly 180×60 opaque
-pixels, grouped by continent, region, and country. **The app** in
-`packages/apps/` is a native macOS explorer: a Touch Bar strip of skylines,
-pickers, and a detail pane, fully offline.
+deterministically in code — never drawn in an editor — at exactly 180×60 pixels
+— transparent-background silhouettes, grouped by continent, region, and country.
+**The app** in `packages/apps/` is a native macOS explorer: a Touch Bar strip of
+skylines, pickers, and a detail pane, fully offline.
 
 The corpus is reusable as a dataset, not only readable as a list: slugs are
 stable identifiers, every city joins to its country by ISO code, and the art
