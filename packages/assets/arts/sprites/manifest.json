@@ -12461,28 +12461,28 @@
           "santiago-de-queretaro": {
             "aqueduct-of-queretaro": {
               "file": "landmarks/north-america/central-america/mexico/santiago-de-queretaro/aqueduct-of-queretaro.png",
-              "width": 34,
-              "height": 26
+              "width": 31,
+              "height": 14
             },
             "cerro-de-las-campanas": {
               "file": "landmarks/north-america/central-america/mexico/santiago-de-queretaro/cerro-de-las-campanas.png",
-              "width": 11,
-              "height": 32
+              "width": 29,
+              "height": 15
             },
             "estadio-corregidora": {
               "file": "landmarks/north-america/central-america/mexico/santiago-de-queretaro/estadio-corregidora.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "teatro-de-la-republica": {
               "file": "landmarks/north-america/central-america/mexico/santiago-de-queretaro/teatro-de-la-republica.png",
-              "width": 39,
-              "height": 23
+              "width": 27,
+              "height": 15
             },
             "templo-de-santa-rosa-de-viterbo": {
               "file": "landmarks/north-america/central-america/mexico/santiago-de-queretaro/templo-de-santa-rosa-de-viterbo.png",
-              "width": 19,
-              "height": 40
+              "width": 20,
+              "height": 27
             }
           },
           "tijuana": {
