@@ -4372,28 +4372,28 @@
           "luan": {
             "dabieshan-revolutionary-history-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/luan/dabieshan-revolutionary-history-memorial-hall.png",
-              "width": 11,
-              "height": 32
+              "height": 22,
+              "width": 30
             },
             "duobao-an-pagoda": {
               "file": "landmarks/asia/east-asia/china/luan/duobao-an-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 53,
+              "width": 19
             },
             "guanyin-temple-pagoda-lu-an": {
               "file": "landmarks/asia/east-asia/china/luan/guanyin-temple-pagoda-lu-an.png",
-              "width": 27,
-              "height": 37
+              "height": 46,
+              "width": 17
             },
             "wanxi-museum": {
               "file": "landmarks/asia/east-asia/china/luan/wanxi-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 12,
+              "width": 27
             },
             "yunlu-bridge": {
               "file": "landmarks/asia/east-asia/china/luan/yunlu-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 17,
+              "width": 31
             }
           },
           "luliang": {
