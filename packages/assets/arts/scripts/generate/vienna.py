@@ -2,7 +2,7 @@
 
 import math
 
-from generate.landmark_kit import GOLD, INK, paint_dome, rgb
+from generate.landmark_kit import GLASS, GOLD, INK, paint_dome, rgb
 
 
 def draw_stephansdom(c, x, base):
@@ -76,6 +76,7 @@ def draw_schonbrunn_palace(c, x, base):
     dark = rgb(178, 136, 52)
     cream = rgb(246, 232, 190)
     slate = rgb(108, 99, 82)
+    glass = rgb(74, 116, 142)
     width = 36
     x0 = x - width // 2
     # long symmetrical palace wings
@@ -98,14 +99,14 @@ def draw_schonbrunn_palace(c, x, base):
     c.set(x, base - 5, INK)
     for wx in (x - 3, x, x + 3):
         c.fill_rect(wx - 1, base - 10, wx, base - 8, cream)
-        c.set(wx - 1, base - 9, GLASS := rgb(74, 116, 142))
+        c.set(wx - 1, base - 9, glass)
     # repetitive white-framed windows across both wings
     for wy in (base - 4, base - 7):
         for wx in range(x0 + 2, x0 + width - 1, 4):
             if x - 5 <= wx <= x + 5:
                 continue
             c.fill_rect(wx, wy - 1, wx + 1, wy, cream)
-            c.set(wx, wy - 1, GLASS)
+            c.set(wx, wy - 1, glass)
     # corner pavilion emphasis
     for px in (x0, x0 + width - 3):
         c.fill_rect(px, base - 12, px + 3, base - 11, yellow)
@@ -204,7 +205,7 @@ def draw_wiener_riesenrad(c, x, base):
     dark = rgb(34, 38, 44)
     red = rgb(188, 48, 42)
     hub_y = base - 19
-    radius = 17
+    radius = 15
     # splayed support legs and cross braces behind the wheel
     c.line(x - 9, base, x, hub_y, iron)
     c.line(x + 9, base, x, hub_y, iron)
