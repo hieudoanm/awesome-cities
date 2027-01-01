@@ -750,8 +750,6 @@ def draw_foreground(c, env, rng):
         draw_tree(c, 171, base)
 
     if env in water_envs:
-        if rng.random() < 0.72:
-            draw_boat(c, rng.choice([30, 150]), base)
         draw_waves(c, rng)
 
 
@@ -1439,6 +1437,255 @@ FEATURES = {
     "wheel": feature_wheel,
     "windmill": feature_windmill,
 }
+
+def feature_golden_gate(c, x, base, rng):
+    """Golden Gate: international-orange suspension span, tall towers."""
+    orange = rgb(205, 92, 52)
+    orange_dark = rgb(168, 70, 38)
+    c.fill_rect(x - 20, base - 9, x + 20, base - 6, orange)
+    c.line(x - 20, base - 6, x + 20, base - 6, orange_dark)
+    for tx in (x - 9, x + 9):
+        c.fill_rect(tx - 1, base - 30, tx + 1, base - 6, orange)
+        # portal cross-bracing — the tower's distinctive horizontal struts
+        for by in (base - 26, base - 19, base - 12):
+            c.line(tx - 2, by, tx + 2, by, orange_dark)
+    # main cables sag between towers and rise to anchorages
+    for px in range(x - 20, x - 9):
+        t = (px - (x - 20)) / 11
+        c.set(px, int(base - 12 - t * 16), orange_dark)
+    for px in range(x + 10, x + 21):
+        t = ((x + 20) - px) / 10
+        c.set(px, int(base - 12 - t * 16), orange_dark)
+    for px in range(x - 9, x + 10):
+        mid = abs(px - x) / 9
+        c.set(px, int(base - 28 + (1 - mid) * 14), orange_dark)
+    # vertical suspender lines
+    for dx in range(-18, 19, 3):
+        cable_y = base - 16 - abs(dx) // 2
+        c.line(x + dx, min(cable_y, base - 10), x + dx, base - 9, orange_dark)
+
+
+def feature_tower_bridge(c, x, base, rng):
+    """Tower Bridge: two Gothic towers in pale blue and white, twin walkway."""
+    stone = rgb(226, 218, 196)
+    blue = rgb(64, 124, 172)
+    c.fill_rect(x - 20, base - 6, x + 20, base - 3, blue)
+    for tx in (x - 10, x + 6):
+        c.fill_rect(tx, base - 26, tx + 5, base - 3, stone)
+        c.fill_rect(tx + 3, base - 26, tx + 5, base - 3, rgb(196, 186, 160))
+        # blue gothic pinnacle caps
+        c.fill_poly([(tx - 1, base - 26), (tx + 2, base - 32), (tx + 6, base - 26)], blue)
+        c.line(tx + 2, base - 32, tx + 2, base - 34, blue)
+        # tower windows
+        for wy in range(base - 22, base - 6, 5):
+            c.fill_rect(tx + 1, wy, tx + 2, wy + 2, GLASS_DARK)
+    # high-level walkways — the signature horizontal bars between towers
+    c.fill_rect(x - 5, base - 22, x + 6, base - 20, stone)
+    c.line(x - 5, base - 22, x + 6, base - 22, blue)
+    # suspension side-spans
+    for dx in range(-20, -4):
+        t = (dx + 20) / 16
+        c.set(x + dx, int(base - 8 - t * 12), blue)
+    for dx in range(7, 21):
+        t = (20 - dx) / 13
+        c.set(x + dx, int(base - 8 - t * 12), blue)
+
+
+def feature_empire_state(c, x, base, rng):
+    """Empire State Building: stepped art-deco massing, mooring mast crown."""
+    stone = rgb(196, 186, 166)
+    shade = rgb(160, 150, 130)
+    # broad five-storey base
+    c.fill_rect(x - 9, base - 8, x + 9, base, stone)
+    # main shaft with two step-backs — the silhouette everyone knows
+    c.fill_rect(x - 6, base - 28, x + 6, base - 8, stone)
+    c.fill_rect(x - 4, base - 36, x + 4, base - 28, stone)
+    c.fill_rect(x - 3, base - 40, x + 3, base - 36, stone)
+    # shadow face
+    c.fill_rect(x + 4, base - 36, x + 6, base - 8, shade)
+    c.fill_rect(x + 7, base - 8, x + 9, base, shade)
+    # uniform window grid
+    for wy in range(base - 34, base - 3, 4):
+        for wx in (x - 4, x - 1, x + 2):
+            c.set(wx, wy, GLASS_DARK)
+    # mooring mast + antenna
+    c.fill_rect(x - 1, base - 44, x + 1, base - 40, stone)
+    c.line(x, base - 44, x, base - 49, INK)
+
+
+def feature_chrysler(c, x, base, rng):
+    """Chrysler Building: terraced stainless crown with triangular windows."""
+    stone = rgb(178, 176, 172)
+    c.fill_rect(x - 4, base - 30, x + 4, base, stone)
+    c.fill_rect(x + 2, base - 30, x + 4, base, rgb(148, 146, 142))
+    for wy in range(base - 26, base - 2, 5):
+        for wx in (x - 2, x + 1):
+            c.set(wx, wy, GLASS_DARK)
+    # sunburst crown — concentric shrinking arches
+    crown = rgb(214, 216, 220)
+    for i, w in enumerate((4, 3, 2)):
+        yy = base - 31 - i * 3
+        c.fill_rect(x - w, yy, x + w, yy + 1, crown)
+        # triangular crown windows
+        c.set(x, yy, GLASS_DARK)
+    c.line(x, base - 39, x, base - 46, crown)
+
+
+def feature_capitol(c, x, base, rng):
+    """US Capitol: great white dome on a tholobate, columned wings either side."""
+    white = rgb(238, 238, 232)
+    shade = rgb(202, 202, 194)
+    width = 22
+    # columned wings
+    c.fill_rect(x - width, base - 8, x + width, base, white)
+    c.fill_rect(x + width - 6, base - 8, x + width, base, shade)
+    for cx in range(x - width + 2, x + width - 1, 4):
+        c.line(cx, base - 7, cx, base - 2, shade)
+    c.line(x - width, base - 8, x + width, base - 8, shade)
+    # central rotunda drum
+    c.fill_rect(x - 5, base - 14, x + 5, base - 8, white)
+    for cx in range(x - 4, x + 5, 2):
+        c.set(cx, base - 12, GLASS_DARK)
+    # the dome — hemispheric ribs converging on the lantern
+    for i in range(6):
+        span = 5 - i + (1 if i < 2 else 0)
+        c.fill_rect(x - span, base - 15 - i, x + span, base - 14 - i, white)
+        c.line(x, base - 15 - i, x - span + 1, base - 15 - i, shade)
+    # statue of freedom lantern
+    c.fill_rect(x - 1, base - 23, x + 1, base - 21, white)
+    c.line(x, base - 23, x, base - 26, INK)
+
+
+def feature_white_house(c, x, base, rng):
+    """White House: low white neoclassical block, columned portico, flag."""
+    white = rgb(240, 240, 234)
+    shade = rgb(206, 206, 198)
+    width = 18
+    c.fill_rect(x - width, base - 7, x + width, base, white)
+    c.fill_rect(x + width - 5, base - 7, x + width, base, shade)
+    c.line(x - width, base - 7, x + width, base - 7, shade)
+    # evenly spaced tall windows
+    for cx in range(x - width + 2, x + width - 2, 4):
+        c.fill_rect(cx, base - 5, cx + 1, base - 2, GLASS_DARK)
+    # central portico with columns + triangular pediment
+    c.fill_rect(x - 4, base - 9, x + 4, base, white)
+    c.fill_poly([(x - 5, base - 9), (x, base - 12), (x + 5, base - 9)], white)
+    for cx in (x - 3, x - 1, x + 1, x + 3):
+        c.line(cx, base - 8, cx, base - 1, shade)
+    # rooftop flag
+    c.line(x, base - 12, x, base - 16, INK)
+    c.line(x, base - 16, x + 3, base - 15, rgb(196, 42, 48))
+
+
+def feature_dragon_bridge(c, x, base, rng):
+    """Da Nang's Dragon Bridge: golden arching dragon body spanning the deck."""
+    gold = rgb(240, 186, 60)
+    gold_dark = rgb(202, 148, 40)
+    deck = rgb(96, 108, 120)
+    c.fill_rect(x - 20, base - 4, x + 20, base - 2, deck)
+    # dragon body: undulating golden spine arching over the deck
+    points = []
+    for i in range(25):
+        t = i / 24
+        px = x - 18 + int(t * 36)
+        py = base - 5 - int(8 * (1 - abs(2 * t - 1) ** 1.4))
+        points.append((px, py))
+    for i in range(len(points) - 1):
+        c.line(points[i][0], points[i][1], points[i + 1][0], points[i + 1][1], gold)
+        c.line(points[i][0], points[i][1] + 1, points[i + 1][0], points[i + 1][1] + 1, gold_dark)
+    # spine ridges along the back
+    for px, py in points[2::3]:
+        c.set(px, py - 1, gold)
+    # dragon head rearing at the right end
+    hx, hy = points[-1]
+    c.fill_rect(hx, hy - 3, hx + 3, hy - 1, gold)
+    c.set(hx + 3, hy - 3, gold)
+    c.set(hx + 1, hy - 2, rgb(196, 42, 48))
+    # legs descending to the deck
+    for px, py in points[5::8]:
+        c.line(px, py + 1, px, base - 4, gold_dark)
+
+
+def feature_turtle_tower(c, x, base, rng):
+    """Hanoi's Turtle Tower: small tiered tower on a lake islet."""
+    stone = rgb(198, 188, 166)
+    shade = rgb(158, 148, 126)
+    # islet base
+    c.fill_rect(x - 6, base - 1, x + 6, base, rgb(96, 130, 90))
+    # three shrinking tiers with curved roof lines
+    w = 5
+    yy = base - 1
+    for _tier in range(3):
+        c.fill_rect(x - w + 1, yy - 3, x + w - 1, yy, stone)
+        c.fill_rect(x + w - 2, yy - 3, x + w - 1, yy, shade)
+        # sweeping hip roof wider than the tier
+        c.fill_rect(x - w, yy - 4, x + w, yy - 3, rgb(120, 82, 54))
+        c.set(x - w, yy - 5, rgb(120, 82, 54))
+        c.set(x + w, yy - 5, rgb(120, 82, 54))
+        c.set(x, yy - 2, GLASS_DARK)
+        yy -= 4
+        w -= 1
+    c.line(x, yy, x, yy - 2, shade)
+
+
+def feature_thien_mu(c, x, base, rng):
+    """Thien Mu Pagoda (Hue): seven-storey octagonal brick tower."""
+    brick = rgb(196, 118, 74)
+    brick_dark = rgb(158, 90, 54)
+    roof = rgb(90, 78, 68)
+    yy = base
+    w = 6
+    for tier in range(7):
+        h = 3
+        c.fill_rect(x - w + 1, yy - h, x + w - 1, yy, brick)
+        c.fill_rect(x + w - 2, yy - h, x + w - 1, yy, brick_dark)
+        # flared eaves wider than the storey — the pagoda rhythm
+        c.fill_rect(x - w, yy - h - 1, x + w, yy - h, roof)
+        c.set(x - w - 1, yy - h, roof)
+        c.set(x + w + 1, yy - h, roof)
+        # arched niche
+        if w > 2:
+            c.set(x, yy - h + 1, brick_dark)
+        yy -= h + 1
+        w = max(2, w - 1) if tier % 2 else w
+    c.line(x, yy, x, yy - 2, brick_dark)
+
+
+def feature_one_wtc(c, x, base, rng):
+    """One World Trade Center: tapering glass prism twisting to the parapet."""
+    glass = rgb(118, 168, 200)
+    glass_dark = rgb(88, 132, 164)
+    height = 44
+    top = base - height
+    # isosceles taper: wide square base narrowing to a smaller rotated top
+    for yy in range(top, base + 1):
+        t = (yy - top) / height
+        half = int(2.5 + (1 - t) * 3.5)
+        c.line(x - half, yy, x + half, yy, glass)
+        c.line(x + half - 1, yy, x + half, yy, glass_dark)
+    # diagonal corner seams — the twisted-triangle geometry
+    c.line(x - 6, base, x - 2, top, glass_dark)
+    c.line(x + 6, base, x + 2, top, glass_dark)
+    # horizontal floor bands
+    for fy in range(top + 4, base, 5):
+        c.line(x - 4, fy, x + 4, fy, rgb(158, 200, 226))
+    # parapet ring + spire
+    c.fill_rect(x - 2, top - 1, x + 2, top, glass_dark)
+    c.line(x, top - 1, x, top - 8, INK)
+    c.set(x, top - 8, rgb(226, 96, 96))
+
+
+FEATURES["golden_gate"] = feature_golden_gate
+FEATURES["tower_bridge"] = feature_tower_bridge
+FEATURES["empire_state"] = feature_empire_state
+FEATURES["chrysler"] = feature_chrysler
+FEATURES["capitol"] = feature_capitol
+FEATURES["white_house"] = feature_white_house
+FEATURES["dragon_bridge"] = feature_dragon_bridge
+FEATURES["turtle_tower"] = feature_turtle_tower
+FEATURES["thien_mu"] = feature_thien_mu
+FEATURES["one_wtc"] = feature_one_wtc
+
 FEATURES["tv_tower"] = FEATURES["needle"]
 FEATURES["spire"] = FEATURES["monument"]
 FEATURES["shrine"] = FEATURES["temple"]
@@ -2284,29 +2531,31 @@ REGION_STREET = {
 }
 
 
-def draw_sprites(c, code, region, env, rng):
-    """Street-level vehicle + furniture in front of the landmark layer."""
-    base = BASE_Y
+def vehicles_for(code, region):
+    """Canonical vehicle sprite names for a city, mapped to files that exist
+    under sprites/props/vehicles — the app animates these across the Dock bar
+    rather than baking them into the static scene."""
     vehicles = COUNTRY_VEHICLES.get(code) or REGION_VEHICLES.get(region) or ["car"]
+    alias = {"rickshaw": "tuktuk"}
+    out = []
+    for name in vehicles:
+        canonical = alias.get(name, name)
+        if canonical not in out:
+            out.append(canonical)
+    return out
+
+
+def draw_sprites(c, code, region, env, rng):
+    """Street furniture in front of the landmark layer. Vehicles deliberately
+    do not appear in the static scenes: they belong to the live overlay in
+    the app's bottom bar, where they can travel across the skyline."""
+    base = BASE_Y
     streets = COUNTRY_STREET.get(code) or REGION_STREET.get(region) or ["streetlamp"]
-    canal_only = env == "canal"
-    if not canal_only and rng.random() < 0.85:
-        vehicle = rng.choice(vehicles)
-        x = rng.choice([44, 52, 128, 136])
-        VEHICLE_DRAW[vehicle](c, x, base)
     if rng.random() < 0.75:
         street = rng.choice(streets)
         x = rng.choice([19, 26, 154, 161])
         if street in STREET_DRAW:
             STREET_DRAW[street](c, x, base)
-
-    # aircraft cross the sky: an airliner high up or a lower helicopter —
-    # mutually exclusive so the small canvas stays readable
-    roll = rng.random()
-    if roll < 0.30:
-        draw_airplane(c, rng.choice([34, 60, 118, 146]), rng.choice([12, 15, 18]))
-    elif roll < 0.42:
-        draw_helicopter(c, rng.choice([44, 90, 136]), rng.choice([24, 28]))
 
 
 # Hand-authored landmark picks for famous non-capital cities. Wikipedia
@@ -2397,6 +2646,26 @@ CITY_LANDMARKS = {
 # rather than a generic regional silhouette. Rules are ordered: specific world
 # landmarks first, then civic/religious classes, with catch-alls last.
 LANDMARK_RULES = [
+    # specific named landmarks first — exact archetype portraits
+    ("golden gate", "golden_gate"),
+    ("tower bridge", "tower_bridge"),
+    ("empire state", "empire_state"),
+    ("chrysler building", "chrysler"),
+    ("united states capitol", "capitol"),
+    ("us capitol", "capitol"),
+    ("capitol building", "capitol"),
+    ("white house", "white_house"),
+    ("dragon bridge", "dragon_bridge"),
+    ("cầu rồng", "dragon_bridge"),
+    ("cau rong", "dragon_bridge"),
+    ("turtle tower", "turtle_tower"),
+    ("tháp rùa", "turtle_tower"),
+    ("thap rua", "turtle_tower"),
+    ("thien mu", "thien_mu"),
+    ("thiên mụ", "thien_mu"),
+    ("one world trade", "one_wtc"),
+    ("freedom tower", "one_wtc"),
+    ("1 world trade", "one_wtc"),
     ("sagrada", "basilica"),
     ("hagia sophia", "mosque"),
     ("angkor", "temple"),
@@ -2425,7 +2694,6 @@ LANDMARK_RULES = [
     ("elizabeth tower", "clocktower"),
     ("london eye", "wheel"),
     ("ferris wheel", "wheel"),
-    ("golden gate", "bridge"),
     ("gateway arch", "arch"),
     ("arc de triomphe", "arch"),
     ("triumphal arch", "arch"),
@@ -2759,7 +3027,7 @@ def write_manifest(rows, out_dir):
             "hand-authored in the CAPITALS table and may add one classified "
             "real landmark; non-capital scenes lead with landmark archetypes "
             "classified from landmarks.csv titles, falling back to regional "
-            "palettes, plus country/region street-life sprites. Entries are "
+            "palettes plus street furniture; vehicles are exported as sprite names per entry for the app's animated overlay rather than baked in. Entries are "
             "keyed for the Swift shell: capital carries the city display name, "
             "is_capital marks true national capitals."
         ),
@@ -2805,6 +3073,8 @@ def manifest_row(entry):
         "lat": entry["lat"],
         "lon": entry["lon"],
         "timezone": entry["timezone"],
+        "vehicles": vehicles_for(entry["code"], entry["region"]),
+        "water": entry["env"] in {"river", "canal", "sea", "harbor", "lake"},
     }
 
 

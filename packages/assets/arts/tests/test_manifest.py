@@ -20,6 +20,8 @@ REQUIRED_ENTRY_KEYS = {
     "lat",
     "lon",
     "timezone",
+    "vehicles",
+    "water",
 }
 
 
@@ -57,6 +59,10 @@ def test_manifest_entry_schema_and_coordinates():
         assert -180 <= entry["lon"] <= 180
         assert entry["file"].endswith(".png")
         assert entry["timezone"].strip()
+        assert entry["vehicles"] and all(
+            isinstance(name, str) and name for name in entry["vehicles"]
+        )
+        assert isinstance(entry["water"], bool)
 
 
 def test_manifest_entries_match_countries_and_city_ids():
