@@ -1,0 +1,1025 @@
+id,name,province_state,country_code
+andorra-la-vella,Andorra la Vella,,AD
+abu-dhabi,Abu Dhabi,,AE
+al-ain-city,Al Ain City,,AE
+dubai,Dubai,,AE
+sharjah,Sharjah,,AE
+herat,Herat,,AF
+kabul,Kabul,,AF
+kandahar,Kandahar,,AF
+saint-john-s,Saint John's,,AG
+tirana,Tirana,,AL
+yerevan,Yerevan,,AM
+kikolo,Kikolo,,AO
+luanda,Luanda,,AO
+maianga,Maianga,,AO
+mulenvos,Mulenvos,,AO
+viana,Viana,,AO
+buenos-aires,Buenos Aires,,AR
+cordoba,Córdoba,Córdoba,AR
+mendoza,Mendoza,Mendoza,AR
+rosario,Rosario,Santa Fe,AR
+graz,Graz,,AT
+salzburg,Salzburg,,AT
+vienna,Vienna,,AT
+adelaide,Adelaide,South Australia,AU
+brisbane,Brisbane,Queensland,AU
+canberra,Canberra,,AU
+gold-coast,Gold Coast,Queensland,AU
+melbourne,Melbourne,Victoria,AU
+perth,Perth,Western Australia,AU
+sydney,Sydney,New South Wales,AU
+baku,Baku,,AZ
+sarajevo,Sarajevo,,BA
+bridgetown,Bridgetown,,BB
+chattogram,Chattogram,,BD
+chittagong,Chittagong,,BD
+dhaka,Dhaka,,BD
+gazipur,Gazipur,,BD
+khulna,Khulna,,BD
+rajshahi,Rajshahi,,BD
+rangpur,Rangpur,,BD
+antwerp,Antwerp,,BE
+brussels,Brussels,,BE
+ghent,Ghent,,BE
+bobo-dioulasso,Bobo-Dioulasso,,BF
+ouagadougou,Ouagadougou,,BF
+plovdiv,Plovdiv,,BG
+sofia,Sofia,,BG
+manama,Manama,,BH
+bujumbura,Bujumbura,,BI
+gitega,Gitega,,BI
+porto-novo,Porto-Novo,,BJ
+bandar-seri-begawan,Bandar Seri Begawan,,BN
+cochabamba,Cochabamba,Cochabamba,BO
+el-alto,El Alto,,BO
+la-paz,La Paz,,BO
+santa-cruz-de-la-sierra,Santa Cruz de la Sierra,Santa Cruz,BO
+sucre,Sucre,,BO
+belem,Belém,,BR
+belo-horizonte,Belo Horizonte,Minas Gerais,BR
+brasilia,Brasília,,BR
+campinas,Campinas,,BR
+campo-grande,Campo Grande,,BR
+curitiba,Curitiba,Paraná,BR
+duque-de-caxias,Duque de Caxias,,BR
+fortaleza,Fortaleza,Ceará,BR
+goiania,Goiânia,,BR
+guarulhos,Guarulhos,,BR
+joao-pessoa,João Pessoa,,BR
+maceio,Maceió,,BR
+manaus,Manaus,Amazonas,BR
+natal,Natal,,BR
+nova-iguacu,Nova Iguaçu,,BR
+osasco,Osasco,,BR
+porto-alegre,Porto Alegre,Rio Grande do Sul,BR
+recife,Recife,Pernambuco,BR
+ribeirao-preto,Ribeirão Preto,,BR
+rio-de-janeiro,Rio de Janeiro,Rio de Janeiro,BR
+salvador,Salvador,Bahia,BR
+sao-bernardo-do-campo,São Bernardo do Campo,,BR
+sao-jose-dos-campos,São José dos Campos,,BR
+sao-luis,São Luís,,BR
+sao-paulo,São Paulo,São Paulo,BR
+sorocaba,Sorocaba,,BR
+teresina,Teresina,,BR
+uberlandia,Uberlândia,,BR
+nassau,Nassau,,BS
+thimphu,Thimphu,,BT
+gaborone,Gaborone,,BW
+minsk,Minsk,,BY
+belmopan,Belmopan,,BZ
+calgary,Calgary,Alberta,CA
+edmonton,Edmonton,Alberta,CA
+mississauga,Mississauga,,CA
+montreal,Montreal,Quebec,CA
+ottawa,Ottawa,,CA
+quebec-city,Quebec City,Quebec,CA
+toronto,Toronto,Ontario,CA
+vancouver,Vancouver,British Columbia,CA
+winnipeg,Winnipeg,Manitoba,CA
+bukavu,Bukavu,,CD
+kananga,Kananga,,CD
+kinshasa,Kinshasa,,CD
+kisangani,Kisangani,,CD
+kolwezi,Kolwezi,,CD
+lubumbashi,Lubumbashi,,CD
+mbuji-mayi,Mbuji-Mayi,,CD
+bangui,Bangui,,CF
+brazzaville,Brazzaville,,CG
+pointe-noire,Pointe-Noire,,CG
+bern,Bern,,CH
+geneva,Geneva,,CH
+zurich,Zurich,,CH
+abidjan,Abidjan,,CI
+abobo,Abobo,,CI
+bouake,Bouaké,,CI
+yamoussoukro,Yamoussoukro,,CI
+concepcion,Concepción,Biobío,CL
+santiago,Santiago,,CL
+vina-del-mar,Viña del Mar,Valparaíso,CL
+douala,Douala,Littoral,CM
+yaounde,Yaoundé,,CM
+ankang,Ankang,,CN
+anqing,Anqing,,CN
+anshan,Anshan,,CN
+anshun,Anshun,,CN
+anyang,Anyang,,CN
+bao-an,Bao'an,,CN
+baoding,Baoding,,CN
+baoji,Baoji,,CN
+baoshan,Baoshan,,CN
+baotou,Baotou,,CN
+bayan-nur,Bayan Nur,,CN
+bazhong,Bazhong,,CN
+beijing,Beijing,,CN
+bengbu,Bengbu,,CN
+benxi,Benxi,,CN
+bijie,Bijie,,CN
+bozhou,Bozhou,,CN
+changchun,Changchun,,CN
+changde,Changde,,CN
+changning,Changning,,CN
+changsha,Changsha,,CN
+changshu,Changshu,,CN
+changzhi,Changzhi,,CN
+changzhou,Changzhou,,CN
+chaozhou,Chaozhou,,CN
+chengde,Chengde,,CN
+chengdu,Chengdu,Sichuan,CN
+chengtangcun,Chengtangcun,,CN
+chenzhou,Chenzhou,,CN
+chongqing,Chongqing,,CN
+chuzhou,Chuzhou,,CN
+cixi,Cixi,,CN
+dalian,Dalian,,CN
+dandong,Dandong,,CN
+daqing,Daqing,,CN
+datong,Datong,,CN
+daye,Daye,,CN
+dazhou,Dazhou,,CN
+deyang,Deyang,,CN
+dongguan,Dongguan,,CN
+dongying,Dongying,,CN
+feicheng,Feicheng,,CN
+fengxiang,Fengxiang,,CN
+foshan,Foshan,,CN
+fushun,Fushun,,CN
+fuyang,Fuyang,,CN
+fuzhou,Fuzhou,,CN
+ganzhou,Ganzhou,,CN
+guangan,Guang’an,,CN
+guangzhou,Guangzhou,Guangdong,CN
+guankou,Guankou,,CN
+guigang,Guigang,,CN
+guilin,Guilin,,CN
+guiyang,Guiyang,,CN
+guli,Guli,,CN
+haikou,Haikou,,CN
+handan,Handan,,CN
+hangzhou,Hangzhou,,CN
+hanzhong,Hanzhong,,CN
+harbin,Harbin,,CN
+hefei,Hefei,,CN
+hegang,Hegang,,CN
+hengyang,Hengyang,,CN
+heshan,Heshan,,CN
+heze,Heze,,CN
+hezhou,Hezhou,,CN
+hohhot,Hohhot,,CN
+hondlon,Hondlon,,CN
+hong-kong,Hong Kong,,CN
+huai-an,Huai'an,,CN
+huaibei,Huaibei,,CN
+huainan,Huainan,,CN
+huizhou,Huizhou,,CN
+huludao,Huludao,,CN
+huzhou,Huzhou,,CN
+jiading,Jiading,,CN
+jiangmen,Jiangmen,,CN
+jiangyin,Jiangyin,,CN
+jiaojiang,Jiaojiang,,CN
+jiaozuo,Jiaozuo,,CN
+jiaxing,Jiaxing,,CN
+jieyang,Jieyang,,CN
+jilin,Jilin,,CN
+jinan,Jinan,,CN
+jingan,Jing’an,,CN
+jingzhou,Jingzhou,,CN
+jinhua,Jinhua,,CN
+jining,Jining,,CN
+jinjiang,Jinjiang,,CN
+jinshan,Jinshan,,CN
+jinzhong,Jinzhong,,CN
+jinzhou,Jinzhou,,CN
+jiujiang,Jiujiang,,CN
+kaifeng,Kaifeng,,CN
+kunming,Kunming,,CN
+kunshan,Kunshan,,CN
+laibin,Laibin,,CN
+laiwu,Laiwu,,CN
+laiyang,Laiyang,,CN
+langfang,Langfang,,CN
+lanzhou,Lanzhou,,CN
+lhasa,Lhasa,,CN
+lianjiang,Lianjiang,,CN
+lianyungang,Lianyungang,,CN
+liaocheng,Liaocheng,,CN
+linfen,Linfen,,CN
+linyi,Linyi,,CN
+liupanshui,Liupanshui,,CN
+liuzhou,Liuzhou,,CN
+longyan,Longyan,,CN
+luan,Lu’an,,CN
+luliang,Lüliang,,CN
+luohe,Luohe,,CN
+luohu-district,Luohu District,,CN
+luoyang,Luoyang,,CN
+luzhou,Luzhou,,CN
+maanshan,Ma’anshan,,CN
+macau,Macau,,CN
+maoming,Maoming,,CN
+meishan,Meishan,,CN
+meizhou,Meizhou,,CN
+mianyang,Mianyang,,CN
+minhang,Minhang,,CN
+nanchang,Nanchang,,CN
+nanchong,Nanchong,,CN
+nanhai,Nanhai,,CN
+nanjing,Nanjing,,CN
+nanning,Nanning,,CN
+nantong,Nantong,,CN
+nanyang,Nanyang,,CN
+neijiang,Neijiang,,CN
+ningbo,Ningbo,,CN
+ordos,Ordos,,CN
+panjin,Panjin,,CN
+panzhihua,Panzhihua,,CN
+pingdingshan,Pingdingshan,,CN
+pingxiang,Pingxiang,,CN
+pudong,Pudong,,CN
+puning,Puning,,CN
+putian,Putian,,CN
+putuo,Putuo,,CN
+puxi,Puxi,,CN
+puyang,Puyang,,CN
+qingdao,Qingdao,,CN
+qingpu,Qingpu,,CN
+qingshan,Qingshan,,CN
+qingyang,Qingyang,,CN
+qingyuan,Qingyuan,,CN
+qinhuangdao,Qinhuangdao,,CN
+qinzhou,Qinzhou,,CN
+qiqihar,Qiqihar,,CN
+quanzhou,Quanzhou,,CN
+qujing,Qujing,,CN
+quzhou,Quzhou,,CN
+ruian,Rui’an,,CN
+sanhe,Sanhe,,CN
+sanya,Sanya,,CN
+shanghai,Shanghai,,CN
+shangqiu,Shangqiu,,CN
+shangrao,Shangrao,,CN
+shangyu,Shangyu,,CN
+shantou,Shantou,,CN
+shaoguan,Shaoguan,,CN
+shaoxing,Shaoxing,,CN
+shaoyang,Shaoyang,,CN
+shenyang,Shenyang,,CN
+shenzhen,Shenzhen,Guangdong,CN
+shijiazhuang,Shijiazhuang,,CN
+shiyan,Shiyan,,CN
+shizuishan,Shizuishan,,CN
+songjiang,Songjiang,,CN
+suqian,Suqian,,CN
+suzhou,Suzhou,,CN
+taian,Tai’an,,CN
+taicang,Taicang,,CN
+taiyuan,Taiyuan,,CN
+taizhou,Taizhou,,CN
+tangshan,Tangshan,,CN
+tianjin,Tianjin,,CN
+tianshui,Tianshui,,CN
+urumqi,Urumqi,,CN
+wanxian,Wanxian,,CN
+wanzhou,Wanzhou,,CN
+weifang,Weifang,,CN
+weihai,Weihai,,CN
+weinan,Weinan,,CN
+wenzhou,Wenzhou,,CN
+wuchang,Wuchang,,CN
+wuchuan,Wuchuan,,CN
+wuhan,Wuhan,,CN
+wuhu,Wuhu,,CN
+wuwei,Wuwei,,CN
+wuxi,Wuxi,,CN
+wuzhong,Wuzhong,,CN
+wuzhou,Wuzhou,,CN
+xi-an,Xi'an,,CN
+xiamen,Xiamen,,CN
+xian,Xi’an,,CN
+xiangtan,Xiangtan,,CN
+xiangyang,Xiangyang,,CN
+xianyang,Xianyang,,CN
+xiaogan,Xiaogan,,CN
+xingtai,Xingtai,,CN
+xining,Xining,,CN
+xinxiang,Xinxiang,,CN
+xinyang,Xinyang,,CN
+xinyi,Xinyi,,CN
+xinyu,Xinyu,,CN
+xuancheng,Xuancheng,,CN
+xuchang,Xuchang,,CN
+xuhui,Xuhui,,CN
+xuzhou,Xuzhou,,CN
+yancheng,Yancheng,,CN
+yangjiang,Yangjiang,,CN
+yangpu,Yangpu,,CN
+yangquan,Yangquan,,CN
+yangzhou,Yangzhou,,CN
+yantai,Yantai,,CN
+yibin,Yibin,,CN
+yichang,Yichang,,CN
+yichun,Yichun,,CN
+yinchuan,Yinchuan,,CN
+yishui,Yishui,,CN
+yiwu,Yiwu,,CN
+yixing,Yixing,,CN
+yongzhou,Yongzhou,,CN
+yueyang,Yueyang,,CN
+yulin,Yulin,,CN
+yunfu,Yunfu,,CN
+zaozhuang,Zaozhuang,,CN
+zhabei,Zhabei,,CN
+zhangjiagang,Zhangjiagang,,CN
+zhangjiakou,Zhangjiakou,,CN
+zhanjiang,Zhanjiang,,CN
+zhaoqing,Zhaoqing,,CN
+zhaotong,Zhaotong,,CN
+zhengzhou,Zhengzhou,,CN
+zhenjiang,Zhenjiang,,CN
+zhongshan,Zhongshan,,CN
+zhongwei,Zhongwei,,CN
+zhoushan,Zhoushan,,CN
+zhu-cheng-city,Zhu Cheng City,,CN
+zhuanghe,Zhuanghe,,CN
+zhuhai,Zhuhai,,CN
+zhumadian,Zhumadian,,CN
+zhuzhou,Zhuzhou,,CN
+zibo,Zibo,,CN
+zigong,Zigong,,CN
+ziyang,Ziyang,,CN
+zoucheng,Zoucheng,,CN
+zunyi,Zunyi,,CN
+barranquilla,Barranquilla,Atlántico,CO
+bogota,Bogotá,,CO
+cali,Cali,Valle del Cauca,CO
+cartagena,Cartagena,Bolívar,CO
+cucuta,Cúcuta,,CO
+kennedy,Kennedy,,CO
+medellin,Medellín,Antioquia,CO
+san-jose,San José,,CR
+havana,Havana,,CU
+santiago-de-cuba,Santiago de Cuba,,CU
+praia,Praia,,CV
+nicosia,Nicosia,,CY
+brno,Brno,,CZ
+prague,Prague,,CZ
+berlin,Berlin,,DE
+cologne,Cologne,,DE
+dresden,Dresden,,DE
+dusseldorf,Düsseldorf,,DE
+frankfurt,Frankfurt,Hessen,DE
+hamburg,Hamburg,,DE
+koln,Köln,,DE
+leipzig,Leipzig,,DE
+munich,Munich,Bavaria,DE
+nuremberg,Nuremberg,Bavaria,DE
+stuttgart,Stuttgart,,DE
+djibouti-city,Djibouti City,,DJ
+aarhus,Aarhus,,DK
+copenhagen,Copenhagen,,DK
+roseau,Roseau,,DM
+santiago-de-los-caballeros,Santiago de los Caballeros,,DO
+santo-domingo,Santo Domingo,,DO
+santo-domingo-este,Santo Domingo Este,,DO
+santo-domingo-oeste,Santo Domingo Oeste,,DO
+algiers,Algiers,,DZ
+constantine,Constantine,,DZ
+oran,Oran,,DZ
+cuenca,Cuenca,Azuay,EC
+guayaquil,Guayaquil,Guayas,EC
+quito,Quito,,EC
+tallinn,Tallinn,,EE
+alexandria,Alexandria,,EG
+cairo,Cairo,,EG
+giza,Giza,,EG
+port-said,Port Said,,EG
+shubra-al-khaymah,Shubrā al Khaymah,,EG
+suez,Suez,,EG
+asmara,Asmara,,ER
+barcelona,Barcelona,Catalonia,ES
+bilbao,Bilbao,Basque Country,ES
+madrid,Madrid,,ES
+seville,Seville,Andalusia,ES
+valencia,Valencia,Valencian Community,ES
+addis-ababa,Addis Ababa,,ET
+helsinki,Helsinki,,FI
+tampere,Tampere,,FI
+suva,Suva,,FJ
+palikir,Palikir,,FM
+bordeaux,Bordeaux,,FR
+lille,Lille,,FR
+lyon,Lyon,,FR
+marseille,Marseille,,FR
+nantes,Nantes,,FR
+nice,Nice,,FR
+paris,Paris,,FR
+strasbourg,Strasbourg,,FR
+toulouse,Toulouse,,FR
+libreville,Libreville,,GA
+belfast,Belfast,Northern Ireland,GB
+birmingham,Birmingham,England,GB
+bristol,Bristol,England,GB
+edinburgh,Edinburgh,Scotland,GB
+glasgow,Glasgow,Scotland,GB
+leeds,Leeds,England,GB
+liverpool,Liverpool,England,GB
+london,London,,GB
+manchester,Manchester,England,GB
+newcastle-upon-tyne,Newcastle upon Tyne,England,GB
+nottingham,Nottingham,England,GB
+sheffield,Sheffield,England,GB
+southampton,Southampton,England,GB
+saint-george-s,Saint George's,,GD
+tbilisi,Tbilisi,,GE
+accra,Accra,,GH
+kumasi,Kumasi,,GH
+banjul,Banjul,,GM
+camayenne,Camayenne,,GN
+conakry,Conakry,,GN
+malabo,Malabo,,GQ
+athens,Athens,,GR
+thessaloniki,Thessaloniki,,GR
+guatemala-city,Guatemala City,,GT
+bissau,Bissau,,GW
+georgetown,Georgetown,,GY
+san-pedro-sula,San Pedro Sula,,HN
+tegucigalpa,Tegucigalpa,,HN
+split,Split,,HR
+zagreb,Zagreb,,HR
+port-au-prince,Port-au-Prince,,HT
+budapest,Budapest,,HU
+pest,Pest,,HU
+balikpapan,Balikpapan,,ID
+bandar-lampung,Bandar Lampung,,ID
+bandung,Bandung,,ID
+batam,Batam,,ID
+bekasi,Bekasi,,ID
+bogor,Bogor,,ID
+denpasar,Denpasar,,ID
+depok,Depok,,ID
+jakarta,Jakarta,,ID
+jepara,Jepara,,ID
+makassar,Makassar,,ID
+malang,Malang,,ID
+medan,Medan,,ID
+padang,Padang,,ID
+palembang,Palembang,,ID
+pekanbaru,Pekanbaru,,ID
+samarinda,Samarinda,,ID
+semarang,Semarang,,ID
+serang,Serang,,ID
+south-tangerang,South Tangerang,,ID
+surabaya,Surabaya,,ID
+tangerang,Tangerang,,ID
+tasikmalaya,Tasikmalaya,,ID
+cork,Cork,,IE
+dublin,Dublin,,IE
+haifa,Haifa,,IL
+jerusalem,Jerusalem,,IL
+tel-aviv,Tel Aviv,,IL
+agra,Agra,Uttar Pradesh,IN
+ahmedabad,Ahmedabad,Gujarat,IN
+aligarh,Alīgarh,,IN
+amritsar,Amritsar,Punjab,IN
+aurangabad,Aurangabad,,IN
+bareilly,Bareilly,,IN
+bengaluru,Bengaluru,Karnataka,IN
+bhayandar,Bhayandar,,IN
+bhiwandi,Bhiwandi,,IN
+bhopal,Bhopal,Madhya Pradesh,IN
+bhubaneswar,Bhubaneswar,,IN
+chandigarh,Chandigarh,Chandigarh,IN
+chennai,Chennai,Tamil Nadu,IN
+coimbatore,Coimbatore,Tamil Nadu,IN
+delhi,Delhi,,IN
+dhanbad,Dhanbad,,IN
+dharavi,Dhārāvi,,IN
+dombivali,Dombivali,,IN
+faridabad,Faridabad,,IN
+ghaziabad,Ghāziābād,,IN
+gurugram,Gurugram,,IN
+guwahati,Guwahati,Assam,IN
+gwalior,Gwalior,,IN
+howrah,Howrah,,IN
+hubballi,Hubballi,,IN
+hyderabad,Hyderabad,Telangana,IN
+indore,Indore,Madhya Pradesh,IN
+jabalpur,Jabalpur,,IN
+jaipur,Jaipur,Rajasthan,IN
+jalandhar,Jalandhar,,IN
+jamshedpur,Jamshedpur,,IN
+jodhpur,Jodhpur,,IN
+kallakurichi,Kallakurichi,,IN
+kalyan,Kalyān,,IN
+kanayannur,Kanayannur,,IN
+kanpur,Kanpur,Uttar Pradesh,IN
+kochi,Kochi,Kerala,IN
+kolkata,Kolkata,West Bengal,IN
+kota,Kota,,IN
+lucknow,Lucknow,Uttar Pradesh,IN
+ludhiana,Ludhiana,Punjab,IN
+madurai,Madurai,Tamil Nadu,IN
+meerut,Meerut,,IN
+moradabad,Morādābād,,IN
+mumbai,Mumbai,Maharashtra,IN
+mysuru,Mysuru,,IN
+nagpur,Nagpur,Maharashtra,IN
+najafgarh,Najafgarh,,IN
+narela,Narela,,IN
+nashik,Nashik,Maharashtra,IN
+navi-mumbai,Navi Mumbai,,IN
+new-delhi,New Delhi,,IN
+nowrangapur,Nowrangapur,,IN
+patna,Patna,Bihar,IN
+pimpri,Pimpri,,IN
+pimpri-chinchwad,Pimpri-Chinchwad,,IN
+prayagraj,Prayagraj,,IN
+pune,Pune,Maharashtra,IN
+raipur,Raipur,,IN
+rajkot,Rajkot,Gujarat,IN
+ranchi,Ranchi,,IN
+rasapudipalem,Rasapūdipalem,,IN
+rohini,Rohini,,IN
+salem,Salem,,IN
+shivaji-nagar,Shivaji Nagar,,IN
+sholapur,Sholapur,,IN
+srinagar,Srinagar,,IN
+surat,Surat,Gujarat,IN
+thane,Thāne,,IN
+thiruvananthapuram,Thiruvananthapuram,,IN
+tiruchirappalli,Tiruchirappalli,,IN
+tirunelveli,Tirunelveli,,IN
+tiruppur,Tiruppur,,IN
+vadodara,Vadodara,Gujarat,IN
+varanasi,Varanasi,Uttar Pradesh,IN
+vijayawada,Vijayawada,,IN
+virar,Virār,,IN
+visakhapatnam,Visakhapatnam,Andhra Pradesh,IN
+warangal,Warangal,,IN
+abu-ghurayb,Abū Ghurayb,,IQ
+al-mawsil-al-jadidah,Al Mawşil al Jadīdah,,IQ
+baghdad,Baghdad,,IQ
+basra,Basra,,IQ
+basrah,Basrah,,IQ
+erbil,Erbil,,IQ
+karbala,Karbala,,IQ
+kirkuk,Kirkuk,,IQ
+mosul,Mosul,,IQ
+sadr-city,Sadr City,,IQ
+sulaymaniyah,Sulaymaniyah,,IQ
+ahvaz,Ahvaz,,IR
+isfahan,Isfahan,,IR
+karaj,Karaj,,IR
+mashhad,Mashhad,Razavi Khorasan,IR
+qom,Qom,,IR
+shiraz,Shiraz,,IR
+tabriz,Tabriz,,IR
+tehran,Tehran,,IR
+reykjavik,Reykjavik,,IS
+bologna,Bologna,Emilia-Romagna,IT
+florence,Florence,Tuscany,IT
+genoa,Genoa,Liguria,IT
+milan,Milan,Lombardy,IT
+naples,Naples,Campania,IT
+rome,Rome,,IT
+turin,Turin,Piedmont,IT
+venice,Venice,Veneto,IT
+kingston,Kingston,,JM
+amman,Amman,,JO
+zarqa,Zarqa,,JO
+adachi,Adachi,,JP
+aihara,Aihara,,JP
+chiba,Chiba,,JP
+edogawe,Edogawe,,JP
+fukuoka,Fukuoka,,JP
+hamamatsu,Hamamatsu,,JP
+hiroshima,Hiroshima,,JP
+kawasaki,Kawasaki,,JP
+kitakyushu,Kitakyushu,,JP
+kobe,Kobe,,JP
+kumamoto,Kumamoto,,JP
+kyoto,Kyoto,,JP
+nagoya,Nagoya,,JP
+niigata,Niigata,,JP
+okayama,Okayama,,JP
+osaka,Osaka,,JP
+ota,Ōta,,JP
+sagamihara,Sagamihara,,JP
+saitama,Saitama,,JP
+sakai,Sakai,,JP
+sapporo,Sapporo,,JP
+sendai,Sendai,,JP
+setagaya,Setagaya,,JP
+shizuoka,Shizuoka,,JP
+tokyo,Tokyo,,JP
+yokohama,Yokohama,Kanagawa,JP
+kakamega,Kakamega,,KE
+mombasa,Mombasa,,KE
+nairobi,Nairobi,,KE
+bishkek,Bishkek,,KG
+osh,Osh,,KG
+phnom-penh,Phnom Penh,,KH
+siem-reap,Siem Reap,,KH
+takeo,Takeo,,KH
+south-tarawa,South Tarawa,,KI
+moroni,Moroni,,KM
+basseterre,Basseterre,,KN
+pyongyang,Pyongyang,,KP
+bucheon-si,Bucheon-si,,KR
+busan,Busan,,KR
+changwon,Changwon,,KR
+cheongju-si,Cheongju-si,,KR
+daegu,Daegu,,KR
+daejeon,Daejeon,,KR
+goyang-si,Goyang-si,,KR
+gwangju,Gwangju,,KR
+incheon,Incheon,,KR
+seongnam-si,Seongnam-si,,KR
+seoul,Seoul,,KR
+suwon,Suwon,,KR
+ulsan,Ulsan,,KR
+kuwait-city,Kuwait City,,KW
+almaty,Almaty,,KZ
+astana,Astana,,KZ
+shymkent,Shymkent,,KZ
+luang-prabang,Luang Prabang,,LA
+vientiane,Vientiane,,LA
+beirut,Beirut,,LB
+ras-bayrut,Ra’s Bayrūt,,LB
+castries,Castries,,LC
+vaduz,Vaduz,,LI
+sri-jayawardenepura-kotte,Sri Jayawardenepura Kotte,,LK
+monrovia,Monrovia,,LR
+maseru,Maseru,,LS
+vilnius,Vilnius,,LT
+luxembourg,Luxembourg,,LU
+riga,Riga,,LV
+benghazi,Benghazi,,LY
+tripoli,Tripoli,,LY
+agadir,Agadir,,MA
+casablanca,Casablanca,,MA
+fes,Fes,,MA
+marrakech,Marrakech,,MA
+marrakesh,Marrakesh,,MA
+meknes,Meknes,,MA
+rabat,Rabat,,MA
+sale,Salé,,MA
+tangier,Tangier,,MA
+monaco,Monaco,,MC
+chisinau,Chisinau,,MD
+podgorica,Podgorica,,ME
+antananarivo,Antananarivo,,MG
+majuro,Majuro,,MH
+skopje,Skopje,,MK
+bamako,Bamako,,ML
+mandalay,Mandalay,,MM
+nay-pyi-taw,Nay Pyi Taw,,MM
+naypyidaw,Naypyidaw,,MM
+yangon,Yangon,,MM
+ulaanbaatar,Ulaanbaatar,,MN
+ulan-bator,Ulan Bator,,MN
+nouakchott,Nouakchott,,MR
+valletta,Valletta,,MT
+port-louis,Port Louis,,MU
+male,Malé,,MV
+blantyre,Blantyre,,MW
+lilongwe,Lilongwe,,MW
+aguascalientes,Aguascalientes,,MX
+alvaro-obregon,Álvaro Obregón,,MX
+cancun,Cancún,Quintana Roo,MX
+chihuahua,Chihuahua,,MX
+ciudad-juarez,Ciudad Juárez,,MX
+ciudad-nezahualcoyotl,Ciudad Nezahualcoyotl,,MX
+culiacan,Culiacán,,MX
+ecatepec-de-morelos,Ecatepec de Morelos,,MX
+guadalajara,Guadalajara,Jalisco,MX
+gustavo-adolfo-madero,Gustavo Adolfo Madero,,MX
+hermosillo,Hermosillo,,MX
+iztapalapa,Iztapalapa,,MX
+leon,León,Guanajuato,MX
+leon-de-los-aldama,León de los Aldama,,MX
+merida,Mérida,,MX
+mexicali,Mexicali,,MX
+mexico-city,Mexico City,,MX
+monterrey,Monterrey,Nuevo León,MX
+morelia,Morelia,,MX
+naucalpan-de-juarez,Naucalpan de Juárez,,MX
+puebla,Puebla,Puebla,MX
+saltillo,Saltillo,,MX
+san-luis-potosi,San Luis Potosí,,MX
+santiago-de-queretaro,Santiago de Querétaro,,MX
+tijuana,Tijuana,Baja California,MX
+torreon,Torreón,,MX
+zapopan,Zapopan,,MX
+george-town,George Town,Penang,MY
+ipoh,Ipoh,,MY
+johor-bahru,Johor Bahru,,MY
+kampung-baru-subang,Kampung Baru Subang,,MY
+kuala-lumpur,Kuala Lumpur,,MY
+petaling-jaya,Petaling Jaya,,MY
+shah-alam,Shah Alam,,MY
+subang-jaya,Subang Jaya,,MY
+maputo,Maputo,,MZ
+matola,Matola,,MZ
+nampula,Nampula,,MZ
+windhoek,Windhoek,,NA
+niamey,Niamey,,NE
+aba,Aba,,NG
+abeokuta,Abeokuta,,NG
+abuja,Abuja,,NG
+akure,Akure,,NG
+bauchi,Bauchi,,NG
+benin-city,Benin City,,NG
+enugu,Enugu,,NG
+ibadan,Ibadan,,NG
+ilorin,Ilorin,,NG
+jos,Jos,,NG
+kaduna,Kaduna,,NG
+kano,Kano,,NG
+lagos,Lagos,Lagos,NG
+maiduguri,Maiduguri,,NG
+onitsha,Onitsha,,NG
+oyo,Oyo,,NG
+port-harcourt,Port Harcourt,,NG
+sokoto,Sokoto,,NG
+warri,Warri,,NG
+zaria,Zaria,,NG
+managua,Managua,,NI
+amsterdam,Amsterdam,,NL
+rotterdam,Rotterdam,,NL
+the-hague,The Hague,,NL
+bergen,Bergen,,NO
+oslo,Oslo,,NO
+kathmandu,Kathmandu,,NP
+pokhara,Pokhara,,NP
+yaren,Yaren,,NR
+auckland,Auckland,,NZ
+christchurch,Christchurch,,NZ
+wellington,Wellington,,NZ
+muscat,Muscat,,OM
+panama-city,Panama City,,PA
+arequipa,Arequipa,Arequipa,PE
+callao,Callao,,PE
+cusco,Cusco,Cusco,PE
+lima,Lima,,PE
+trujillo,Trujillo,La Libertad,PE
+port-moresby,Port Moresby,,PG
+antipolo,Antipolo,,PH
+budta,Budta,,PH
+cagayan-de-oro,Cagayan de Oro,,PH
+caloocan,Caloocan,,PH
+cebu-city,Cebu City,,PH
+davao,Davao,,PH
+general-santos,General Santos,,PH
+malingao,Malingao,,PH
+manila,Manila,,PH
+paranaque-city,Paranaque City,,PH
+pasig-city,Pasig City,,PH
+quezon-city,Quezon City,,PH
+taguig,Taguig,,PH
+valenzuela,Valenzuela,,PH
+zamboanga,Zamboanga,,PH
+arifwala,Arifwala,,PK
+bahawalpur,Bahawalpur,,PK
+bannu,Bannu,,PK
+battagram,Battagram,,PK
+dera-ismail-khan,Dera Ismail Khan,,PK
+faisalabad,Faisalabad,,PK
+gujranwala,Gujranwala,,PK
+islamabad,Islamabad,,PK
+karachi,Karachi,Sindh,PK
+lahore,Lahore,,PK
+multan,Multan,,PK
+muzaffarabad,Muzaffarābād,,PK
+peshawar,Peshawar,,PK
+quetta,Quetta,,PK
+rawalpindi,Rawalpindi,,PK
+sargodha,Sargodha,,PK
+sialkot,Sialkot,,PK
+gdansk,Gdańsk,Pomerania,PL
+krakow,Kraków,Lesser Poland,PL
+warsaw,Warsaw,,PL
+wrocaw,Wrocław,Lower Silesia,PL
+ramallah,Ramallah,,PS
+lisbon,Lisbon,,PT
+porto,Porto,,PT
+ngerulmud,Ngerulmud,,PW
+asuncion,Asunción,,PY
+doha,Doha,,QA
+bucharest,Bucharest,,RO
+cluj-napoca,Cluj-Napoca,,RO
+belgrade,Belgrade,,RS
+novi-sad,Novi Sad,,RS
+chelyabinsk,Chelyabinsk,,RU
+kazan,Kazan,,RU
+krasnodar,Krasnodar,,RU
+krasnoyarsk,Krasnoyarsk,,RU
+moscow,Moscow,,RU
+nizhniy-novgorod,Nizhniy Novgorod,,RU
+nizhny-novgorod,Nizhny Novgorod,,RU
+novosibirsk,Novosibirsk,,RU
+omsk,Omsk,,RU
+perm,Perm,,RU
+rostov-on-don,Rostov-on-Don,,RU
+saint-petersburg,Saint Petersburg,,RU
+samara,Samara,,RU
+saratov,Saratov,,RU
+tolyatti,Tolyatti,,RU
+tyumen,Tyumen,,RU
+ufa,Ufa,,RU
+vladivostok,Vladivostok,,RU
+volgograd,Volgograd,,RU
+voronezh,Voronezh,,RU
+yekaterinburg,Yekaterinburg,,RU
+kigali,Kigali,,RW
+buraydah,Buraydah,,SA
+dammam,Dammam,,SA
+jeddah,Jeddah,Makkah,SA
+madinah,Madinah,,SA
+makkah,Makkah,,SA
+riyadh,Riyadh,,SA
+sultanah,Sulţānah,,SA
+honiara,Honiara,,SB
+victoria,Victoria,,SC
+khartoum,Khartoum,,SD
+khartoum-north,Khartoum North,,SD
+omdurman,Omdurman,,SD
+gothenburg,Gothenburg,,SE
+stockholm,Stockholm,,SE
+singapore,Singapore,,SG
+ljubljana,Ljubljana,,SI
+bratislava,Bratislava,,SK
+freetown,Freetown,,SL
+san-marino,San Marino,,SM
+dakar,Dakar,,SN
+pikine,Pikine,,SN
+touba,Touba,,SN
+mogadishu,Mogadishu,,SO
+paramaribo,Paramaribo,,SR
+juba,Juba,,SS
+sao-tome,São Tomé,,ST
+san-salvador,San Salvador,,SV
+aleppo,Aleppo,,SY
+damascus,Damascus,,SY
+homs,Homs,,SY
+latakia,Latakia,,SY
+mbabane,Mbabane,,SZ
+n-djamena,N'Djamena,,TD
+lome,Lomé,,TG
+bangkok,Bangkok,,TH
+chiang-mai,Chiang Mai,,TH
+khon-kaen,Khon Kaen,,TH
+nakhon-ratchasima,Nakhon Ratchasima,,TH
+dushanbe,Dushanbe,,TJ
+dili,Dili,,TL
+ashgabat,Ashgabat,,TM
+tunis,Tunis,,TN
+nukualofa,Nukuʻalofa,,TO
+adana,Adana,,TR
+ankara,Ankara,,TR
+antalya,Antalya,,TR
+bagclar,Bağcılar,,TR
+bursa,Bursa,,TR
+cankaya,Çankaya,,TR
+diyarbakr,Diyarbakır,,TR
+erzurum,Erzurum,,TR
+esenyurt,Esenyurt,,TR
+eskisehir,Eskişehir,,TR
+gaziantep,Gaziantep,,TR
+istanbul,Istanbul,,TR
+izmir,Izmir,,TR
+kayseri,Kayseri,,TR
+konya,Konya,,TR
+kucukcekmece,Küçükçekmece,,TR
+malatya,Malatya,,TR
+port-of-spain,Port of Spain,,TT
+funafuti,Funafuti,,TV
+dar-es-salaam,Dar es Salaam,,TZ
+dodoma,Dodoma,,TZ
+mwanza,Mwanza,,TZ
+zanzibar,Zanzibar,,TZ
+dnipro,Dnipro,,UA
+donetsk,Donetsk,,UA
+kharkiv,Kharkiv,,UA
+kyiv,Kyiv,,UA
+lviv,Lviv,,UA
+odesa,Odesa,,UA
+zaporizhzhya,Zaporizhzhya,,UA
+kampala,Kampala,,UG
+anchorage,Anchorage,Alaska,US
+atlanta,Atlanta,Georgia,US
+austin,Austin,Texas,US
+baltimore,Baltimore,Maryland,US
+boston,Boston,Massachusetts,US
+brooklyn,Brooklyn,New York,US
+buffalo,Buffalo,New York,US
+charlotte,Charlotte,North Carolina,US
+chicago,Chicago,Illinois,US
+cincinnati,Cincinnati,Ohio,US
+cleveland,Cleveland,Ohio,US
+columbus,Columbus,Ohio,US
+dallas,Dallas,Texas,US
+denver,Denver,Colorado,US
+detroit,Detroit,Michigan,US
+fort-worth,Fort Worth,Texas,US
+honolulu,Honolulu,Hawaii,US
+houston,Houston,Texas,US
+indianapolis,Indianapolis,Indiana,US
+jacksonville,Jacksonville,Florida,US
+kansas-city,Kansas City,Missouri,US
+las-vegas,Las Vegas,Nevada,US
+los-angeles,Los Angeles,California,US
+louisville,Louisville,Kentucky,US
+manhattan,Manhattan,New York,US
+memphis,Memphis,Tennessee,US
+miami,Miami,Florida,US
+milwaukee,Milwaukee,Wisconsin,US
+minneapolis,Minneapolis,Minnesota,US
+nashville,Nashville,Tennessee,US
+new-orleans,New Orleans,Louisiana,US
+new-york-city,New York City,New York,US
+orlando,Orlando,Florida,US
+philadelphia,Philadelphia,Pennsylvania,US
+phoenix,Phoenix,Arizona,US
+pittsburgh,Pittsburgh,Pennsylvania,US
+portland,Portland,Oregon,US
+queens,Queens,New York,US
+raleigh,Raleigh,North Carolina,US
+sacramento,Sacramento,California,US
+salt-lake-city,Salt Lake City,Utah,US
+san-antonio,San Antonio,Texas,US
+san-diego,San Diego,California,US
+san-francisco,San Francisco,California,US
+san-jose-us,San Jose,California,US
+seattle,Seattle,Washington,US
+st-louis,St. Louis,Missouri,US
+tampa,Tampa,Florida,US
+the-bronx,The Bronx,New York,US
+tucson,Tucson,Arizona,US
+washington,Washington,,US
+washington-d-c,"Washington, D.C.",,US
+montevideo,Montevideo,,UY
+andijon,Andijon,,UZ
+bukhara,Bukhara,,UZ
+namangan,Namangan,,UZ
+samarkand,Samarkand,,UZ
+tashkent,Tashkent,,UZ
+vatican-city,Vatican City,,VA
+kingstown,Kingstown,,VC
+barquisimeto,Barquisimeto,,VE
+caracas,Caracas,,VE
+ciudad-guayana,Ciudad Guayana,,VE
+maracaibo,Maracaibo,Zulia,VE
+valencia-ve,Valencia,Carabobo,VE
+bien-hoa,Biên Hòa,,VN
+can-tho,Can Tho,,VN
+da-nang,Da Nang,,VN
+hai-phong,Hai Phong,,VN
+haiphong,Haiphong,,VN
+hanoi,Hanoi,,VN
+ho-chi-minh-city,Ho Chi Minh City,,VN
+hue,Hue,,VN
+thanh-hoa,Thanh Hóa,,VN
+vinh,Vinh,,VN
+port-vila,Port Vila,,VU
+apia,Apia,,WS
+aden,Aden,,YE
+al-hudaydah,Al Ḩudaydah,,YE
+ibb,Ibb,,YE
+sana-a,Sana'a,,YE
+sanaa,Sanaa,,YE
+taiz,Taiz,,YE
+cape-town,Cape Town,Western Cape,ZA
+durban,Durban,KwaZulu-Natal,ZA
+evaton,Evaton,,ZA
+gqeberha,Gqeberha,,ZA
+johannesburg,Johannesburg,Gauteng,ZA
+pietermaritzburg,Pietermaritzburg,,ZA
+pretoria,Pretoria,,ZA
+soshanguve,Soshanguve,,ZA
+soweto,Soweto,,ZA
+lusaka,Lusaka,,ZM
+bulawayo,Bulawayo,,ZW
+harare,Harare,,ZW

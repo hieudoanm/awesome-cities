@@ -1,0 +1,196 @@
+id,name,code,capital,continent,region
+burundi,Burundi,BI,Gitega,Africa,Eastern Africa
+comoros,Comoros,KM,Moroni,Africa,Eastern Africa
+djibouti,Djibouti,DJ,Djibouti City,Africa,Eastern Africa
+eritrea,Eritrea,ER,Asmara,Africa,Eastern Africa
+ethiopia,Ethiopia,ET,Addis Ababa,Africa,Eastern Africa
+kenya,Kenya,KE,Nairobi,Africa,Eastern Africa
+madagascar,Madagascar,MG,Antananarivo,Africa,Eastern Africa
+malawi,Malawi,MW,Lilongwe,Africa,Eastern Africa
+mauritius,Mauritius,MU,Port Louis,Africa,Eastern Africa
+mozambique,Mozambique,MZ,Maputo,Africa,Eastern Africa
+rwanda,Rwanda,RW,Kigali,Africa,Eastern Africa
+seychelles,Seychelles,SC,Victoria,Africa,Eastern Africa
+somalia,Somalia,SO,Mogadishu,Africa,Eastern Africa
+south-sudan,South Sudan,SS,Juba,Africa,Eastern Africa
+tanzania,Tanzania,TZ,Dodoma,Africa,Eastern Africa
+uganda,Uganda,UG,Kampala,Africa,Eastern Africa
+zambia,Zambia,ZM,Lusaka,Africa,Eastern Africa
+zimbabwe,Zimbabwe,ZW,Harare,Africa,Eastern Africa
+angola,Angola,AO,Luanda,Africa,Middle Africa
+cameroon,Cameroon,CM,Yaoundé,Africa,Middle Africa
+central-african-republic,Central African Republic,CF,Bangui,Africa,Middle Africa
+chad,Chad,TD,N'Djamena,Africa,Middle Africa
+congo,Congo,CG,Brazzaville,Africa,Middle Africa
+democratic-republic-of-the-congo,Democratic Republic of the Congo,CD,Kinshasa,Africa,Middle Africa
+equatorial-guinea,Equatorial Guinea,GQ,Malabo,Africa,Middle Africa
+gabon,Gabon,GA,Libreville,Africa,Middle Africa
+sao-tome-and-principe,Sao Tome and Principe,ST,São Tomé,Africa,Middle Africa
+algeria,Algeria,DZ,Algiers,Africa,Northern Africa
+egypt,Egypt,EG,Cairo,Africa,Northern Africa
+libya,Libya,LY,Tripoli,Africa,Northern Africa
+morocco,Morocco,MA,Rabat,Africa,Northern Africa
+sudan,Sudan,SD,Khartoum,Africa,Northern Africa
+tunisia,Tunisia,TN,Tunis,Africa,Northern Africa
+botswana,Botswana,BW,Gaborone,Africa,Southern Africa
+eswatini,Eswatini,SZ,Mbabane,Africa,Southern Africa
+lesotho,Lesotho,LS,Maseru,Africa,Southern Africa
+namibia,Namibia,NA,Windhoek,Africa,Southern Africa
+south-africa,South Africa,ZA,Pretoria,Africa,Southern Africa
+benin,Benin,BJ,Porto-Novo,Africa,Western Africa
+burkina-faso,Burkina Faso,BF,Ouagadougou,Africa,Western Africa
+cabo-verde,Cabo Verde,CV,Praia,Africa,Western Africa
+cote-d-ivoire,Côte d'Ivoire,CI,Yamoussoukro,Africa,Western Africa
+gambia,Gambia,GM,Banjul,Africa,Western Africa
+ghana,Ghana,GH,Accra,Africa,Western Africa
+guinea,Guinea,GN,Conakry,Africa,Western Africa
+guinea-bissau,Guinea-Bissau,GW,Bissau,Africa,Western Africa
+liberia,Liberia,LR,Monrovia,Africa,Western Africa
+mali,Mali,ML,Bamako,Africa,Western Africa
+mauritania,Mauritania,MR,Nouakchott,Africa,Western Africa
+niger,Niger,NE,Niamey,Africa,Western Africa
+nigeria,Nigeria,NG,Abuja,Africa,Western Africa
+senegal,Senegal,SN,Dakar,Africa,Western Africa
+sierra-leone,Sierra Leone,SL,Freetown,Africa,Western Africa
+togo,Togo,TG,Lomé,Africa,Western Africa
+kazakhstan,Kazakhstan,KZ,Astana,Asia,Central Asia
+kyrgyzstan,Kyrgyzstan,KG,Bishkek,Asia,Central Asia
+tajikistan,Tajikistan,TJ,Dushanbe,Asia,Central Asia
+turkmenistan,Turkmenistan,TM,Ashgabat,Asia,Central Asia
+uzbekistan,Uzbekistan,UZ,Tashkent,Asia,Central Asia
+china,China,CN,Beijing,Asia,East Asia
+japan,Japan,JP,Tokyo,Asia,East Asia
+mongolia,Mongolia,MN,Ulaanbaatar,Asia,East Asia
+north-korea,North Korea,KP,Pyongyang,Asia,East Asia
+south-korea,South Korea,KR,Seoul,Asia,East Asia
+brunei,Brunei,BN,Bandar Seri Begawan,Asia,Southeast Asia
+cambodia,Cambodia,KH,Phnom Penh,Asia,Southeast Asia
+indonesia,Indonesia,ID,Jakarta,Asia,Southeast Asia
+laos,Laos,LA,Vientiane,Asia,Southeast Asia
+malaysia,Malaysia,MY,Kuala Lumpur,Asia,Southeast Asia
+myanmar,Myanmar,MM,Naypyidaw,Asia,Southeast Asia
+philippines,Philippines,PH,Manila,Asia,Southeast Asia
+singapore,Singapore,SG,Singapore,Asia,Southeast Asia
+thailand,Thailand,TH,Bangkok,Asia,Southeast Asia
+timor-leste,Timor-Leste,TL,Dili,Asia,Southeast Asia
+vietnam,Vietnam,VN,Hanoi,Asia,Southeast Asia
+afghanistan,Afghanistan,AF,Kabul,Asia,Southern Asia
+bangladesh,Bangladesh,BD,Dhaka,Asia,Southern Asia
+bhutan,Bhutan,BT,Thimphu,Asia,Southern Asia
+india,India,IN,New Delhi,Asia,Southern Asia
+iran,Iran,IR,Tehran,Asia,Southern Asia
+maldives,Maldives,MV,Malé,Asia,Southern Asia
+nepal,Nepal,NP,Kathmandu,Asia,Southern Asia
+pakistan,Pakistan,PK,Islamabad,Asia,Southern Asia
+sri-lanka,Sri Lanka,LK,Sri Jayawardenepura Kotte,Asia,Southern Asia
+armenia,Armenia,AM,Yerevan,Asia,Western Asia
+azerbaijan,Azerbaijan,AZ,Baku,Asia,Western Asia
+bahrain,Bahrain,BH,Manama,Asia,Western Asia
+cyprus,Cyprus,CY,Nicosia,Asia,Western Asia
+georgia,Georgia,GE,Tbilisi,Asia,Western Asia
+iraq,Iraq,IQ,Baghdad,Asia,Western Asia
+israel,Israel,IL,Jerusalem,Asia,Western Asia
+jordan,Jordan,JO,Amman,Asia,Western Asia
+kuwait,Kuwait,KW,Kuwait City,Asia,Western Asia
+lebanon,Lebanon,LB,Beirut,Asia,Western Asia
+oman,Oman,OM,Muscat,Asia,Western Asia
+palestine,Palestine,PS,Ramallah,Asia,Western Asia
+qatar,Qatar,QA,Doha,Asia,Western Asia
+saudi-arabia,Saudi Arabia,SA,Riyadh,Asia,Western Asia
+syria,Syria,SY,Damascus,Asia,Western Asia
+turkey,Turkey,TR,Ankara,Asia,Western Asia
+united-arab-emirates,United Arab Emirates,AE,Abu Dhabi,Asia,Western Asia
+yemen,Yemen,YE,Sana'a,Asia,Western Asia
+belarus,Belarus,BY,Minsk,Europe,Eastern Europe
+bulgaria,Bulgaria,BG,Sofia,Europe,Eastern Europe
+czechia,Czechia,CZ,Prague,Europe,Eastern Europe
+hungary,Hungary,HU,Budapest,Europe,Eastern Europe
+moldova,Moldova,MD,Chisinau,Europe,Eastern Europe
+poland,Poland,PL,Warsaw,Europe,Eastern Europe
+romania,Romania,RO,Bucharest,Europe,Eastern Europe
+russia,Russia,RU,Moscow,Europe,Eastern Europe
+slovakia,Slovakia,SK,Bratislava,Europe,Eastern Europe
+ukraine,Ukraine,UA,Kyiv,Europe,Eastern Europe
+denmark,Denmark,DK,Copenhagen,Europe,Northern Europe
+estonia,Estonia,EE,Tallinn,Europe,Northern Europe
+finland,Finland,FI,Helsinki,Europe,Northern Europe
+iceland,Iceland,IS,Reykjavik,Europe,Northern Europe
+ireland,Ireland,IE,Dublin,Europe,Northern Europe
+latvia,Latvia,LV,Riga,Europe,Northern Europe
+lithuania,Lithuania,LT,Vilnius,Europe,Northern Europe
+norway,Norway,NO,Oslo,Europe,Northern Europe
+sweden,Sweden,SE,Stockholm,Europe,Northern Europe
+united-kingdom,United Kingdom,GB,London,Europe,Northern Europe
+albania,Albania,AL,Tirana,Europe,Southern Europe
+andorra,Andorra,AD,Andorra la Vella,Europe,Southern Europe
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,Sarajevo,Europe,Southern Europe
+croatia,Croatia,HR,Zagreb,Europe,Southern Europe
+greece,Greece,GR,Athens,Europe,Southern Europe
+italy,Italy,IT,Rome,Europe,Southern Europe
+malta,Malta,MT,Valletta,Europe,Southern Europe
+montenegro,Montenegro,ME,Podgorica,Europe,Southern Europe
+north-macedonia,North Macedonia,MK,Skopje,Europe,Southern Europe
+portugal,Portugal,PT,Lisbon,Europe,Southern Europe
+san-marino,San Marino,SM,San Marino,Europe,Southern Europe
+serbia,Serbia,RS,Belgrade,Europe,Southern Europe
+slovenia,Slovenia,SI,Ljubljana,Europe,Southern Europe
+spain,Spain,ES,Madrid,Europe,Southern Europe
+vatican-city,Vatican City,VA,Vatican City,Europe,Southern Europe
+austria,Austria,AT,Vienna,Europe,Western Europe
+belgium,Belgium,BE,Brussels,Europe,Western Europe
+france,France,FR,Paris,Europe,Western Europe
+germany,Germany,DE,Berlin,Europe,Western Europe
+liechtenstein,Liechtenstein,LI,Vaduz,Europe,Western Europe
+luxembourg,Luxembourg,LU,Luxembourg,Europe,Western Europe
+monaco,Monaco,MC,Monaco,Europe,Western Europe
+netherlands,Netherlands,NL,Amsterdam,Europe,Western Europe
+switzerland,Switzerland,CH,Bern,Europe,Western Europe
+antigua-and-barbuda,Antigua and Barbuda,AG,Saint John's,North America,Caribbean
+bahamas,Bahamas,BS,Nassau,North America,Caribbean
+barbados,Barbados,BB,Bridgetown,North America,Caribbean
+cuba,Cuba,CU,Havana,North America,Caribbean
+dominica,Dominica,DM,Roseau,North America,Caribbean
+dominican-republic,Dominican Republic,DO,Santo Domingo,North America,Caribbean
+grenada,Grenada,GD,Saint George's,North America,Caribbean
+haiti,Haiti,HT,Port-au-Prince,North America,Caribbean
+jamaica,Jamaica,JM,Kingston,North America,Caribbean
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,Basseterre,North America,Caribbean
+saint-lucia,Saint Lucia,LC,Castries,North America,Caribbean
+saint-vincent-and-the-grenadines,Saint Vincent and the Grenadines,VC,Kingstown,North America,Caribbean
+trinidad-and-tobago,Trinidad and Tobago,TT,Port of Spain,North America,Caribbean
+belize,Belize,BZ,Belmopan,North America,Central America
+costa-rica,Costa Rica,CR,San José,North America,Central America
+el-salvador,El Salvador,SV,San Salvador,North America,Central America
+guatemala,Guatemala,GT,Guatemala City,North America,Central America
+honduras,Honduras,HN,Tegucigalpa,North America,Central America
+mexico,Mexico,MX,Mexico City,North America,Central America
+nicaragua,Nicaragua,NI,Managua,North America,Central America
+panama,Panama,PA,Panama City,North America,Central America
+canada,Canada,CA,Ottawa,North America,Northern America
+united-states,United States,US,"Washington, D.C.",North America,Northern America
+australia,Australia,AU,Canberra,Oceania,Australia and New Zealand
+new-zealand,New Zealand,NZ,Wellington,Oceania,Australia and New Zealand
+fiji,Fiji,FJ,Suva,Oceania,Melanesia
+papua-new-guinea,Papua New Guinea,PG,Port Moresby,Oceania,Melanesia
+solomon-islands,Solomon Islands,SB,Honiara,Oceania,Melanesia
+vanuatu,Vanuatu,VU,Port Vila,Oceania,Melanesia
+kiribati,Kiribati,KI,South Tarawa,Oceania,Micronesia
+marshall-islands,Marshall Islands,MH,Majuro,Oceania,Micronesia
+micronesia,Micronesia,FM,Palikir,Oceania,Micronesia
+nauru,Nauru,NR,Yaren,Oceania,Micronesia
+palau,Palau,PW,Ngerulmud,Oceania,Micronesia
+samoa,Samoa,WS,Apia,Oceania,Polynesia
+tonga,Tonga,TO,Nukuʻalofa,Oceania,Polynesia
+tuvalu,Tuvalu,TV,Funafuti,Oceania,Polynesia
+argentina,Argentina,AR,Buenos Aires,South America,South America
+bolivia,Bolivia,BO,Sucre,South America,South America
+brazil,Brazil,BR,Brasília,South America,South America
+chile,Chile,CL,Santiago,South America,South America
+colombia,Colombia,CO,Bogotá,South America,South America
+ecuador,Ecuador,EC,Quito,South America,South America
+guyana,Guyana,GY,Georgetown,South America,South America
+paraguay,Paraguay,PY,Asunción,South America,South America
+peru,Peru,PE,Lima,South America,South America
+suriname,Suriname,SR,Paramaribo,South America,South America
+uruguay,Uruguay,UY,Montevideo,South America,South America
+venezuela,Venezuela,VE,Caracas,South America,South America
