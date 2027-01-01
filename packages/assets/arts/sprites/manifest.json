@@ -13152,28 +13152,28 @@
           "melbourne": {
             "eureka-tower": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/melbourne/eureka-tower.png",
-              "width": 15,
-              "height": 36
+              "width": 11,
+              "height": 43
             },
             "flinders-street-railway-station": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/melbourne/flinders-street-railway-station.png",
-              "width": 29,
-              "height": 26
+              "width": 33,
+              "height": 17
             },
             "melbourne-cricket-ground": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/melbourne/melbourne-cricket-ground.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 21
             },
             "shrine-of-remembrance": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/melbourne/shrine-of-remembrance.png",
-              "width": 11,
-              "height": 32
+              "width": 29,
+              "height": 15
             },
             "st-paul-s-cathedral-melbourne": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/melbourne/st-paul-s-cathedral-melbourne.png",
-              "width": 25,
-              "height": 34
+              "width": 19,
+              "height": 29
             }
           },
           "perth": {
@@ -13235,28 +13235,28 @@
           "auckland": {
             "auckland-harbour-bridge": {
               "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/auckland-harbour-bridge.png",
-              "width": 41,
-              "height": 23
+              "width": 37,
+              "height": 8
             },
             "auckland-war-memorial-museum": {
               "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/auckland-war-memorial-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 35,
+              "height": 14
             },
             "eden-park": {
               "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/eden-park.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 11
             },
             "holy-trinity-cathedral-auckland": {
               "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/holy-trinity-cathedral-auckland.png",
-              "width": 25,
-              "height": 34
+              "width": 24,
+              "height": 22
             },
             "sky-tower": {
               "file": "landmarks/oceania/australia-and-new-zealand/new-zealand/auckland/sky-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 48
             }
           },
           "wellington": {
@@ -14454,28 +14454,28 @@
           "caracas": {
             "caracas-cathedral": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/caracas-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 19
             },
             "estadio-olimpico-de-la-ucv": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/estadio-olimpico-de-la-ucv.png",
-              "width": 29,
-              "height": 16
+              "width": 37,
+              "height": 17
             },
             "panteon-nacional-de-venezuela": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/panteon-nacional-de-venezuela.png",
-              "width": 29,
-              "height": 26
+              "width": 20,
+              "height": 19
             },
             "teatro-teresa-carreno": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/teatro-teresa-carreno.png",
-              "width": 39,
-              "height": 23
+              "width": 27,
+              "height": 16
             },
             "torres-de-parque-central": {
               "file": "landmarks/south-america/south-america/venezuela/caracas/torres-de-parque-central.png",
-              "width": 15,
-              "height": 36
+              "width": 19,
+              "height": 26
             }
           },
           "maracaibo": {
