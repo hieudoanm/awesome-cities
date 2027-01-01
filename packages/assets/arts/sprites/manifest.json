@@ -12876,28 +12876,28 @@
           "philadelphia": {
             "ben-franklin-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/ben-franklin-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 16
             },
             "cathedral-basilica-of-saints-peter-and-paul": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/cathedral-basilica-of-saints-peter-and-paul.png",
-              "width": 37,
-              "height": 34
+              "width": 23,
+              "height": 28
             },
             "independence-hall-tower": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/independence-hall-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 27,
+              "height": 34
             },
             "philadelphia-city-hall": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/philadelphia-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 27,
+              "height": 43
             },
             "philadelphia-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/philadelphia/philadelphia-museum-of-art.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 17
             }
           },
           "phoenix": {
