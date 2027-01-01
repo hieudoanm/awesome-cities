@@ -385,7 +385,6 @@ def draw_rock(c, x, y):
     c.line(x - 1, y - 2, x - 1, y - 1, rgb(101, 95, 84))
 
 
-
 def draw_pine(c, x, y, snow=False):
     """Conifer: layered triangular boughs over a short trunk — the tree of
     mountain, snow and northern forest scenes."""
@@ -403,7 +402,7 @@ def draw_pine(c, x, y, snow=False):
     c.set(x, y - 14, bough)
     if snow:
         for hx, hy in [(0, -14), (-2, -11), (1, -9), (-3, -7), (2, -7)]:
-            c.set(x + hx, hy + (y - y), WHITE) if False else c.set(x + hx, y + hy - y + y, WHITE)
+            c.set(x + hx, y + hy, WHITE)
 
 
 def draw_dead_tree(c, x, y):
@@ -423,7 +422,12 @@ def draw_dead_tree(c, x, y):
 
 def draw_flowers(c, x, y):
     """A small patch of wildflowers on green stems."""
-    petals = [rgb(226, 84, 92), rgb(246, 205, 82), rgb(178, 124, 220), rgb(238, 238, 240)]
+    petals = [
+        rgb(226, 84, 92),
+        rgb(246, 205, 82),
+        rgb(178, 124, 220),
+        rgb(238, 238, 240),
+    ]
     for i, (dx, height) in enumerate([(-4, 3), (-1, 4), (1, 3), (4, 4), (2, 2)]):
         c.line(x + dx, y, x + dx, y - height, rgb(46, 118, 60))
         c.set(x + dx, y - height - 1, petals[i % len(petals)])
@@ -434,8 +438,21 @@ def draw_flowers(c, x, y):
 def draw_grass(c, x, y):
     green = rgb(64, 148, 72)
     dark = rgb(42, 110, 52)
-    for dx, height, color in [(-4, 3, dark), (-2, 4, green), (0, 5, green), (2, 4, green), (4, 3, dark)]:
-        c.line(x + dx, y, x + dx + (1 if dx < 0 else -1 if dx > 0 else 0), y - height, color)
+    for dx, height, color in [
+        (-4, 3, dark),
+        (-2, 4, green),
+        (0, 5, green),
+        (2, 4, green),
+        (4, 3, dark),
+    ]:
+        c.line(
+            x + dx,
+            y,
+            x + dx + (1 if dx < 0 else -1 if dx > 0 else 0),
+            y - height,
+            color,
+        )
+
 
 def draw_streetlamp(c, x, y):
     c.line(x, y, x, y - 10, INK)
@@ -447,17 +464,15 @@ def draw_streetlamp(c, x, y):
     c.set(x + 3, y - 10, INK)
 
 
-
 def draw_bench(c, x, y):
     wood = rgb(146, 100, 58)
-    dark = rgb(104, 69, 43)
-    c.fill_rect(x - 5, y - 4, x + 5, y - 3, wood)
-    c.fill_rect(x - 5, y - 6, x + 5, y - 5, wood)
-    c.set(x - 5, y - 7, wood)
+    # seat slat, then a gap, then the backrest slat — air between them is
+    # what makes it read as a bench rather than a crate
+    c.fill_rect(x - 5, y - 3, x + 5, y - 3, wood)
+    c.fill_rect(x - 5, y - 6, x - 5, y - 5, wood)
+    c.fill_rect(x - 4, y - 6, x + 5, y - 6, wood)
     c.fill_rect(x - 4, y - 2, x - 3, y, INK)
     c.fill_rect(x + 3, y - 2, x + 4, y, INK)
-    c.set(x - 5, y - 2, dark)
-    c.set(x + 5, y - 2, dark)
 
 
 def draw_bin(c, x, y):
@@ -502,6 +517,7 @@ def draw_fountain(c, x, y):
     c.set(x + 1, y - 7, water)
     c.set(x - 2, y - 5, water)
     c.set(x + 2, y - 5, water)
+
 
 def draw_car(c, x, y, color=None):
     color = color or RED
@@ -781,6 +797,11 @@ VEHICLE_DRAW = {
 
 STREET_DRAW = {
     "streetlamp": draw_streetlamp,
+    "bench": draw_bench,
+    "bin": draw_bin,
+    "signpost": draw_signpost,
+    "flagpole": draw_flagpole,
+    "fountain": draw_fountain,
     "phonebox": draw_phonebox,
     "postbox_red": lambda c, x, y: draw_postbox(c, x, y, rgb(196, 42, 48)),
     "postbox_yellow": lambda c, x, y: draw_postbox(c, x, y, rgb(240, 196, 60)),
@@ -855,18 +876,33 @@ def draw_foreground(c, env, rng):
         for x in artifact_positions(rng, 28, 150):
             draw_cactus(c, x, base)
         draw_rock(c, rng.choice([48, 132]), base)
-        draw_bush(c, rng.choice([35, 145]), base)
+        if rng.random() < 0.5:
+            draw_dead_tree(c, rng.choice([35, 145]), base)
+        else:
+            draw_bush(c, rng.choice([35, 145]), base)
     elif env in tropical_envs:
         for x in artifact_positions(rng, 27, 153):
             draw_tree(c, x, base, palm=True)
         draw_bush(c, rng.choice([48, 132]), base)
+        if rng.random() < 0.5:
+            draw_flowers(c, rng.choice([60, 120]), base)
     elif env in green_envs:
+        coniferous = env in {"mountain", "snow", "forest"}
         for x in artifact_positions(rng, 28, 151):
-            draw_tree(c, x, base)
+            if coniferous and rng.random() < 0.65:
+                draw_pine(c, x, base, snow=env == "snow")
+            else:
+                draw_tree(c, x, base)
         draw_bush(c, rng.choice([46, 134]), base)
+        if rng.random() < 0.5:
+            draw_flowers(c, rng.choice([60, 118]), base)
+        if rng.random() < 0.5:
+            draw_grass(c, rng.choice([75, 105]), base)
     else:
         draw_tree(c, 8, base)
         draw_tree(c, 171, base)
+        if rng.random() < 0.4:
+            draw_grass(c, rng.choice([60, 120]), base)
 
     if env in water_envs:
         draw_waves(c, rng)
@@ -876,6 +912,109 @@ def windows(c, x0, y0, x1, y1, step=4, color=GLASS_LIGHT):
     for x in range(x0, x1 + 1, step):
         for y in range(y0, y1 + 1, step):
             c.set(x, y, color)
+
+
+def feature_aqueduct(c, x, base, rng):
+    """Roman-tier arches — Segovia, Nîmes. The voids are the point: light
+    passes through the arches, so the pillars stand alone and only the arch
+    caps are filled."""
+    stone = rgb(204, 180, 138)
+    stone_dark = rgb(168, 145, 106)
+    span = 7
+    left = x - 14
+    right = x + 14
+    lower_top = base - 15
+    upper_top = base - 24
+    # lower arcade: 2px pillars; arch caps curve into the voids
+    for px in range(left, right + 1, span):
+        c.fill_rect(px, lower_top, px + 1, base, stone)
+        cap = [
+            (px + 2, lower_top + 2),
+            (px + 3, lower_top + 1),
+            (px + 4, lower_top + 1),
+            (px + 5, lower_top + 2),
+        ]
+        for cx, cy in cap:
+            c.set(cx, cy, stone)
+        c.set(px + 2, lower_top + 3, stone)
+        c.set(px + 5, lower_top + 3, stone)
+    c.fill_rect(left, lower_top, right, lower_top + 1, stone)
+    # upper arcade: smaller, same rhythm
+    for px in range(left, right + 1, span):
+        c.fill_rect(px, upper_top, px + 1, lower_top - 1, stone)
+        for cx, cy in [
+            (px + 2, upper_top + 2),
+            (px + 3, upper_top + 1),
+            (px + 4, upper_top + 1),
+            (px + 5, upper_top + 2),
+        ]:
+            c.set(cx, cy, stone)
+    c.fill_rect(left, upper_top, right, upper_top + 1, stone)
+    c.fill_rect(left, upper_top - 1, right, upper_top - 1, stone_dark)
+    # weathered foot shadow
+    for px in range(left, right + 1, span):
+        c.set(px, base, stone_dark)
+        c.set(px + 1, base, stone_dark)
+
+
+def feature_stilthouse(c, x, base, rng):
+    """Stilt houses of the water villages — SE Asia, Melanesia, the Amazon."""
+    wood = rgb(146, 100, 58)
+    dark = rgb(104, 69, 43)
+    roof = rgb(168, 84, 52)
+    left, right = x - 12, x + 12
+    floor = base - 6
+    for sx in range(left + 1, right, 4):
+        c.line(sx, base, sx, floor, dark)
+    c.fill_rect(left, floor - 5, right, floor, wood)
+    for wx in range(left + 2, right - 1, 5):
+        c.fill_rect(wx, floor - 4, wx + 1, floor - 3, rgb(58, 44, 32))
+    c.fill_poly([(left - 1, floor - 5), (x, floor - 11), (right + 1, floor - 5)], roof)
+    c.line(left, floor - 5, x, floor - 11, dark)
+    c.line(x, floor - 11, right, floor - 5, dark)
+    c.set(x, floor - 12, roof)
+
+
+def feature_adobe(c, x, base, rng):
+    """Mudbrick massing with protruding vigas — the Sahel, the Maghreb,
+    the American Southwest."""
+    mud = rgb(196, 148, 94)
+    dark = rgb(150, 106, 62)
+    left, right = x - 10, x + 10
+    height = 14
+    c.fill_rect(left, base - height, right, base, mud)
+    c.fill_rect(left + 2, base - height - 4, right - 4, base - height, mud)
+    c.fill_rect(x + 2, base - height + 2, x + 8, base - height - 1, mud)
+    for bx in range(left + 1, right, 4):
+        c.set(bx, base - height - 1, dark)
+    for wx, wy, ww in [
+        (x - 6, base - 8, 2),
+        (x + 2, base - 8, 2),
+        (x - 2, base - 12, 2),
+    ]:
+        c.fill_rect(wx, wy, wx + ww, wy + 1, rgb(72, 50, 30))
+    c.fill_rect(x - 1, base - 5, x + 1, base, rgb(72, 50, 30))
+    c.line(left, base - height, right, base - height, dark)
+
+
+def feature_observatory(c, x, base, rng):
+    """Domed telescope observatory on a drum — hilltop science."""
+    drum = rgb(214, 210, 200)
+    dome = rgb(160, 168, 180)
+    dark = rgb(112, 120, 132)
+    left, right = x - 7, x + 7
+    height = 12
+    c.fill_rect(left, base - height, right, base, drum)
+    for wy in range(base - height + 3, base - 1, 4):
+        c.line(left + 1, wy, right - 1, wy, rgb(188, 184, 172))
+    c.fill_rect(x - 1, base - 5, x + 1, base, rgb(72, 60, 48))
+    for row in range(5):
+        half = [7, 6, 5, 3, 1][row]
+        c.fill_rect(
+            x - half, base - height - 1 - row, x + half, base - height - 1 - row, dome
+        )
+    c.fill_rect(x - 1, base - height - 5, x + 1, base - height - 1, dark)
+    c.set(x, base - height - 6, dark)
 
 
 def feature_towers(c, x, base, rng):
@@ -1505,6 +1644,8 @@ def feature_acropolis(c, x, base, rng):
 
 FEATURES = {
     "acropolis": feature_acropolis,
+    "adobe": feature_adobe,
+    "aqueduct": feature_aqueduct,
     "arch": feature_arch,
     "atomium": feature_atomium,
     "basilica": feature_basilica,
@@ -1536,6 +1677,7 @@ FEATURES = {
     "museum": feature_museum,
     "needle": feature_needle,
     "obelisk": feature_obelisk,
+    "observatory": feature_observatory,
     "onion": feature_onion,
     "opera": feature_opera,
     "orb_tower": feature_orb_tower,
@@ -1547,6 +1689,7 @@ FEATURES = {
     "skyscraper": feature_skyscraper,
     "statue": feature_statue,
     "stadium": feature_stadium,
+    "stilthouse": feature_stilthouse,
     "steps": feature_steps,
     "temple": feature_temple,
     "tower": feature_tower,
@@ -1801,7 +1944,6 @@ def feature_one_wtc(c, x, base, rng):
     c.fill_rect(x - 2, top - 1, x + 2, top, glass_dark)
     c.line(x, top - 1, x, top - 8, INK)
     c.set(x, top - 8, rgb(226, 96, 96))
-
 
 
 def feature_transamerica(c, x, base, rng):
@@ -2707,17 +2849,17 @@ REGION_VEHICLES = {
 }
 
 COUNTRY_STREET = {
-    "GB": ["phonebox", "postbox_red", "streetlamp"],
+    "GB": ["phonebox", "postbox_red", "streetlamp", "bench"],
     "IE": ["postbox_red", "streetlamp"],
-    "US": ["hydrant", "postbox_blue", "trafficlight"],
+    "US": ["hydrant", "postbox_blue", "trafficlight", "flagpole", "bin"],
     "CA": ["postbox_red", "trafficlight"],
-    "JP": ["vendingmachine", "trafficlight", "streetlamp"],
+    "JP": ["vendingmachine", "trafficlight", "streetlamp", "bin"],
     "KR": ["vendingmachine", "trafficlight"],
     "CN": ["lantern", "trafficlight"],
     "HK": ["trafficlight", "streetlamp"],
     "TW": ["lantern", "trafficlight"],
     "DE": ["postbox_yellow", "trafficlight"],
-    "FR": ["streetlamp", "trafficlight"],
+    "FR": ["streetlamp", "trafficlight", "bench", "fountain"],
     "IT": ["streetlamp", "postbox_red"],
     "ES": ["postbox_yellow", "streetlamp"],
     "AU": ["postbox_red", "streetlamp"],
@@ -2725,15 +2867,21 @@ COUNTRY_STREET = {
 }
 
 REGION_STREET = {
-    "Western Europe": ["postbox_yellow", "trafficlight", "streetlamp"],
-    "Northern Europe": ["streetlamp", "trafficlight"],
-    "Southern Europe": ["streetlamp", "postbox_yellow"],
+    "Western Europe": [
+        "postbox_yellow",
+        "trafficlight",
+        "streetlamp",
+        "bench",
+        "fountain",
+    ],
+    "Northern Europe": ["streetlamp", "trafficlight", "bench", "bin"],
+    "Southern Europe": ["streetlamp", "postbox_yellow", "fountain", "bench"],
     "Eastern Europe": ["streetlamp", "trafficlight"],
-    "Western Asia": ["streetlamp", "trafficlight"],
+    "Western Asia": ["streetlamp", "trafficlight", "flagpole"],
     "Central Asia": ["streetlamp"],
     "Southern Asia": ["streetlamp", "trafficlight"],
-    "East Asia": ["lantern", "trafficlight"],
-    "Southeast Asia": ["streetlamp", "trafficlight"],
+    "East Asia": ["lantern", "trafficlight", "bin"],
+    "Southeast Asia": ["streetlamp", "trafficlight", "signpost"],
     "Northern Africa": ["streetlamp"],
     "Western Africa": ["streetlamp"],
     "Eastern Africa": ["streetlamp"],
@@ -2742,8 +2890,8 @@ REGION_STREET = {
     "Caribbean": ["streetlamp"],
     "Central America": ["streetlamp", "trafficlight"],
     "South America": ["trafficlight", "streetlamp"],
-    "Northern America": ["hydrant", "trafficlight", "streetlamp"],
-    "Australia and New Zealand": ["postbox_red", "streetlamp"],
+    "Northern America": ["hydrant", "trafficlight", "streetlamp", "bin", "signpost"],
+    "Australia and New Zealand": ["postbox_red", "streetlamp", "bench", "bin"],
     "Melanesia": ["streetlamp"],
     "Micronesia": ["streetlamp"],
     "Polynesia": ["streetlamp"],
@@ -2865,6 +3013,16 @@ CITY_LANDMARKS = {
 # rather than a generic regional silhouette. Rules are ordered: specific world
 # landmarks first, then civic/religious classes, with catch-alls last.
 LANDMARK_RULES = [
+    ("aqueduct", "aqueduct"),
+    ("acueducto", "aqueduct"),
+    ("observatory", "observatory"),
+    ("observatoire", "observatory"),
+    ("observatorio", "observatory"),
+    ("stilt", "stilthouse"),
+    ("adobe", "adobe"),
+    ("mudbrick", "adobe"),
+    ("kasbah", "adobe"),
+    ("ksar", "adobe"),
     ("wembley", "wembley"),
     ("anfield", "football_stadium"),
     ("old trafford", "football_stadium"),
@@ -3097,24 +3255,24 @@ def landmark_features(titles, limit=2):
 REGION_FEATURES = {
     "Western Europe": ["cathedral", "castle", "clocktower", "palace", "bridge"],
     "Northern Europe": ["church", "castle", "clocktower", "bridge", "windmill"],
-    "Southern Europe": ["cathedral", "basilica", "castle", "dome", "fort"],
+    "Southern Europe": ["cathedral", "basilica", "castle", "dome", "fort", "aqueduct"],
     "Eastern Europe": ["onion", "church", "castle", "cathedral", "monument"],
-    "Western Asia": ["mosque", "minaret", "fort", "dome", "skyscraper"],
-    "Central Asia": ["mosque", "minaret", "dome", "monument"],
+    "Western Asia": ["mosque", "minaret", "fort", "adobe", "dome", "skyscraper"],
+    "Central Asia": ["mosque", "minaret", "adobe", "dome", "monument"],
     "Southern Asia": ["temple", "mosque", "dome", "minaret", "monument"],
     "East Asia": ["pagoda", "gate", "temple", "skyscraper", "towers"],
-    "Southeast Asia": ["pagoda", "temple", "towers", "monument"],
-    "Northern Africa": ["mosque", "minaret", "fort", "dome"],
-    "Western Africa": ["mosque", "minaret", "monument", "towers"],
+    "Southeast Asia": ["pagoda", "temple", "stilthouse", "towers", "monument"],
+    "Northern Africa": ["mosque", "adobe", "minaret", "fort", "dome"],
+    "Western Africa": ["mosque", "adobe", "minaret", "monument", "towers"],
     "Eastern Africa": ["mosque", "church", "monument", "towers"],
     "Middle Africa": ["church", "monument", "towers"],
     "Southern Africa": ["church", "monument", "towers", "skyscraper"],
     "Caribbean": ["church", "fort", "monument"],
     "Central America": ["cathedral", "church", "monument", "pyramid"],
     "South America": ["cathedral", "church", "monument", "skyscraper"],
-    "Northern America": ["skyscraper", "towers", "twintowers", "church"],
+    "Northern America": ["skyscraper", "towers", "twintowers", "church", "observatory"],
     "Australia and New Zealand": ["towers", "skyscraper", "bridge", "church"],
-    "Melanesia": ["church", "towers", "monument"],
+    "Melanesia": ["church", "stilthouse", "towers", "monument"],
     "Micronesia": ["church", "towers"],
     "Polynesia": ["church", "towers"],
 }

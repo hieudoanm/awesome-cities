@@ -13,16 +13,18 @@ const SCENES: Array<{ src: string; city: string; rotate: string }> = [
     city: 'rio · s. america',
     rotate: 'rotate-2',
   },
+  { src: '/scenes/tokyo.png', city: 'tokyo · asia', rotate: '-rotate-2' },
+  { src: '/scenes/cairo.png', city: 'cairo · africa', rotate: 'rotate-1' },
+  { src: '/scenes/sydney.png', city: 'sydney · oceania', rotate: '-rotate-1' },
 ];
 
 export const CitySkylineVisual = () => (
-  <div className="relative mx-auto flex w-full max-w-lg flex-col gap-5">
-    {SCENES.map((scene, i) => (
+  <div className="relative mx-auto grid w-full max-w-xl grid-cols-2 gap-4">
+    {SCENES.map((scene) => (
       <div
         key={scene.city}
-        className={`card border-base-300 bg-base-100 border ${scene.rotate}`}
-        style={{ marginLeft: `${i * 8}%`, marginRight: `${(2 - i) * 8}%` }}>
-        <div className="card-body p-3">
+        className={`card border-base-300 bg-base-100 border ${scene.rotate}`}>
+        <div className="card-body p-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element -- pixel art must stay unresampled; next/image optimization would destroy exact pixels */}
           <img
             src={scene.src}
@@ -35,16 +37,13 @@ export const CitySkylineVisual = () => (
             <span className="text-primary font-mono text-xs font-semibold tracking-widest">
               {scene.city}
             </span>
-            <span className="text-base-content/40 font-mono text-xs">
-              180×60 · exact pixels
-            </span>
           </div>
         </div>
       </div>
     ))}
-    <div className="text-center">
+    <div className="col-span-2 text-center">
       <span className="text-base-content/40 font-mono text-xs">
-        rendered nearest-neighbor — blurry is a defect
+        six continents · 180×60 exact pixels — blurry is a defect
       </span>
     </div>
   </div>
