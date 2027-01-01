@@ -7007,28 +7007,28 @@
           "south-tangerang": {
             "south-tangerang-church": {
               "file": "landmarks/asia/southeast-asia/indonesia/south-tangerang/south-tangerang-church.png",
-              "width": 19,
-              "height": 40
+              "height": 25,
+              "width": 23
             },
             "south-tangerang-city-hall": {
               "file": "landmarks/asia/southeast-asia/indonesia/south-tangerang/south-tangerang-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 19,
+              "width": 31
             },
             "south-tangerang-grand-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/south-tangerang/south-tangerang-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "south-tangerang-museum": {
               "file": "landmarks/asia/southeast-asia/indonesia/south-tangerang/south-tangerang-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 14,
+              "width": 27
             },
             "south-tangerang-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/south-tangerang/south-tangerang-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "surabaya": {
