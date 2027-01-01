@@ -10969,6 +10969,36 @@ BESPOKE_LANDMARKS = {
 }
 
 
+def load_bespoke_modules():
+    """Load per-city portrait modules from scripts/generate.
+
+    Each module is named for its city id and exposes LANDMARKS as
+    (landmark slug, draw function, x position) triples. Loading them here
+    keeps new city work out of this shared file.
+    """
+    import importlib.util
+
+    module_dir = Path(__file__).resolve().parent / "generate"
+    if not module_dir.exists():
+        return
+    for path in sorted(module_dir.glob("*.py")):
+        if path.name == "__init__.py":
+            continue
+        module_name = f"awesome_cities_generate_{path.stem.replace('-', '_')}"
+        spec = importlib.util.spec_from_file_location(module_name, path)
+        if spec is None or spec.loader is None:
+            continue
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        landmarks = getattr(module, "LANDMARKS", None)
+        if landmarks:
+            city_id = getattr(module, "CITY_ID", path.stem.replace("_", "-"))
+            BESPOKE_LANDMARKS[city_id] = list(landmarks)
+
+
+load_bespoke_modules()
+
+
 _FEATURE_SPANS = {}
 
 
