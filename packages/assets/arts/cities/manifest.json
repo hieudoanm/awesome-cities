@@ -3,7 +3,7 @@
   "height": 60,
   "pixel_size": 1,
   "count": 1024,
-  "note": "Colored nearest-neighbor pixel-art city scenes. Capitals are hand-authored in the CAPITALS table; non-capital scenes are composed procedurally from region feature palettes. Entries are keyed for the Swift shell: capital carries the city display name, is_capital marks true national capitals.",
+  "note": "Colored nearest-neighbor pixel-art city scenes. Capitals are hand-authored in the CAPITALS table and may add one classified real landmark; non-capital scenes lead with landmark archetypes classified from landmarks.csv titles, falling back to regional palettes, plus country/region street-life sprites. Entries are keyed for the Swift shell: capital carries the city display name, is_capital marks true national capitals.",
   "capitals": [
     {
       "country": "Belarus",

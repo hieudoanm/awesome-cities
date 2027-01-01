@@ -13,7 +13,12 @@ including Retina 2× backing where 1 point = 4 physical pixels exactly.
 `packages/assets/arts/cities/<continent>/<region>/<country>/` tree. Each scene
 composes a transparent-background skyline silhouette with city-specific or
 regionally appropriate landmarks plus environmental artifacts — trees, palms,
-cacti, boats, cars, street lamps, waves, hills, dunes, or distant mountains.
+cacti, boats, waves, hills, dunes, or distant mountains. Landmark choice is
+data-driven: `landmarks.csv` titles classify into visual archetypes through
+multilingual keyword rules, a curated table covers famous non-capital icons
+(Sydney's opera house, Osaka's castle, Giza's pyramids), and localized street
+life — tuktuks in Thailand, double-deckers and phone boxes in the UK, vending
+machines in Japan, yellow taxis in the US — renders in front of the skyline.
 
 ## Searchable picker window
 

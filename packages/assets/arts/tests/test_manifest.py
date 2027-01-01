@@ -19,6 +19,7 @@ REQUIRED_ENTRY_KEYS = {
     "is_capital",
     "lat",
     "lon",
+    "timezone",
 }
 
 
@@ -55,6 +56,7 @@ def test_manifest_entry_schema_and_coordinates():
         assert -90 <= entry["lat"] <= 90
         assert -180 <= entry["lon"] <= 180
         assert entry["file"].endswith(".png")
+        assert entry["timezone"].strip()
 
 
 def test_manifest_entries_match_countries_and_city_ids():

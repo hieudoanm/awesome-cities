@@ -18,10 +18,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let weatherLabel = NSTextField(labelWithString: "")
     private let weatherIconView = NSImageView()
     private let currentCityBar = CurrentCityBarView()
+    private lazy var pinnedCities = PinnedCities()
     private var bottomBarWindow: BottomBarWindow?
     private var weatherTask: Task<Void, Never>?
     private var statusItem: NSStatusItem?
     private var currentWeather: WeatherCondition?
+    private var weatherByCity: [String: WeatherCondition] = [:]
     private let chooseCityButton = NSButton(title: "Choose City…", target: nil, action: nil)
     private lazy var cityPickerController = CityPickerWindowController(
         cityStore: cityStore,
@@ -69,6 +71,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         cityPickerController.onSelectCity = { [weak self] index in
             self?.selection.select(index: index)
+        }
+        cityPickerController.pinnedCities = pinnedCities
+        pinnedCities.onChange = { [weak self] in
+            self?.render()
         }
         installBottomBar()
 
@@ -189,6 +195,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         return GlassEffect.windowBackground(containing: content)
     }
 
+    /// What the Touch Bar and bottom bar present: the pinned cities ordered
+    /// west-to-east by timezone, or the single selected city when the rack is
+    /// empty — the first-run experience stays unchanged.
+    private var displayCities: [City] {
+        let pinned = pinnedCities.orderedCities(from: cityStore.cities)
+        if !pinned.isEmpty { return pinned }
+        return selection.selectedCity.map { [$0] } ?? []
+    }
+
     private func render() {
         let city = selection.selectedCity
         let image = city.flatMap { cityStore.image(for: $0) }
@@ -210,9 +225,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         } else {
             cityNameLabel.stringValue = ""
         }
-        touchBarController.render()
-        currentCityBar.render(city: city, image: image, weather: currentWeather)
+        touchBarController.render(cities: displayCities)
+        renderCityBar()
         refreshWeather()
+    }
+
+    private func renderCityBar() {
+        currentCityBar.render(
+            entries: displayCities.map { city in
+                CurrentCityBarView.Entry(
+                    city: city,
+                    image: cityStore.image(for: city),
+                    weather: weatherByCity[city.file]
+                )
+            }
+        )
     }
 
     private func installBottomBar() {
@@ -225,18 +252,35 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// city the user has already navigated away from is discarded.
     private func refreshWeather() {
         weatherTask?.cancel()
-        guard let city = selection.selectedCity,
-              let lat = city.lat,
-              let lon = city.lon
-        else {
+        let targets: [(file: String, lat: Double, lon: Double)] = displayCities.compactMap { city in
+            guard let lat = city.lat, let lon = city.lon else { return nil }
+            return (city.file, lat, lon)
+        }
+        guard !targets.isEmpty else {
+            weatherByCity = [:]
             applyWeather(nil)
             return
         }
         weatherTask = Task { [weak self] in
             guard let self else { return }
-            let condition = try? await WeatherService.fetch(latitude: lat, longitude: lon)
+            var results: [String: WeatherCondition] = [:]
+            await withTaskGroup(of: (String, WeatherCondition?).self) { group in
+                for target in targets {
+                    group.addTask {
+                        let condition = try? await WeatherService.fetch(
+                            latitude: target.lat,
+                            longitude: target.lon
+                        )
+                        return (target.file, condition)
+                    }
+                }
+                for await (file, condition) in group {
+                    if let condition { results[file] = condition }
+                }
+            }
             guard !Task.isCancelled else { return }
-            applyWeather(condition)
+            weatherByCity = results
+            applyWeather(results[selection.selectedCity?.file ?? ""])
         }
     }
 
@@ -253,11 +297,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             weatherIconView.image = nil
         }
         touchBarController.renderWeather(condition)
-        currentCityBar.render(
-            city: selection.selectedCity,
-            image: selection.selectedCity.flatMap { cityStore.image(for: $0) },
-            weather: condition
-        )
+        renderCityBar()
         updateStatusItem()
     }
 

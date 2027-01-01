@@ -363,7 +363,6 @@ def draw_boat(c, x, y):
     c.fill_poly([(x - 1, y - 10), (x - 1, y - 3), (x - 6, y - 3)], CLOUD_SHADE)
 
 
-
 def draw_bus(c, x, y, color=None):
     color = color or rgb(219, 128, 43)
     c.fill_rect(x - 7, y - 6, x + 7, y - 1, color)
@@ -545,6 +544,7 @@ STREET_DRAW = {
     "trafficlight": draw_trafficlight,
     "lantern": draw_lantern,
 }
+
 
 def draw_waves(c, rng):
     for x in (12, 44, 76, 108, 140, 166):
@@ -1087,7 +1087,6 @@ def feature_lighthouse(c, x, base, rng):
         c.line(x - 4, y, x + 4, y, RED)
     c.fill_rect(x - 3, base - 29, x + 3, base - 25, INK)
     c.fill_circle(x, base - 27, 2, YELLOW if (YELLOW := rgb(255, 205, 83)) else GOLD)
-
 
 
 def feature_stadium(c, x, base, rng):
@@ -1750,6 +1749,13 @@ def validate_capitals():
             canonical = canonical_feature(feature)
             if canonical not in FEATURES:
                 errors.append(f"{country}/{capital}: unknown feature {feature}")
+    valid_ids = {row["id"] for row in load_cities()}
+    for city_id, features in CITY_LANDMARKS.items():
+        if city_id not in valid_ids:
+            errors.append(f"CITY_LANDMARKS key missing from cities.csv: {city_id}")
+        for feature in features:
+            if canonical_feature(feature) not in FEATURES:
+                errors.append(f"CITY_LANDMARKS {city_id}: unknown feature {feature}")
     if errors:
         raise SystemExit("\n".join(errors))
 
@@ -1893,12 +1899,104 @@ def draw_sprites(c, code, region, env, rng):
             STREET_DRAW[street](c, x, base)
 
 
+# Hand-authored landmark picks for famous non-capital cities. Wikipedia
+# geosearch near a city center is noisy and rarely reaches the icons people
+# actually know (Osaka Castle, the Sydney Opera House, the Golden Gate), so —
+# exactly like the CAPITALS table — these are curated, keyed by cities.csv id.
+CITY_LANDMARKS = {
+    # oceania
+    "sydney": ["opera", "bridge"],
+    "melbourne": ["tower", "towers"],
+    "auckland": ["needle", "towers"],
+    # north america
+    "new-york-city": ["statue", "skyscraper"],
+    "san-francisco": ["bridge"],
+    "seattle": ["needle", "skyscraper"],
+    "chicago": ["skyscraper", "twintowers"],
+    "philadelphia": ["cityhall"],
+    "boston": ["church", "towers"],
+    "toronto": ["needle", "skyscraper"],
+    "montreal": ["stadium", "towers"],
+    "vancouver": ["towers", "skyscraper"],
+    "las-vegas": ["wheel", "towers"],
+    # latin america
+    "rio-de-janeiro": ["statue", "towers"],
+    "sao-paulo": ["skyscraper", "towers"],
+    "cartagena": ["fort", "church"],
+    "cusco": ["cathedral", "temple"],
+    # europe
+    "barcelona": ["basilica", "towers"],
+    "seville": ["cathedral", "minaret"],
+    "valencia": ["cityhall", "towers"],
+    "bilbao": ["museum", "bridge"],
+    "lyon": ["basilica", "towers"],
+    "marseille": ["basilica", "fort"],
+    "milan": ["cathedral", "castle"],
+    "florence": ["cathedral", "dome"],
+    "venice": ["canalhouses", "basilica"],
+    "naples": ["castle", "church"],
+    "turin": ["needle", "palace"],
+    "edinburgh": ["castle", "clocktower"],
+    "glasgow": ["cathedral", "towers"],
+    "liverpool": ["clocktower", "towers"],
+    "manchester": ["tower", "skyscraper"],
+    "cologne": ["cathedral"],
+    "hamburg": ["opera", "bridge"],
+    "frankfurt": ["skyscraper", "twintowers"],
+    "munich": ["cityhall", "church"],
+    "stuttgart": ["needle", "towers"],
+    "krakow": ["castle", "church"],
+    "antwerp": ["cathedral", "towers"],
+    "ghent": ["clocktower", "canalhouses"],
+    "rotterdam": ["skyscraper", "bridge"],
+    "geneva": ["cathedral", "towers"],
+    "zurich": ["church", "towers"],
+    "salzburg": ["fort", "church"],
+    "saint-petersburg": ["onion", "palace"],
+    # asia
+    "istanbul": ["mosque", "minaret"],
+    "dubai": ["needle", "skyscraper"],
+    "osaka": ["castle", "towers"],
+    "kyoto": ["pagoda", "temple"],
+    "nagoya": ["castle"],
+    "yokohama": ["wheel", "towers"],
+    "shanghai": ["orb_tower", "skyscraper"],
+    "hong-kong": ["skyscraper", "towers"],
+    "shenzhen": ["skyscraper", "towers"],
+    "guangzhou": ["needle", "towers"],
+    "agra": ["mosque", "minaret"],
+    "mumbai": ["gate", "skyscraper"],
+    "kolkata": ["dome", "monument"],
+    "chennai": ["temple"],
+    "jaipur": ["palace", "fort"],
+    "varanasi": ["temple", "steps"],
+    "siem-reap": ["temple"],
+    "luang-prabang": ["temple", "pagoda"],
+    # africa
+    "cape-town": ["rock", "stadium"],
+    "johannesburg": ["skyscraper", "towers"],
+    "casablanca": ["mosque", "minaret"],
+    "marrakech": ["minaret", "fort"],
+    "alexandria": ["lighthouse", "fort"],
+    "giza": ["pyramid", "obelisk"],
+}
+
 # Real-world landmark titles from packages/data/csv/landmarks.csv (Wikipedia
 # geosearch around each city center) are classified into visual archetypes so
 # non-capital scenes show the city's actual cathedral, stadium, or bridge
 # rather than a generic regional silhouette. Rules are ordered: specific world
 # landmarks first, then civic/religious classes, with catch-alls last.
 LANDMARK_RULES = [
+    ("sagrada", "basilica"),
+    ("hagia sophia", "mosque"),
+    ("angkor", "temple"),
+    ("borobudur", "temple"),
+    ("alhambra", "fort"),
+    ("neuschwanstein", "castle"),
+    ("versailles", "palace"),
+    ("westminster", "church"),
+    ("guggenheim", "museum"),
+    ("taj mahal", "mosque"),
     ("eiffel", "eiffel"),
     ("statue of liberty", "statue"),
     ("christ the redeemer", "statue"),
@@ -1968,6 +2066,59 @@ LANDMARK_RULES = [
     ("tv tower", "needle"),
     ("television tower", "needle"),
     ("skyscraper", "skyscraper"),
+    ("cathédrale", "cathedral"),
+    ("cattedrale", "cathedral"),
+    ("catedral", "cathedral"),
+    ("duomo", "cathedral"),
+    ("sobor", "cathedral"),
+    ("église", "church"),
+    ("iglesia", "church"),
+    ("igreja", "church"),
+    ("chiesa", "church"),
+    ("kirche", "church"),
+    ("kerk", "church"),
+    ("kreuzkirche", "church"),
+    ("rathaus", "cityhall"),
+    ("stadhuis", "cityhall"),
+    ("ayuntamiento", "cityhall"),
+    ("hôtel de ville", "cityhall"),
+    ("mairie", "cityhall"),
+    ("cami", "mosque"),
+    ("camii", "mosque"),
+    ("jinja", "temple"),
+    ("schloss", "palace"),
+    ("château", "castle"),
+    ("castillo", "castle"),
+    ("castello", "castle"),
+    ("castelo", "castle"),
+    ("kasteel", "castle"),
+    ("burg", "castle"),
+    ("palacio", "palace"),
+    ("palazzo", "palace"),
+    ("palácio", "palace"),
+    ("palais", "palace"),
+    ("saray", "palace"),
+    ("kulturpalast", "palace"),
+    ("ponte", "bridge"),
+    ("puente", "bridge"),
+    ("brücke", "bridge"),
+    ("brug", "bridge"),
+    ("köprü", "bridge"),
+    ("pont", "bridge"),
+    ("stadion", "stadium"),
+    ("stadio", "stadium"),
+    ("stade", "stadium"),
+    ("estadio", "stadium"),
+    ("museo", "museum"),
+    ("museu", "museum"),
+    ("musée", "museum"),
+    ("galleria", "museum"),
+    ("teatro", "museum"),
+    ("opéra", "opera"),
+    ("turm", "tower"),
+    ("torre", "tower"),
+    ("toren", "tower"),
+    ("tour", "tower"),
     ("tower", "tower"),
 ]
 
@@ -2075,7 +2226,7 @@ def procedural_features(region, rng):
     ]
     picks = rng.sample(
         cultural_palette or palette,
-        k=min(len(cultural_palette or palette), rng.randint(1, 2)),
+        k=min(len(cultural_palette or palette), rng.randint(2, 3)),
     )
     if rng.random() < 0.65:
         picks.append(rng.choice(["towers", "skyscraper"]))
@@ -2116,7 +2267,12 @@ def build_corpus():
         authored_row = authored[country["name"]]
         is_capital = city["name"] == country["capital"]
         rng = random.Random(f"{country['name']}:{city['name']}")
-        classified = landmark_features(landmarks.get(city["id"], []))
+        csv_picks = landmark_features(landmarks.get(city["id"], []))
+        curated_picks = list(CITY_LANDMARKS.get(city["id"], []))
+        classified = list(curated_picks)
+        for pick in csv_picks:
+            if pick not in classified and len(classified) < 3:
+                classified.append(pick)
         env = authored_row[2]
         if is_capital:
             # Hand-authored scenes stay primary; one extra real landmark may
@@ -2126,16 +2282,28 @@ def build_corpus():
             extras = [f for f in classified if f not in canonical]
             if extras and len(feature_names) < 4:
                 feature_names.append(extras[0])
-        elif classified:
-            # The city's real landmarks lead; a modern tower joins often because
-            # every corpus city is a major urban agglomeration.
-            feature_names = list(classified)
-            if rng.random() < 0.6 and len(feature_names) < 3:
-                feature_names.append(rng.choice(["towers", "skyscraper"]))
         else:
-            # Fallback for cities without classifiable landmarks: regional
-            # palette seeded per city.
-            feature_names = procedural_features(country["region"], rng)
+            # The city's real landmarks lead: curated icons first, then
+            # archetypes classified from landmarks.csv. Cultural filler keeps
+            # every scene to at least two forms, and a modern tower often joins
+            # because every corpus city is a major urban agglomeration.
+            if not classified:
+                feature_names = procedural_features(country["region"], rng)
+            else:
+                feature_names = list(classified)
+                while len(feature_names) < 2:
+                    palette = [
+                        f
+                        for f in REGION_FEATURES.get(country["region"], ["towers"])
+                        if f not in feature_names
+                    ]
+                    if not palette:
+                        break
+                    feature_names.append(rng.choice(palette))
+                if rng.random() < 0.6 and len(feature_names) < 3:
+                    modern = rng.choice(["towers", "skyscraper"])
+                    if modern not in feature_names:
+                        feature_names.append(modern)
         path = (
             Path(slugify(country["continent"]))
             / slugify(country["region"])

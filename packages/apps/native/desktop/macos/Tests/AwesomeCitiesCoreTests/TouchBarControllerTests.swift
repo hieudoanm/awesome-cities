@@ -27,12 +27,33 @@ final class TouchBarControllerTests: XCTestCase {
         let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .selectedCity)
         XCTAssertNotNil(item?.view)
         context.controller.render()
-        XCTAssertEqual(context.controller.testCityText, "London")
-        XCTAssertTrue(context.controller.testCityImagePresent)
+        XCTAssertEqual(context.controller.testCityCount, 1)
+        XCTAssertEqual(context.controller.testCityLabel(0), "London")
 
         context.selection.select(index: 2)
         context.controller.render()
-        XCTAssertEqual(context.controller.testCityText, "Tokyo")
+        XCTAssertEqual(context.controller.testCityCount, 1)
+        XCTAssertEqual(context.controller.testCityLabel(0), "Tokyo")
+    }
+
+    func testRenderAcceptsUpToThreeOrderedCities() {
+        let context = makeContext()
+        _ = context.controller.makeTouchBar()
+        context.controller.render(cities: Self.fixtureCities)
+        XCTAssertEqual(context.controller.testCityCount, 3)
+        XCTAssertEqual(context.controller.testCityLabel(0), "London")
+        XCTAssertEqual(context.controller.testCityLabel(1), "Paris")
+        XCTAssertEqual(context.controller.testCityLabel(2), "Tokyo")
+    }
+
+    func testRenderCapsBeyondThreeCities() {
+        let context = makeContext()
+        _ = context.controller.makeTouchBar()
+        let extra = City(
+            country: "X", capital: "Extra", file: "extra.png", environment: "plains"
+        )
+        context.controller.render(cities: Self.fixtureCities + [extra])
+        XCTAssertEqual(context.controller.testCityCount, 3)
     }
 
     func testUnknownIdentifierReturnsNil() {

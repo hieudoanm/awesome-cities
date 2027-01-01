@@ -218,6 +218,30 @@ final class CurrentCityBarViewTests: XCTestCase {
         )
     }
 
+    func testBarRendersMultipleSlotsInOrder() {
+        let view = CurrentCityBarView()
+        let image = NSImage(size: NSSize(width: 1, height: 1))
+        let cities = [
+            City(country: "US", capital: "New York", file: "nyc.png", environment: "urban",
+                 timezone: "America/New_York"),
+            CityPickerFilterTests.londonFixture,
+            City(country: "VN", capital: "Hanoi", file: "hanoi.png", environment: "river",
+                 timezone: "Asia/Ho_Chi_Minh"),
+        ]
+        view.render(
+            entries: cities.map {
+                CurrentCityBarView.Entry(city: $0, image: image, weather: nil)
+            }
+        )
+        XCTAssertEqual(view.testVisibleSlotCount, 3)
+        XCTAssertTrue(view.testSlotText(0).hasPrefix("New York · "))
+        XCTAssertTrue(view.testSlotText(1).hasPrefix("London · "))
+        XCTAssertTrue(view.testSlotText(2).hasPrefix("Hanoi · "))
+        // shrinking back to one entry hides the trailing slots
+        view.render(entries: [CurrentCityBarView.Entry(city: cities[0], image: image, weather: nil)])
+        XCTAssertEqual(view.testVisibleSlotCount, 1)
+    }
+
     func testBadgeTextOmitsTimeWhenTimezoneUnknown() {
         let city = City(
             country: "X", capital: "Nowhere", file: "nowhere.png", environment: "plains"

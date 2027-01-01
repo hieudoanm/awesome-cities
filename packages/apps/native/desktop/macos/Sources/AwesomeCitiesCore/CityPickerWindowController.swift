@@ -8,6 +8,7 @@ public final class CityPickerWindowController: NSWindowController {
     private static let cellIdentifier = NSUserInterfaceItemIdentifier("city-picker-cell")
 
     public var onSelectCity: ((Int) -> Void)?
+    public var pinnedCities: PinnedCities?
 
     private let cityStore: CityStore
     private let selection: CitySelectionController
@@ -213,7 +214,19 @@ extension CityPickerWindowController: NSTableViewDataSource, NSTableViewDelegate
         ) as? CityPickerTableCellView ?? CityPickerTableCellView.make(
             identifier: Self.cellIdentifier
         )
-        cell.render(city: city, image: cityStore.image(for: city))
+        if let pinnedCities {
+            cell.render(
+                city: city,
+                image: cityStore.image(for: city),
+                isPinned: pinnedCities.isPinned(city),
+                canPin: !pinnedCities.isFull
+            ) { [weak self, weak pinnedCities] in
+                pinnedCities?.toggle(city)
+                self?.reloadData()
+            }
+        } else {
+            cell.render(city: city, image: cityStore.image(for: city))
+        }
         return cell
     }
 

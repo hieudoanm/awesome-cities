@@ -1,15 +1,15 @@
 import AppKit
 
-/// The Touch Bar shows only what concerns the current city: a leading weather
-/// item and the selected city's skyline with its name. The persistent bottom
-/// bar follows the same single-city contract.
+/// The Touch Bar shows only what concerns the user's cities: a leading weather
+/// item and up to three pinned city skylines with their names, ordered
+/// west-to-east by timezone. With nothing pinned it falls back to the single
+/// selected city.
 @MainActor
 public final class TouchBarController: NSObject, NSTouchBarDelegate {
     private var cachedTouchBar: NSTouchBar?
     private let weatherIcon = NSImageView()
     private let weatherLabel = NSTextField(labelWithString: "")
-    private let cityImageView = NSImageView()
-    private let cityLabel = NSTextField(labelWithString: "")
+    private let cityRow = NSStackView()
     private let cityStore: CityStore
     private let selection: CitySelectionController
 
@@ -62,45 +62,65 @@ public final class TouchBarController: NSObject, NSTouchBarDelegate {
             return item
         }
         if identifier == .selectedCity {
-            cityImageView.imageScaling = .scaleAxesIndependently
-            cityImageView.widthAnchor.constraint(equalToConstant: 90).isActive = true
-            cityImageView.heightAnchor.constraint(equalToConstant: 30).isActive = true
-            cityLabel.font = .systemFont(ofSize: 12, weight: .medium)
-            cityLabel.textColor = .white
-            cityLabel.lineBreakMode = .byTruncatingTail
-            cityLabel.maximumNumberOfLines = 1
-            let stack = NSStackView(views: [cityImageView, cityLabel])
-            stack.orientation = .horizontal
-            stack.spacing = 8
-            stack.alignment = .centerY
-            stack.edgeInsets = NSEdgeInsets(top: 0, left: 8, bottom: 0, right: 10)
+            cityRow.orientation = .horizontal
+            cityRow.spacing = 12
+            cityRow.alignment = .centerY
+            cityRow.edgeInsets = NSEdgeInsets(top: 0, left: 8, bottom: 0, right: 10)
             let item = NSCustomTouchBarItem(identifier: identifier)
-            item.view = stack
+            item.view = cityRow
             return item
         }
         return nil
     }
 
-    /// Re-render the selected-city item from the current selection.
-    public func render() {
-        guard let city = selection.selectedCity else {
-            cityImageView.image = nil
-            cityLabel.stringValue = ""
-            return
-        }
-        if let image = cityStore.image(for: city) {
-            cityImageView.image = PixelArtRenderer.resizedCopy(
+    private static func citySubview(city: City, image: NSImage?) -> NSView {
+        let imageView = NSImageView()
+        imageView.imageScaling = .scaleAxesIndependently
+        imageView.translatesAutoresizingMaskIntoConstraints = false
+        imageView.widthAnchor.constraint(equalToConstant: 66).isActive = true
+        imageView.heightAnchor.constraint(equalToConstant: 22).isActive = true
+        if let image {
+            imageView.image = PixelArtRenderer.resizedCopy(
                 of: image,
-                size: NSSize(width: 90, height: 30)
+                size: NSSize(width: 66, height: 22)
             )
-        } else {
-            cityImageView.image = nil
         }
-        cityLabel.stringValue = city.capital
+        let label = NSTextField(labelWithString: city.capital)
+        label.font = .systemFont(ofSize: 11, weight: .medium)
+        label.textColor = .white
+        label.lineBreakMode = .byTruncatingTail
+        label.maximumNumberOfLines = 1
+        let stack = NSStackView(views: [imageView, label])
+        stack.orientation = .horizontal
+        stack.spacing = 6
+        stack.alignment = .centerY
+        return stack
+    }
+
+    /// Re-render the city row: up to three cities, already ordered by the
+    /// caller (pinned west-to-east, or the single selected city fallback).
+    public func render(cities: [City]? = nil) {
+        let resolved = cities ?? selection.selectedCity.map { [$0] } ?? []
+        for view in cityRow.arrangedSubviews {
+            cityRow.removeArrangedSubview(view)
+            view.removeFromSuperview()
+        }
+        for city in resolved.prefix(PinnedCities.maxCount) {
+            cityRow.addArrangedSubview(
+                Self.citySubview(city: city, image: cityStore.image(for: city))
+            )
+        }
     }
 
     /// Test seams — internal, exercised through @testable import.
     var testWeatherText: String { weatherLabel.stringValue }
-    var testCityText: String { cityLabel.stringValue }
-    var testCityImagePresent: Bool { cityImageView.image != nil }
+    var testCityCount: Int { cityRow.arrangedSubviews.count }
+    func testCityLabel(_ index: Int) -> String {
+        guard cityRow.arrangedSubviews.indices.contains(index),
+              let stack = cityRow.arrangedSubviews[index] as? NSStackView
+        else { return "" }
+        return stack.arrangedSubviews
+            .compactMap { ($0 as? NSTextField)?.stringValue }
+            .joined()
+    }
 }

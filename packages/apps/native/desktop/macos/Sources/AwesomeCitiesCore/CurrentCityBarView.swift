@@ -1,31 +1,37 @@
 import AppKit
 
-/// Single-city content for the persistent transparent bottom bar: the selected
-/// skyline at 1.5× size (270×90), bottom-aligned so it touches the Dock, with
-/// a pill badge directly above the artwork carrying the city name, the
-/// temperature, and the city's local time in its own IANA timezone. The clock
-/// ticks on a timer independent of selection or weather updates.
+/// Content for the persistent transparent bottom bar: up to three city slots
+/// in a centered horizontal row, ordered west-to-east by timezone — a small
+/// world clock sitting on the Dock. Each slot is the skyline at 1.5× size
+/// (270×90) bottom-aligned so it touches the Dock, with a pill badge directly
+/// above carrying the city name, the temperature, and the city's local time
+/// in its own IANA timezone. The clocks tick on a timer independent of
+/// selection or weather updates.
 @MainActor
 public final class CurrentCityBarView: NSView {
     static let imageSize = NSSize(width: 270, height: 90)
-    private static let horizontalPadding: CGFloat = 10
-    private static let verticalPadding: CGFloat = 4
 
-    private let imageView = NSImageView()
-    private let badgeLabel = NSTextField(labelWithString: "")
-    private let badge = NSView()
+    public struct Entry {
+        public let city: City
+        public let image: NSImage?
+        public let weather: WeatherCondition?
 
-    private var currentCity: City?
-    private var currentWeather: WeatherCondition?
+        public init(city: City, image: NSImage?, weather: WeatherCondition?) {
+            self.city = city
+            self.image = image
+            self.weather = weather
+        }
+    }
+
+    private let row = NSStackView()
+    private let slots = (0 ..< PinnedCities.maxCount).map { _ in CitySlot() }
     private var clock: Timer?
-    private static var formatters: [String: DateFormatter] = [:]
 
     public init() {
         super.init(frame: NSRect(x: 0, y: 0, width: 1200, height: BottomBarWindow.barHeight))
-        configureImageView()
-        configureBadge()
+        configureRow()
         clock = Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { [weak self] _ in
-            Task { @MainActor in self?.updateBadgeText() }
+            Task { @MainActor in self?.tickClocks() }
         }
     }
 
@@ -34,25 +40,27 @@ public final class CurrentCityBarView: NSView {
         fatalError("init(coder:) is not supported")
     }
 
-    public func render(
-        city: City?,
-        image: NSImage?,
-        weather: WeatherCondition? = nil
-    ) {
-        currentCity = city
-        if weather != nil { currentWeather = weather }
-        if city == nil { currentWeather = nil }
-        guard let city else {
-            imageView.image = nil
-            badgeLabel.stringValue = ""
-            badge.isHidden = true
-            return
+    /// Entries arrive already ordered (west-to-east by the pinned ordering).
+    public func render(entries: [Entry]) {
+        for (index, slot) in slots.enumerated() {
+            if entries.indices.contains(index) {
+                let entry = entries[index]
+                slot.render(city: entry.city, image: entry.image, weather: entry.weather)
+                slot.isHidden = false
+            } else {
+                slot.render(city: nil, image: nil, weather: nil)
+                slot.isHidden = true
+            }
         }
-        imageView.image = image.map {
-            PixelArtRenderer.resizedCopy(of: $0, size: Self.imageSize)
+    }
+
+    /// Single-city convenience — the unpinned fallback presentation.
+    public func render(city: City?, image: NSImage?, weather: WeatherCondition? = nil) {
+        if let city {
+            render(entries: [Entry(city: city, image: image, weather: weather)])
+        } else {
+            render(entries: [])
         }
-        badge.isHidden = false
-        updateBadgeText()
     }
 
     /// Badge composition, pure for tests: name, temperature, local hh:mm.
@@ -90,10 +98,82 @@ public final class CurrentCityBarView: NSView {
         return formatter.string(from: now)
     }
 
-    private func updateBadgeText() {
-        guard let currentCity else { return }
-        badgeLabel.stringValue = Self.badgeText(
-            city: currentCity, weather: currentWeather, now: Date()
+    private static var formatters: [String: DateFormatter] = [:]
+
+    private func tickClocks() {
+        for slot in slots where !slot.isHidden {
+            slot.updateClock()
+        }
+    }
+
+    private func configureRow() {
+        row.orientation = .horizontal
+        row.spacing = 28
+        row.alignment = .bottom
+        row.translatesAutoresizingMaskIntoConstraints = false
+        for slot in slots {
+            row.addArrangedSubview(slot)
+        }
+        addSubview(row)
+        NSLayoutConstraint.activate([
+            row.centerXAnchor.constraint(equalTo: centerXAnchor),
+            row.bottomAnchor.constraint(equalTo: bottomAnchor),
+        ])
+    }
+
+    /// Test seams — internal, exercised through @testable import.
+    var testCityText: String { slots.first?.testBadgeText ?? "" }
+    var testImagePresent: Bool { slots.first?.testImagePresent ?? false }
+    var testBadgeHidden: Bool { slots.first?.testBadgeIsHidden ?? true }
+    var testVisibleSlotCount: Int { slots.filter { !$0.isHidden }.count }
+    func testSlotText(_ index: Int) -> String { slots[index].testBadgeText }
+}
+
+/// One skyline-and-badge unit of the bottom bar world clock.
+@MainActor
+final class CitySlot: NSView {
+    private static let horizontalPadding: CGFloat = 10
+    private static let verticalPadding: CGFloat = 4
+
+    private let imageView = NSImageView()
+    private let badgeLabel = NSTextField(labelWithString: "")
+    private let badge = NSView()
+    private var city: City?
+    private var weather: WeatherCondition?
+
+    override init(frame: NSRect) {
+        super.init(frame: frame)
+        configureImageView()
+        configureBadge()
+    }
+
+    @available(*, unavailable)
+    required init?(coder _: NSCoder) {
+        fatalError("init(coder:) is not supported")
+    }
+
+    func render(city: City?, image: NSImage?, weather: WeatherCondition?) {
+        self.city = city
+        self.weather = weather
+        guard let city else {
+            imageView.image = nil
+            badgeLabel.stringValue = ""
+            badge.isHidden = true
+            return
+        }
+        imageView.image = image.map {
+            PixelArtRenderer.resizedCopy(of: $0, size: CurrentCityBarView.imageSize)
+        }
+        badge.isHidden = false
+        badgeLabel.stringValue = CurrentCityBarView.badgeText(
+            city: city, weather: weather, now: Date()
+        )
+    }
+
+    func updateClock() {
+        guard let city else { return }
+        badgeLabel.stringValue = CurrentCityBarView.badgeText(
+            city: city, weather: weather, now: Date()
         )
     }
 
@@ -104,8 +184,13 @@ public final class CurrentCityBarView: NSView {
         NSLayoutConstraint.activate([
             imageView.centerXAnchor.constraint(equalTo: centerXAnchor),
             imageView.bottomAnchor.constraint(equalTo: bottomAnchor),
-            imageView.widthAnchor.constraint(equalToConstant: Self.imageSize.width),
-            imageView.heightAnchor.constraint(equalToConstant: Self.imageSize.height),
+            imageView.widthAnchor.constraint(
+                equalToConstant: CurrentCityBarView.imageSize.width
+            ),
+            imageView.heightAnchor.constraint(
+                equalToConstant: CurrentCityBarView.imageSize.height
+            ),
+            imageView.topAnchor.constraint(equalTo: topAnchor, constant: 20),
         ])
     }
 
@@ -145,8 +230,7 @@ public final class CurrentCityBarView: NSView {
         badge.isHidden = true
     }
 
-    /// Test seams — internal, exercised through @testable import.
-    var testCityText: String { badgeLabel.stringValue }
+    var testBadgeText: String { badgeLabel.stringValue }
     var testImagePresent: Bool { imageView.image != nil }
-    var testBadgeHidden: Bool { badge.isHidden }
+    var testBadgeIsHidden: Bool { badge.isHidden }
 }
