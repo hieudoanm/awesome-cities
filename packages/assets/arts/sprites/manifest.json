@@ -11315,28 +11315,28 @@
           "barcelona": {
             "barcelona-cathedral": {
               "file": "landmarks/europe/southern-europe/spain/barcelona/barcelona-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 30
             },
             "camp-nou": {
               "file": "landmarks/europe/southern-europe/spain/barcelona/camp-nou.png",
-              "width": 44,
-              "height": 27
+              "width": 29,
+              "height": 12
             },
             "montjuic-castle": {
               "file": "landmarks/europe/southern-europe/spain/barcelona/montjuic-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 29,
+              "height": 16
             },
             "sagrada-familia": {
               "file": "landmarks/europe/southern-europe/spain/barcelona/sagrada-familia.png",
-              "width": 37,
-              "height": 34
+              "width": 21,
+              "height": 35
             },
             "torre-glories": {
               "file": "landmarks/europe/southern-europe/spain/barcelona/torre-glories.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 29
             }
           },
           "madrid": {
