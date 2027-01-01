@@ -7814,30 +7814,30 @@
             }
           },
           "bengaluru": {
-            "bangalore-fort": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-fort.png",
-              "width": 39,
-              "height": 17
-            },
             "bangalore-palace": {
               "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-palace.png",
-              "width": 41,
+              "width": 35,
               "height": 28
-            },
-            "bull-temple-bangalore": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/bull-temple-bangalore.png",
-              "width": 31,
-              "height": 27
-            },
-            "kanteerava-stadium": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/kanteerava-stadium.png",
-              "width": 29,
-              "height": 16
             },
             "vidhana-soudha": {
               "file": "landmarks/asia/southern-asia/india/bengaluru/vidhana-soudha.png",
               "width": 31,
+              "height": 34
+            },
+            "bull-temple-bangalore": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/bull-temple-bangalore.png",
+              "width": 27,
+              "height": 32
+            },
+            "bangalore-fort": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-fort.png",
+              "width": 39,
               "height": 16
+            },
+            "kanteerava-stadium": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/kanteerava-stadium.png",
+              "width": 31,
+              "height": 19
             }
           },
           "bhopal": {
