@@ -87,6 +87,10 @@ jobs:
         run: |
           app="packages/apps/native/desktop/macos/build/AwesomeCities.app"
           test -x "$app/Contents/MacOS/AwesomeCities"
+          archs=$(lipo -archs "$app/Contents/MacOS/AwesomeCities")
+          echo "binary architectures: $archs"
+          echo "$archs" | grep -q x86_64
+          echo "$archs" | grep -q arm64
           test -f "$app/Contents/Resources/countries.csv"
           test -f "$app/Contents/Resources/cities.csv"
           test -f "$app/Contents/Resources/provinces_states.csv"

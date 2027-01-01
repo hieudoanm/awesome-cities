@@ -18,7 +18,7 @@ DMG_STAGING := $(DIST_DIR)/dmg-staging
 .PHONY: build run clean art check test package zip dmg
 
 build: check
-	swift build -c release
+	swift build -c release --arch arm64 --arch x86_64
 	rm -rf "$(APP)"
 	mkdir -p "$(APP)/Contents/MacOS" "$(RESOURCES)/cities" "$(RESOURCES)/sprites"
 	cp ".build/release/$(APP_NAME)" "$(APP)/Contents/MacOS/$(APP_NAME)"
