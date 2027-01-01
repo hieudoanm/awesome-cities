@@ -288,7 +288,9 @@ def main():
             rows.append((100 + rank, title))
         city_written = 0
         for _rank, title in rows:
-            if city_written >= 5 and title not in CURATED_TITLES.get(city_id, []):
+            # exactly five sprites per city, hard cap: curated titles lead,
+            # csv rows fill — nothing may push a city past five
+            if city_written >= 5:
                 break
             slug = slugify_title(title)
             if not slug or slug in emitted:
@@ -322,9 +324,10 @@ def main():
             written += 1
             city_written += 1
 
-        # curated bespoke sprites always export, csv coverage or not
+        # curated bespoke sprites export when csv coverage misses them —
+        # still under the hard five-sprite cap
         for slug, draw in bespoke.items():
-            if slug in emitted:
+            if slug in emitted or city_written >= 5:
                 continue
             canvas = gen.Canvas()
             draw(canvas, gen.W // 2, gen.BASE_Y)

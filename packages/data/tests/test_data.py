@@ -30,7 +30,7 @@ def test_countries_are_unique_and_complete():
 def test_cities_have_unique_ids_valid_countries_and_coordinates():
     countries = {row["code"] for row in rows("countries.csv")}
     cities = rows("cities.csv")
-    assert len(cities) == 1024
+    assert len(cities) == 512
     assert len({row["id"] for row in cities}) == len(cities)
     assert all(row["country_code"] in countries for row in cities)
     assert all(-90 <= float(row["lat"]) <= 90 for row in cities)

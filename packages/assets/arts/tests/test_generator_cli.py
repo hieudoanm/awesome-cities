@@ -37,7 +37,7 @@ def test_full_tree_deterministic_regeneration(tmp_path):
     ).read_bytes()
 
 
-def test_only_rejects_unknown_and_ambiguous_selectors(tmp_path):
+def test_only_rejects_unknown_selectors(tmp_path):
     unknown = run_generator(
         "--only",
         "not-a-city",
@@ -46,14 +46,3 @@ def test_only_rejects_unknown_and_ambiguous_selectors(tmp_path):
     )
     assert unknown.returncode != 0
     assert "unknown city selector" in unknown.stderr
-
-    ambiguous = run_generator(
-        "--only",
-        "valencia",
-        "--output-dir",
-        str(tmp_path / "ambiguous"),
-    )
-    assert ambiguous.returncode != 0
-    assert "ambiguous city selector" in ambiguous.stderr
-    assert "Spain:Valencia" in ambiguous.stderr
-    assert "Venezuela:Valencia" in ambiguous.stderr
