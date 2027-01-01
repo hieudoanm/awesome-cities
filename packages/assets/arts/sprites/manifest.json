@@ -9037,20 +9037,10 @@
             }
           },
           "peshawar": {
-            "arbab-niaz-stadium": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/arbab-niaz-stadium.png",
-              "width": 25,
-              "height": 11
-            },
             "bala-hissar-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/bala-hissar-fort.png",
               "width": 20,
               "height": 12
-            },
-            "islamia-college-peshawar": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
-              "width": 19,
-              "height": 13
             },
             "mahabat-khan-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/mahabat-khan-mosque.png",
@@ -9061,6 +9051,21 @@
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/peshawar-museum.png",
               "width": 17,
               "height": 9
+            },
+            "islamia-college-peshawar": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
+              "width": 19,
+              "height": 13
+            },
+            "arbab-niaz-stadium": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/arbab-niaz-stadium.png",
+              "width": 25,
+              "height": 11
+            },
+            "cunningham-clock-tower-peshawar": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/cunningham-clock-tower-peshawar.png",
+              "width": 5,
+              "height": 17
             }
           },
           "quetta": {
@@ -14560,7 +14565,7 @@
   },
   "counts": {
     "props": 51,
-    "landmarks": 2560,
+    "landmarks": 2561,
     "cities": 512
   }
 }

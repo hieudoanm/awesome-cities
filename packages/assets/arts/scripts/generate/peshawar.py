@@ -130,9 +130,10 @@ def draw_cunningham_clock(c, x, base):
 
 
 LANDMARKS = [
-    ("bala-hissar-fort", draw_bala_hissar, 20),
-    ("mahabat-khan-mosque", draw_mahabat_khan, 56),
-    ("peshawar-museum", draw_peshawar_museum, 94),
-    ("islamia-college-peshawar", draw_islamia_college, 130),
-    ("arbab-niaz-stadium", draw_arbab_niaz, 162),
+    ("bala-hissar-fort", draw_bala_hissar, 15),
+    ("mahabat-khan-mosque", draw_mahabat_khan, 45),
+    ("peshawar-museum", draw_peshawar_museum, 75),
+    ("islamia-college-peshawar", draw_islamia_college, 105),
+    ("arbab-niaz-stadium", draw_arbab_niaz, 135),
+    ("cunningham-clock-tower-peshawar", draw_cunningham_clock, 165),
 ]
