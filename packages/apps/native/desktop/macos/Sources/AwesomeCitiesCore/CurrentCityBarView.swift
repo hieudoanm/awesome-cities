@@ -1,9 +1,11 @@
 import AppKit
 
-/// Content for the persistent transparent bottom bar: up to three city slots
-/// in a centered horizontal row, ordered west-to-east by timezone — a small
-/// world clock sitting on the Dock. Each slot is the skyline at 1.5× size
-/// (270×90) bottom-aligned so it touches the Dock, with a pill badge directly
+/// Content for the persistent transparent bottom bar: three city slots in a
+/// centered horizontal row, ordered west-to-east by timezone — a small world
+/// clock sitting on the Dock. Every slot is always visible: filled slots show
+/// the skyline at 1.5× size (270×90) bottom-aligned so it touches the Dock,
+/// empty slots show a dashed "+" placeholder that opens the city picker when
+/// clicked. Filled slots carry a pill badge directly
 /// above — overlapping the artwork's transparent sky slightly so it never
 /// clips the window edge — carrying the city name, the temperature, and the
 /// city's local time
@@ -43,18 +45,22 @@ public final class CurrentCityBarView: NSView {
     }
 
     /// Entries arrive already ordered (west-to-east by the pinned ordering).
+    /// All slots stay visible: trailing empty ones become clickable "+"
+    /// placeholders so the three-slot world clock is discoverable.
     public func render(entries: [Entry]) {
         for (index, slot) in slots.enumerated() {
             if entries.indices.contains(index) {
                 let entry = entries[index]
                 slot.render(city: entry.city, image: entry.image, weather: entry.weather)
-                slot.isHidden = false
             } else {
                 slot.render(city: nil, image: nil, weather: nil)
-                slot.isHidden = true
             }
+            slot.isHidden = false
         }
     }
+
+    /// Invoked when an empty "+" slot is clicked — the app opens the picker.
+    public var onAddCity: (() -> Void)?
 
     /// Single-city convenience — the unpinned fallback presentation.
     public func render(city: City?, image: NSImage?, weather: WeatherCondition? = nil) {
@@ -114,6 +120,7 @@ public final class CurrentCityBarView: NSView {
         row.alignment = .bottom
         row.translatesAutoresizingMaskIntoConstraints = false
         for slot in slots {
+            slot.onAddCity = { [weak self] in self?.onAddCity?() }
             row.addArrangedSubview(slot)
         }
         addSubview(row)
@@ -127,8 +134,17 @@ public final class CurrentCityBarView: NSView {
     var testCityText: String { slots.first?.testBadgeText ?? "" }
     var testImagePresent: Bool { slots.first?.testImagePresent ?? false }
     var testBadgeHidden: Bool { slots.first?.testBadgeIsHidden ?? true }
+    var testFilledSlotCount: Int { slots.filter { $0.testHasCity }.count }
     var testVisibleSlotCount: Int { slots.filter { !$0.isHidden }.count }
     func testSlotText(_ index: Int) -> String { slots[index].testBadgeText }
+    func testClickSlotPlaceholder(_ index: Int) { slots[index].testClickPlaceholder() }
+}
+
+/// Button that accepts the first click even inside a non-activating panel,
+/// so the empty-slot "+" affordance works with a single click.
+@MainActor
+final class FirstMouseButton: NSButton {
+    override func acceptsFirstMouse(for _: NSEvent?) -> Bool { true }
 }
 
 /// One skyline-and-badge unit of the bottom bar world clock.
@@ -140,13 +156,17 @@ final class CitySlot: NSView {
     private let imageView = NSImageView()
     private let badgeLabel = NSTextField(labelWithString: "")
     private let badge = NSView()
+    private let placeholder = FirstMouseButton(frame: .zero)
     private var city: City?
     private var weather: WeatherCondition?
+
+    var onAddCity: (() -> Void)?
 
     override init(frame: NSRect) {
         super.init(frame: frame)
         configureImageView()
         configureBadge()
+        configurePlaceholder()
     }
 
     @available(*, unavailable)
@@ -161,8 +181,10 @@ final class CitySlot: NSView {
             imageView.image = nil
             badgeLabel.stringValue = ""
             badge.isHidden = true
+            placeholder.isHidden = false
             return
         }
+        placeholder.isHidden = true
         imageView.image = image.map {
             PixelArtRenderer.resizedCopy(of: $0, size: CurrentCityBarView.imageSize)
         }
@@ -233,7 +255,39 @@ final class CitySlot: NSView {
         badge.isHidden = true
     }
 
+    private func configurePlaceholder() {
+        placeholder.title = "+"
+        placeholder.isBordered = false
+        placeholder.font = .systemFont(ofSize: 30, weight: .ultraLight)
+        placeholder.contentTintColor = NSColor.white.withAlphaComponent(0.75)
+        placeholder.wantsLayer = true
+        placeholder.layer?.cornerRadius = 8
+        placeholder.layer?.borderWidth = 1
+        placeholder.layer?.borderColor = NSColor.white.withAlphaComponent(0.35).cgColor
+        placeholder.target = self
+        placeholder.action = #selector(addCityClicked)
+        placeholder.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(placeholder)
+        NSLayoutConstraint.activate([
+            placeholder.centerXAnchor.constraint(equalTo: centerXAnchor),
+            placeholder.bottomAnchor.constraint(equalTo: bottomAnchor),
+            placeholder.widthAnchor.constraint(
+                equalToConstant: CurrentCityBarView.imageSize.width
+            ),
+            placeholder.heightAnchor.constraint(
+                equalToConstant: CurrentCityBarView.imageSize.height - 18
+            ),
+        ])
+    }
+
+    @objc private func addCityClicked() {
+        onAddCity?()
+    }
+
     var testBadgeText: String { badgeLabel.stringValue }
     var testImagePresent: Bool { imageView.image != nil }
     var testBadgeIsHidden: Bool { badge.isHidden }
+    var testHasCity: Bool { city != nil }
+    var testPlaceholderHidden: Bool { placeholder.isHidden }
+    func testClickPlaceholder() { addCityClicked() }
 }

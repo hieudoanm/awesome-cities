@@ -19,12 +19,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let weatherIconView = NSImageView()
     private let currentCityBar = CurrentCityBarView()
     private lazy var pinnedCities = PinnedCities()
+    /// Set when the picker was opened from an empty "+" dock slot: the next
+    /// row selection pins the city into the rack instead of only selecting it.
+    private var pinNextSelection = false
     private var bottomBarWindow: BottomBarWindow?
     private var weatherTask: Task<Void, Never>?
     private var statusItem: NSStatusItem?
     private var currentWeather: WeatherCondition?
     private var weatherByCity: [String: WeatherCondition] = [:]
     private let chooseCityButton = NSButton(title: "Choose City…", target: nil, action: nil)
+    private let pinCityButton = NSButton(title: "Pin to Dock", target: nil, action: nil)
     private lazy var cityPickerController = CityPickerWindowController(
         cityStore: cityStore,
         selection: selection
@@ -70,13 +74,27 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         cityPickerController.onSelectCity = { [weak self] index in
-            self?.selection.select(index: index)
+            guard let self else { return }
+            selection.select(index: index)
+            if pinNextSelection {
+                pinNextSelection = false
+                if let city = selection.selectedCity, !pinnedCities.isPinned(city) {
+                    pinnedCities.toggle(city)
+                }
+            }
         }
         cityPickerController.pinnedCities = pinnedCities
         pinnedCities.onChange = { [weak self] in
             self?.render()
         }
         installBottomBar()
+        currentCityBar.onAddCity = { [weak self] in
+            guard let self else { return }
+            NSApp.setActivationPolicy(.regular)
+            window?.makeKeyAndOrderFront(nil)
+            showCityPicker()
+            pinNextSelection = true
+        }
 
         installKeyboardMonitor()
         observeWindowClose(mainWindow)
@@ -160,7 +178,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         chooseCityButton.target = self
         chooseCityButton.action = #selector(showCityPicker)
         chooseCityButton.widthAnchor.constraint(equalToConstant: 190).isActive = true
-        let pickerRow = NSStackView(views: [chooseCityButton])
+        pinCityButton.target = self
+        pinCityButton.action = #selector(togglePinCurrentCity)
+        let pickerRow = NSStackView(views: [chooseCityButton, pinCityButton])
         pickerRow.orientation = .horizontal
         pickerRow.spacing = 10
 
@@ -226,6 +246,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             cityNameLabel.stringValue = ""
         }
         touchBarController.render(cities: displayCities)
+        syncPinButton()
         renderCityBar()
         refreshWeather()
     }
@@ -364,7 +385,32 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.mainMenu = mainMenu
     }
 
+    @objc private func togglePinCurrentCity() {
+        guard let city = selection.selectedCity else { return }
+        pinnedCities.toggle(city)
+    }
+
+    private func syncPinButton() {
+        guard let city = selection.selectedCity else {
+            pinCityButton.title = "Pin to Dock"
+            pinCityButton.isEnabled = false
+            return
+        }
+        let pinned = pinnedCities.isPinned(city)
+        if pinned {
+            pinCityButton.title = "Unpin from Dock"
+            pinCityButton.isEnabled = true
+        } else if pinnedCities.isFull {
+            pinCityButton.title = "Dock Full (3/3)"
+            pinCityButton.isEnabled = false
+        } else {
+            pinCityButton.title = "Pin to Dock"
+            pinCityButton.isEnabled = true
+        }
+    }
+
     @objc private func showCityPicker() {
+        pinNextSelection = false
         cityPickerController.show()
         NSApp.activate(ignoringOtherApps: true)
     }

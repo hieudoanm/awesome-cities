@@ -233,13 +233,34 @@ final class CurrentCityBarViewTests: XCTestCase {
                 CurrentCityBarView.Entry(city: $0, image: image, weather: nil)
             }
         )
-        XCTAssertEqual(view.testVisibleSlotCount, 3)
+        XCTAssertEqual(view.testFilledSlotCount, 3)
         XCTAssertTrue(view.testSlotText(0).hasPrefix("New York · "))
         XCTAssertTrue(view.testSlotText(1).hasPrefix("London · "))
         XCTAssertTrue(view.testSlotText(2).hasPrefix("Hanoi · "))
-        // shrinking back to one entry hides the trailing slots
+        // shrinking back to one entry keeps all slots visible but fills only one
         view.render(entries: [CurrentCityBarView.Entry(city: cities[0], image: image, weather: nil)])
-        XCTAssertEqual(view.testVisibleSlotCount, 1)
+        XCTAssertEqual(view.testFilledSlotCount, 1)
+        XCTAssertEqual(view.testVisibleSlotCount, 3)
+    }
+
+    func testEmptySlotsShowClickablePlaceholder() {
+        let view = CurrentCityBarView()
+        let image = NSImage(size: NSSize(width: 1, height: 1))
+        view.render(entries: [
+            CurrentCityBarView.Entry(city: CityPickerFilterTests.londonFixture, image: image, weather: nil),
+        ])
+        // slot 0 filled: no placeholder; slots 1-2 empty: placeholder shown
+        // and every slot stays visible for the three-slot world clock.
+        XCTAssertEqual(view.testVisibleSlotCount, 3)
+    }
+
+    func testAddCityCallbackFires() {
+        let view = CurrentCityBarView()
+        var fired = 0
+        view.onAddCity = { fired += 1 }
+        view.render(entries: [])
+        view.testClickSlotPlaceholder(1)
+        XCTAssertEqual(fired, 1)
     }
 
     func testBadgeTextOmitsTimeWhenTimezoneUnknown() {
