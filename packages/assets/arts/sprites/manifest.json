@@ -7760,30 +7760,30 @@
         },
         "india": {
           "agra": {
+            "taj-mahal": {
+              "file": "landmarks/asia/southern-asia/india/agra/taj-mahal.png",
+              "width": 33,
+              "height": 36
+            },
             "agra-fort": {
               "file": "landmarks/asia/southern-asia/india/agra/agra-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 33,
+              "height": 20
             },
             "itimad-ud-daulah-tomb": {
               "file": "landmarks/asia/southern-asia/india/agra/itimad-ud-daulah-tomb.png",
-              "width": 11,
-              "height": 32
-            },
-            "jama-masjid-agra": {
-              "file": "landmarks/asia/southern-asia/india/agra/jama-masjid-agra.png",
-              "width": 37,
-              "height": 32
+              "width": 29,
+              "height": 26
             },
             "mehtab-bagh-pavilion": {
               "file": "landmarks/asia/southern-asia/india/agra/mehtab-bagh-pavilion.png",
-              "width": 27,
-              "height": 37
-            },
-            "taj-mahal": {
-              "file": "landmarks/asia/southern-asia/india/agra/taj-mahal.png",
-              "width": 29,
+              "width": 33,
               "height": 26
+            },
+            "jama-masjid-agra": {
+              "file": "landmarks/asia/southern-asia/india/agra/jama-masjid-agra.png",
+              "width": 35,
+              "height": 33
             }
           },
           "ahmedabad": {
