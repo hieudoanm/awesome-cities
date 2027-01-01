@@ -11431,28 +11431,28 @@
           "brussels": {
             "atomium": {
               "file": "landmarks/europe/western-europe/belgium/brussels/atomium.png",
-              "width": 29,
-              "height": 38
+              "width": 23,
+              "height": 27
             },
             "brussels-town-hall": {
               "file": "landmarks/europe/western-europe/belgium/brussels/brussels-town-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 21,
+              "height": 36
             },
             "cinquantenaire": {
               "file": "landmarks/europe/western-europe/belgium/brussels/cinquantenaire.png",
-              "width": 25,
-              "height": 22
+              "width": 29,
+              "height": 21
             },
             "royal-palace-of-brussels": {
               "file": "landmarks/europe/western-europe/belgium/brussels/royal-palace-of-brussels.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 15
             },
             "st-michael-and-st-gudula-cathedral": {
               "file": "landmarks/europe/western-europe/belgium/brussels/st-michael-and-st-gudula-cathedral.png",
               "width": 25,
-              "height": 34
+              "height": 28
             }
           }
         },
