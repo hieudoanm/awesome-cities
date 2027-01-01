@@ -7949,30 +7949,30 @@
             }
           },
           "faridabad": {
-            "faridabad-stadium": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/faridabad-stadium.png",
+            "surajkund": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/surajkund.png",
+              "width": 31,
+              "height": 21
+            },
+            "raja-nahar-singh-palace": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/raja-nahar-singh-palace.png",
+              "width": 35,
+              "height": 27
+            },
+            "baba-farid-tomb": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/baba-farid-tomb.png",
+              "width": 29,
+              "height": 25
+            },
+            "nahar-singh-cricket-stadium": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/nahar-singh-cricket-stadium.png",
               "width": 31,
               "height": 18
             },
-            "faridabad-central-mosque": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/faridabad-central-mosque.png",
-              "width": 33,
-              "height": 30
-            },
-            "faridabad-temple": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/faridabad-temple.png",
-              "width": 23,
-              "height": 30
-            },
-            "faridabad-church": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/faridabad-church.png",
-              "width": 23,
-              "height": 31
-            },
-            "faridabad-museum": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/faridabad-museum.png",
-              "width": 29,
-              "height": 18
+            "anangpur-dam": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/anangpur-dam.png",
+              "width": 35,
+              "height": 11
             }
           },
           "hyderabad": {
