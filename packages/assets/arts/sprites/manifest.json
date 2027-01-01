@@ -3967,28 +3967,28 @@
           "jieyang": {
             "former-residence-of-ding-richang": {
               "file": "landmarks/asia/east-asia/china/jieyang/former-residence-of-ding-richang.png",
-              "width": 27,
-              "height": 15
+              "height": 17,
+              "width": 33
             },
             "jieyang-city-god-temple": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-city-god-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 16,
+              "width": 31
             },
             "jieyang-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-confucian-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 33
             },
             "jieyang-tower": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-tower.png",
-              "width": 15,
-              "height": 35
+              "height": 35,
+              "width": 25
             },
             "jinxian-gate": {
               "file": "landmarks/asia/east-asia/china/jieyang/jinxian-gate.png",
-              "width": 31,
-              "height": 21
+              "height": 26,
+              "width": 25
             }
           },
           "jilin": {
