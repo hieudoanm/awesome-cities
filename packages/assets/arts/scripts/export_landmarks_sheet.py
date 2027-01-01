@@ -72,7 +72,9 @@ def read_png(path):
 def encode_png(pixels, width, height):
     def chunk(tag, payload):
         body = tag + payload
-        return struct.pack(">I", len(payload)) + body + struct.pack(">I", zlib.crc32(body))
+        return (
+            struct.pack(">I", len(payload)) + body + struct.pack(">I", zlib.crc32(body))
+        )
 
     stride = width * 4
     raw = bytearray()
@@ -104,10 +106,7 @@ def doubled_rows(pixels, width, height):
 
 
 def main():
-    pngs = sorted(
-        p
-        for p in SPRITES.glob("landmarks/*/*/*/*/*.png")
-    )
+    pngs = sorted(p for p in SPRITES.glob("landmarks/*/*/*/*/*.png"))
     if not pngs:
         print("no landmark sprites found", file=sys.stderr)
         return 1
@@ -135,9 +134,7 @@ def main():
                 sheet[di : di + stride] = big
 
     OUT.write_bytes(encode_png(sheet, width, height))
-    print(
-        f"landmarks sheet: {len(loaded)} sprites, {width}x{height} -> {OUT}"
-    )
+    print(f"landmarks sheet: {len(loaded)} sprites, {width}x{height} -> {OUT}")
     return 0
 
 
