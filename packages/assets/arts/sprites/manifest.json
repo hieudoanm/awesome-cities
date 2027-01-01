@@ -7841,30 +7841,30 @@
             }
           },
           "bhopal": {
-            "bhimbetka-monument": {
-              "file": "landmarks/asia/southern-asia/india/bhopal/bhimbetka-monument.png",
-              "width": 11,
-              "height": 32
-            },
-            "bhopal-lake-bridge": {
-              "file": "landmarks/asia/southern-asia/india/bhopal/bhopal-lake-bridge.png",
-              "width": 41,
-              "height": 21
+            "taj-ul-masajid": {
+              "file": "landmarks/asia/southern-asia/india/bhopal/taj-ul-masajid.png",
+              "width": 37,
+              "height": 41
             },
             "sanchi-stupa": {
               "file": "landmarks/asia/southern-asia/india/bhopal/sanchi-stupa.png",
               "width": 29,
-              "height": 26
-            },
-            "taj-ul-masajid": {
-              "file": "landmarks/asia/southern-asia/india/bhopal/taj-ul-masajid.png",
-              "width": 37,
               "height": 32
+            },
+            "bhimbetka-monument": {
+              "file": "landmarks/asia/southern-asia/india/bhopal/bhimbetka-monument.png",
+              "width": 33,
+              "height": 20
+            },
+            "bhopal-lake-bridge": {
+              "file": "landmarks/asia/southern-asia/india/bhopal/bhopal-lake-bridge.png",
+              "width": 35,
+              "height": 17
             },
             "tatya-tope-stadium": {
               "file": "landmarks/asia/southern-asia/india/bhopal/tatya-tope-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 13
             }
           },
           "chennai": {
