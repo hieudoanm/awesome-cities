@@ -12931,27 +12931,27 @@
             "flushing-meadows-stadium": {
               "file": "landmarks/north-america/northern-america/united-states/queens/flushing-meadows-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 17
             },
             "queens-borough-hall": {
               "file": "landmarks/north-america/northern-america/united-states/queens/queens-borough-hall.png",
-              "width": 29,
-              "height": 35
-            },
-            "queens-museum": {
-              "file": "landmarks/north-america/northern-america/united-states/queens/queens-museum.png",
               "width": 27,
               "height": 15
             },
+            "queens-museum": {
+              "file": "landmarks/north-america/northern-america/united-states/queens/queens-museum.png",
+              "width": 31,
+              "height": 11
+            },
             "queensboro-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/queens/queensboro-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 13
             },
             "triborough-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/queens/triborough-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 17
             }
           },
           "san-antonio": {
