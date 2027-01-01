@@ -7568,27 +7568,27 @@
             "abdul-rahman-mosque": {
               "file": "landmarks/asia/southern-asia/afghanistan/kabul/abdul-rahman-mosque.png",
               "width": 37,
-              "height": 32
+              "height": 33
             },
             "darul-aman-palace": {
               "file": "landmarks/asia/southern-asia/afghanistan/kabul/darul-aman-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 37,
+              "height": 29
             },
             "ghazi-stadium": {
               "file": "landmarks/asia/southern-asia/afghanistan/kabul/ghazi-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 24
             },
             "kabul-museum": {
               "file": "landmarks/asia/southern-asia/afghanistan/kabul/kabul-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 35,
+              "height": 18
             },
             "shah-do-shamshira-mosque": {
               "file": "landmarks/asia/southern-asia/afghanistan/kabul/shah-do-shamshira-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 30
             }
           }
         },
