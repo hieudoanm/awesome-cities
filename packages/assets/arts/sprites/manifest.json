@@ -8931,28 +8931,28 @@
           "islamabad": {
             "faisal-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/faisal-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 39
             },
             "jinnah-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/jinnah-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 14
             },
             "lok-virsa-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/lok-virsa-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 33,
+              "height": 16
             },
             "margalla-hills-pavilion": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/margalla-hills-pavilion.png",
-              "width": 27,
-              "height": 37
+              "width": 34,
+              "height": 20
             },
             "pakistan-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/islamabad/pakistan-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 33,
+              "height": 35
             }
           },
           "karachi": {
