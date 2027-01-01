@@ -7314,28 +7314,28 @@
           "singapore": {
             "marina-bay-sands": {
               "file": "landmarks/asia/southeast-asia/singapore/singapore/marina-bay-sands.png",
-              "width": 37,
-              "height": 34
+              "width": 30,
+              "height": 31
             },
             "merlion": {
               "file": "landmarks/asia/southeast-asia/singapore/singapore/merlion.png",
-              "width": 14,
-              "height": 22
+              "width": 15,
+              "height": 14
             },
             "singapore-national-stadium": {
               "file": "landmarks/asia/southeast-asia/singapore/singapore/singapore-national-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 27,
+              "height": 12
             },
             "sultan-mosque-singapore": {
               "file": "landmarks/asia/southeast-asia/singapore/singapore/sultan-mosque-singapore.png",
-              "width": 37,
-              "height": 32
+              "width": 27,
+              "height": 22
             },
             "thian-hock-keng": {
               "file": "landmarks/asia/southeast-asia/singapore/singapore/thian-hock-keng.png",
-              "width": 31,
-              "height": 27
+              "width": 27,
+              "height": 16
             }
           }
         },
