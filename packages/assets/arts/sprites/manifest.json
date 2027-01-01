@@ -6818,28 +6818,28 @@
           "bekasi": {
             "al-barkah-grand-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/bekasi/al-barkah-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "bekasi-city-hall": {
               "file": "landmarks/asia/southeast-asia/indonesia/bekasi/bekasi-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 19,
+              "width": 29
             },
             "bekasi-clock-tower": {
               "file": "landmarks/asia/southeast-asia/indonesia/bekasi/bekasi-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "height": 34,
+              "width": 5
             },
             "hok-lay-kiong-temple": {
               "file": "landmarks/asia/southeast-asia/indonesia/bekasi/hok-lay-kiong-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 11,
+              "width": 23
             },
             "patriot-candrabhaga-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/bekasi/patriot-candrabhaga-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "depok": {
