@@ -1,0 +1,9 @@
+/* TEAM */
+Project: open.pixel.bar
+Site: https://hieudoanm.github.io/open.pixel.bar/
+Source: https://github.com/hieudoanm/open.pixel.bar
+
+/* SITE */
+Last update: 2026/12/31
+Language: English
+Doctype: HTML5

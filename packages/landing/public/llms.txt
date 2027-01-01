@@ -1,0 +1,7 @@
+# Open Pixel Bar
+
+> A native macOS menu-bar app that puts crisp pixel-art city skylines next to your clock — 195 world capitals rendered nearest-neighbor at exact pixels, generated deterministically in code. Free, open source, fully offline, no accounts, no telemetry.
+
+- Site: https://hieudoanm.github.io/open.pixel.bar/
+- Source: https://github.com/hieudoanm/open.pixel.bar
+- License: MIT
