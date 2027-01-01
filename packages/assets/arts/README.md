@@ -10,7 +10,7 @@ in code, never in an image editor**.
 | `scripts/generate_capitals.py`   | City-scene generator: one skyline per row of `packages/data/csv/cities.csv`. Capitals use the hand-authored `CAPITALS` table; non-capitals lead with landmark archetypes classified from `landmarks.csv` titles (multilingual keyword rules) plus the curated `CITY_LANDMARKS` icons table, with street furniture per country/region. Vehicles are deliberately absent from the static scenes — each manifest entry exports its country's vehicle sprite names so the app animates them across the skyline instead |
 | `scripts/draw_awesome_cities.py` | Standalone original London scene. It writes `london-classic.png` beside the script for reference and is not part of the bundled corpus                                                                                                                                                                                                                                                                                                                                                                             |
 | `cities/`                        | Generated 180×60 transparent-background RGBA silhouettes grouped as `<continent>/<region>/<country>/<city>.png`, plus the `manifest.json` catalog                                                                                                                                                                                                                                                                                                                                                                  |
-| `scripts/export_sprites.py`      | Exports every scene primitive as a standalone trimmed PNG: archetypes to `sprites/features/`, street props to `sprites/props/<category>/`, plus the contact sheets below. Pure stdlib — includes its own minimal PNG decoder for compositing sheets                                                                                                                                                                                                                                                                |
+| `scripts/export_sprites.py`      | Exports every scene primitive as a standalone trimmed PNG: non-duplicate archetypes to `sprites/props/structures/`, street props to `sprites/props/<category>/`, plus the contact sheets below. Pure stdlib — includes its own minimal PNG decoder for compositing sheets                                                                                                                                                                                                                                          |
 | `scripts/landmark_sprites.py`    | Hand-authored portraits of specific real buildings (pilot: Ho Chi Minh City's five). Output mirrors the `cities/` taxonomy at `sprites/landmarks/<continent>/<region>/<country>/<city>/<landmark>.png`                                                                                                                                                                                                                                                                                                             |
 | `sprites/manifest.json`          | Scan-generated catalog of the whole sprite tree: every feature, prop, sheet and per-city landmark PNG with exact pixel dimensions, plus totals. Rewritten at the end of both sprite exporters — truth-by-construction since it walks the files on disk rather than exporter bookkeeping                                                                                                                                                                                                                            |
 | `tests/`                         | Invariant, manifest/schema, CLI, and byte-identical regeneration tests                                                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -40,9 +40,14 @@ the landing page, or eyeballing one piece at a time while authoring. Regenerate
 with `python3 scripts/export_sprites.py` (and
 `python3 scripts/landmark_sprites.py` for the bespoke city landmarks).
 
-### Landmark archetypes — `sprites/features/` (54)
+### Structure archetypes — `sprites/props/structures/`
 
-![landmark archetypes](sprites/features.png)
+Only archetypes that do not already appear byte-identically in the landmark
+catalog are kept here — the other 67 render exactly as a real city landmark, so
+`sprites/landmarks/` is their reference. The exporter dedupes by content hash at
+generation time.
+
+![structure archetypes](sprites/props/structures.png)
 
 ### Street props — `sprites/props/`
 

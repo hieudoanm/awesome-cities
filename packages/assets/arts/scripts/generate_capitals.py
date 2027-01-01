@@ -5590,10 +5590,10 @@ def draw_cn_tower(c, x, base):
     dark = rgb(156, 152, 142)
     height = 40
     top = base - height
-    # tapering hex shaft with vertical ribs
+    # tapering hex shaft — deliberately slim so the pod dominates
     for i in range(height - 9):
         y = base - i
-        half = max(1, 3 - i // 12)
+        half = max(0, 2 - i // 14)
         c.line(x - half, y, x + half, y, concrete)
         c.set(x + half, y, dark)
     # main observation pod — wide multi-level bulge, the signature feature
@@ -5606,6 +5606,9 @@ def draw_cn_tower(c, x, base):
     c.fill_rect(x - 5, top + 1, x + 5, top + 3, concrete)
     c.line(x - 5, top + 3, x + 5, top + 3, dark)
     c.line(x - 4, top + 2, x + 4, top + 2, GLASS_DARK)
+    # flared base — the concrete skirt at ground level
+    c.fill_rect(x - 3, base - 1, x + 3, base, concrete)
+    c.line(x + 3, base - 1, x + 3, base, dark)
     # mast
     c.line(x, top, x, top - 3, INK)
 
@@ -6292,8 +6295,6 @@ def draw_nueva_catedral_ni(c, x, base):
     for wx in range(x0 + 2, x0 + width - 3, 4):
         c.line(wx, base - 8, wx, base - 3, INK)
     # the egg-carton roof — rows of small cupola domes
-    for row_y, dy in ((base - 10, 0),):
-        pass
     for cxn in range(x0 + 2, x0 + width - 1, 4):
         paint_dome(c, cxn, base - 10, 2, rgb(172, 168, 158), dark)
     # second rank behind
@@ -6393,7 +6394,7 @@ def draw_teatro_nacional_cr(c, x, base):
         c.fill_rect(nx, base - 8, nx + 1, base - 6, INK)
         c.set(nx, base - 7, dark)
     # mansard crest with finials
-    c.line(x0, base - 9, x0 + width, base - 9, white := rgb(240, 234, 220))
+    c.line(x0, base - 9, x0 + width, base - 9, rgb(240, 234, 220))
     for i in range(2):
         span = width // 2 - 1 - i * 2
         y = base - 10 - i
@@ -7832,7 +7833,8 @@ def draw_sendall_tunnel_gd(c, x, base):
     c.fill_rect(x - 2, base - 4, x + 2, base, INK)
     c.line(x - 3, base - 5, x + 3, base - 5, INK)
     # dressed arch ring in lighter stone
-    c.set(x - 3, base - 4, white := rgb(216, 208, 194))
+    white = rgb(216, 208, 194)
+    c.set(x - 3, base - 4, white)
     c.set(x + 3, base - 4, white)
     c.line(x - 3, base - 5, x + 3, base - 6, white)
     # parapet + railing above
@@ -7849,7 +7851,6 @@ def draw_berkeley_memorial(c, x, base):
     victorian drinking fountain kiosk with clock faces on all sides."""
     green = rgb(96, 138, 100)
     dark = rgb(66, 102, 72)
-    white = rgb(242, 240, 236)
     # stepped plinth
     c.fill_rect(x - 4, base - 1, x + 4, base, rgb(200, 194, 184))
     c.fill_rect(x - 3, base - 2, x + 3, base - 1, green)

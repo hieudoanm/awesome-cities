@@ -33,10 +33,7 @@ def entry(path):
 
 
 def scan():
-    manifest = {"features": {}, "props": {}, "landmarks": {}, "sheets": {}}
-
-    for png in sorted((SPRITES / "features").glob("*.png")):
-        manifest["features"][png.stem] = entry(png)
+    manifest = {"props": {}, "landmarks": {}, "sheets": {}}
 
     for category in sorted((SPRITES / "props").iterdir()):
         if not category.is_dir():
@@ -66,7 +63,6 @@ def scan():
         manifest["sheets"][f"props-{png.stem}"] = entry(png)
 
     counts = {
-        "features": len(manifest["features"]),
         "props": sum(len(v) for v in manifest["props"].values()),
         "landmarks": sum(
             len(city)
@@ -93,7 +89,7 @@ def write_manifest():
     out.write_text(json.dumps(manifest, indent=2) + "\n")
     c = manifest["counts"]
     print(
-        f"sprites manifest: {c['features']} features, {c['props']} props, "
+        f"sprites manifest: {c['props']} props, "
         f"{c['landmarks']} landmarks across {c['cities']} cities -> {out}"
     )
 

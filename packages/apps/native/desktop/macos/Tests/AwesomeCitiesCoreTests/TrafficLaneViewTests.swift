@@ -45,8 +45,11 @@ final class TrafficLaneViewTests: XCTestCase {
         for _ in 0 ..< 600 {
             lane.step()
         }
-        let rightCount = lane.testMovers().filter { $0.direction == .right }.count
-        let leftCount = lane.testMovers().filter { $0.direction == .left }.count
+        let ground = lane.testMovers().filter {
+            $0.laneRow != TrafficLaneView.airplaneLaneRow && $0.laneRow != TrafficLaneView.helicopterLaneRow
+        }
+        let rightCount = ground.filter { $0.direction == .right }.count
+        let leftCount = ground.filter { $0.direction == .left }.count
         XCTAssertGreaterThanOrEqual(rightCount, 1)
         XCTAssertGreaterThanOrEqual(leftCount, 1)
         XCTAssertLessThanOrEqual(rightCount, lane.maxPerLane)

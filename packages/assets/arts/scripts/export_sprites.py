@@ -60,7 +60,7 @@ PROPS = {
 }
 
 
-def write_png(pixels, width, height, path):
+def encode_png(pixels, width, height):
     raw = b"".join(
         b"\x00" + pixels[y * width * 4 : (y + 1) * width * 4] for y in range(height)
     )
@@ -77,7 +77,11 @@ def write_png(pixels, width, height, path):
     png += chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0))
     png += chunk(b"IDAT", zlib.compress(raw, 9))
     png += chunk(b"IEND", b"")
-    Path(path).write_bytes(png)
+    return png
+
+
+def write_png(pixels, width, height, path):
+    Path(path).write_bytes(encode_png(pixels, width, height))
 
 
 def trim(canvas):
@@ -249,19 +253,41 @@ def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(32, 34, 40, 255)):
     write_png(sheet, width, height, path)
 
 
+def landmark_hashes():
+    """md5 of every byte of every landmark sprite — the dedupe oracle. An
+    archetype whose plain render already exists as a city landmark is a
+    duplicate file and is not written again."""
+    import hashlib
+
+    hashes = set()
+    root = OUT / "landmarks"
+    if root.exists():
+        for png in root.rglob("*.png"):
+            hashes.add(hashlib.md5(png.read_bytes()).hexdigest())
+    return hashes
+
+
 def main():
-    (OUT / "features").mkdir(parents=True, exist_ok=True)
+    (OUT / "props" / "structures").mkdir(parents=True, exist_ok=True)
     for category in PROP_CATEGORIES:
         (OUT / "props" / category).mkdir(parents=True, exist_ok=True)
 
+    existing = landmark_hashes()
     count = 0
+    skipped_dupes = 0
     for name in sorted(gen.FEATURES):
         result = render_one(gen.FEATURES[name], f"sprite:{name}")
         if result is None:
             print(f"  WARNING empty sprite: {name}")
             continue
         pixels, width, height = result
-        write_png(pixels, width, height, OUT / "features" / f"{name}.png")
+        import hashlib
+
+        encoded = encode_png(pixels, width, height)
+        if hashlib.md5(encoded).hexdigest() in existing:
+            skipped_dupes += 1
+            continue
+        write_png(pixels, width, height, OUT / "props" / "structures" / f"{name}.png")
         count += 1
 
     prop_count = 0
@@ -281,7 +307,9 @@ def main():
         prop_count += 1
 
     compose_sheet(
-        sorted((OUT / "features").glob("*.png")), OUT / "features.png", cols=9
+        sorted((OUT / "props" / "structures").glob("*.png")),
+        OUT / "props" / "structures.png",
+        cols=9,
     )
     for category in PROP_CATEGORIES:
         compose_sheet(
@@ -289,7 +317,10 @@ def main():
             OUT / "props" / f"{category}.png",
             cols=8,
         )
-    print(f"sprites exported: {count} features, {prop_count} props -> {OUT}")
+    print(
+        f"sprites exported: {count} structures "
+        f"({skipped_dupes} dupes skipped), {prop_count} props -> {OUT}"
+    )
     write_manifest()
 
 

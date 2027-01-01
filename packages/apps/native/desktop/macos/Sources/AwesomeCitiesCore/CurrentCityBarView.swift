@@ -255,7 +255,7 @@ final class CitySlot: NSView {
     private func configureBadge() {
         badge.wantsLayer = true
         badge.layer?.cornerRadius = 10
-        badge.layer?.backgroundColor = NSColor.black.withAlphaComponent(0.55).cgColor
+        badge.layer?.backgroundColor = NSColor.black.withAlphaComponent(0.85).cgColor
         badge.layer?.borderWidth = 0.5
         badge.layer?.borderColor = NSColor.white.withAlphaComponent(0.18).cgColor
         badge.translatesAutoresizingMaskIntoConstraints = false

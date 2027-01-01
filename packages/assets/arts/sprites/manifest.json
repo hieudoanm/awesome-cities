@@ -1,391 +1,4 @@
 {
-  "features": {
-    "acropolis": {
-      "file": "features/acropolis.png",
-      "width": 41,
-      "height": 25
-    },
-    "adobe": {
-      "file": "features/adobe.png",
-      "width": 21,
-      "height": 19
-    },
-    "aqueduct": {
-      "file": "features/aqueduct.png",
-      "width": 34,
-      "height": 26
-    },
-    "arch": {
-      "file": "features/arch.png",
-      "width": 25,
-      "height": 22
-    },
-    "arch_bridge": {
-      "file": "features/arch_bridge.png",
-      "width": 41,
-      "height": 23
-    },
-    "atomium": {
-      "file": "features/atomium.png",
-      "width": 29,
-      "height": 38
-    },
-    "basilica": {
-      "file": "features/basilica.png",
-      "width": 37,
-      "height": 34
-    },
-    "brasilia": {
-      "file": "features/brasilia.png",
-      "width": 47,
-      "height": 31
-    },
-    "brasilia_cathedral": {
-      "file": "features/brasilia_cathedral.png",
-      "width": 28,
-      "height": 27
-    },
-    "bridge": {
-      "file": "features/bridge.png",
-      "width": 41,
-      "height": 21
-    },
-    "buddha": {
-      "file": "features/buddha.png",
-      "width": 15,
-      "height": 26
-    },
-    "canalhouses": {
-      "file": "features/canalhouses.png",
-      "width": 30,
-      "height": 33
-    },
-    "capitol": {
-      "file": "features/capitol.png",
-      "width": 45,
-      "height": 27
-    },
-    "castle": {
-      "file": "features/castle.png",
-      "width": 33,
-      "height": 26
-    },
-    "cathedral": {
-      "file": "features/cathedral.png",
-      "width": 25,
-      "height": 34
-    },
-    "chrysler": {
-      "file": "features/chrysler.png",
-      "width": 9,
-      "height": 47
-    },
-    "church": {
-      "file": "features/church.png",
-      "width": 19,
-      "height": 40
-    },
-    "cityhall": {
-      "file": "features/cityhall.png",
-      "width": 29,
-      "height": 35
-    },
-    "clocktower": {
-      "file": "features/clocktower.png",
-      "width": 13,
-      "height": 44
-    },
-    "colosseum": {
-      "file": "features/colosseum.png",
-      "width": 35,
-      "height": 19
-    },
-    "congress": {
-      "file": "features/congress.png",
-      "width": 47,
-      "height": 31
-    },
-    "dome": {
-      "file": "features/dome.png",
-      "width": 29,
-      "height": 26
-    },
-    "dome_rock": {
-      "file": "features/dome_rock.png",
-      "width": 25,
-      "height": 27
-    },
-    "dragon_bridge": {
-      "file": "features/dragon_bridge.png",
-      "width": 42,
-      "height": 12
-    },
-    "eiffel": {
-      "file": "features/eiffel.png",
-      "width": 23,
-      "height": 45
-    },
-    "empire_state": {
-      "file": "features/empire_state.png",
-      "width": 19,
-      "height": 50
-    },
-    "faisal": {
-      "file": "features/faisal.png",
-      "width": 49,
-      "height": 41
-    },
-    "flame": {
-      "file": "features/flame.png",
-      "width": 29,
-      "height": 42
-    },
-    "football_stadium": {
-      "file": "features/football_stadium.png",
-      "width": 44,
-      "height": 27
-    },
-    "fort": {
-      "file": "features/fort.png",
-      "width": 39,
-      "height": 17
-    },
-    "gate": {
-      "file": "features/gate.png",
-      "width": 31,
-      "height": 21
-    },
-    "golden_gate": {
-      "file": "features/golden_gate.png",
-      "width": 41,
-      "height": 25
-    },
-    "government": {
-      "file": "features/government.png",
-      "width": 31,
-      "height": 16
-    },
-    "kremlin": {
-      "file": "features/kremlin.png",
-      "width": 37,
-      "height": 32
-    },
-    "lighthouse": {
-      "file": "features/lighthouse.png",
-      "width": 11,
-      "height": 30
-    },
-    "lotus": {
-      "file": "features/lotus.png",
-      "width": 15,
-      "height": 39
-    },
-    "mbs": {
-      "file": "features/mbs.png",
-      "width": 37,
-      "height": 34
-    },
-    "minaret": {
-      "file": "features/minaret.png",
-      "width": 7,
-      "height": 41
-    },
-    "modern_church": {
-      "file": "features/modern_church.png",
-      "width": 21,
-      "height": 39
-    },
-    "monument": {
-      "file": "features/monument.png",
-      "width": 11,
-      "height": 32
-    },
-    "mosque": {
-      "file": "features/mosque.png",
-      "width": 37,
-      "height": 32
-    },
-    "museum": {
-      "file": "features/museum.png",
-      "width": 27,
-      "height": 15
-    },
-    "needle": {
-      "file": "features/needle.png",
-      "width": 13,
-      "height": 45
-    },
-    "obelisk": {
-      "file": "features/obelisk.png",
-      "width": 13,
-      "height": 35
-    },
-    "observatory": {
-      "file": "features/observatory.png",
-      "width": 15,
-      "height": 19
-    },
-    "one_wtc": {
-      "file": "features/one_wtc.png",
-      "width": 13,
-      "height": 53
-    },
-    "onion": {
-      "file": "features/onion.png",
-      "width": 25,
-      "height": 34
-    },
-    "opera": {
-      "file": "features/opera.png",
-      "width": 39,
-      "height": 23
-    },
-    "orb_tower": {
-      "file": "features/orb_tower.png",
-      "width": 11,
-      "height": 42
-    },
-    "pagoda": {
-      "file": "features/pagoda.png",
-      "width": 27,
-      "height": 37
-    },
-    "palace": {
-      "file": "features/palace.png",
-      "width": 41,
-      "height": 28
-    },
-    "parliament": {
-      "file": "features/parliament.png",
-      "width": 35,
-      "height": 28
-    },
-    "pyramid": {
-      "file": "features/pyramid.png",
-      "width": 49,
-      "height": 25
-    },
-    "q1": {
-      "file": "features/q1.png",
-      "width": 13,
-      "height": 50
-    },
-    "redeemer": {
-      "file": "features/redeemer.png",
-      "width": 17,
-      "height": 26
-    },
-    "rock": {
-      "file": "features/rock.png",
-      "width": 41,
-      "height": 24
-    },
-    "shrine": {
-      "file": "features/shrine.png",
-      "width": 31,
-      "height": 27
-    },
-    "skyscraper": {
-      "file": "features/skyscraper.png",
-      "width": 15,
-      "height": 36
-    },
-    "spire": {
-      "file": "features/spire.png",
-      "width": 11,
-      "height": 32
-    },
-    "stadium": {
-      "file": "features/stadium.png",
-      "width": 29,
-      "height": 16
-    },
-    "statue": {
-      "file": "features/statue.png",
-      "width": 14,
-      "height": 22
-    },
-    "steps": {
-      "file": "features/steps.png",
-      "width": 37,
-      "height": 28
-    },
-    "stilthouse": {
-      "file": "features/stilthouse.png",
-      "width": 27,
-      "height": 19
-    },
-    "temple": {
-      "file": "features/temple.png",
-      "width": 31,
-      "height": 27
-    },
-    "thien_mu": {
-      "file": "features/thien_mu.png",
-      "width": 15,
-      "height": 31
-    },
-    "tower": {
-      "file": "features/tower.png",
-      "width": 15,
-      "height": 35
-    },
-    "tower_bridge": {
-      "file": "features/tower_bridge.png",
-      "width": 41,
-      "height": 32
-    },
-    "towerhouses": {
-      "file": "features/towerhouses.png",
-      "width": 30,
-      "height": 33
-    },
-    "towers": {
-      "file": "features/towers.png",
-      "width": 33,
-      "height": 43
-    },
-    "transamerica": {
-      "file": "features/transamerica.png",
-      "width": 15,
-      "height": 47
-    },
-    "turtle_tower": {
-      "file": "features/turtle_tower.png",
-      "width": 13,
-      "height": 16
-    },
-    "tv_tower": {
-      "file": "features/tv_tower.png",
-      "width": 13,
-      "height": 45
-    },
-    "twintowers": {
-      "file": "features/twintowers.png",
-      "width": 18,
-      "height": 42
-    },
-    "wembley": {
-      "file": "features/wembley.png",
-      "width": 47,
-      "height": 38
-    },
-    "wheel": {
-      "file": "features/wheel.png",
-      "width": 35,
-      "height": 35
-    },
-    "white_house": {
-      "file": "features/white_house.png",
-      "width": 37,
-      "height": 17
-    },
-    "windmill": {
-      "file": "features/windmill.png",
-      "width": 21,
-      "height": 31
-    }
-  },
   "props": {
     "nature": {
       "bush": {
@@ -499,6 +112,58 @@
         "file": "props/street-furniture/vendingmachine.png",
         "width": 5,
         "height": 9
+      }
+    },
+    "structures": {
+      "aqueduct": {
+        "file": "props/structures/aqueduct.png",
+        "width": 34,
+        "height": 26
+      },
+      "brasilia": {
+        "file": "props/structures/brasilia.png",
+        "width": 47,
+        "height": 31
+      },
+      "canalhouses": {
+        "file": "props/structures/canalhouses.png",
+        "width": 30,
+        "height": 33
+      },
+      "faisal": {
+        "file": "props/structures/faisal.png",
+        "width": 49,
+        "height": 41
+      },
+      "flame": {
+        "file": "props/structures/flame.png",
+        "width": 29,
+        "height": 42
+      },
+      "lotus": {
+        "file": "props/structures/lotus.png",
+        "width": 15,
+        "height": 39
+      },
+      "modern_church": {
+        "file": "props/structures/modern_church.png",
+        "width": 21,
+        "height": 39
+      },
+      "rock": {
+        "file": "props/structures/rock.png",
+        "width": 41,
+        "height": 24
+      },
+      "towerhouses": {
+        "file": "props/structures/towerhouses.png",
+        "width": 30,
+        "height": 33
+      },
+      "windmill": {
+        "file": "props/structures/windmill.png",
+        "width": 21,
+        "height": 31
       }
     },
     "vehicles": {
@@ -15896,7 +15561,7 @@
           "nassau": {
             "atlantis-royal-towers": {
               "file": "landmarks/north-america/caribbean/bahamas/nassau/atlantis-royal-towers.png",
-              "width": 15,
+              "width": 17,
               "height": 19
             },
             "fort-fincastle": {
@@ -16884,7 +16549,7 @@
             },
             "cn-tower": {
               "file": "landmarks/north-america/northern-america/canada/toronto/cn-tower.png",
-              "width": 13,
+              "width": 17,
               "height": 44
             },
             "rogers-centre": {
@@ -20689,11 +20354,6 @@
     }
   },
   "sheets": {
-    "features": {
-      "file": "features.png",
-      "width": 1383,
-      "height": 1563
-    },
     "props-nature": {
       "file": "props/nature.png",
       "width": 390,
@@ -20704,6 +20364,11 @@
       "width": 318,
       "height": 130
     },
+    "props-structures": {
+      "file": "props/structures.png",
+      "width": 1383,
+      "height": 286
+    },
     "props-vehicles": {
       "file": "props/vehicles.png",
       "width": 486,
@@ -20711,8 +20376,7 @@
     }
   },
   "counts": {
-    "features": 77,
-    "props": 36,
+    "props": 46,
     "landmarks": 3598,
     "cities": 838
   }
