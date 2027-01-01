@@ -10851,28 +10851,28 @@
           "stockholm": {
             "friends-arena": {
               "file": "landmarks/europe/northern-europe/sweden/stockholm/friends-arena.png",
-              "width": 29,
-              "height": 16
+              "width": 37,
+              "height": 19
             },
             "riddarholmen-church": {
               "file": "landmarks/europe/northern-europe/sweden/stockholm/riddarholmen-church.png",
-              "width": 19,
-              "height": 40
+              "width": 26,
+              "height": 46
             },
             "royal-palace-stockholm": {
               "file": "landmarks/europe/northern-europe/sweden/stockholm/royal-palace-stockholm.png",
-              "width": 41,
-              "height": 28
+              "width": 38,
+              "height": 26
             },
             "stockholm-city-hall": {
               "file": "landmarks/europe/northern-europe/sweden/stockholm/stockholm-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 33,
+              "height": 47
             },
             "vasa-museum": {
               "file": "landmarks/europe/northern-europe/sweden/stockholm/vasa-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 33,
+              "height": 43
             }
           }
         },
