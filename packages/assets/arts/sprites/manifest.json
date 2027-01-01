@@ -7482,28 +7482,28 @@
           "hanoi": {
             "ho-chi-minh-mausoleum": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/ho-chi-minh-mausoleum.png",
-              "width": 29,
-              "height": 26
+              "width": 33,
+              "height": 27
             },
             "long-bien-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/long-bien-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 37,
+              "height": 18
             },
             "temple-of-literature": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/temple-of-literature.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 34
             },
             "thang-long-citadel": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/thang-long-citadel.png",
-              "width": 39,
-              "height": 17
+              "width": 29,
+              "height": 44
             },
             "turtle-tower": {
               "file": "landmarks/asia/southeast-asia/vietnam/hanoi/turtle-tower.png",
-              "width": 13,
-              "height": 16
+              "width": 31,
+              "height": 36
             }
           },
           "ho-chi-minh-city": {
