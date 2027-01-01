@@ -20,5 +20,8 @@ if [ ! -d "$APP_PATH" ]; then
 fi
 
 echo "==> installing to /Applications"
+# Replace rather than merge: cp -R onto an existing bundle leaves stale
+# resource files behind (renamed/removed art would accumulate forever).
+rm -rf /Applications/AwesomeCities.app
 cp -R "$APP_PATH" /Applications/
 echo "Installed AwesomeCities — launch it from /Applications or Spotlight."
