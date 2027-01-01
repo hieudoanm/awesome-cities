@@ -12604,28 +12604,28 @@
           "montreal": {
             "montreal-biosphere": {
               "file": "landmarks/north-america/northern-america/canada/montreal/montreal-biosphere.png",
-              "width": 29,
-              "height": 26
+              "width": 21,
+              "height": 23
             },
             "notre-dame-basilica-of-montreal": {
               "file": "landmarks/north-america/northern-america/canada/montreal/notre-dame-basilica-of-montreal.png",
-              "width": 37,
-              "height": 34
+              "width": 27,
+              "height": 22
             },
             "olympic-stadium-montreal": {
               "file": "landmarks/north-america/northern-america/canada/montreal/olympic-stadium-montreal.png",
-              "width": 29,
-              "height": 16
+              "width": 27,
+              "height": 43
             },
             "place-ville-marie": {
               "file": "landmarks/north-america/northern-america/canada/montreal/place-ville-marie.png",
-              "width": 15,
-              "height": 36
+              "width": 23,
+              "height": 49
             },
             "saint-joseph-s-oratory": {
               "file": "landmarks/north-america/northern-america/canada/montreal/saint-joseph-s-oratory.png",
-              "width": 19,
-              "height": 40
+              "width": 29,
+              "height": 30
             }
           },
           "ottawa": {
