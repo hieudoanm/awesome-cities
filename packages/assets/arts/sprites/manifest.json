@@ -12903,28 +12903,28 @@
           "phoenix": {
             "arizona-state-capitol": {
               "file": "landmarks/north-america/northern-america/united-states/phoenix/arizona-state-capitol.png",
-              "width": 45,
-              "height": 27
+              "width": 29,
+              "height": 26
             },
             "chase-tower-phoenix": {
               "file": "landmarks/north-america/northern-america/united-states/phoenix/chase-tower-phoenix.png",
-              "width": 15,
-              "height": 35
+              "width": 17,
+              "height": 44
             },
             "phoenix-art-museum": {
               "file": "landmarks/north-america/northern-america/united-states/phoenix/phoenix-art-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 31,
+              "height": 11
             },
             "phoenix-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/phoenix/phoenix-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 24
             },
             "state-farm-stadium": {
               "file": "landmarks/north-america/northern-america/united-states/phoenix/state-farm-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 15
             }
           },
           "queens": {
