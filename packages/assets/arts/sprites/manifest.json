@@ -7895,30 +7895,30 @@
             }
           },
           "coimbatore": {
-            "gass-forest-museum": {
-              "file": "landmarks/asia/southern-asia/india/coimbatore/gass-forest-museum.png",
-              "width": 27,
-              "height": 15
-            },
             "marudamalai-temple": {
               "file": "landmarks/asia/southern-asia/india/coimbatore/marudamalai-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 36
             },
             "perur-temple": {
               "file": "landmarks/asia/southern-asia/india/coimbatore/perur-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "vellingiri-hill-temple": {
-              "file": "landmarks/asia/southern-asia/india/coimbatore/vellingiri-hill-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 29,
+              "height": 38
             },
             "voc-park-stadium": {
               "file": "landmarks/asia/southern-asia/india/coimbatore/voc-park-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 18
+            },
+            "gass-forest-museum": {
+              "file": "landmarks/asia/southern-asia/india/coimbatore/gass-forest-museum.png",
+              "width": 37,
+              "height": 20
+            },
+            "vellingiri-hill-temple": {
+              "file": "landmarks/asia/southern-asia/india/coimbatore/vellingiri-hill-temple.png",
+              "width": 34,
+              "height": 26
             }
           },
           "delhi": {
