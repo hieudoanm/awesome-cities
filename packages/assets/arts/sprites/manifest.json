@@ -6899,28 +6899,28 @@
           "makassar": {
             "99-dome-mosque-makassar": {
               "file": "landmarks/asia/southeast-asia/indonesia/makassar/99-dome-mosque-makassar.png",
-              "width": 37,
-              "height": 32
+              "height": 24,
+              "width": 27
             },
             "floating-mosque-makassar": {
               "file": "landmarks/asia/southeast-asia/indonesia/makassar/floating-mosque-makassar.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 29
             },
             "fort-rotterdam": {
               "file": "landmarks/asia/southeast-asia/indonesia/makassar/fort-rotterdam.png",
-              "width": 39,
-              "height": 17
+              "height": 17,
+              "width": 29
             },
             "gelora-bj-habibie-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/makassar/gelora-bj-habibie-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "paotere-harbor-lighthouse": {
               "file": "landmarks/asia/southeast-asia/indonesia/makassar/paotere-harbor-lighthouse.png",
-              "width": 11,
-              "height": 30
+              "height": 32,
+              "width": 9
             }
           },
           "medan": {
