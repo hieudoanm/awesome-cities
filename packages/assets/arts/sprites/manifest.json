@@ -3886,28 +3886,28 @@
           "jiading": {
             "fahua-pagoda": {
               "file": "landmarks/asia/east-asia/china/jiading/fahua-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 53,
+              "width": 19
+            },
+            "guyi-garden": {
+              "file": "landmarks/asia/east-asia/china/jiading/guyi-garden.png",
+              "height": 17,
+              "width": 29
             },
             "jiading-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/jiading/jiading-confucius-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 31
             },
             "jiading-museum": {
               "file": "landmarks/asia/east-asia/china/jiading/jiading-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 10,
+              "width": 27
             },
-            "qiuxia-garden": {
-              "file": "landmarks/asia/east-asia/china/jiading/qiuxia-garden.png",
-              "width": 27,
-              "height": 37
-            },
-            "shanghai-international-circuit": {
-              "file": "landmarks/asia/east-asia/china/jiading/shanghai-international-circuit.png",
-              "width": 29,
-              "height": 16
+            "qiuxiapu-garden": {
+              "file": "landmarks/asia/east-asia/china/jiading/qiuxiapu-garden.png",
+              "height": 17,
+              "width": 29
             }
           },
           "jiangmen": {
