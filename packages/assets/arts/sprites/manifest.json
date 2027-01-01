@@ -10393,28 +10393,28 @@
           "bucharest": {
             "arch-of-triumph-bucharest": {
               "file": "landmarks/europe/eastern-europe/romania/bucharest/arch-of-triumph-bucharest.png",
-              "width": 25,
-              "height": 22
+              "width": 17,
+              "height": 17
             },
             "arena-nationala": {
               "file": "landmarks/europe/eastern-europe/romania/bucharest/arena-nationala.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "palace-of-the-parliament": {
               "file": "landmarks/europe/eastern-europe/romania/bucharest/palace-of-the-parliament.png",
-              "width": 35,
-              "height": 28
+              "width": 31,
+              "height": 16
             },
             "romanian-athenaeum": {
               "file": "landmarks/europe/eastern-europe/romania/bucharest/romanian-athenaeum.png",
-              "width": 39,
-              "height": 23
+              "width": 19,
+              "height": 22
             },
             "stavropoleos-monastery": {
               "file": "landmarks/europe/eastern-europe/romania/bucharest/stavropoleos-monastery.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 22
             }
           }
         },
