@@ -7343,28 +7343,28 @@
           "bangkok": {
             "grand-palace-bangkok": {
               "file": "landmarks/asia/southeast-asia/thailand/bangkok/grand-palace-bangkok.png",
-              "width": 41,
-              "height": 28
+              "width": 27,
+              "height": 22
             },
             "rajamangala-stadium": {
               "file": "landmarks/asia/southeast-asia/thailand/bangkok/rajamangala-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 11
             },
             "wat-arun": {
               "file": "landmarks/asia/southeast-asia/thailand/bangkok/wat-arun.png",
-              "width": 31,
-              "height": 27
+              "width": 29,
+              "height": 39
             },
             "wat-pho": {
               "file": "landmarks/asia/southeast-asia/thailand/bangkok/wat-pho.png",
-              "width": 31,
-              "height": 27
+              "width": 27,
+              "height": 18
             },
             "wat-saket-golden-mount": {
               "file": "landmarks/asia/southeast-asia/thailand/bangkok/wat-saket-golden-mount.png",
-              "width": 31,
-              "height": 27
+              "width": 25,
+              "height": 28
             }
           }
         },
