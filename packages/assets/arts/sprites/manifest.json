@@ -6019,28 +6019,28 @@
           "zhangjiagang": {
             "dongdu-yuan-jianzhen-monument": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/dongdu-yuan-jianzhen-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 20,
+              "width": 14
             },
             "lingfeng-tower-xiangshan": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/lingfeng-tower-xiangshan.png",
-              "width": 15,
-              "height": 35
+              "height": 53,
+              "width": 27
             },
             "shanghai-suzhou-nantong-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/shanghai-suzhou-nantong-yangtze-river-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 24,
+              "width": 35
             },
             "xiangshan-temple-zhangjiagang": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/xiangshan-temple-zhangjiagang.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 33
             },
             "zhangjiagang-museum": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/zhangjiagang-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 11,
+              "width": 27
             }
           },
           "zhanjiang": {
