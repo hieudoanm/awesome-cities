@@ -8821,28 +8821,28 @@
           "kathmandu": {
             "boudhanath-stupa": {
               "file": "landmarks/asia/southern-asia/nepal/kathmandu/boudhanath-stupa.png",
-              "width": 29,
-              "height": 26
+              "width": 35,
+              "height": 40
             },
             "dasharath-stadium": {
               "file": "landmarks/asia/southern-asia/nepal/kathmandu/dasharath-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 17
             },
             "kathmandu-durbar-square-palace": {
               "file": "landmarks/asia/southern-asia/nepal/kathmandu/kathmandu-durbar-square-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 39,
+              "height": 34
             },
             "pashupatinath-temple": {
               "file": "landmarks/asia/southern-asia/nepal/kathmandu/pashupatinath-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 36
             },
             "swayambhunath-temple": {
               "file": "landmarks/asia/southern-asia/nepal/kathmandu/swayambhunath-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 36
             }
           }
         },
