@@ -13,6 +13,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         selection: selection
     )
     private let detailView = CityDetailView()
+    private let pinRackView = PinRackView()
     private let locationService = LocationService()
     private let cityNameLabel = NSTextField(labelWithString: "")
     private let weatherLabel = NSTextField(labelWithString: "")
@@ -63,14 +64,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         selection.onChange = { [weak self] in
             self?.render()
         }
-        detailView.onPrevious = { [weak self] in
-            self?.selection.move(by: -1)
+        pinRackView.onAddCity = { [weak self] in
+            guard let self else { return }
+            NSApp.setActivationPolicy(.regular)
+            showCityPicker()
+            pinNextSelection = true
         }
-        detailView.onNext = { [weak self] in
-            self?.selection.move(by: 1)
+        pinRackView.onSelectCity = { [weak self] city in
+            guard let self,
+                  let index = selection.cities.firstIndex(of: city)
+            else { return }
+            selection.select(index: index)
         }
-        detailView.onRandom = { [weak self] in
-            self?.selection.selectRandom()
+        pinRackView.onUnpinCity = { [weak self] city in
+            self?.pinnedCities.toggle(city)
         }
 
         cityPickerController.onSelectCity = { [weak self] index in
@@ -289,6 +296,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                     image: cityStore.image(for: city),
                     weather: weatherByCity[city.file]
                 )
+            }
+        )
+        // The rack is a management surface: it shows actual pins only, never
+        // the selected-city fallback, so empty "+" slots really mean empty.
+        pinRackView.render(
+            entries: pinnedCities.orderedCities(from: cityStore.cities).map { city in
+                PinRackView.Entry(city: city, image: cityStore.image(for: city))
             }
         )
     }

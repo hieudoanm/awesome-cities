@@ -2,17 +2,10 @@ import AppKit
 
 @MainActor
 public final class CityDetailView: NSStackView {
-    public var onPrevious: (() -> Void)?
-    public var onNext: (() -> Void)?
-    public var onRandom: (() -> Void)?
-
     private let imageView = NSImageView()
     private let capitalLabel = NSTextField(labelWithString: "")
     private let countryLabel = NSTextField(labelWithString: "")
     private let metadataLabel = NSTextField(labelWithString: "")
-    private let previousButton = NSButton(title: "← Previous", target: nil, action: nil)
-    private let randomButton = NSButton(title: "Random", target: nil, action: nil)
-    private let nextButton = NSButton(title: "Next →", target: nil, action: nil)
 
     public init() {
         super.init(frame: .zero)
@@ -37,21 +30,10 @@ public final class CityDetailView: NSStackView {
         metadataLabel.textColor = .tertiaryLabelColor
         metadataLabel.alignment = .center
 
-        previousButton.target = self
-        previousButton.action = #selector(selectPrevious)
-        randomButton.target = self
-        randomButton.action = #selector(selectRandom)
-        nextButton.target = self
-        nextButton.action = #selector(selectNext)
-        let controls = NSStackView(views: [previousButton, randomButton, nextButton])
-        controls.orientation = .horizontal
-        controls.spacing = 10
-
         addArrangedSubview(imageView)
         addArrangedSubview(capitalLabel)
         addArrangedSubview(countryLabel)
         addArrangedSubview(metadataLabel)
-        addArrangedSubview(controls)
     }
 
     @available(*, unavailable)
@@ -89,15 +71,4 @@ public final class CityDetailView: NSStackView {
         imageView.setAccessibilityLabel(city.accessibilitySummary)
     }
 
-    @objc private func selectPrevious() {
-        onPrevious?()
-    }
-
-    @objc private func selectNext() {
-        onNext?()
-    }
-
-    @objc private func selectRandom() {
-        onRandom?()
-    }
 }

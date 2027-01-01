@@ -25,6 +25,12 @@ def rgb(r, g, b, a=255):
     return (r, g, b, a)
 
 
+def shade(color, factor):
+    """Darken an rgb tuple toward black by factor (0..1) for shadow faces."""
+    r, g, b = color[0], color[1], color[2]
+    return (int(r * factor), int(g * factor), int(b * factor), color[3])
+
+
 INK = rgb(31, 42, 55)
 WHITE = rgb(250, 252, 255)
 CLOUD = rgb(246, 251, 255)
@@ -232,6 +238,14 @@ def draw_roof(c, x, top, bw, color, rng):
     if style == "flat":
         if rng.random() < 0.65:
             c.line(x, top, right, top, dark)
+        # rooftop clutter — the water tanks and plant boxes that make a roof
+        # read as a roof instead of the top of a slab
+        if bw >= 6 and top >= 3 and rng.random() < 0.5:
+            clutter_x = x + rng.randint(1, max(1, bw - 4))
+            c.fill_rect(clutter_x, top - 2, clutter_x + 1, top, shade(color, 0.6))
+        if bw >= 7 and top >= 4 and rng.random() < 0.3:
+            tank_x = x + rng.randint(1, max(1, bw - 3))
+            c.fill_rect(tank_x, top - 3, tank_x + 2, top, CONCRETE_DARK)
     elif style == "stepped" and bw >= 6 and top >= 3:
         inset = 2 if bw >= 8 else 1
         c.fill_rect(x + inset, top - 2, right - inset, top, color)
@@ -277,12 +291,32 @@ def draw_skyline(c, env, features, rng):
         top = BASE_Y - bh
         color = rng.choice(colors)
         right = min(x + bw, W - 1)
-        c.fill_rect(x, top, right, BASE_Y, color)
+        # setback silhouette on tall towers: the upper third steps narrower,
+        # the art-deco taper that keeps a row of slabs from reading identical
+        if bh >= 26 and bw >= 7:
+            step_in = 1 if bw < 9 else 2
+            notch = bh // 3
+            c.fill_rect(x + step_in, top, right - step_in, top + notch, color)
+            c.fill_rect(x, top + notch + 1, right, BASE_Y, color)
+        else:
+            c.fill_rect(x, top, right, BASE_Y, color)
+        # shadow face: the rightmost columns fall a half-tone darker, an
+        # instant sense of light direction across the whole skyline
+        shadow = shade(color, 0.72)
+        if right - x >= 4:
+            c.fill_rect(right - 1, top + 1, right, BASE_Y, shadow)
         draw_roof(c, x, top, bw, color, rng)
+        # windows: aligned storeys with a per-building vertical phase, denser
+        # fill, and an occasional fully-lit column for sparkle
+        lit_column = rng.randint(0, 2) if bw >= 6 else -1
+        column_index = 0
         for wx in range(x + 2, x + bw - 1, 3):
-            for wy in range(top + 3, BASE_Y - 2, 5):
-                if rng.random() < 0.45:
+            for wy in range(top + 3, BASE_Y - 2, 4):
+                if column_index == lit_column or rng.random() < 0.55:
                     c.set(wx, wy, window_color(rng))
+                    if rng.random() < 0.2:
+                        c.set(wx, wy + 1, window_color(rng))
+            column_index += 1
         x += bw + rng.randint(1, 4)
 
 
