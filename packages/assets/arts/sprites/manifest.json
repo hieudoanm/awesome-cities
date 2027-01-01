@@ -8597,30 +8597,30 @@
             }
           },
           "tirunelveli": {
-            "krishnapuram-temple": {
-              "file": "landmarks/asia/southern-asia/india/tirunelveli/krishnapuram-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "manimuttam-church": {
-              "file": "landmarks/asia/southern-asia/india/tirunelveli/manimuttam-church.png",
-              "width": 19,
-              "height": 40
-            },
             "nellaiappar-temple": {
               "file": "landmarks/asia/southern-asia/india/tirunelveli/nellaiappar-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 36
             },
             "tirunelveli-cathedral": {
               "file": "landmarks/asia/southern-asia/india/tirunelveli/tirunelveli-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 40
+            },
+            "manimuttam-church": {
+              "file": "landmarks/asia/southern-asia/india/tirunelveli/manimuttam-church.png",
+              "width": 23,
+              "height": 32
             },
             "voc-stadium-tirunelveli": {
               "file": "landmarks/asia/southern-asia/india/tirunelveli/voc-stadium-tirunelveli.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 18
+            },
+            "krishnapuram-temple": {
+              "file": "landmarks/asia/southern-asia/india/tirunelveli/krishnapuram-temple.png",
+              "width": 23,
+              "height": 34
             }
           },
           "vadodara": {
