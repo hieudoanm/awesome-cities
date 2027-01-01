@@ -7596,55 +7596,55 @@
           "chattogram": {
             "bayazid-bostami-shrine": {
               "file": "landmarks/asia/southern-asia/bangladesh/chattogram/bayazid-bostami-shrine.png",
-              "width": 31,
-              "height": 27
+              "width": 11,
+              "height": 12
+            },
+            "chittagong-court-building": {
+              "file": "landmarks/asia/southern-asia/bangladesh/chattogram/chittagong-court-building.png",
+              "width": 21,
+              "height": 10
             },
             "ethnological-museum-chittagong": {
               "file": "landmarks/asia/southern-asia/bangladesh/chattogram/ethnological-museum-chittagong.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 7
             },
             "guliakhali-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/chattogram/guliakhali-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 18,
+              "height": 8
             },
             "ma-aziz-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/chattogram/ma-aziz-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "wali-khan-mosque": {
-              "file": "landmarks/asia/southern-asia/bangladesh/chattogram/wali-khan-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 25,
+              "height": 11
             }
           },
           "chittagong": {
             "bayazid-bostami-shrine": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/bayazid-bostami-shrine.png",
-              "width": 31,
-              "height": 27
+              "width": 11,
+              "height": 12
             },
-            "bir-shrestho-flight-lieutenant-matiur-rahman-cricket-stadium": {
-              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/bir-shrestho-flight-lieutenant-matiur-rahman-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+            "chittagong-court-building": {
+              "file": "landmarks/asia/southern-asia/bangladesh/chittagong/chittagong-court-building.png",
+              "width": 21,
+              "height": 10
             },
             "ethnological-museum-chittagong": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/ethnological-museum-chittagong.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 7
             },
             "guliakhali-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/guliakhali-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 18,
+              "height": 8
             },
             "ma-aziz-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/chittagong/ma-aziz-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             }
           },
           "dhaka": {
@@ -7704,28 +7704,28 @@
           "khulna": {
             "khan-jahan-ali-shrine": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/khan-jahan-ali-shrine.png",
-              "width": 31,
-              "height": 27
+              "width": 13,
+              "height": 12
             },
             "khulna-circuit-house-museum": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/khulna-circuit-house-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 8
             },
             "khulna-clock-tower": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/khulna-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 14
             },
             "khulna-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/khulna-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "sixty-dome-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/sixty-dome-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 25,
+              "height": 10
             }
           }
         },
@@ -8192,6 +8192,21 @@
             }
           },
           "ludhiana": {
+            "gurdwara-dukhniwaran-sahib": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/gurdwara-dukhniwaran-sahib.png",
+              "width": 29,
+              "height": 28
+            },
+            "guru-nanak-stadium": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/guru-nanak-stadium.png",
+              "width": 31,
+              "height": 21
+            },
+            "jama-masjid-ludhiana": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/jama-masjid-ludhiana.png",
+              "width": 35,
+              "height": 33
+            },
             "ludhiana-clock-tower": {
               "file": "landmarks/asia/southern-asia/india/ludhiana/ludhiana-clock-tower.png",
               "width": 17,
@@ -8201,21 +8216,6 @@
               "file": "landmarks/asia/southern-asia/india/ludhiana/punjab-agricultural-university-museum.png",
               "width": 33,
               "height": 16
-            },
-            "jama-masjid-ludhiana": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/jama-masjid-ludhiana.png",
-              "width": 35,
-              "height": 33
-            },
-            "guru-nanak-stadium": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/guru-nanak-stadium.png",
-              "width": 31,
-              "height": 21
-            },
-            "gurdwara-dukhniwaran-sahib": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/gurdwara-dukhniwaran-sahib.png",
-              "width": 29,
-              "height": 28
             }
           },
           "madurai": {
@@ -8354,30 +8354,30 @@
             }
           },
           "navi-mumbai": {
+            "cbd-belapur-mosque": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/cbd-belapur-mosque.png",
+              "width": 33,
+              "height": 30
+            },
             "dy-patil-stadium": {
               "file": "landmarks/asia/southern-asia/india/navi-mumbai/dy-patil-stadium.png",
               "width": 33,
               "height": 23
             },
-            "nerul-balaji-temple": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/nerul-balaji-temple.png",
-              "width": 27,
-              "height": 35
+            "karnala-fort": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/karnala-fort.png",
+              "width": 33,
+              "height": 38
             },
             "kharghar-hills-tower": {
               "file": "landmarks/asia/southern-asia/india/navi-mumbai/kharghar-hills-tower.png",
               "width": 33,
               "height": 39
             },
-            "cbd-belapur-mosque": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/cbd-belapur-mosque.png",
-              "width": 33,
-              "height": 30
-            },
-            "karnala-fort": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/karnala-fort.png",
-              "width": 33,
-              "height": 38
+            "nerul-balaji-temple": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/nerul-balaji-temple.png",
+              "width": 27,
+              "height": 35
             }
           },
           "new-delhi": {
@@ -8489,30 +8489,30 @@
             }
           },
           "rajkot": {
-            "watson-museum": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/watson-museum.png",
-              "width": 29,
-              "height": 20
+            "iskcon-rajkot-temple": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/iskcon-rajkot-temple.png",
+              "width": 27,
+              "height": 33
+            },
+            "rajkot-city-hall": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-city-hall.png",
+              "width": 27,
+              "height": 21
             },
             "rajkot-clock-tower": {
               "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-clock-tower.png",
               "width": 13,
               "height": 37
             },
-            "iskcon-rajkot-temple": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/iskcon-rajkot-temple.png",
-              "width": 27,
-              "height": 33
-            },
             "saurashtra-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/india/rajkot/saurashtra-cricket-stadium.png",
               "width": 33,
               "height": 21
             },
-            "rajkot-city-hall": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-city-hall.png",
-              "width": 27,
-              "height": 21
+            "watson-museum": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/watson-museum.png",
+              "width": 29,
+              "height": 20
             }
           },
           "rasapudipalem": {
@@ -8575,15 +8575,15 @@
               "width": 23,
               "height": 35
             },
-            "thane-ghantali-temple": {
-              "file": "landmarks/asia/southern-asia/india/thane/thane-ghantali-temple.png",
-              "width": 21,
-              "height": 25
-            },
             "st-john-the-baptist-church-thane": {
               "file": "landmarks/asia/southern-asia/india/thane/st-john-the-baptist-church-thane.png",
               "width": 25,
               "height": 34
+            },
+            "thane-ghantali-temple": {
+              "file": "landmarks/asia/southern-asia/india/thane/thane-ghantali-temple.png",
+              "width": 21,
+              "height": 25
             },
             "thane-municipal-stadium": {
               "file": "landmarks/asia/southern-asia/india/thane/thane-municipal-stadium.png",
@@ -8682,28 +8682,28 @@
           "karaj": {
             "golestan-mosque-karaj": {
               "file": "landmarks/asia/southern-asia/iran/karaj/golestan-mosque-karaj.png",
-              "width": 37,
-              "height": 32
+              "width": 19,
+              "height": 15
             },
             "karaj-clock-tower": {
               "file": "landmarks/asia/southern-asia/iran/karaj/karaj-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 14
             },
             "karaj-municipality-tower": {
               "file": "landmarks/asia/southern-asia/iran/karaj/karaj-municipality-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 5,
+              "height": 20
             },
             "karaj-stadium": {
               "file": "landmarks/asia/southern-asia/iran/karaj/karaj-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "shah-abbasi-palace-karaj": {
               "file": "landmarks/asia/southern-asia/iran/karaj/shah-abbasi-palace-karaj.png",
-              "width": 41,
-              "height": 28
+              "width": 16,
+              "height": 10
             }
           },
           "mashhad": {
@@ -8734,30 +8734,30 @@
             }
           },
           "tabriz": {
+            "arg-of-tabriz": {
+              "file": "landmarks/asia/southern-asia/iran/tabriz/arg-of-tabriz.png",
+              "width": 13,
+              "height": 15
+            },
             "blue-mosque-tabriz": {
               "file": "landmarks/asia/southern-asia/iran/tabriz/blue-mosque-tabriz.png",
-              "width": 37,
-              "height": 32
-            },
-            "jameh-mosque-of-tabriz": {
-              "file": "landmarks/asia/southern-asia/iran/tabriz/jameh-mosque-of-tabriz.png",
-              "width": 37,
-              "height": 32
+              "width": 15,
+              "height": 12
             },
             "tabriz-grand-bazaar-gate": {
               "file": "landmarks/asia/southern-asia/iran/tabriz/tabriz-grand-bazaar-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 17,
+              "height": 10
             },
             "tabriz-municipality-palace": {
               "file": "landmarks/asia/southern-asia/iran/tabriz/tabriz-municipality-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 17,
+              "height": 10
             },
             "tabriz-stadium": {
               "file": "landmarks/asia/southern-asia/iran/tabriz/tabriz-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             }
           },
           "tehran": {
