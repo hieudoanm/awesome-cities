@@ -269,7 +269,7 @@ def window_color(rng):
     return GLASS_LIGHT
 
 
-def draw_skyline(c, env, features, rng):
+def draw_skyline(c, env, features, rng, landmark_xs=None):
     modern = bool(
         {
             "towers",
@@ -287,7 +287,8 @@ def draw_skyline(c, env, features, rng):
     # landmarks stand proud: filler towers thin out around the positions the
     # feature layer will occupy, and occasional gaps open elsewhere — the
     # fabric frames the monuments instead of walling them in
-    landmark_xs = positions_for(min(len(features), 5)) if features else []
+    if landmark_xs is None:
+        landmark_xs = positions_for(min(len(features), 5)) if features else []
     x = 2
     while x < W - 4:
         bw = rng.randint(5, 10)
@@ -8544,7 +8545,61 @@ BESPOKE_LANDMARKS = {
 }
 
 
-def positions_for(count):
+_FEATURE_SPANS = {}
+
+
+def feature_span(feature):
+    """Horizontal extent of an archetype relative to its draw center, measured
+    once from real pixels — the overlap-avoidance oracle. Deterministic: the
+    measurement rng is fixed, and archetype geometry does not vary with rng."""
+    if feature not in _FEATURE_SPANS:
+        probe = Canvas()
+        rng = random.Random(f"measure:{feature}")
+        FEATURES[feature](probe, W // 2, BASE_Y, rng)
+        xs = [
+            x
+            for y in range(60)
+            for x in range(W)
+            if probe.pixels[(y * W + x) * 4 + 3] > 0
+        ]
+        center = W // 2
+        _FEATURE_SPANS[feature] = (
+            (min(xs) - center, max(xs) - center) if xs else (-5, 5)
+        )
+    return _FEATURE_SPANS[feature]
+
+
+def positions_for(count, features=None):
+    """Width-aware slot layout. Wide monuments — stadiums, bridges, palaces,
+    up to 49px across — get the separation their pixels need instead of the
+    fixed 36px slots that let neighbors bleed into each other. The strip is
+    packed at a minimum gap, then the slack is spread evenly into the gaps so
+    the composition fills the frame edge-to-edge. When the caller passes only
+    a count (no measured features) the historic even spread applies."""
+    if features:
+        spans = [feature_span(f) for f in features]
+        n = len(features)
+        margin = 2
+        for gap in (4, 3, 2, 1, 0):
+            total = spans[0][1] - spans[0][0]
+            for i in range(1, n):
+                total += spans[i][1] - spans[i][0] + gap
+            avail = W - 2 * margin
+            if total <= avail:
+                extra = avail - total
+                stretch = extra / (n - 1) if n > 1 else 0
+                centers = [margin - spans[0][0]]
+                for i in range(1, n):
+                    centers.append(
+                        centers[-1] + spans[i - 1][1] - spans[i][0] + gap + stretch
+                    )
+                return [max(1, min(W - 2, round(x))) for x in centers]
+        # even zero-gap packing overflows (five very wide monuments): accept
+        # the packed strip, cropped at the frame edges
+        centers = [margin - spans[0][0]]
+        for i in range(1, n):
+            centers.append(centers[-1] + spans[i - 1][1] - spans[i][0])
+        return [max(1, min(W - 2, round(x))) for x in centers]
     if count == 1:
         return [90]
     if count == 2:
@@ -8561,20 +8616,21 @@ def render_capital(
 ):
     rng = random.Random(f"{country}:{capital}")
     c = Canvas()
+    features = []
+    if city_id not in BESPOKE_LANDMARKS:
+        for name in feature_names:
+            canonical = canonical_feature(name)
+            if canonical not in features:
+                features.append(canonical)
+    positions = positions_for(len(features), features) if features else []
     draw_backdrop(c, env, rng)
-    draw_skyline(c, env, feature_names, rng)
+    draw_skyline(c, env, feature_names, rng, landmark_xs=positions or None)
     draw_foreground(c, env, rng)
 
     if city_id in BESPOKE_LANDMARKS:
         for _slug, draw, x in BESPOKE_LANDMARKS[city_id]:
             draw(c, x, BASE_Y)
     else:
-        features = []
-        for name in feature_names:
-            canonical = canonical_feature(name)
-            if canonical not in features:
-                features.append(canonical)
-        positions = positions_for(len(features))
         for feature, x in zip(features, positions, strict=False):
             FEATURES[feature](c, x, BASE_Y, rng)
 
