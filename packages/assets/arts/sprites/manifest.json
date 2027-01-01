@@ -10364,28 +10364,28 @@
           "warsaw": {
             "national-stadium-warsaw": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/national-stadium-warsaw.png",
-              "width": 35,
-              "height": 36
+              "width": 29,
+              "height": 16
             },
             "palace-of-culture-and-science": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/palace-of-culture-and-science.png",
-              "width": 29,
-              "height": 48
+              "width": 41,
+              "height": 28
             },
             "royal-castle-warsaw": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/royal-castle-warsaw.png",
-              "width": 35,
-              "height": 33
+              "width": 33,
+              "height": 26
             },
             "sigismund-s-column": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/sigismund-s-column.png",
-              "width": 15,
-              "height": 39
+              "width": 11,
+              "height": 32
             },
             "warsaw-uprising-monument": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/warsaw-uprising-monument.png",
-              "width": 30,
-              "height": 22
+              "width": 11,
+              "height": 32
             }
           }
         },
@@ -13071,28 +13071,28 @@
           "adelaide": {
             "adelaide-oval": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/adelaide/adelaide-oval.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 14
             },
             "adelaide-town-hall": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/adelaide/adelaide-town-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 19,
+              "height": 23
             },
             "art-gallery-of-south-australia": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/adelaide/art-gallery-of-south-australia.png",
-              "width": 27,
-              "height": 15
+              "width": 25,
+              "height": 17
             },
             "south-australian-museum": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/adelaide/south-australian-museum.png",
-              "width": 27,
+              "width": 25,
               "height": 15
             },
             "st-peter-s-cathedral-adelaide": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/adelaide/st-peter-s-cathedral-adelaide.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 28
             }
           },
           "brisbane": {
@@ -13179,28 +13179,28 @@
           "perth": {
             "optus-stadium": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/perth/optus-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 12
             },
             "perth-town-hall": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/perth/perth-town-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 21,
+              "height": 27
             },
             "rac-arena": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/perth/rac-arena.png",
-              "width": 29,
-              "height": 16
+              "width": 27,
+              "height": 11
             },
             "st-mary-s-cathedral-perth": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/perth/st-mary-s-cathedral-perth.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 21
             },
             "the-bell-tower-perth": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/perth/the-bell-tower-perth.png",
-              "width": 13,
-              "height": 44
+              "width": 11,
+              "height": 24
             }
           },
           "sydney": {
@@ -13788,28 +13788,28 @@
           "belem": {
             "basilica-de-nazare": {
               "file": "landmarks/south-america/south-america/brazil/belem/basilica-de-nazare.png",
-              "width": 37,
-              "height": 34
+              "width": 23,
+              "height": 18
             },
             "belem-cathedral": {
               "file": "landmarks/south-america/south-america/brazil/belem/belem-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 20,
+              "height": 16
             },
             "estadio-mangueirao": {
               "file": "landmarks/south-america/south-america/brazil/belem/estadio-mangueirao.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 11
             },
             "forte-do-presepio": {
               "file": "landmarks/south-america/south-america/brazil/belem/forte-do-presepio.png",
-              "width": 39,
-              "height": 17
+              "width": 25,
+              "height": 11
             },
             "teatro-da-paz": {
               "file": "landmarks/south-america/south-america/brazil/belem/teatro-da-paz.png",
-              "width": 39,
-              "height": 23
+              "width": 19,
+              "height": 10
             }
           },
           "belo-horizonte": {
@@ -14338,28 +14338,28 @@
           "asuncion": {
             "asuncion-cathedral": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/asuncion-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 20,
+              "height": 17
             },
             "estadio-defensores-del-chaco": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/estadio-defensores-del-chaco.png",
-              "width": 29,
-              "height": 16
+              "width": 37,
+              "height": 19
             },
             "palacio-de-los-lopez": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/palacio-de-los-lopez.png",
-              "width": 41,
-              "height": 28
+              "width": 23,
+              "height": 17
             },
             "panteon-nacional-de-los-heroes": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/panteon-nacional-de-los-heroes.png",
-              "width": 29,
-              "height": 26
+              "width": 15,
+              "height": 17
             },
             "teatro-municipal-de-asuncion": {
               "file": "landmarks/south-america/south-america/paraguay/asuncion/teatro-municipal-de-asuncion.png",
-              "width": 39,
-              "height": 23
+              "width": 19,
+              "height": 13
             }
           }
         },
