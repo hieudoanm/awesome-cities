@@ -10648,28 +10648,28 @@
           "tallinn": {
             "alexander-nevsky-cathedral-tallinn": {
               "file": "landmarks/europe/northern-europe/estonia/tallinn/alexander-nevsky-cathedral-tallinn.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 23
             },
             "st-olaf-s-church-tallinn": {
               "file": "landmarks/europe/northern-europe/estonia/tallinn/st-olaf-s-church-tallinn.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 34
             },
             "tallinn-town-hall": {
               "file": "landmarks/europe/northern-europe/estonia/tallinn/tallinn-town-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 19,
+              "height": 32
             },
             "tallinn-tv-tower": {
               "file": "landmarks/europe/northern-europe/estonia/tallinn/tallinn-tv-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 7,
+              "height": 38
             },
             "toompea-castle": {
               "file": "landmarks/europe/northern-europe/estonia/tallinn/toompea-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 23,
+              "height": 30
             }
           }
         },
