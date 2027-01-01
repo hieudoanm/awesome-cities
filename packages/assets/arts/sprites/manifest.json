@@ -11199,28 +11199,28 @@
           "lisbon": {
             "25-de-abril-bridge": {
               "file": "landmarks/europe/southern-europe/portugal/lisbon/25-de-abril-bridge.png",
-              "width": 41,
-              "height": 25
+              "width": 37,
+              "height": 29
             },
             "belem-tower": {
               "file": "landmarks/europe/southern-europe/portugal/lisbon/belem-tower.png",
-              "width": 15,
+              "width": 29,
               "height": 35
             },
             "cristo-rei": {
               "file": "landmarks/europe/southern-europe/portugal/lisbon/cristo-rei.png",
               "width": 17,
-              "height": 26
+              "height": 39
             },
             "jeronimos-monastery": {
               "file": "landmarks/europe/southern-europe/portugal/lisbon/jeronimos-monastery.png",
-              "width": 19,
-              "height": 40
+              "width": 37,
+              "height": 25
             },
             "sao-jorge-castle": {
               "file": "landmarks/europe/southern-europe/portugal/lisbon/sao-jorge-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 35,
+              "height": 27
             }
           }
         },
