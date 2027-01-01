@@ -7529,6 +7529,20 @@ CURATED_TITLES = {
         "Wenfeng Pagoda",
         "Nantong Bell Tower",
     ],
+    "jamshedpur": [
+        "Jubilee Park Musical Fountain",
+        "Keenan Stadium",
+        "Dimna Lake Dam",
+        "Bhuvaneshwari Temple",
+        "Russi Mody Centre",
+    ],
+    "rasapudipalem": [
+        "Simhachalam Temple",
+        "INS Kursura Submarine Museum",
+        "Kailasagiri Hill Park",
+        "TU-142 Aircraft Museum",
+        "Ramakrishna Beach Lighthouse",
+    ],
     "indore": [
         "Rajwada Palace",
         "Kanch Mandir",
