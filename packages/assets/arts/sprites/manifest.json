@@ -8624,30 +8624,30 @@
             }
           },
           "vadodara": {
-            "eme-temple-vadodara": {
-              "file": "landmarks/asia/southern-asia/india/vadodara/eme-temple-vadodara.png",
-              "width": 31,
-              "height": 27
-            },
-            "kirti-mandir-vadodara": {
-              "file": "landmarks/asia/southern-asia/india/vadodara/kirti-mandir-vadodara.png",
-              "width": 31,
-              "height": 27
-            },
             "lakshmi-vilas-palace": {
               "file": "landmarks/asia/southern-asia/india/vadodara/lakshmi-vilas-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 37,
+              "height": 43
+            },
+            "eme-temple-vadodara": {
+              "file": "landmarks/asia/southern-asia/india/vadodara/eme-temple-vadodara.png",
+              "width": 27,
+              "height": 30
             },
             "sayaji-baug-museum": {
               "file": "landmarks/asia/southern-asia/india/vadodara/sayaji-baug-museum.png",
+              "width": 29,
+              "height": 28
+            },
+            "kirti-mandir-vadodara": {
+              "file": "landmarks/asia/southern-asia/india/vadodara/kirti-mandir-vadodara.png",
               "width": 27,
-              "height": 15
+              "height": 36
             },
             "vadodara-international-stadium": {
               "file": "landmarks/asia/southern-asia/india/vadodara/vadodara-international-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 21
             }
           }
         },
