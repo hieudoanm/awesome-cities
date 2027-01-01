@@ -4,7 +4,9 @@ import AppKit
 /// in a centered horizontal row, ordered west-to-east by timezone — a small
 /// world clock sitting on the Dock. Each slot is the skyline at 1.5× size
 /// (270×90) bottom-aligned so it touches the Dock, with a pill badge directly
-/// above carrying the city name, the temperature, and the city's local time
+/// above — overlapping the artwork's transparent sky slightly so it never
+/// clips the window edge — carrying the city name, the temperature, and the
+/// city's local time
 /// in its own IANA timezone. The clocks tick on a timer independent of
 /// selection or weather updates.
 @MainActor
@@ -225,7 +227,7 @@ final class CitySlot: NSView {
                 equalTo: badge.bottomAnchor, constant: -Self.verticalPadding
             ),
             badge.centerXAnchor.constraint(equalTo: centerXAnchor),
-            badge.bottomAnchor.constraint(equalTo: imageView.topAnchor, constant: -3),
+            badge.bottomAnchor.constraint(equalTo: imageView.topAnchor, constant: 7),
         ])
         badge.isHidden = true
     }
