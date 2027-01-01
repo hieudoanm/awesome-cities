@@ -25,3 +25,4 @@ build/
 *.app
 *.ipa
 *.dSYM.zip
+.build/
