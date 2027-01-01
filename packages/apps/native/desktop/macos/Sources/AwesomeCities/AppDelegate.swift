@@ -2,7 +2,7 @@ import AppKit
 import AwesomeCitiesCore
 
 @MainActor
-final class AppDelegate: NSObject, NSApplicationDelegate {
+final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private var window: TouchBarWindow?
     private var keyMonitor: Any?
 
@@ -127,24 +127,54 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         guard statusItem == nil else { return }
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         let menu = NSMenu()
+        menu.delegate = self
+        rebuildStatusMenu(menu)
+        item.menu = menu
+        statusItem = item
+        updateStatusItem()
+    }
+
+    /// City rows first — up to three, the pinned world clock or the selected
+    /// fallback — then a separator and the window/quit controls. Rebuilt from
+    /// scratch on every opening so pins, times, and temperatures are current.
+    private func rebuildStatusMenu(_ menu: NSMenu) {
+        menu.removeAllItems()
+        for city in displayCities {
+            let row = CityMenuRowView(city: city, weather: weatherByCity[city.file])
+            let item = NSMenuItem()
+            item.view = row
+            item.target = self
+            item.action = #selector(selectMenuCity(_:))
+            item.representedObject = city.file
+            menu.addItem(item)
+        }
+        menu.addItem(.separator())
         let openItem = NSMenuItem(
             title: "Open AwesomeCities",
             action: #selector(reopenWindow),
             keyEquivalent: ""
         )
         openItem.target = self
+        menu.addItem(openItem)
+        menu.addItem(.separator())
         let quitItem = NSMenuItem(
             title: "Quit AwesomeCities",
             action: #selector(quitApplication),
             keyEquivalent: "q"
         )
         quitItem.target = self
-        menu.addItem(openItem)
-        menu.addItem(.separator())
         menu.addItem(quitItem)
-        item.menu = menu
-        statusItem = item
-        updateStatusItem()
+    }
+
+    /// NSMenuDelegate — refresh as the menu opens; the rows are transient, so
+    /// a rebuild per opening is the whole clock strategy for the dropdown.
+    func menuNeedsUpdate(_ menu: NSMenu) {
+        rebuildStatusMenu(menu)
+    }
+
+    @objc private func selectMenuCity(_ sender: NSMenuItem) {
+        guard let file = sender.representedObject as? String else { return }
+        selection.select(file: file)
     }
 
     private func updateStatusItem() {
