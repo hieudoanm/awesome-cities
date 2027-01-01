@@ -11112,28 +11112,28 @@
           "valletta": {
             "fort-saint-elmo": {
               "file": "landmarks/europe/southern-europe/malta/valletta/fort-saint-elmo.png",
-              "width": 39,
-              "height": 17
+              "width": 29,
+              "height": 12
             },
             "grandmaster-s-palace-valletta": {
               "file": "landmarks/europe/southern-europe/malta/valletta/grandmaster-s-palace-valletta.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 13
             },
             "manoel-theatre": {
               "file": "landmarks/europe/southern-europe/malta/valletta/manoel-theatre.png",
-              "width": 27,
+              "width": 23,
               "height": 15
             },
             "national-stadium-ta-qali": {
               "file": "landmarks/europe/southern-europe/malta/valletta/national-stadium-ta-qali.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "st-john-s-co-cathedral": {
               "file": "landmarks/europe/southern-europe/malta/valletta/st-john-s-co-cathedral.png",
               "width": 25,
-              "height": 34
+              "height": 25
             }
           }
         },
