@@ -10561,28 +10561,28 @@
           "kharkiv": {
             "annunciation-cathedral-kharkiv": {
               "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/annunciation-cathedral-kharkiv.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 25
             },
             "derzhprom": {
               "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/derzhprom.png",
-              "width": 15,
-              "height": 36
+              "width": 27,
+              "height": 24
             },
             "kharkiv-opera-theatre": {
               "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/kharkiv-opera-theatre.png",
-              "width": 39,
-              "height": 23
+              "width": 29,
+              "height": 13
             },
             "metalist-stadium": {
               "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/metalist-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "pokrovsky-monastery-kharkiv": {
               "file": "landmarks/europe/eastern-europe/ukraine/kharkiv/pokrovsky-monastery-kharkiv.png",
-              "width": 19,
-              "height": 40
+              "width": 22,
+              "height": 23
             }
           },
           "kyiv": {
