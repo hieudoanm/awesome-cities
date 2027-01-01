@@ -7650,28 +7650,28 @@
           "dhaka": {
             "ahsan-manzil": {
               "file": "landmarks/asia/southern-asia/bangladesh/dhaka/ahsan-manzil.png",
-              "width": 41,
-              "height": 28
+              "width": 35,
+              "height": 32
             },
             "baitul-mukarram-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/dhaka/baitul-mukarram-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 32,
+              "height": 34
             },
             "dhakeshwari-temple": {
               "file": "landmarks/asia/southern-asia/bangladesh/dhaka/dhakeshwari-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 29,
+              "height": 30
             },
             "lalbagh-fort": {
               "file": "landmarks/asia/southern-asia/bangladesh/dhaka/lalbagh-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 37,
+              "height": 23
             },
             "sher-e-bangla-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/dhaka/sher-e-bangla-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 25
             }
           },
           "gazipur": {
