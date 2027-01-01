@@ -3,7 +3,7 @@ loader at the end of generate_capitals.py. Draw idiom: c.fill_rect/line/
 set/fill_poly/fill_circle with y growing downward, base = ground line.
 """
 
-from generate_capitals import GOLD, INK, rgb
+from generate_capitals import INK, rgb
 
 
 def draw_obelisco(c, x, base):
