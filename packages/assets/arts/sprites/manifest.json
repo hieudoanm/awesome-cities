@@ -3832,28 +3832,28 @@
           "huainan": {
             "anhui-chu-culture-museum": {
               "file": "landmarks/asia/east-asia/china/huainan/anhui-chu-culture-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 15,
+              "width": 32
             },
             "bao-en-temple-shouxian": {
               "file": "landmarks/asia/east-asia/china/huainan/bao-en-temple-shouxian.png",
-              "width": 31,
-              "height": 27
+              "height": 24,
+              "width": 35
             },
             "huainan-olympic-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/huainan/huainan-olympic-sports-center-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "shouxian-ancient-city-wall": {
               "file": "landmarks/asia/east-asia/china/huainan/shouxian-ancient-city-wall.png",
-              "width": 39,
-              "height": 17
+              "height": 31,
+              "width": 31
             },
             "shouzhou-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/huainan/shouzhou-confucian-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 34
             }
           },
           "huizhou": {
