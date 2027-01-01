@@ -118,9 +118,10 @@ def draw_army_museum(c, x, base):
 
 
 LANDMARKS = [
-    ("ayub-national-park-monument", draw_ayub_monument, 20),
-    ("rawalpindi-cricket-stadium", draw_rawalpindi_cricket, 56),
-    ("st-paul-s-church-rawalpindi", draw_st_pauls, 94),
-    ("railway-station-rawalpindi", draw_rawalpindi_station, 130),
-    ("sarafa-bazaar-gate", draw_sarafa_gate, 162),
+    ("ayub-national-park-monument", draw_ayub_monument, 15),
+    ("rawalpindi-cricket-stadium", draw_rawalpindi_cricket, 45),
+    ("st-paul-s-church-rawalpindi", draw_st_pauls, 75),
+    ("railway-station-rawalpindi", draw_rawalpindi_station, 105),
+    ("sarafa-bazaar-gate", draw_sarafa_gate, 135),
+    ("army-museum-rawalpindi", draw_army_museum, 165),
 ]

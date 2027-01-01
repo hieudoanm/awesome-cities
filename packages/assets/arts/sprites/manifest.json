@@ -9101,14 +9101,19 @@
               "width": 7,
               "height": 14
             },
-            "railway-station-rawalpindi": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/railway-station-rawalpindi.png",
-              "width": 21,
-              "height": 11
-            },
             "rawalpindi-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/rawalpindi-cricket-stadium.png",
               "width": 25,
+              "height": 11
+            },
+            "st-paul-s-church-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/st-paul-s-church-rawalpindi.png",
+              "width": 12,
+              "height": 14
+            },
+            "railway-station-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/railway-station-rawalpindi.png",
+              "width": 21,
               "height": 11
             },
             "sarafa-bazaar-gate": {
@@ -9116,10 +9121,10 @@
               "width": 10,
               "height": 8
             },
-            "st-paul-s-church-rawalpindi": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/st-paul-s-church-rawalpindi.png",
-              "width": 12,
-              "height": 14
+            "army-museum-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/army-museum-rawalpindi.png",
+              "width": 19,
+              "height": 7
             }
           }
         },
@@ -14565,7 +14570,7 @@
   },
   "counts": {
     "props": 51,
-    "landmarks": 2561,
+    "landmarks": 2562,
     "cities": 512
   }
 }
