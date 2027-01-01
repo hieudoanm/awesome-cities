@@ -11,6 +11,7 @@ import json
 import random
 import re
 import struct
+import sys
 import unicodedata
 import zlib
 from pathlib import Path
@@ -3017,6 +3018,11 @@ def _load_bespoke_modules():
     folder = Path(__file__).resolve().parent / "generate"
     if not folder.is_dir():
         return
+    # Modules import shared kits (e.g. `from _ealib import ...`) as flat
+    # siblings — the generate/ folder must be importable for them to resolve.
+    folder_str = str(folder)
+    if folder_str not in sys.path:
+        sys.path.insert(0, folder_str)
     for module_path in sorted(folder.glob("*.py")):
         if module_path.stem.startswith("_"):
             continue
