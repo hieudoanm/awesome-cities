@@ -7231,28 +7231,28 @@
           "davao": {
             "davao-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/davao-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 16,
+              "width": 29
             },
             "lon-wa-buddhist-temple": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/lon-wa-buddhist-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 11,
+              "width": 23
             },
             "rizal-park-monument-davao": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/rizal-park-monument-davao.png",
-              "width": 11,
-              "height": 32
+              "height": 26,
+              "width": 11
             },
             "san-pedro-cathedral-davao": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/san-pedro-cathedral-davao.png",
-              "width": 25,
-              "height": 34
+              "height": 19,
+              "width": 19
             },
             "up-mindanao-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/up-mindanao-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "manila": {
