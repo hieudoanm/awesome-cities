@@ -9720,26 +9720,26 @@
             "al-faisaliah-tower": {
               "file": "landmarks/asia/western-asia/saudi-arabia/riyadh/al-faisaliah-tower.png",
               "width": 15,
-              "height": 35
+              "height": 44
             },
             "al-rajhi-grand-mosque": {
               "file": "landmarks/asia/western-asia/saudi-arabia/riyadh/al-rajhi-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 28
             },
             "king-fahd-stadium": {
               "file": "landmarks/asia/western-asia/saudi-arabia/riyadh/king-fahd-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 17
             },
             "kingdom-centre-tower": {
               "file": "landmarks/asia/western-asia/saudi-arabia/riyadh/kingdom-centre-tower.png",
               "width": 15,
-              "height": 35
+              "height": 50
             },
             "masmak-fortress": {
               "file": "landmarks/asia/western-asia/saudi-arabia/riyadh/masmak-fortress.png",
-              "width": 39,
+              "width": 29,
               "height": 17
             }
           }
@@ -11659,28 +11659,28 @@
           "amsterdam": {
             "johan-cruyff-arena": {
               "file": "landmarks/europe/western-europe/netherlands/amsterdam/johan-cruyff-arena.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 9
             },
             "magere-brug": {
               "file": "landmarks/europe/western-europe/netherlands/amsterdam/magere-brug.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 11
             },
             "rijksmuseum": {
               "file": "landmarks/europe/western-europe/netherlands/amsterdam/rijksmuseum.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 21
             },
             "royal-palace-of-amsterdam": {
               "file": "landmarks/europe/western-europe/netherlands/amsterdam/royal-palace-of-amsterdam.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 22
             },
             "westerkerk": {
               "file": "landmarks/europe/western-europe/netherlands/amsterdam/westerkerk.png",
-              "width": 19,
-              "height": 40
+              "width": 12,
+              "height": 43
             }
           }
         },
@@ -14112,28 +14112,28 @@
           "sao-paulo": {
             "estadio-do-morumbi": {
               "file": "landmarks/south-america/south-america/brazil/sao-paulo/estadio-do-morumbi.png",
-              "width": 29,
-              "height": 16
+              "width": 39,
+              "height": 20
             },
             "mosteiro-de-sao-bento": {
               "file": "landmarks/south-america/south-america/brazil/sao-paulo/mosteiro-de-sao-bento.png",
-              "width": 19,
-              "height": 40
+              "width": 21,
+              "height": 19
             },
             "obelisk-of-sao-paulo": {
               "file": "landmarks/south-america/south-america/brazil/sao-paulo/obelisk-of-sao-paulo.png",
-              "width": 13,
-              "height": 35
+              "width": 7,
+              "height": 34
             },
             "sao-paulo-cathedral": {
               "file": "landmarks/south-america/south-america/brazil/sao-paulo/sao-paulo-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 19,
+              "height": 26
             },
             "sao-paulo-museum-of-art": {
               "file": "landmarks/south-america/south-america/brazil/sao-paulo/sao-paulo-museum-of-art.png",
               "width": 27,
-              "height": 15
+              "height": 18
             }
           }
         },
