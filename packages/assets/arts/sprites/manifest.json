@@ -6791,28 +6791,28 @@
           "bandung": {
             "asia-africa-conference-museum": {
               "file": "landmarks/asia/southeast-asia/indonesia/bandung/asia-africa-conference-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 22,
+              "width": 29
             },
             "bandung-cathedral": {
               "file": "landmarks/asia/southeast-asia/indonesia/bandung/bandung-cathedral.png",
-              "width": 25,
-              "height": 34
+              "height": 26,
+              "width": 25
             },
             "gedung-sate": {
               "file": "landmarks/asia/southeast-asia/indonesia/bandung/gedung-sate.png",
-              "width": 31,
-              "height": 16
+              "height": 23,
+              "width": 29
             },
             "grand-mosque-of-bandung": {
               "file": "landmarks/asia/southeast-asia/indonesia/bandung/grand-mosque-of-bandung.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "si-jalak-harupat-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/bandung/si-jalak-harupat-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "bekasi": {
