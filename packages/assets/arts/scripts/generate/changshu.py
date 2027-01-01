@@ -45,7 +45,7 @@ def draw_changshu_stadium(c, x, base):
 
 BESPOKE = {
     "changshu": [
-        ("xingfu-temple-changshu", draw_xingfu_temple_changshu, 20),
+        ("xingfu-temple", draw_xingfu_temple_changshu, 20),
         ("changshu-museum", draw_changshu_museum, 56),
         ("changshu-christian-church", draw_changshu_christian_church, 94),
         ("tomb-of-yanzi", draw_tomb_of_yanzi, 130),

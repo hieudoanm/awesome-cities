@@ -44,7 +44,7 @@ def draw_qingyuan_mosque(c, x, base):
 
 BESPOKE = {
     "qingyuan": [
-        ("feilai-temple-qingyuan", draw_feilai_temple_qingyuan, 20),
+        ("feilai-temple", draw_feilai_temple_qingyuan, 20),
         ("qingyuan-city-wall", draw_qingyuan_city_wall, 56),
         ("qingyuan-museum", draw_qingyuan_museum, 94),
         ("qingyuan-stadium", draw_qingyuan_stadium, 130),

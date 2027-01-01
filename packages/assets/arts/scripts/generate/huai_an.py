@@ -45,7 +45,7 @@ def draw_zhou_enlai_memorial_hall(c, x, base):
 
 BESPOKE = {
     "huai-an": [
-        ("ciyun-temple-huai-an", draw_ciyun_temple_huai_an, 20),
+        ("ciyun-temple", draw_ciyun_temple_huai_an, 20),
         ("qing-yan-garden", draw_qing_yan_garden, 56),
         ("huai-an-museum", draw_huai_an_museum, 94),
         ("huai-an-stadium", draw_huai_an_stadium, 130),
