@@ -7978,28 +7978,28 @@
           "hyderabad": {
             "charminar": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/charminar.png",
-              "width": 37,
-              "height": 32
-            },
-            "falaknuma-palace": {
-              "file": "landmarks/asia/southern-asia/india/hyderabad/falaknuma-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 27,
+              "height": 42
             },
             "golconda-fort": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/golconda-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 33,
+              "height": 30
             },
             "mecca-masjid": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/mecca-masjid.png",
               "width": 37,
-              "height": 32
+              "height": 35
+            },
+            "falaknuma-palace": {
+              "file": "landmarks/asia/southern-asia/india/hyderabad/falaknuma-palace.png",
+              "width": 33,
+              "height": 31
             },
             "rajiv-gandhi-stadium-hyderabad": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/rajiv-gandhi-stadium-hyderabad.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 23
             }
           },
           "indore": {
