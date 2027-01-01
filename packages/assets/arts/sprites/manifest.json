@@ -2914,28 +2914,28 @@
           "beijing": {
             "beijing-national-stadium": {
               "file": "landmarks/asia/east-asia/china/beijing/beijing-national-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 40,
+              "height": 12
             },
             "cctv-headquarters": {
               "file": "landmarks/asia/east-asia/china/beijing/cctv-headquarters.png",
-              "width": 15,
-              "height": 36
+              "width": 20,
+              "height": 29
             },
             "forbidden-city-palace": {
               "file": "landmarks/asia/east-asia/china/beijing/forbidden-city-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 27,
+              "height": 19
             },
             "temple-of-heaven": {
               "file": "landmarks/asia/east-asia/china/beijing/temple-of-heaven.png",
-              "width": 31,
+              "width": 25,
               "height": 27
             },
             "tiananmen-gate": {
               "file": "landmarks/asia/east-asia/china/beijing/tiananmen-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 29,
+              "height": 22
             }
           },
           "bozhou": {
