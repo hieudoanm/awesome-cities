@@ -170,7 +170,7 @@ def draw_skyline(c, env, features, rng):
     x = 2
     while x < W - 4:
         bw = rng.randint(5, 10)
-        bh = rng.randint(5, 13) + (rng.randint(3, 11) if modern else 0)
+        bh = rng.randint(10, 24) + (rng.randint(6, 18) if modern else 0)
         top = BASE_Y - bh
         color = rng.choice(colors)
         c.fill_rect(x, top, min(x + bw, W - 1), BASE_Y, color)
