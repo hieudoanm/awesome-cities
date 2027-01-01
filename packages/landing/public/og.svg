@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#0A0A0A" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="#FAFAFA"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
+    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">OPEN.PIXEL.BAR</text>
+    <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#737373">HIEUDOANM.GITHUB.IO</text>
+  </g>
+  <path d="M76 100H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
+
+  <!-- Logo -->
+  <g transform="translate(75 130) scale(0.95)">
+    <rect width="420" height="420" fill="#FFFFFF" rx="72" stroke="#0A0A0A" stroke-opacity=".1"/>
+    <g transform="translate(98.00 98.00) scale(0.875)" fill="#0A0A0A">
+      <path d="M240,208h-8V88a8,8,0,0,0-8-8H160a8,8,0,0,0-8,8v40H104V40a8,8,0,0,0-8-8H32a8,8,0,0,0-8,8V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM72,184a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm64,96a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm64,0a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Z"/>
+    </g>
+  </g>
+
+  <!-- Main -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
+    <text x="530" y="215" font-size="16" letter-spacing="3" fill="#737373">PIXEL ART IN YOUR MENU BAR</text>
+    <text x="524" y="305" font-size="64" font-weight="700" letter-spacing="-3">open.pixel.bar</text>
+    <text x="530" y="375" font-size="23" fill="#555555">Crisp pixel-art city skylines living in the</text>
+    <text x="530" y="411" font-size="23" fill="#555555">macOS menu bar. Native, offline, exact.</text>
+  </g>
+
+  <!-- Footer -->
+  <path d="M76 570H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#737373" letter-spacing="1.5">
+    <text x="76" y="598">swift · appkit · macos</text>
+    <text x="1204" y="598" text-anchor="end">HIEUDOANM.GITHUB.IO/OPEN.PIXEL.BAR/</text>
+  </g>
+</svg>
