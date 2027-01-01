@@ -7119,28 +7119,28 @@
           "kuala-lumpur": {
             "batu-caves": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/batu-caves.png",
-              "width": 14,
-              "height": 22
+              "width": 31,
+              "height": 33
             },
             "kl-tower": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/kl-tower.png",
               "width": 15,
-              "height": 35
+              "height": 54
             },
             "masjid-negara": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/masjid-negara.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 38
             },
             "petronas-twin-towers": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/petronas-twin-towers.png",
-              "width": 33,
-              "height": 43
+              "width": 29,
+              "height": 53
             },
             "sultan-abdul-samad-building": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/sultan-abdul-samad-building.png",
-              "width": 31,
-              "height": 16
+              "width": 36,
+              "height": 39
             }
           }
         },
