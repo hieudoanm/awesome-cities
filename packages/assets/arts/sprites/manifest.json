@@ -10589,27 +10589,27 @@
             "kyiv-pechersk-lavra": {
               "file": "landmarks/europe/eastern-europe/ukraine/kyiv/kyiv-pechersk-lavra.png",
               "width": 25,
-              "height": 34
+              "height": 32
             },
             "motherland-monument": {
               "file": "landmarks/europe/eastern-europe/ukraine/kyiv/motherland-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 16,
+              "height": 36
             },
             "olimpiyskiy-stadium": {
               "file": "landmarks/europe/eastern-europe/ukraine/kyiv/olimpiyskiy-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "saint-sophia-cathedral": {
               "file": "landmarks/europe/eastern-europe/ukraine/kyiv/saint-sophia-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 23
             },
             "st-michael-s-golden-domed-monastery": {
               "file": "landmarks/europe/eastern-europe/ukraine/kyiv/st-michael-s-golden-domed-monastery.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 26
             }
           }
         }
