@@ -5,17 +5,17 @@
   <key>CFBundleDevelopmentRegion</key>
   <string>en</string>
   <key>CFBundleExecutable</key>
-  <string>PixelBar</string>
+  <string>AwesomeCities</string>
   <key>CFBundleIdentifier</key>
-  <string>com.hieudoanm.openpixelbar</string>
+  <string>com.hieudoanm.awesomecities</string>
   <key>CFBundleIconFile</key>
   <string>AppIcon</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
-  <string>PixelBar</string>
+  <string>AwesomeCities</string>
   <key>CFBundleDisplayName</key>
-  <string>PixelBar</string>
+  <string>AwesomeCities</string>
   <key>CFBundlePackageType</key>
   <string>APPL</string>
   <key>CFBundleShortVersionString</key>
@@ -26,5 +26,7 @@
   <string>13.0</string>
   <key>NSPrincipalClass</key>
   <string>NSApplication</string>
+  <key>NSLocationWhenInUseUsageDescription</key>
+  <string>AwesomeCities uses your location once to highlight the city nearest to you.</string>
 </dict>
 </plist>

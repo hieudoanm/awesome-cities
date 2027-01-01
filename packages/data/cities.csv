@@ -1,1025 +1,1025 @@
-id,name,province_state,country_code
-andorra-la-vella,Andorra la Vella,,AD
-abu-dhabi,Abu Dhabi,,AE
-al-ain-city,Al Ain City,,AE
-dubai,Dubai,,AE
-sharjah,Sharjah,,AE
-herat,Herat,,AF
-kabul,Kabul,,AF
-kandahar,Kandahar,,AF
-saint-john-s,Saint John's,,AG
-tirana,Tirana,,AL
-yerevan,Yerevan,,AM
-kikolo,Kikolo,,AO
-luanda,Luanda,,AO
-maianga,Maianga,,AO
-mulenvos,Mulenvos,,AO
-viana,Viana,,AO
-buenos-aires,Buenos Aires,,AR
-cordoba,Córdoba,Córdoba,AR
-mendoza,Mendoza,Mendoza,AR
-rosario,Rosario,Santa Fe,AR
-graz,Graz,,AT
-salzburg,Salzburg,,AT
-vienna,Vienna,,AT
-adelaide,Adelaide,South Australia,AU
-brisbane,Brisbane,Queensland,AU
-canberra,Canberra,,AU
-gold-coast,Gold Coast,Queensland,AU
-melbourne,Melbourne,Victoria,AU
-perth,Perth,Western Australia,AU
-sydney,Sydney,New South Wales,AU
-baku,Baku,,AZ
-sarajevo,Sarajevo,,BA
-bridgetown,Bridgetown,,BB
-chattogram,Chattogram,,BD
-chittagong,Chittagong,,BD
-dhaka,Dhaka,,BD
-gazipur,Gazipur,,BD
-khulna,Khulna,,BD
-rajshahi,Rajshahi,,BD
-rangpur,Rangpur,,BD
-antwerp,Antwerp,,BE
-brussels,Brussels,,BE
-ghent,Ghent,,BE
-bobo-dioulasso,Bobo-Dioulasso,,BF
-ouagadougou,Ouagadougou,,BF
-plovdiv,Plovdiv,,BG
-sofia,Sofia,,BG
-manama,Manama,,BH
-bujumbura,Bujumbura,,BI
-gitega,Gitega,,BI
-porto-novo,Porto-Novo,,BJ
-bandar-seri-begawan,Bandar Seri Begawan,,BN
-cochabamba,Cochabamba,Cochabamba,BO
-el-alto,El Alto,,BO
-la-paz,La Paz,,BO
-santa-cruz-de-la-sierra,Santa Cruz de la Sierra,Santa Cruz,BO
-sucre,Sucre,,BO
-belem,Belém,,BR
-belo-horizonte,Belo Horizonte,Minas Gerais,BR
-brasilia,Brasília,,BR
-campinas,Campinas,,BR
-campo-grande,Campo Grande,,BR
-curitiba,Curitiba,Paraná,BR
-duque-de-caxias,Duque de Caxias,,BR
-fortaleza,Fortaleza,Ceará,BR
-goiania,Goiânia,,BR
-guarulhos,Guarulhos,,BR
-joao-pessoa,João Pessoa,,BR
-maceio,Maceió,,BR
-manaus,Manaus,Amazonas,BR
-natal,Natal,,BR
-nova-iguacu,Nova Iguaçu,,BR
-osasco,Osasco,,BR
-porto-alegre,Porto Alegre,Rio Grande do Sul,BR
-recife,Recife,Pernambuco,BR
-ribeirao-preto,Ribeirão Preto,,BR
-rio-de-janeiro,Rio de Janeiro,Rio de Janeiro,BR
-salvador,Salvador,Bahia,BR
-sao-bernardo-do-campo,São Bernardo do Campo,,BR
-sao-jose-dos-campos,São José dos Campos,,BR
-sao-luis,São Luís,,BR
-sao-paulo,São Paulo,São Paulo,BR
-sorocaba,Sorocaba,,BR
-teresina,Teresina,,BR
-uberlandia,Uberlândia,,BR
-nassau,Nassau,,BS
-thimphu,Thimphu,,BT
-gaborone,Gaborone,,BW
-minsk,Minsk,,BY
-belmopan,Belmopan,,BZ
-calgary,Calgary,Alberta,CA
-edmonton,Edmonton,Alberta,CA
-mississauga,Mississauga,,CA
-montreal,Montreal,Quebec,CA
-ottawa,Ottawa,,CA
-quebec-city,Quebec City,Quebec,CA
-toronto,Toronto,Ontario,CA
-vancouver,Vancouver,British Columbia,CA
-winnipeg,Winnipeg,Manitoba,CA
-bukavu,Bukavu,,CD
-kananga,Kananga,,CD
-kinshasa,Kinshasa,,CD
-kisangani,Kisangani,,CD
-kolwezi,Kolwezi,,CD
-lubumbashi,Lubumbashi,,CD
-mbuji-mayi,Mbuji-Mayi,,CD
-bangui,Bangui,,CF
-brazzaville,Brazzaville,,CG
-pointe-noire,Pointe-Noire,,CG
-bern,Bern,,CH
-geneva,Geneva,,CH
-zurich,Zurich,,CH
-abidjan,Abidjan,,CI
-abobo,Abobo,,CI
-bouake,Bouaké,,CI
-yamoussoukro,Yamoussoukro,,CI
-concepcion,Concepción,Biobío,CL
-santiago,Santiago,,CL
-vina-del-mar,Viña del Mar,Valparaíso,CL
-douala,Douala,Littoral,CM
-yaounde,Yaoundé,,CM
-ankang,Ankang,,CN
-anqing,Anqing,,CN
-anshan,Anshan,,CN
-anshun,Anshun,,CN
-anyang,Anyang,,CN
-bao-an,Bao'an,,CN
-baoding,Baoding,,CN
-baoji,Baoji,,CN
-baoshan,Baoshan,,CN
-baotou,Baotou,,CN
-bayan-nur,Bayan Nur,,CN
-bazhong,Bazhong,,CN
-beijing,Beijing,,CN
-bengbu,Bengbu,,CN
-benxi,Benxi,,CN
-bijie,Bijie,,CN
-bozhou,Bozhou,,CN
-changchun,Changchun,,CN
-changde,Changde,,CN
-changning,Changning,,CN
-changsha,Changsha,,CN
-changshu,Changshu,,CN
-changzhi,Changzhi,,CN
-changzhou,Changzhou,,CN
-chaozhou,Chaozhou,,CN
-chengde,Chengde,,CN
-chengdu,Chengdu,Sichuan,CN
-chengtangcun,Chengtangcun,,CN
-chenzhou,Chenzhou,,CN
-chongqing,Chongqing,,CN
-chuzhou,Chuzhou,,CN
-cixi,Cixi,,CN
-dalian,Dalian,,CN
-dandong,Dandong,,CN
-daqing,Daqing,,CN
-datong,Datong,,CN
-daye,Daye,,CN
-dazhou,Dazhou,,CN
-deyang,Deyang,,CN
-dongguan,Dongguan,,CN
-dongying,Dongying,,CN
-feicheng,Feicheng,,CN
-fengxiang,Fengxiang,,CN
-foshan,Foshan,,CN
-fushun,Fushun,,CN
-fuyang,Fuyang,,CN
-fuzhou,Fuzhou,,CN
-ganzhou,Ganzhou,,CN
-guangan,Guang’an,,CN
-guangzhou,Guangzhou,Guangdong,CN
-guankou,Guankou,,CN
-guigang,Guigang,,CN
-guilin,Guilin,,CN
-guiyang,Guiyang,,CN
-guli,Guli,,CN
-haikou,Haikou,,CN
-handan,Handan,,CN
-hangzhou,Hangzhou,,CN
-hanzhong,Hanzhong,,CN
-harbin,Harbin,,CN
-hefei,Hefei,,CN
-hegang,Hegang,,CN
-hengyang,Hengyang,,CN
-heshan,Heshan,,CN
-heze,Heze,,CN
-hezhou,Hezhou,,CN
-hohhot,Hohhot,,CN
-hondlon,Hondlon,,CN
-hong-kong,Hong Kong,,CN
-huai-an,Huai'an,,CN
-huaibei,Huaibei,,CN
-huainan,Huainan,,CN
-huizhou,Huizhou,,CN
-huludao,Huludao,,CN
-huzhou,Huzhou,,CN
-jiading,Jiading,,CN
-jiangmen,Jiangmen,,CN
-jiangyin,Jiangyin,,CN
-jiaojiang,Jiaojiang,,CN
-jiaozuo,Jiaozuo,,CN
-jiaxing,Jiaxing,,CN
-jieyang,Jieyang,,CN
-jilin,Jilin,,CN
-jinan,Jinan,,CN
-jingan,Jing’an,,CN
-jingzhou,Jingzhou,,CN
-jinhua,Jinhua,,CN
-jining,Jining,,CN
-jinjiang,Jinjiang,,CN
-jinshan,Jinshan,,CN
-jinzhong,Jinzhong,,CN
-jinzhou,Jinzhou,,CN
-jiujiang,Jiujiang,,CN
-kaifeng,Kaifeng,,CN
-kunming,Kunming,,CN
-kunshan,Kunshan,,CN
-laibin,Laibin,,CN
-laiwu,Laiwu,,CN
-laiyang,Laiyang,,CN
-langfang,Langfang,,CN
-lanzhou,Lanzhou,,CN
-lhasa,Lhasa,,CN
-lianjiang,Lianjiang,,CN
-lianyungang,Lianyungang,,CN
-liaocheng,Liaocheng,,CN
-linfen,Linfen,,CN
-linyi,Linyi,,CN
-liupanshui,Liupanshui,,CN
-liuzhou,Liuzhou,,CN
-longyan,Longyan,,CN
-luan,Lu’an,,CN
-luliang,Lüliang,,CN
-luohe,Luohe,,CN
-luohu-district,Luohu District,,CN
-luoyang,Luoyang,,CN
-luzhou,Luzhou,,CN
-maanshan,Ma’anshan,,CN
-macau,Macau,,CN
-maoming,Maoming,,CN
-meishan,Meishan,,CN
-meizhou,Meizhou,,CN
-mianyang,Mianyang,,CN
-minhang,Minhang,,CN
-nanchang,Nanchang,,CN
-nanchong,Nanchong,,CN
-nanhai,Nanhai,,CN
-nanjing,Nanjing,,CN
-nanning,Nanning,,CN
-nantong,Nantong,,CN
-nanyang,Nanyang,,CN
-neijiang,Neijiang,,CN
-ningbo,Ningbo,,CN
-ordos,Ordos,,CN
-panjin,Panjin,,CN
-panzhihua,Panzhihua,,CN
-pingdingshan,Pingdingshan,,CN
-pingxiang,Pingxiang,,CN
-pudong,Pudong,,CN
-puning,Puning,,CN
-putian,Putian,,CN
-putuo,Putuo,,CN
-puxi,Puxi,,CN
-puyang,Puyang,,CN
-qingdao,Qingdao,,CN
-qingpu,Qingpu,,CN
-qingshan,Qingshan,,CN
-qingyang,Qingyang,,CN
-qingyuan,Qingyuan,,CN
-qinhuangdao,Qinhuangdao,,CN
-qinzhou,Qinzhou,,CN
-qiqihar,Qiqihar,,CN
-quanzhou,Quanzhou,,CN
-qujing,Qujing,,CN
-quzhou,Quzhou,,CN
-ruian,Rui’an,,CN
-sanhe,Sanhe,,CN
-sanya,Sanya,,CN
-shanghai,Shanghai,,CN
-shangqiu,Shangqiu,,CN
-shangrao,Shangrao,,CN
-shangyu,Shangyu,,CN
-shantou,Shantou,,CN
-shaoguan,Shaoguan,,CN
-shaoxing,Shaoxing,,CN
-shaoyang,Shaoyang,,CN
-shenyang,Shenyang,,CN
-shenzhen,Shenzhen,Guangdong,CN
-shijiazhuang,Shijiazhuang,,CN
-shiyan,Shiyan,,CN
-shizuishan,Shizuishan,,CN
-songjiang,Songjiang,,CN
-suqian,Suqian,,CN
-suzhou,Suzhou,,CN
-taian,Tai’an,,CN
-taicang,Taicang,,CN
-taiyuan,Taiyuan,,CN
-taizhou,Taizhou,,CN
-tangshan,Tangshan,,CN
-tianjin,Tianjin,,CN
-tianshui,Tianshui,,CN
-urumqi,Urumqi,,CN
-wanxian,Wanxian,,CN
-wanzhou,Wanzhou,,CN
-weifang,Weifang,,CN
-weihai,Weihai,,CN
-weinan,Weinan,,CN
-wenzhou,Wenzhou,,CN
-wuchang,Wuchang,,CN
-wuchuan,Wuchuan,,CN
-wuhan,Wuhan,,CN
-wuhu,Wuhu,,CN
-wuwei,Wuwei,,CN
-wuxi,Wuxi,,CN
-wuzhong,Wuzhong,,CN
-wuzhou,Wuzhou,,CN
-xi-an,Xi'an,,CN
-xiamen,Xiamen,,CN
-xian,Xi’an,,CN
-xiangtan,Xiangtan,,CN
-xiangyang,Xiangyang,,CN
-xianyang,Xianyang,,CN
-xiaogan,Xiaogan,,CN
-xingtai,Xingtai,,CN
-xining,Xining,,CN
-xinxiang,Xinxiang,,CN
-xinyang,Xinyang,,CN
-xinyi,Xinyi,,CN
-xinyu,Xinyu,,CN
-xuancheng,Xuancheng,,CN
-xuchang,Xuchang,,CN
-xuhui,Xuhui,,CN
-xuzhou,Xuzhou,,CN
-yancheng,Yancheng,,CN
-yangjiang,Yangjiang,,CN
-yangpu,Yangpu,,CN
-yangquan,Yangquan,,CN
-yangzhou,Yangzhou,,CN
-yantai,Yantai,,CN
-yibin,Yibin,,CN
-yichang,Yichang,,CN
-yichun,Yichun,,CN
-yinchuan,Yinchuan,,CN
-yishui,Yishui,,CN
-yiwu,Yiwu,,CN
-yixing,Yixing,,CN
-yongzhou,Yongzhou,,CN
-yueyang,Yueyang,,CN
-yulin,Yulin,,CN
-yunfu,Yunfu,,CN
-zaozhuang,Zaozhuang,,CN
-zhabei,Zhabei,,CN
-zhangjiagang,Zhangjiagang,,CN
-zhangjiakou,Zhangjiakou,,CN
-zhanjiang,Zhanjiang,,CN
-zhaoqing,Zhaoqing,,CN
-zhaotong,Zhaotong,,CN
-zhengzhou,Zhengzhou,,CN
-zhenjiang,Zhenjiang,,CN
-zhongshan,Zhongshan,,CN
-zhongwei,Zhongwei,,CN
-zhoushan,Zhoushan,,CN
-zhu-cheng-city,Zhu Cheng City,,CN
-zhuanghe,Zhuanghe,,CN
-zhuhai,Zhuhai,,CN
-zhumadian,Zhumadian,,CN
-zhuzhou,Zhuzhou,,CN
-zibo,Zibo,,CN
-zigong,Zigong,,CN
-ziyang,Ziyang,,CN
-zoucheng,Zoucheng,,CN
-zunyi,Zunyi,,CN
-barranquilla,Barranquilla,Atlántico,CO
-bogota,Bogotá,,CO
-cali,Cali,Valle del Cauca,CO
-cartagena,Cartagena,Bolívar,CO
-cucuta,Cúcuta,,CO
-kennedy,Kennedy,,CO
-medellin,Medellín,Antioquia,CO
-san-jose,San José,,CR
-havana,Havana,,CU
-santiago-de-cuba,Santiago de Cuba,,CU
-praia,Praia,,CV
-nicosia,Nicosia,,CY
-brno,Brno,,CZ
-prague,Prague,,CZ
-berlin,Berlin,,DE
-cologne,Cologne,,DE
-dresden,Dresden,,DE
-dusseldorf,Düsseldorf,,DE
-frankfurt,Frankfurt,Hessen,DE
-hamburg,Hamburg,,DE
-koln,Köln,,DE
-leipzig,Leipzig,,DE
-munich,Munich,Bavaria,DE
-nuremberg,Nuremberg,Bavaria,DE
-stuttgart,Stuttgart,,DE
-djibouti-city,Djibouti City,,DJ
-aarhus,Aarhus,,DK
-copenhagen,Copenhagen,,DK
-roseau,Roseau,,DM
-santiago-de-los-caballeros,Santiago de los Caballeros,,DO
-santo-domingo,Santo Domingo,,DO
-santo-domingo-este,Santo Domingo Este,,DO
-santo-domingo-oeste,Santo Domingo Oeste,,DO
-algiers,Algiers,,DZ
-constantine,Constantine,,DZ
-oran,Oran,,DZ
-cuenca,Cuenca,Azuay,EC
-guayaquil,Guayaquil,Guayas,EC
-quito,Quito,,EC
-tallinn,Tallinn,,EE
-alexandria,Alexandria,,EG
-cairo,Cairo,,EG
-giza,Giza,,EG
-port-said,Port Said,,EG
-shubra-al-khaymah,Shubrā al Khaymah,,EG
-suez,Suez,,EG
-asmara,Asmara,,ER
-barcelona,Barcelona,Catalonia,ES
-bilbao,Bilbao,Basque Country,ES
-madrid,Madrid,,ES
-seville,Seville,Andalusia,ES
-valencia,Valencia,Valencian Community,ES
-addis-ababa,Addis Ababa,,ET
-helsinki,Helsinki,,FI
-tampere,Tampere,,FI
-suva,Suva,,FJ
-palikir,Palikir,,FM
-bordeaux,Bordeaux,,FR
-lille,Lille,,FR
-lyon,Lyon,,FR
-marseille,Marseille,,FR
-nantes,Nantes,,FR
-nice,Nice,,FR
-paris,Paris,,FR
-strasbourg,Strasbourg,,FR
-toulouse,Toulouse,,FR
-libreville,Libreville,,GA
-belfast,Belfast,Northern Ireland,GB
-birmingham,Birmingham,England,GB
-bristol,Bristol,England,GB
-edinburgh,Edinburgh,Scotland,GB
-glasgow,Glasgow,Scotland,GB
-leeds,Leeds,England,GB
-liverpool,Liverpool,England,GB
-london,London,,GB
-manchester,Manchester,England,GB
-newcastle-upon-tyne,Newcastle upon Tyne,England,GB
-nottingham,Nottingham,England,GB
-sheffield,Sheffield,England,GB
-southampton,Southampton,England,GB
-saint-george-s,Saint George's,,GD
-tbilisi,Tbilisi,,GE
-accra,Accra,,GH
-kumasi,Kumasi,,GH
-banjul,Banjul,,GM
-camayenne,Camayenne,,GN
-conakry,Conakry,,GN
-malabo,Malabo,,GQ
-athens,Athens,,GR
-thessaloniki,Thessaloniki,,GR
-guatemala-city,Guatemala City,,GT
-bissau,Bissau,,GW
-georgetown,Georgetown,,GY
-san-pedro-sula,San Pedro Sula,,HN
-tegucigalpa,Tegucigalpa,,HN
-split,Split,,HR
-zagreb,Zagreb,,HR
-port-au-prince,Port-au-Prince,,HT
-budapest,Budapest,,HU
-pest,Pest,,HU
-balikpapan,Balikpapan,,ID
-bandar-lampung,Bandar Lampung,,ID
-bandung,Bandung,,ID
-batam,Batam,,ID
-bekasi,Bekasi,,ID
-bogor,Bogor,,ID
-denpasar,Denpasar,,ID
-depok,Depok,,ID
-jakarta,Jakarta,,ID
-jepara,Jepara,,ID
-makassar,Makassar,,ID
-malang,Malang,,ID
-medan,Medan,,ID
-padang,Padang,,ID
-palembang,Palembang,,ID
-pekanbaru,Pekanbaru,,ID
-samarinda,Samarinda,,ID
-semarang,Semarang,,ID
-serang,Serang,,ID
-south-tangerang,South Tangerang,,ID
-surabaya,Surabaya,,ID
-tangerang,Tangerang,,ID
-tasikmalaya,Tasikmalaya,,ID
-cork,Cork,,IE
-dublin,Dublin,,IE
-haifa,Haifa,,IL
-jerusalem,Jerusalem,,IL
-tel-aviv,Tel Aviv,,IL
-agra,Agra,Uttar Pradesh,IN
-ahmedabad,Ahmedabad,Gujarat,IN
-aligarh,Alīgarh,,IN
-amritsar,Amritsar,Punjab,IN
-aurangabad,Aurangabad,,IN
-bareilly,Bareilly,,IN
-bengaluru,Bengaluru,Karnataka,IN
-bhayandar,Bhayandar,,IN
-bhiwandi,Bhiwandi,,IN
-bhopal,Bhopal,Madhya Pradesh,IN
-bhubaneswar,Bhubaneswar,,IN
-chandigarh,Chandigarh,Chandigarh,IN
-chennai,Chennai,Tamil Nadu,IN
-coimbatore,Coimbatore,Tamil Nadu,IN
-delhi,Delhi,,IN
-dhanbad,Dhanbad,,IN
-dharavi,Dhārāvi,,IN
-dombivali,Dombivali,,IN
-faridabad,Faridabad,,IN
-ghaziabad,Ghāziābād,,IN
-gurugram,Gurugram,,IN
-guwahati,Guwahati,Assam,IN
-gwalior,Gwalior,,IN
-howrah,Howrah,,IN
-hubballi,Hubballi,,IN
-hyderabad,Hyderabad,Telangana,IN
-indore,Indore,Madhya Pradesh,IN
-jabalpur,Jabalpur,,IN
-jaipur,Jaipur,Rajasthan,IN
-jalandhar,Jalandhar,,IN
-jamshedpur,Jamshedpur,,IN
-jodhpur,Jodhpur,,IN
-kallakurichi,Kallakurichi,,IN
-kalyan,Kalyān,,IN
-kanayannur,Kanayannur,,IN
-kanpur,Kanpur,Uttar Pradesh,IN
-kochi,Kochi,Kerala,IN
-kolkata,Kolkata,West Bengal,IN
-kota,Kota,,IN
-lucknow,Lucknow,Uttar Pradesh,IN
-ludhiana,Ludhiana,Punjab,IN
-madurai,Madurai,Tamil Nadu,IN
-meerut,Meerut,,IN
-moradabad,Morādābād,,IN
-mumbai,Mumbai,Maharashtra,IN
-mysuru,Mysuru,,IN
-nagpur,Nagpur,Maharashtra,IN
-najafgarh,Najafgarh,,IN
-narela,Narela,,IN
-nashik,Nashik,Maharashtra,IN
-navi-mumbai,Navi Mumbai,,IN
-new-delhi,New Delhi,,IN
-nowrangapur,Nowrangapur,,IN
-patna,Patna,Bihar,IN
-pimpri,Pimpri,,IN
-pimpri-chinchwad,Pimpri-Chinchwad,,IN
-prayagraj,Prayagraj,,IN
-pune,Pune,Maharashtra,IN
-raipur,Raipur,,IN
-rajkot,Rajkot,Gujarat,IN
-ranchi,Ranchi,,IN
-rasapudipalem,Rasapūdipalem,,IN
-rohini,Rohini,,IN
-salem,Salem,,IN
-shivaji-nagar,Shivaji Nagar,,IN
-sholapur,Sholapur,,IN
-srinagar,Srinagar,,IN
-surat,Surat,Gujarat,IN
-thane,Thāne,,IN
-thiruvananthapuram,Thiruvananthapuram,,IN
-tiruchirappalli,Tiruchirappalli,,IN
-tirunelveli,Tirunelveli,,IN
-tiruppur,Tiruppur,,IN
-vadodara,Vadodara,Gujarat,IN
-varanasi,Varanasi,Uttar Pradesh,IN
-vijayawada,Vijayawada,,IN
-virar,Virār,,IN
-visakhapatnam,Visakhapatnam,Andhra Pradesh,IN
-warangal,Warangal,,IN
-abu-ghurayb,Abū Ghurayb,,IQ
-al-mawsil-al-jadidah,Al Mawşil al Jadīdah,,IQ
-baghdad,Baghdad,,IQ
-basra,Basra,,IQ
-basrah,Basrah,,IQ
-erbil,Erbil,,IQ
-karbala,Karbala,,IQ
-kirkuk,Kirkuk,,IQ
-mosul,Mosul,,IQ
-sadr-city,Sadr City,,IQ
-sulaymaniyah,Sulaymaniyah,,IQ
-ahvaz,Ahvaz,,IR
-isfahan,Isfahan,,IR
-karaj,Karaj,,IR
-mashhad,Mashhad,Razavi Khorasan,IR
-qom,Qom,,IR
-shiraz,Shiraz,,IR
-tabriz,Tabriz,,IR
-tehran,Tehran,,IR
-reykjavik,Reykjavik,,IS
-bologna,Bologna,Emilia-Romagna,IT
-florence,Florence,Tuscany,IT
-genoa,Genoa,Liguria,IT
-milan,Milan,Lombardy,IT
-naples,Naples,Campania,IT
-rome,Rome,,IT
-turin,Turin,Piedmont,IT
-venice,Venice,Veneto,IT
-kingston,Kingston,,JM
-amman,Amman,,JO
-zarqa,Zarqa,,JO
-adachi,Adachi,,JP
-aihara,Aihara,,JP
-chiba,Chiba,,JP
-edogawe,Edogawe,,JP
-fukuoka,Fukuoka,,JP
-hamamatsu,Hamamatsu,,JP
-hiroshima,Hiroshima,,JP
-kawasaki,Kawasaki,,JP
-kitakyushu,Kitakyushu,,JP
-kobe,Kobe,,JP
-kumamoto,Kumamoto,,JP
-kyoto,Kyoto,,JP
-nagoya,Nagoya,,JP
-niigata,Niigata,,JP
-okayama,Okayama,,JP
-osaka,Osaka,,JP
-ota,Ōta,,JP
-sagamihara,Sagamihara,,JP
-saitama,Saitama,,JP
-sakai,Sakai,,JP
-sapporo,Sapporo,,JP
-sendai,Sendai,,JP
-setagaya,Setagaya,,JP
-shizuoka,Shizuoka,,JP
-tokyo,Tokyo,,JP
-yokohama,Yokohama,Kanagawa,JP
-kakamega,Kakamega,,KE
-mombasa,Mombasa,,KE
-nairobi,Nairobi,,KE
-bishkek,Bishkek,,KG
-osh,Osh,,KG
-phnom-penh,Phnom Penh,,KH
-siem-reap,Siem Reap,,KH
-takeo,Takeo,,KH
-south-tarawa,South Tarawa,,KI
-moroni,Moroni,,KM
-basseterre,Basseterre,,KN
-pyongyang,Pyongyang,,KP
-bucheon-si,Bucheon-si,,KR
-busan,Busan,,KR
-changwon,Changwon,,KR
-cheongju-si,Cheongju-si,,KR
-daegu,Daegu,,KR
-daejeon,Daejeon,,KR
-goyang-si,Goyang-si,,KR
-gwangju,Gwangju,,KR
-incheon,Incheon,,KR
-seongnam-si,Seongnam-si,,KR
-seoul,Seoul,,KR
-suwon,Suwon,,KR
-ulsan,Ulsan,,KR
-kuwait-city,Kuwait City,,KW
-almaty,Almaty,,KZ
-astana,Astana,,KZ
-shymkent,Shymkent,,KZ
-luang-prabang,Luang Prabang,,LA
-vientiane,Vientiane,,LA
-beirut,Beirut,,LB
-ras-bayrut,Ra’s Bayrūt,,LB
-castries,Castries,,LC
-vaduz,Vaduz,,LI
-sri-jayawardenepura-kotte,Sri Jayawardenepura Kotte,,LK
-monrovia,Monrovia,,LR
-maseru,Maseru,,LS
-vilnius,Vilnius,,LT
-luxembourg,Luxembourg,,LU
-riga,Riga,,LV
-benghazi,Benghazi,,LY
-tripoli,Tripoli,,LY
-agadir,Agadir,,MA
-casablanca,Casablanca,,MA
-fes,Fes,,MA
-marrakech,Marrakech,,MA
-marrakesh,Marrakesh,,MA
-meknes,Meknes,,MA
-rabat,Rabat,,MA
-sale,Salé,,MA
-tangier,Tangier,,MA
-monaco,Monaco,,MC
-chisinau,Chisinau,,MD
-podgorica,Podgorica,,ME
-antananarivo,Antananarivo,,MG
-majuro,Majuro,,MH
-skopje,Skopje,,MK
-bamako,Bamako,,ML
-mandalay,Mandalay,,MM
-nay-pyi-taw,Nay Pyi Taw,,MM
-naypyidaw,Naypyidaw,,MM
-yangon,Yangon,,MM
-ulaanbaatar,Ulaanbaatar,,MN
-ulan-bator,Ulan Bator,,MN
-nouakchott,Nouakchott,,MR
-valletta,Valletta,,MT
-port-louis,Port Louis,,MU
-male,Malé,,MV
-blantyre,Blantyre,,MW
-lilongwe,Lilongwe,,MW
-aguascalientes,Aguascalientes,,MX
-alvaro-obregon,Álvaro Obregón,,MX
-cancun,Cancún,Quintana Roo,MX
-chihuahua,Chihuahua,,MX
-ciudad-juarez,Ciudad Juárez,,MX
-ciudad-nezahualcoyotl,Ciudad Nezahualcoyotl,,MX
-culiacan,Culiacán,,MX
-ecatepec-de-morelos,Ecatepec de Morelos,,MX
-guadalajara,Guadalajara,Jalisco,MX
-gustavo-adolfo-madero,Gustavo Adolfo Madero,,MX
-hermosillo,Hermosillo,,MX
-iztapalapa,Iztapalapa,,MX
-leon,León,Guanajuato,MX
-leon-de-los-aldama,León de los Aldama,,MX
-merida,Mérida,,MX
-mexicali,Mexicali,,MX
-mexico-city,Mexico City,,MX
-monterrey,Monterrey,Nuevo León,MX
-morelia,Morelia,,MX
-naucalpan-de-juarez,Naucalpan de Juárez,,MX
-puebla,Puebla,Puebla,MX
-saltillo,Saltillo,,MX
-san-luis-potosi,San Luis Potosí,,MX
-santiago-de-queretaro,Santiago de Querétaro,,MX
-tijuana,Tijuana,Baja California,MX
-torreon,Torreón,,MX
-zapopan,Zapopan,,MX
-george-town,George Town,Penang,MY
-ipoh,Ipoh,,MY
-johor-bahru,Johor Bahru,,MY
-kampung-baru-subang,Kampung Baru Subang,,MY
-kuala-lumpur,Kuala Lumpur,,MY
-petaling-jaya,Petaling Jaya,,MY
-shah-alam,Shah Alam,,MY
-subang-jaya,Subang Jaya,,MY
-maputo,Maputo,,MZ
-matola,Matola,,MZ
-nampula,Nampula,,MZ
-windhoek,Windhoek,,NA
-niamey,Niamey,,NE
-aba,Aba,,NG
-abeokuta,Abeokuta,,NG
-abuja,Abuja,,NG
-akure,Akure,,NG
-bauchi,Bauchi,,NG
-benin-city,Benin City,,NG
-enugu,Enugu,,NG
-ibadan,Ibadan,,NG
-ilorin,Ilorin,,NG
-jos,Jos,,NG
-kaduna,Kaduna,,NG
-kano,Kano,,NG
-lagos,Lagos,Lagos,NG
-maiduguri,Maiduguri,,NG
-onitsha,Onitsha,,NG
-oyo,Oyo,,NG
-port-harcourt,Port Harcourt,,NG
-sokoto,Sokoto,,NG
-warri,Warri,,NG
-zaria,Zaria,,NG
-managua,Managua,,NI
-amsterdam,Amsterdam,,NL
-rotterdam,Rotterdam,,NL
-the-hague,The Hague,,NL
-bergen,Bergen,,NO
-oslo,Oslo,,NO
-kathmandu,Kathmandu,,NP
-pokhara,Pokhara,,NP
-yaren,Yaren,,NR
-auckland,Auckland,,NZ
-christchurch,Christchurch,,NZ
-wellington,Wellington,,NZ
-muscat,Muscat,,OM
-panama-city,Panama City,,PA
-arequipa,Arequipa,Arequipa,PE
-callao,Callao,,PE
-cusco,Cusco,Cusco,PE
-lima,Lima,,PE
-trujillo,Trujillo,La Libertad,PE
-port-moresby,Port Moresby,,PG
-antipolo,Antipolo,,PH
-budta,Budta,,PH
-cagayan-de-oro,Cagayan de Oro,,PH
-caloocan,Caloocan,,PH
-cebu-city,Cebu City,,PH
-davao,Davao,,PH
-general-santos,General Santos,,PH
-malingao,Malingao,,PH
-manila,Manila,,PH
-paranaque-city,Paranaque City,,PH
-pasig-city,Pasig City,,PH
-quezon-city,Quezon City,,PH
-taguig,Taguig,,PH
-valenzuela,Valenzuela,,PH
-zamboanga,Zamboanga,,PH
-arifwala,Arifwala,,PK
-bahawalpur,Bahawalpur,,PK
-bannu,Bannu,,PK
-battagram,Battagram,,PK
-dera-ismail-khan,Dera Ismail Khan,,PK
-faisalabad,Faisalabad,,PK
-gujranwala,Gujranwala,,PK
-islamabad,Islamabad,,PK
-karachi,Karachi,Sindh,PK
-lahore,Lahore,,PK
-multan,Multan,,PK
-muzaffarabad,Muzaffarābād,,PK
-peshawar,Peshawar,,PK
-quetta,Quetta,,PK
-rawalpindi,Rawalpindi,,PK
-sargodha,Sargodha,,PK
-sialkot,Sialkot,,PK
-gdansk,Gdańsk,Pomerania,PL
-krakow,Kraków,Lesser Poland,PL
-warsaw,Warsaw,,PL
-wrocaw,Wrocław,Lower Silesia,PL
-ramallah,Ramallah,,PS
-lisbon,Lisbon,,PT
-porto,Porto,,PT
-ngerulmud,Ngerulmud,,PW
-asuncion,Asunción,,PY
-doha,Doha,,QA
-bucharest,Bucharest,,RO
-cluj-napoca,Cluj-Napoca,,RO
-belgrade,Belgrade,,RS
-novi-sad,Novi Sad,,RS
-chelyabinsk,Chelyabinsk,,RU
-kazan,Kazan,,RU
-krasnodar,Krasnodar,,RU
-krasnoyarsk,Krasnoyarsk,,RU
-moscow,Moscow,,RU
-nizhniy-novgorod,Nizhniy Novgorod,,RU
-nizhny-novgorod,Nizhny Novgorod,,RU
-novosibirsk,Novosibirsk,,RU
-omsk,Omsk,,RU
-perm,Perm,,RU
-rostov-on-don,Rostov-on-Don,,RU
-saint-petersburg,Saint Petersburg,,RU
-samara,Samara,,RU
-saratov,Saratov,,RU
-tolyatti,Tolyatti,,RU
-tyumen,Tyumen,,RU
-ufa,Ufa,,RU
-vladivostok,Vladivostok,,RU
-volgograd,Volgograd,,RU
-voronezh,Voronezh,,RU
-yekaterinburg,Yekaterinburg,,RU
-kigali,Kigali,,RW
-buraydah,Buraydah,,SA
-dammam,Dammam,,SA
-jeddah,Jeddah,Makkah,SA
-madinah,Madinah,,SA
-makkah,Makkah,,SA
-riyadh,Riyadh,,SA
-sultanah,Sulţānah,,SA
-honiara,Honiara,,SB
-victoria,Victoria,,SC
-khartoum,Khartoum,,SD
-khartoum-north,Khartoum North,,SD
-omdurman,Omdurman,,SD
-gothenburg,Gothenburg,,SE
-stockholm,Stockholm,,SE
-singapore,Singapore,,SG
-ljubljana,Ljubljana,,SI
-bratislava,Bratislava,,SK
-freetown,Freetown,,SL
-san-marino,San Marino,,SM
-dakar,Dakar,,SN
-pikine,Pikine,,SN
-touba,Touba,,SN
-mogadishu,Mogadishu,,SO
-paramaribo,Paramaribo,,SR
-juba,Juba,,SS
-sao-tome,São Tomé,,ST
-san-salvador,San Salvador,,SV
-aleppo,Aleppo,,SY
-damascus,Damascus,,SY
-homs,Homs,,SY
-latakia,Latakia,,SY
-mbabane,Mbabane,,SZ
-n-djamena,N'Djamena,,TD
-lome,Lomé,,TG
-bangkok,Bangkok,,TH
-chiang-mai,Chiang Mai,,TH
-khon-kaen,Khon Kaen,,TH
-nakhon-ratchasima,Nakhon Ratchasima,,TH
-dushanbe,Dushanbe,,TJ
-dili,Dili,,TL
-ashgabat,Ashgabat,,TM
-tunis,Tunis,,TN
-nukualofa,Nukuʻalofa,,TO
-adana,Adana,,TR
-ankara,Ankara,,TR
-antalya,Antalya,,TR
-bagclar,Bağcılar,,TR
-bursa,Bursa,,TR
-cankaya,Çankaya,,TR
-diyarbakr,Diyarbakır,,TR
-erzurum,Erzurum,,TR
-esenyurt,Esenyurt,,TR
-eskisehir,Eskişehir,,TR
-gaziantep,Gaziantep,,TR
-istanbul,Istanbul,,TR
-izmir,Izmir,,TR
-kayseri,Kayseri,,TR
-konya,Konya,,TR
-kucukcekmece,Küçükçekmece,,TR
-malatya,Malatya,,TR
-port-of-spain,Port of Spain,,TT
-funafuti,Funafuti,,TV
-dar-es-salaam,Dar es Salaam,,TZ
-dodoma,Dodoma,,TZ
-mwanza,Mwanza,,TZ
-zanzibar,Zanzibar,,TZ
-dnipro,Dnipro,,UA
-donetsk,Donetsk,,UA
-kharkiv,Kharkiv,,UA
-kyiv,Kyiv,,UA
-lviv,Lviv,,UA
-odesa,Odesa,,UA
-zaporizhzhya,Zaporizhzhya,,UA
-kampala,Kampala,,UG
-anchorage,Anchorage,Alaska,US
-atlanta,Atlanta,Georgia,US
-austin,Austin,Texas,US
-baltimore,Baltimore,Maryland,US
-boston,Boston,Massachusetts,US
-brooklyn,Brooklyn,New York,US
-buffalo,Buffalo,New York,US
-charlotte,Charlotte,North Carolina,US
-chicago,Chicago,Illinois,US
-cincinnati,Cincinnati,Ohio,US
-cleveland,Cleveland,Ohio,US
-columbus,Columbus,Ohio,US
-dallas,Dallas,Texas,US
-denver,Denver,Colorado,US
-detroit,Detroit,Michigan,US
-fort-worth,Fort Worth,Texas,US
-honolulu,Honolulu,Hawaii,US
-houston,Houston,Texas,US
-indianapolis,Indianapolis,Indiana,US
-jacksonville,Jacksonville,Florida,US
-kansas-city,Kansas City,Missouri,US
-las-vegas,Las Vegas,Nevada,US
-los-angeles,Los Angeles,California,US
-louisville,Louisville,Kentucky,US
-manhattan,Manhattan,New York,US
-memphis,Memphis,Tennessee,US
-miami,Miami,Florida,US
-milwaukee,Milwaukee,Wisconsin,US
-minneapolis,Minneapolis,Minnesota,US
-nashville,Nashville,Tennessee,US
-new-orleans,New Orleans,Louisiana,US
-new-york-city,New York City,New York,US
-orlando,Orlando,Florida,US
-philadelphia,Philadelphia,Pennsylvania,US
-phoenix,Phoenix,Arizona,US
-pittsburgh,Pittsburgh,Pennsylvania,US
-portland,Portland,Oregon,US
-queens,Queens,New York,US
-raleigh,Raleigh,North Carolina,US
-sacramento,Sacramento,California,US
-salt-lake-city,Salt Lake City,Utah,US
-san-antonio,San Antonio,Texas,US
-san-diego,San Diego,California,US
-san-francisco,San Francisco,California,US
-san-jose-us,San Jose,California,US
-seattle,Seattle,Washington,US
-st-louis,St. Louis,Missouri,US
-tampa,Tampa,Florida,US
-the-bronx,The Bronx,New York,US
-tucson,Tucson,Arizona,US
-washington,Washington,,US
-washington-d-c,"Washington, D.C.",,US
-montevideo,Montevideo,,UY
-andijon,Andijon,,UZ
-bukhara,Bukhara,,UZ
-namangan,Namangan,,UZ
-samarkand,Samarkand,,UZ
-tashkent,Tashkent,,UZ
-vatican-city,Vatican City,,VA
-kingstown,Kingstown,,VC
-barquisimeto,Barquisimeto,,VE
-caracas,Caracas,,VE
-ciudad-guayana,Ciudad Guayana,,VE
-maracaibo,Maracaibo,Zulia,VE
-valencia-ve,Valencia,Carabobo,VE
-bien-hoa,Biên Hòa,,VN
-can-tho,Can Tho,,VN
-da-nang,Da Nang,,VN
-hai-phong,Hai Phong,,VN
-haiphong,Haiphong,,VN
-hanoi,Hanoi,,VN
-ho-chi-minh-city,Ho Chi Minh City,,VN
-hue,Hue,,VN
-thanh-hoa,Thanh Hóa,,VN
-vinh,Vinh,,VN
-port-vila,Port Vila,,VU
-apia,Apia,,WS
-aden,Aden,,YE
-al-hudaydah,Al Ḩudaydah,,YE
-ibb,Ibb,,YE
-sana-a,Sana'a,,YE
-sanaa,Sanaa,,YE
-taiz,Taiz,,YE
-cape-town,Cape Town,Western Cape,ZA
-durban,Durban,KwaZulu-Natal,ZA
-evaton,Evaton,,ZA
-gqeberha,Gqeberha,,ZA
-johannesburg,Johannesburg,Gauteng,ZA
-pietermaritzburg,Pietermaritzburg,,ZA
-pretoria,Pretoria,,ZA
-soshanguve,Soshanguve,,ZA
-soweto,Soweto,,ZA
-lusaka,Lusaka,,ZM
-bulawayo,Bulawayo,,ZW
-harare,Harare,,ZW
+id,name,province_state,country_code,lat,lon
+andorra-la-vella,Andorra la Vella,,AD,42.5078,1.5211
+abu-dhabi,Abu Dhabi,,AE,24.4512,54.3970
+al-ain-city,Al Ain City,,AE,24.1917,55.7606
+dubai,Dubai,,AE,25.0772,55.3093
+sharjah,Sharjah,,AE,25.3342,55.4122
+herat,Herat,,AF,34.3482,62.1997
+kabul,Kabul,,AF,34.5281,69.1723
+kandahar,Kandahar,,AF,31.6133,65.7101
+saint-john-s,Saint John's,,AG,17.1210,-61.8433
+tirana,Tirana,,AL,41.3274,19.8187
+yerevan,Yerevan,,AM,40.1776,44.5126
+kikolo,Kikolo,,AO,-8.7815,13.3338
+luanda,Luanda,,AO,-8.8368,13.2343
+maianga,Maianga,,AO,-8.8469,13.2370
+mulenvos,Mulenvos,,AO,-8.8669,13.3344
+viana,Viana,,AO,-8.9055,13.3750
+buenos-aires,Buenos Aires,,AR,-34.6131,-58.3772
+cordoba,Córdoba,Córdoba,AR,-31.4065,-64.1885
+mendoza,Mendoza,Mendoza,AR,-32.8895,-68.8458
+rosario,Rosario,Santa Fe,AR,-32.9468,-60.6393
+graz,Graz,,AT,47.0673,15.4420
+salzburg,Salzburg,,AT,47.7994,13.0440
+vienna,Vienna,,AT,48.2085,16.3721
+adelaide,Adelaide,South Australia,AU,-34.9287,138.5986
+brisbane,Brisbane,Queensland,AU,-27.4679,153.0281
+canberra,Canberra,,AU,-35.2835,149.1281
+gold-coast,Gold Coast,Queensland,AU,-28.0003,153.4309
+melbourne,Melbourne,Victoria,AU,-37.8140,144.9633
+perth,Perth,Western Australia,AU,-31.9522,115.8614
+sydney,Sydney,New South Wales,AU,-33.8678,151.2073
+baku,Baku,,AZ,40.3777,49.8920
+sarajevo,Sarajevo,,BA,43.8486,18.3564
+bridgetown,Bridgetown,,BB,13.1073,-59.6202
+chattogram,Chattogram,,BD,22.3384,91.8317
+chittagong,Chittagong,,BD,22.3384,91.8317
+dhaka,Dhaka,,BD,23.7104,90.4074
+gazipur,Gazipur,,BD,23.9984,90.4223
+khulna,Khulna,,BD,22.8098,89.5644
+rajshahi,Rajshahi,,BD,24.3740,88.6011
+rangpur,Rangpur,,BD,25.7466,89.2517
+antwerp,Antwerp,,BE,51.2205,4.4003
+brussels,Brussels,,BE,50.8505,4.3488
+ghent,Ghent,,BE,51.0500,3.7167
+bobo-dioulasso,Bobo-Dioulasso,,BF,11.1806,-4.2949
+ouagadougou,Ouagadougou,,BF,12.3657,-1.5339
+plovdiv,Plovdiv,,BG,42.1539,24.7500
+sofia,Sofia,,BG,42.6975,23.3241
+manama,Manama,,BH,26.2279,50.5857
+bujumbura,Bujumbura,,BI,-3.3819,29.3614
+gitega,Gitega,,BI,-3.4271,29.9246
+porto-novo,Porto-Novo,,BJ,6.4965,2.6036
+bandar-seri-begawan,Bandar Seri Begawan,,BN,4.8903,114.9401
+cochabamba,Cochabamba,Cochabamba,BO,-17.3819,-66.1599
+el-alto,El Alto,,BO,-16.5043,-68.1610
+la-paz,La Paz,,BO,-16.5000,-68.1500
+santa-cruz-de-la-sierra,Santa Cruz de la Sierra,Santa Cruz,BO,-17.7863,-63.1812
+sucre,Sucre,,BO,-19.0333,-65.2627
+belem,Belém,,BR,-1.4558,-48.5044
+belo-horizonte,Belo Horizonte,Minas Gerais,BR,-19.9208,-43.9378
+brasilia,Brasília,,BR,-15.7797,-47.9297
+campinas,Campinas,,BR,-22.9056,-47.0608
+campo-grande,Campo Grande,,BR,-20.4428,-54.6464
+curitiba,Curitiba,Paraná,BR,-25.4278,-49.2731
+duque-de-caxias,Duque de Caxias,,BR,-22.7856,-43.3117
+fortaleza,Fortaleza,Ceará,BR,-3.7172,-38.5431
+goiania,Goiânia,,BR,-16.6786,-49.2539
+guarulhos,Guarulhos,,BR,-23.4628,-46.5333
+joao-pessoa,João Pessoa,,BR,-7.1150,-34.8631
+maceio,Maceió,,BR,-9.6658,-35.7353
+manaus,Manaus,Amazonas,BR,-3.1019,-60.0250
+natal,Natal,,BR,-5.7950,-35.2094
+nova-iguacu,Nova Iguaçu,,BR,-22.7592,-43.4511
+osasco,Osasco,,BR,-23.5325,-46.7917
+porto-alegre,Porto Alegre,Rio Grande do Sul,BR,-30.0328,-51.2302
+recife,Recife,Pernambuco,BR,-8.0539,-34.8811
+ribeirao-preto,Ribeirão Preto,,BR,-21.1775,-47.8103
+rio-de-janeiro,Rio de Janeiro,Rio de Janeiro,BR,-22.9064,-43.1822
+salvador,Salvador,Bahia,BR,-12.9756,-38.4910
+sao-bernardo-do-campo,São Bernardo do Campo,,BR,-23.6939,-46.5650
+sao-jose-dos-campos,São José dos Campos,,BR,-23.1794,-45.8869
+sao-luis,São Luís,,BR,-2.5297,-44.3028
+sao-paulo,São Paulo,São Paulo,BR,-23.5475,-46.6361
+sorocaba,Sorocaba,,BR,-23.5017,-47.4581
+teresina,Teresina,,BR,-5.0892,-42.8019
+uberlandia,Uberlândia,,BR,-18.9186,-48.2772
+nassau,Nassau,,BS,25.0582,-77.3431
+thimphu,Thimphu,,BT,27.4661,89.6419
+gaborone,Gaborone,,BW,-24.6545,25.9086
+minsk,Minsk,,BY,53.9002,27.5665
+belmopan,Belmopan,,BZ,17.2538,-88.7640
+calgary,Calgary,Alberta,CA,51.0501,-114.0853
+edmonton,Edmonton,Alberta,CA,53.5501,-113.4687
+mississauga,Mississauga,,CA,43.5789,-79.6583
+montreal,Montreal,Quebec,CA,45.5088,-73.5878
+ottawa,Ottawa,,CA,45.4112,-75.6981
+quebec-city,Quebec City,Quebec,CA,46.8123,-71.2145
+toronto,Toronto,Ontario,CA,43.6533,-79.3839
+vancouver,Vancouver,British Columbia,CA,49.2497,-123.1193
+winnipeg,Winnipeg,Manitoba,CA,49.8844,-97.1470
+bukavu,Bukavu,,CD,-2.4908,28.8428
+kananga,Kananga,,CD,-5.8962,22.4166
+kinshasa,Kinshasa,,CD,-4.3276,15.3136
+kisangani,Kisangani,,CD,0.5153,25.1910
+kolwezi,Kolwezi,,CD,-10.7148,25.4667
+lubumbashi,Lubumbashi,,CD,-11.6609,27.4794
+mbuji-mayi,Mbuji-Mayi,,CD,-6.1360,23.5898
+bangui,Bangui,,CF,4.3612,18.5550
+brazzaville,Brazzaville,,CG,-4.2661,15.2832
+pointe-noire,Pointe-Noire,,CG,-4.7761,11.8635
+bern,Bern,,CH,46.9481,7.4474
+geneva,Geneva,,CH,46.2022,6.1457
+zurich,Zurich,,CH,47.3667,8.5500
+abidjan,Abidjan,,CI,5.3544,-4.0017
+abobo,Abobo,,CI,5.4161,-4.0159
+bouake,Bouaké,,CI,7.6939,-5.0303
+yamoussoukro,Yamoussoukro,,CI,6.8205,-5.2767
+concepcion,Concepción,Biobío,CL,-36.8270,-73.0498
+santiago,Santiago,,CL,-33.4569,-70.6483
+vina-del-mar,Viña del Mar,Valparaíso,CL,-33.0246,-71.5518
+douala,Douala,Littoral,CM,4.0483,9.7043
+yaounde,Yaoundé,,CM,3.8667,11.5167
+ankang,Ankang,,CN,32.6800,109.0172
+anqing,Anqing,,CN,30.5136,117.0472
+anshan,Anshan,,CN,41.1236,122.9900
+anshun,Anshun,,CN,26.2500,105.9333
+anyang,Anyang,,CN,36.0960,114.3828
+bao-an,Bao'an,,CN,22.5521,113.8829
+baoding,Baoding,,CN,38.8729,115.4625
+baoji,Baoji,,CN,34.3678,107.2370
+baoshan,Baoshan,,CN,31.4084,121.4896
+baotou,Baotou,,CN,40.6516,109.8439
+bayan-nur,Bayan Nur,,CN,40.7414,107.3860
+bazhong,Bazhong,,CN,31.8694,106.7443
+beijing,Beijing,,CN,39.9075,116.3972
+bengbu,Bengbu,,CN,32.9408,117.3608
+benxi,Benxi,,CN,41.2886,123.7650
+bijie,Bijie,,CN,27.3019,105.2863
+bozhou,Bozhou,,CN,33.8772,115.7703
+changchun,Changchun,,CN,43.8800,125.3228
+changde,Changde,,CN,29.0321,111.6984
+changning,Changning,,CN,31.2174,121.4210
+changsha,Changsha,,CN,28.1987,112.9709
+changshu,Changshu,,CN,31.6461,120.7422
+changzhi,Changzhi,,CN,36.1839,113.1053
+changzhou,Changzhou,,CN,31.7736,119.9540
+chaozhou,Chaozhou,,CN,23.6540,116.6226
+chengde,Chengde,,CN,40.9519,117.9588
+chengdu,Chengdu,Sichuan,CN,30.6667,104.0667
+chengtangcun,Chengtangcun,,CN,35.0836,117.1907
+chenzhou,Chenzhou,,CN,25.8000,113.0333
+chongqing,Chongqing,,CN,29.5603,106.5577
+chuzhou,Chuzhou,,CN,32.3219,118.2978
+cixi,Cixi,,CN,30.1764,121.2457
+dalian,Dalian,,CN,38.9122,121.6022
+dandong,Dandong,,CN,40.1292,124.3947
+daqing,Daqing,,CN,46.5833,125.0000
+datong,Datong,,CN,40.0936,113.2914
+daye,Daye,,CN,30.0833,114.9500
+dazhou,Dazhou,,CN,31.2106,107.4631
+deyang,Deyang,,CN,31.1302,104.3820
+dongguan,Dongguan,,CN,23.0180,113.7487
+dongying,Dongying,,CN,37.4627,118.4917
+feicheng,Feicheng,,CN,36.2486,116.7658
+fengxiang,Fengxiang,,CN,30.8584,121.4678
+foshan,Foshan,,CN,23.0268,113.1315
+fushun,Fushun,,CN,41.8867,123.9436
+fuyang,Fuyang,,CN,32.9000,115.8167
+fuzhou,Fuzhou,,CN,26.0614,119.3061
+ganzhou,Ganzhou,,CN,25.8466,114.9326
+guangan,Guang’an,,CN,30.4741,106.6370
+guangzhou,Guangzhou,Guangdong,CN,23.1167,113.2500
+guankou,Guankou,,CN,28.1586,113.6271
+guigang,Guigang,,CN,23.1160,109.5947
+guilin,Guilin,,CN,25.2802,110.2964
+guiyang,Guiyang,,CN,26.5833,106.7167
+guli,Guli,,CN,28.8816,120.0331
+haikou,Haikou,,CN,20.0342,110.3465
+handan,Handan,,CN,36.6100,114.4876
+hangzhou,Hangzhou,,CN,30.2936,120.1614
+hanzhong,Hanzhong,,CN,33.0751,107.0221
+harbin,Harbin,,CN,45.7500,126.6500
+hefei,Hefei,,CN,31.8639,117.2808
+hegang,Hegang,,CN,47.3473,130.2903
+hengyang,Hengyang,,CN,26.8895,112.6189
+heshan,Heshan,,CN,28.5694,112.3473
+heze,Heze,,CN,35.2393,115.4736
+hezhou,Hezhou,,CN,24.4036,111.5667
+hohhot,Hohhot,,CN,40.8106,111.6522
+hondlon,Hondlon,,CN,40.6483,109.7939
+hong-kong,Hong Kong,,CN,22.3193,114.1694
+huai-an,Huai'an,,CN,33.5886,119.0192
+huaibei,Huaibei,,CN,33.9744,116.7917
+huainan,Huainan,,CN,32.6264,116.9969
+huizhou,Huizhou,,CN,23.1115,114.4152
+huludao,Huludao,,CN,40.7524,120.8355
+huzhou,Huzhou,,CN,30.8703,120.0933
+jiading,Jiading,,CN,31.3858,121.2446
+jiangmen,Jiangmen,,CN,22.5833,113.0833
+jiangyin,Jiangyin,,CN,31.9110,120.2630
+jiaojiang,Jiaojiang,,CN,28.6984,121.4733
+jiaozuo,Jiaozuo,,CN,35.2392,113.2391
+jiaxing,Jiaxing,,CN,30.7522,120.7500
+jieyang,Jieyang,,CN,23.5418,116.3658
+jilin,Jilin,,CN,43.8465,126.5608
+jinan,Jinan,,CN,36.6683,116.9972
+jingan,Jing’an,,CN,31.2200,121.4158
+jingzhou,Jingzhou,,CN,30.3503,112.1903
+jinhua,Jinhua,,CN,29.1068,119.6442
+jining,Jining,,CN,35.4050,116.5814
+jinjiang,Jinjiang,,CN,24.8198,118.5742
+jinshan,Jinshan,,CN,30.8356,121.2937
+jinzhong,Jinzhong,,CN,37.6840,112.7547
+jinzhou,Jinzhou,,CN,41.1078,121.1417
+jiujiang,Jiujiang,,CN,29.7048,116.0021
+kaifeng,Kaifeng,,CN,34.7986,114.3074
+kunming,Kunming,,CN,25.0389,102.7183
+kunshan,Kunshan,,CN,31.3776,120.9543
+laibin,Laibin,,CN,23.7474,109.2222
+laiwu,Laiwu,,CN,36.1928,117.6569
+laiyang,Laiyang,,CN,36.9758,120.7136
+langfang,Langfang,,CN,39.5208,116.7147
+lanzhou,Lanzhou,,CN,36.0570,103.8399
+lhasa,Lhasa,,CN,29.6500,91.1000
+lianjiang,Lianjiang,,CN,21.6467,110.2817
+lianyungang,Lianyungang,,CN,34.5984,119.2156
+liaocheng,Liaocheng,,CN,36.4506,116.0025
+linfen,Linfen,,CN,36.0889,111.5189
+linyi,Linyi,,CN,35.0631,118.3428
+liupanshui,Liupanshui,,CN,26.5944,104.8333
+liuzhou,Liuzhou,,CN,24.3240,109.4070
+longyan,Longyan,,CN,25.0749,117.0178
+luan,Lu’an,,CN,31.7356,116.5169
+luliang,Lüliang,,CN,37.5192,111.1444
+luohe,Luohe,,CN,33.5742,114.0326
+luohu-district,Luohu District,,CN,22.5472,114.1315
+luoyang,Luoyang,,CN,34.6735,112.4368
+luzhou,Luzhou,,CN,28.8903,105.4257
+maanshan,Ma’anshan,,CN,31.6858,118.5101
+macau,Macau,,CN,22.1987,113.5439
+maoming,Maoming,,CN,21.6663,110.9136
+meishan,Meishan,,CN,30.0439,103.8370
+meizhou,Meizhou,,CN,24.2886,116.1177
+mianyang,Mianyang,,CN,31.4678,104.6817
+minhang,Minhang,,CN,31.1088,121.3747
+nanchang,Nanchang,,CN,28.6840,115.8531
+nanchong,Nanchong,,CN,30.7951,106.0847
+nanhai,Nanhai,,CN,23.0219,113.1428
+nanjing,Nanjing,,CN,32.0617,118.7778
+nanning,Nanning,,CN,22.8167,108.3167
+nantong,Nantong,,CN,32.0303,120.8747
+nanyang,Nanyang,,CN,33.0052,112.5466
+neijiang,Neijiang,,CN,29.5835,105.0622
+ningbo,Ningbo,,CN,29.8782,121.5494
+ordos,Ordos,,CN,39.6086,109.7816
+panjin,Panjin,,CN,41.1210,122.0739
+panzhihua,Panzhihua,,CN,26.5851,101.7128
+pingdingshan,Pingdingshan,,CN,33.7309,113.3155
+pingxiang,Pingxiang,,CN,27.6167,113.8535
+pudong,Pudong,,CN,31.2400,121.5009
+puning,Puning,,CN,23.3107,116.1687
+putian,Putian,,CN,25.4394,119.0103
+putuo,Putuo,,CN,31.2510,121.3897
+puxi,Puxi,,CN,31.2441,121.4659
+puyang,Puyang,,CN,29.4568,119.8887
+qingdao,Qingdao,,CN,36.0649,120.3804
+qingpu,Qingpu,,CN,31.1539,121.1141
+qingshan,Qingshan,,CN,40.6631,109.8817
+qingyang,Qingyang,,CN,35.7098,107.6445
+qingyuan,Qingyuan,,CN,23.7000,113.0333
+qinhuangdao,Qinhuangdao,,CN,39.9410,119.5894
+qinzhou,Qinzhou,,CN,21.9825,108.6506
+qiqihar,Qiqihar,,CN,47.3392,123.9615
+quanzhou,Quanzhou,,CN,24.9139,118.5858
+qujing,Qujing,,CN,25.4833,103.7833
+quzhou,Quzhou,,CN,28.9594,118.8686
+ruian,Rui’an,,CN,27.7761,120.6586
+sanhe,Sanhe,,CN,39.9805,117.0689
+sanya,Sanya,,CN,18.2543,109.5095
+shanghai,Shanghai,,CN,31.2222,121.4581
+shangqiu,Shangqiu,,CN,34.4143,115.6561
+shangrao,Shangrao,,CN,28.4518,117.9429
+shangyu,Shangyu,,CN,30.0156,120.8711
+shantou,Shantou,,CN,23.3549,116.6788
+shaoguan,Shaoguan,,CN,24.8000,113.5833
+shaoxing,Shaoxing,,CN,30.0024,120.5786
+shaoyang,Shaoyang,,CN,27.2382,111.4621
+shenyang,Shenyang,,CN,41.7922,123.4328
+shenzhen,Shenzhen,Guangdong,CN,22.5455,114.0683
+shijiazhuang,Shijiazhuang,,CN,38.0414,114.4786
+shiyan,Shiyan,,CN,32.6475,110.7781
+shizuishan,Shizuishan,,CN,38.9808,106.3892
+songjiang,Songjiang,,CN,31.0344,121.2233
+suqian,Suqian,,CN,33.9492,118.2958
+suzhou,Suzhou,,CN,31.3041,120.5954
+taian,Tai’an,,CN,36.1853,117.1200
+taicang,Taicang,,CN,31.4478,121.0939
+taiyuan,Taiyuan,,CN,37.8694,112.5603
+taizhou,Taizhou,,CN,32.4907,119.9081
+tangshan,Tangshan,,CN,39.6438,118.1832
+tianjin,Tianjin,,CN,39.1422,117.1767
+tianshui,Tianshui,,CN,34.5795,105.7424
+urumqi,Urumqi,,CN,43.8010,87.6005
+wanxian,Wanxian,,CN,30.8160,108.3741
+wanzhou,Wanzhou,,CN,30.7645,108.3959
+weifang,Weifang,,CN,36.7100,119.1019
+weihai,Weihai,,CN,37.5091,122.1136
+weinan,Weinan,,CN,34.5035,109.5089
+wenzhou,Wenzhou,,CN,27.9994,120.6668
+wuchang,Wuchang,,CN,30.5431,114.3007
+wuchuan,Wuchuan,,CN,21.4571,110.7659
+wuhan,Wuhan,,CN,30.5833,114.2667
+wuhu,Wuhu,,CN,31.3526,118.4295
+wuwei,Wuwei,,CN,37.9267,102.6320
+wuxi,Wuxi,,CN,31.5689,120.2886
+wuzhong,Wuzhong,,CN,37.9867,106.2010
+wuzhou,Wuzhou,,CN,23.4805,111.2885
+xi-an,Xi'an,,CN,34.2583,108.9286
+xiamen,Xiamen,,CN,24.4798,118.0819
+xian,Xi’an,,CN,34.2583,108.9286
+xiangtan,Xiangtan,,CN,27.8500,112.9000
+xiangyang,Xiangyang,,CN,32.0422,112.1448
+xianyang,Xianyang,,CN,34.3378,108.7026
+xiaogan,Xiaogan,,CN,30.9269,113.9222
+xingtai,Xingtai,,CN,37.0622,114.4927
+xining,Xining,,CN,36.6255,101.7574
+xinxiang,Xinxiang,,CN,35.1903,113.8015
+xinyang,Xinyang,,CN,32.1228,114.0656
+xinyi,Xinyi,,CN,22.3730,110.9475
+xinyu,Xinyu,,CN,27.8043,114.9334
+xuancheng,Xuancheng,,CN,30.9525,118.7553
+xuchang,Xuchang,,CN,34.0319,113.8630
+xuhui,Xuhui,,CN,31.1959,121.4471
+xuzhou,Xuzhou,,CN,34.2044,117.2839
+yancheng,Yancheng,,CN,33.3575,120.1573
+yangjiang,Yangjiang,,CN,21.8556,111.9627
+yangpu,Yangpu,,CN,31.2619,121.5190
+yangquan,Yangquan,,CN,37.8575,113.5633
+yangzhou,Yangzhou,,CN,32.3972,119.4358
+yantai,Yantai,,CN,37.4765,121.4408
+yibin,Yibin,,CN,28.7593,104.6399
+yichang,Yichang,,CN,30.7144,111.2847
+yichun,Yichun,,CN,27.8333,114.4000
+yinchuan,Yinchuan,,CN,38.4681,106.2731
+yishui,Yishui,,CN,35.7847,118.6281
+yiwu,Yiwu,,CN,29.3151,120.0768
+yixing,Yixing,,CN,31.3606,119.8202
+yongzhou,Yongzhou,,CN,26.4239,111.6131
+yueyang,Yueyang,,CN,29.3745,113.0948
+yulin,Yulin,,CN,22.6305,110.1469
+yunfu,Yunfu,,CN,22.9279,112.0381
+zaozhuang,Zaozhuang,,CN,34.8647,117.5542
+zhabei,Zhabei,,CN,31.2586,121.4597
+zhangjiagang,Zhangjiagang,,CN,31.8650,120.5389
+zhangjiakou,Zhangjiakou,,CN,40.7834,114.8714
+zhanjiang,Zhanjiang,,CN,21.2339,110.3875
+zhaoqing,Zhaoqing,,CN,23.0489,112.4609
+zhaotong,Zhaotong,,CN,27.3167,103.7167
+zhengzhou,Zhengzhou,,CN,34.7578,113.6486
+zhenjiang,Zhenjiang,,CN,32.2109,119.4551
+zhongshan,Zhongshan,,CN,22.5231,113.3791
+zhongwei,Zhongwei,,CN,37.5113,105.1907
+zhoushan,Zhoushan,,CN,29.9887,122.2049
+zhu-cheng-city,Zhu Cheng City,,CN,35.9950,119.4026
+zhuanghe,Zhuanghe,,CN,39.7008,122.9911
+zhuhai,Zhuhai,,CN,22.2769,113.5678
+zhumadian,Zhumadian,,CN,32.9838,114.0259
+zhuzhou,Zhuzhou,,CN,27.8333,113.1500
+zibo,Zibo,,CN,36.7906,118.0633
+zigong,Zigong,,CN,29.3416,104.7769
+ziyang,Ziyang,,CN,30.1211,104.6481
+zoucheng,Zoucheng,,CN,35.4006,116.9656
+zunyi,Zunyi,,CN,27.6867,106.9072
+barranquilla,Barranquilla,Atlántico,CO,10.9685,-74.7813
+bogota,Bogotá,,CO,4.6097,-74.0817
+cali,Cali,Valle del Cauca,CO,3.4305,-76.5199
+cartagena,Cartagena,Bolívar,CO,10.3982,-75.4933
+cucuta,Cúcuta,,CO,7.9074,-72.5049
+kennedy,Kennedy,,CO,4.6165,-74.1460
+medellin,Medellín,Antioquia,CO,6.2450,-75.5715
+san-jose,San José,,CR,9.9339,-84.0849
+havana,Havana,,CU,23.1330,-82.3830
+santiago-de-cuba,Santiago de Cuba,,CU,20.0229,-75.8217
+praia,Praia,,CV,14.9315,-23.5125
+nicosia,Nicosia,,CY,35.1728,33.3540
+brno,Brno,,CZ,49.1952,16.6080
+prague,Prague,,CZ,50.0880,14.4208
+berlin,Berlin,,DE,52.5244,13.4105
+cologne,Cologne,,DE,50.9333,6.9500
+dresden,Dresden,,DE,51.0509,13.7383
+dusseldorf,Düsseldorf,,DE,51.2232,6.7793
+frankfurt,Frankfurt,Hessen,DE,50.1155,8.6842
+hamburg,Hamburg,,DE,53.5507,9.9930
+koln,Köln,,DE,50.9333,6.9500
+leipzig,Leipzig,,DE,51.3396,12.3713
+munich,Munich,Bavaria,DE,48.1374,11.5755
+nuremberg,Nuremberg,Bavaria,DE,49.4542,11.0775
+stuttgart,Stuttgart,,DE,48.7823,9.1770
+djibouti-city,Djibouti City,,DJ,11.5721,43.1456
+aarhus,Aarhus,,DK,56.1567,10.2108
+copenhagen,Copenhagen,,DK,55.6759,12.5655
+roseau,Roseau,,DM,15.3017,-61.3881
+santiago-de-los-caballeros,Santiago de los Caballeros,,DO,19.4504,-70.6908
+santo-domingo,Santo Domingo,,DO,18.4719,-69.8923
+santo-domingo-este,Santo Domingo Este,,DO,18.4851,-69.8476
+santo-domingo-oeste,Santo Domingo Oeste,,DO,18.5000,-70.0000
+algiers,Algiers,,DZ,36.7323,3.0875
+constantine,Constantine,,DZ,36.3650,6.6147
+oran,Oran,,DZ,35.6991,-0.6359
+cuenca,Cuenca,Azuay,EC,-2.8953,-78.9963
+guayaquil,Guayaquil,Guayas,EC,-2.1962,-79.8862
+quito,Quito,,EC,-0.2298,-78.5250
+tallinn,Tallinn,,EE,59.4370,24.7535
+alexandria,Alexandria,,EG,31.2018,29.9158
+cairo,Cairo,,EG,30.0626,31.2497
+giza,Giza,,EG,30.0094,31.2086
+port-said,Port Said,,EG,31.2653,32.3019
+shubra-al-khaymah,Shubrā al Khaymah,,EG,30.1251,31.2505
+suez,Suez,,EG,29.9737,32.5263
+asmara,Asmara,,ER,15.3381,38.9318
+barcelona,Barcelona,Catalonia,ES,41.3888,2.1590
+bilbao,Bilbao,Basque Country,ES,43.2627,-2.9253
+madrid,Madrid,,ES,40.4165,-3.7026
+seville,Seville,Andalusia,ES,37.3828,-5.9732
+valencia,Valencia,Valencian Community,ES,39.4739,-0.3797
+addis-ababa,Addis Ababa,,ET,9.0250,38.7469
+helsinki,Helsinki,,FI,60.1695,24.9354
+tampere,Tampere,,FI,61.4991,23.7871
+suva,Suva,,FJ,-18.1368,178.4253
+palikir,Palikir,,FM,6.9248,158.1611
+bordeaux,Bordeaux,,FR,44.8412,-0.5805
+lille,Lille,,FR,50.6339,3.0551
+lyon,Lyon,,FR,45.7491,4.8479
+marseille,Marseille,,FR,43.2970,5.3811
+nantes,Nantes,,FR,47.2172,-1.5534
+nice,Nice,,FR,43.7031,7.2661
+paris,Paris,,FR,48.8534,2.3488
+strasbourg,Strasbourg,,FR,48.5839,7.7455
+toulouse,Toulouse,,FR,43.6043,1.4437
+libreville,Libreville,,GA,0.3924,9.4536
+belfast,Belfast,Northern Ireland,GB,54.5968,-5.9254
+birmingham,Birmingham,England,GB,52.4814,-1.8998
+bristol,Bristol,England,GB,51.4552,-2.5966
+edinburgh,Edinburgh,Scotland,GB,55.9521,-3.1965
+glasgow,Glasgow,Scotland,GB,55.8651,-4.2576
+leeds,Leeds,England,GB,53.7965,-1.5478
+liverpool,Liverpool,England,GB,53.4106,-2.9779
+london,London,,GB,51.5085,-0.1257
+manchester,Manchester,England,GB,53.4809,-2.2374
+newcastle-upon-tyne,Newcastle upon Tyne,England,GB,54.9733,-1.6140
+nottingham,Nottingham,England,GB,52.9536,-1.1505
+sheffield,Sheffield,England,GB,53.3830,-1.4659
+southampton,Southampton,England,GB,50.9040,-1.4043
+saint-george-s,Saint George's,,GD,12.0529,-61.7523
+tbilisi,Tbilisi,,GE,41.6914,44.8341
+accra,Accra,,GH,5.5560,-0.1969
+kumasi,Kumasi,,GH,6.6885,-1.6244
+banjul,Banjul,,GM,13.4527,-16.5780
+camayenne,Camayenne,,GN,9.5350,-13.6878
+conakry,Conakry,,GN,9.5380,-13.6773
+malabo,Malabo,,GQ,3.7558,8.7817
+athens,Athens,,GR,37.9838,23.7278
+thessaloniki,Thessaloniki,,GR,40.6407,22.9349
+guatemala-city,Guatemala City,,GT,14.6407,-90.5133
+bissau,Bissau,,GW,11.8636,-15.5977
+georgetown,Georgetown,,GY,6.8045,-58.1553
+san-pedro-sula,San Pedro Sula,,HN,15.5059,-88.0259
+tegucigalpa,Tegucigalpa,,HN,14.0818,-87.2068
+split,Split,,HR,43.5089,16.4392
+zagreb,Zagreb,,HR,45.8144,15.9780
+port-au-prince,Port-au-Prince,,HT,18.5435,-72.3388
+budapest,Budapest,,HU,47.4984,19.0404
+pest,Pest,,HU,47.5000,19.0833
+balikpapan,Balikpapan,,ID,-1.2675,116.8289
+bandar-lampung,Bandar Lampung,,ID,-5.4292,105.2611
+bandung,Bandung,,ID,-6.9222,107.6069
+batam,Batam,,ID,1.1494,104.0249
+bekasi,Bekasi,,ID,-6.2349,106.9896
+bogor,Bogor,,ID,-6.5944,106.7892
+denpasar,Denpasar,,ID,-8.6500,115.2167
+depok,Depok,,ID,-6.4000,106.8186
+jakarta,Jakarta,,ID,-6.2146,106.8451
+jepara,Jepara,,ID,-6.5924,110.6710
+makassar,Makassar,,ID,-5.1486,119.4319
+malang,Malang,,ID,-7.9797,112.6304
+medan,Medan,,ID,3.5833,98.6667
+padang,Padang,,ID,-0.9492,100.3543
+palembang,Palembang,,ID,-2.9167,104.7458
+pekanbaru,Pekanbaru,,ID,0.5167,101.4417
+samarinda,Samarinda,,ID,-0.4917,117.1458
+semarang,Semarang,,ID,-6.9931,110.4208
+serang,Serang,,ID,-6.1153,106.1542
+south-tangerang,South Tangerang,,ID,-6.2886,106.7179
+surabaya,Surabaya,,ID,-7.2492,112.7508
+tangerang,Tangerang,,ID,-6.1781,106.6300
+tasikmalaya,Tasikmalaya,,ID,-7.3274,108.2207
+cork,Cork,,IE,51.8980,-8.4706
+dublin,Dublin,,IE,53.3331,-6.2489
+haifa,Haifa,,IL,32.8130,34.9993
+jerusalem,Jerusalem,,IL,31.7690,35.2163
+tel-aviv,Tel Aviv,,IL,32.0809,34.7806
+agra,Agra,Uttar Pradesh,IN,27.1833,78.0167
+ahmedabad,Ahmedabad,Gujarat,IN,23.0258,72.5873
+aligarh,Alīgarh,,IN,27.8815,78.0746
+amritsar,Amritsar,Punjab,IN,31.6223,74.8753
+aurangabad,Aurangabad,,IN,19.8776,75.3423
+bareilly,Bareilly,,IN,28.3668,79.4317
+bengaluru,Bengaluru,Karnataka,IN,12.9719,77.5937
+bhayandar,Bhayandar,,IN,19.3016,72.8511
+bhiwandi,Bhiwandi,,IN,19.3002,73.0588
+bhopal,Bhopal,Madhya Pradesh,IN,23.2547,77.4029
+bhubaneswar,Bhubaneswar,,IN,20.2724,85.8338
+chandigarh,Chandigarh,Chandigarh,IN,30.7363,76.7884
+chennai,Chennai,Tamil Nadu,IN,13.0878,80.2785
+coimbatore,Coimbatore,Tamil Nadu,IN,11.0055,76.9661
+delhi,Delhi,,IN,28.6519,77.2315
+dhanbad,Dhanbad,,IN,23.7976,86.4299
+dharavi,Dhārāvi,,IN,19.0500,72.8667
+dombivali,Dombivali,,IN,19.2167,73.0833
+faridabad,Faridabad,,IN,28.4112,77.3132
+ghaziabad,Ghāziābād,,IN,28.6654,77.4391
+gurugram,Gurugram,,IN,28.4601,77.0263
+guwahati,Guwahati,Assam,IN,26.1844,91.7458
+gwalior,Gwalior,,IN,26.2298,78.1734
+howrah,Howrah,,IN,22.5769,88.3186
+hubballi,Hubballi,,IN,15.3478,75.1338
+hyderabad,Hyderabad,Telangana,IN,17.3840,78.4564
+indore,Indore,Madhya Pradesh,IN,22.7179,75.8333
+jabalpur,Jabalpur,,IN,23.1670,79.9501
+jaipur,Jaipur,Rajasthan,IN,26.9196,75.7878
+jalandhar,Jalandhar,,IN,31.3256,75.5792
+jamshedpur,Jamshedpur,,IN,22.8028,86.1855
+jodhpur,Jodhpur,,IN,26.2684,73.0059
+kallakurichi,Kallakurichi,,IN,11.7338,78.9592
+kalyan,Kalyān,,IN,19.2437,73.1355
+kanayannur,Kanayannur,,IN,9.9667,76.2667
+kanpur,Kanpur,Uttar Pradesh,IN,26.4652,80.3498
+kochi,Kochi,Kerala,IN,9.9399,76.2602
+kolkata,Kolkata,West Bengal,IN,22.5626,88.3630
+kota,Kota,,IN,25.1825,75.8391
+lucknow,Lucknow,Uttar Pradesh,IN,26.8393,80.9231
+ludhiana,Ludhiana,Punjab,IN,30.9120,75.8538
+madurai,Madurai,Tamil Nadu,IN,9.9190,78.1195
+meerut,Meerut,,IN,28.9800,77.7064
+moradabad,Morādābād,,IN,28.8389,78.7768
+mumbai,Mumbai,Maharashtra,IN,19.0728,72.8826
+mysuru,Mysuru,,IN,12.2979,76.6393
+nagpur,Nagpur,Maharashtra,IN,21.1463,79.0849
+najafgarh,Najafgarh,,IN,28.6092,76.9798
+narela,Narela,,IN,28.8527,77.0929
+nashik,Nashik,Maharashtra,IN,19.9973,73.7910
+navi-mumbai,Navi Mumbai,,IN,19.0368,73.0158
+new-delhi,New Delhi,,IN,28.6214,77.2148
+nowrangapur,Nowrangapur,,IN,19.2311,82.5483
+patna,Patna,Bihar,IN,25.5941,85.1356
+pimpri,Pimpri,,IN,18.6229,73.8070
+pimpri-chinchwad,Pimpri-Chinchwad,,IN,18.6187,73.8037
+prayagraj,Prayagraj,,IN,25.4448,81.8432
+pune,Pune,Maharashtra,IN,18.5196,73.8554
+raipur,Raipur,,IN,21.2333,81.6333
+rajkot,Rajkot,Gujarat,IN,22.2916,70.7932
+ranchi,Ranchi,,IN,23.3432,85.3094
+rasapudipalem,Rasapūdipalem,,IN,17.7331,83.3162
+rohini,Rohini,,IN,28.7432,77.0678
+salem,Salem,,IN,11.6538,78.1554
+shivaji-nagar,Shivaji Nagar,,IN,18.5302,73.8526
+sholapur,Sholapur,,IN,17.6715,75.9104
+srinagar,Srinagar,,IN,34.0857,74.8055
+surat,Surat,Gujarat,IN,21.1959,72.8302
+thane,Thāne,,IN,19.1970,72.9635
+thiruvananthapuram,Thiruvananthapuram,,IN,8.4855,76.9492
+tiruchirappalli,Tiruchirappalli,,IN,10.8155,78.6965
+tirunelveli,Tirunelveli,,IN,8.7274,77.6838
+tiruppur,Tiruppur,,IN,11.1154,77.3546
+vadodara,Vadodara,Gujarat,IN,22.2994,73.2081
+varanasi,Varanasi,Uttar Pradesh,IN,25.3167,83.0104
+vijayawada,Vijayawada,,IN,16.5074,80.6466
+virar,Virār,,IN,19.4559,72.8114
+visakhapatnam,Visakhapatnam,Andhra Pradesh,IN,17.6801,83.2016
+warangal,Warangal,,IN,18.0000,79.5833
+abu-ghurayb,Abū Ghurayb,,IQ,33.3056,44.1848
+al-mawsil-al-jadidah,Al Mawşil al Jadīdah,,IQ,36.3327,43.1056
+baghdad,Baghdad,,IQ,33.3406,44.4009
+basra,Basra,,IQ,30.5085,47.7804
+basrah,Basrah,,IQ,30.5085,47.7804
+erbil,Erbil,,IQ,36.1912,44.0094
+karbala,Karbala,,IQ,32.6160,44.0249
+kirkuk,Kirkuk,,IQ,35.4681,44.3922
+mosul,Mosul,,IQ,36.3350,43.1189
+sadr-city,Sadr City,,IQ,33.3889,44.4583
+sulaymaniyah,Sulaymaniyah,,IQ,35.5650,45.4329
+ahvaz,Ahvaz,,IR,31.3190,48.6842
+isfahan,Isfahan,,IR,32.6525,51.6746
+karaj,Karaj,,IR,35.8327,50.9915
+mashhad,Mashhad,Razavi Khorasan,IR,36.2981,59.6057
+qom,Qom,,IR,34.6401,50.8764
+shiraz,Shiraz,,IR,29.6103,52.5311
+tabriz,Tabriz,,IR,38.0800,46.2919
+tehran,Tehran,,IR,35.6944,51.4215
+reykjavik,Reykjavik,,IS,64.1355,-21.8954
+bologna,Bologna,Emilia-Romagna,IT,44.4938,11.3387
+florence,Florence,Tuscany,IT,43.7792,11.2463
+genoa,Genoa,Liguria,IT,44.4048,8.9444
+milan,Milan,Lombardy,IT,45.4643,9.1895
+naples,Naples,Campania,IT,40.8522,14.2681
+rome,Rome,,IT,41.8919,12.5113
+turin,Turin,Piedmont,IT,45.0705,7.6868
+venice,Venice,Veneto,IT,45.4371,12.3326
+kingston,Kingston,,JM,17.9970,-76.7936
+amman,Amman,,JO,31.9552,35.9450
+zarqa,Zarqa,,JO,32.0727,36.0880
+adachi,Adachi,,JP,35.7632,139.8076
+aihara,Aihara,,JP,35.6000,139.3167
+chiba,Chiba,,JP,35.6000,140.1167
+edogawe,Edogawe,,JP,35.6923,139.8731
+fukuoka,Fukuoka,,JP,33.6000,130.4167
+hamamatsu,Hamamatsu,,JP,34.7000,137.7333
+hiroshima,Hiroshima,,JP,34.4000,132.4500
+kawasaki,Kawasaki,,JP,35.5206,139.7172
+kitakyushu,Kitakyushu,,JP,33.8518,130.8503
+kobe,Kobe,,JP,34.6913,135.1830
+kumamoto,Kumamoto,,JP,32.8059,130.6918
+kyoto,Kyoto,,JP,35.0211,135.7538
+nagoya,Nagoya,,JP,35.1815,136.9064
+niigata,Niigata,,JP,37.9226,139.0412
+okayama,Okayama,,JP,34.6500,133.9333
+osaka,Osaka,,JP,34.6938,135.5011
+ota,Ōta,,JP,35.5613,139.7160
+sagamihara,Sagamihara,,JP,35.5671,139.2417
+saitama,Saitama,,JP,35.9081,139.6566
+sakai,Sakai,,JP,34.5822,135.4665
+sapporo,Sapporo,,JP,43.0667,141.3500
+sendai,Sendai,,JP,38.2667,140.8667
+setagaya,Setagaya,,JP,35.6419,139.6472
+shizuoka,Shizuoka,,JP,34.9833,138.3833
+tokyo,Tokyo,,JP,35.6895,139.6917
+yokohama,Yokohama,Kanagawa,JP,35.4333,139.6500
+kakamega,Kakamega,,KE,0.2842,34.7523
+mombasa,Mombasa,,KE,-4.0547,39.6636
+nairobi,Nairobi,,KE,-1.2833,36.8167
+bishkek,Bishkek,,KG,42.8700,74.5900
+osh,Osh,,KG,40.5283,72.7985
+phnom-penh,Phnom Penh,,KH,11.5625,104.9160
+siem-reap,Siem Reap,,KH,13.3618,103.8606
+takeo,Takeo,,KH,10.9908,104.7850
+south-tarawa,South Tarawa,,KI,1.3278,172.9770
+moroni,Moroni,,KM,-11.7022,43.2551
+basseterre,Basseterre,,KN,17.2955,-62.7250
+pyongyang,Pyongyang,,KP,39.0339,125.7543
+bucheon-si,Bucheon-si,,KR,37.4989,126.7831
+busan,Busan,,KR,35.1017,129.0300
+changwon,Changwon,,KR,35.2281,128.6811
+cheongju-si,Cheongju-si,,KR,36.6372,127.4897
+daegu,Daegu,,KR,35.8710,128.6012
+daejeon,Daejeon,,KR,36.3502,127.3848
+goyang-si,Goyang-si,,KR,37.6564,126.8350
+gwangju,Gwangju,,KR,35.1547,126.9156
+incheon,Incheon,,KR,37.4565,126.7052
+seongnam-si,Seongnam-si,,KR,37.4386,127.1378
+seoul,Seoul,,KR,37.5660,126.9784
+suwon,Suwon,,KR,37.2782,127.0316
+ulsan,Ulsan,,KR,35.5392,129.3124
+kuwait-city,Kuwait City,,KW,29.3670,47.9743
+almaty,Almaty,,KZ,43.2525,76.9115
+astana,Astana,,KZ,51.1801,71.4460
+shymkent,Shymkent,,KZ,42.3099,69.6004
+luang-prabang,Luang Prabang,,LA,19.8933,102.1525
+vientiane,Vientiane,,LA,17.9667,102.6000
+beirut,Beirut,,LB,33.8933,35.5016
+ras-bayrut,Ra’s Bayrūt,,LB,33.9000,35.4833
+castries,Castries,,LC,13.9957,-61.0061
+vaduz,Vaduz,,LI,47.1415,9.5215
+sri-jayawardenepura-kotte,Sri Jayawardenepura Kotte,,LK,6.8830,79.9071
+monrovia,Monrovia,,LR,6.3005,-10.7969
+maseru,Maseru,,LS,-29.3167,27.4833
+vilnius,Vilnius,,LT,54.6892,25.2798
+luxembourg,Luxembourg,,LU,49.6098,6.1327
+riga,Riga,,LV,56.9460,24.1059
+benghazi,Benghazi,,LY,32.1149,20.0686
+tripoli,Tripoli,,LY,32.8874,13.1873
+agadir,Agadir,,MA,30.4202,-9.5982
+casablanca,Casablanca,,MA,33.5883,-7.6114
+fes,Fes,,MA,34.0331,-5.0003
+marrakech,Marrakech,,MA,31.6342,-7.9999
+marrakesh,Marrakesh,,MA,31.6342,-7.9999
+meknes,Meknes,,MA,33.8935,-5.5473
+rabat,Rabat,,MA,34.0132,-6.8326
+sale,Salé,,MA,34.0531,-6.7985
+tangier,Tangier,,MA,35.7673,-5.7998
+monaco,Monaco,,MC,43.7372,7.4215
+chisinau,Chisinau,,MD,47.0090,28.8594
+podgorica,Podgorica,,ME,42.4412,19.2631
+antananarivo,Antananarivo,,MG,-18.9137,47.5361
+majuro,Majuro,,MH,7.0897,171.3803
+skopje,Skopje,,MK,41.9965,21.4314
+bamako,Bamako,,ML,12.6091,-7.9752
+mandalay,Mandalay,,MM,21.9747,96.0836
+nay-pyi-taw,Nay Pyi Taw,,MM,19.7450,96.1297
+naypyidaw,Naypyidaw,,MM,19.7450,96.1297
+yangon,Yangon,,MM,16.8053,96.1561
+ulaanbaatar,Ulaanbaatar,,MN,47.9077,106.8832
+ulan-bator,Ulan Bator,,MN,47.9077,106.8832
+nouakchott,Nouakchott,,MR,18.0858,-15.9785
+valletta,Valletta,,MT,35.8997,14.5148
+port-louis,Port Louis,,MU,-20.1619,57.4989
+male,Malé,,MV,4.1752,73.5092
+blantyre,Blantyre,,MW,-15.7850,35.0085
+lilongwe,Lilongwe,,MW,-13.9669,33.7873
+aguascalientes,Aguascalientes,,MX,21.8826,-102.2843
+alvaro-obregon,Álvaro Obregón,,MX,19.3587,-99.2033
+cancun,Cancún,Quintana Roo,MX,21.1743,-86.8466
+chihuahua,Chihuahua,,MX,28.6353,-106.0889
+ciudad-juarez,Ciudad Juárez,,MX,31.7202,-106.4608
+ciudad-nezahualcoyotl,Ciudad Nezahualcoyotl,,MX,19.4006,-99.0148
+culiacan,Culiacán,,MX,24.8021,-107.3942
+ecatepec-de-morelos,Ecatepec de Morelos,,MX,19.6001,-99.0486
+guadalajara,Guadalajara,Jalisco,MX,20.6774,-103.3475
+gustavo-adolfo-madero,Gustavo Adolfo Madero,,MX,19.4939,-99.1107
+hermosillo,Hermosillo,,MX,29.0887,-110.9668
+iztapalapa,Iztapalapa,,MX,19.3553,-99.0622
+leon,León,Guanajuato,MX,21.1218,-101.6825
+leon-de-los-aldama,León de los Aldama,,MX,21.1218,-101.6825
+merida,Mérida,,MX,20.9670,-89.6232
+mexicali,Mexicali,,MX,32.6278,-115.4545
+mexico-city,Mexico City,,MX,19.4285,-99.1277
+monterrey,Monterrey,Nuevo León,MX,25.6843,-100.3172
+morelia,Morelia,,MX,19.7008,-101.1844
+naucalpan-de-juarez,Naucalpan de Juárez,,MX,19.4785,-99.2396
+puebla,Puebla,Puebla,MX,19.0478,-98.2072
+saltillo,Saltillo,,MX,25.4260,-100.9796
+san-luis-potosi,San Luis Potosí,,MX,22.1523,-100.9714
+santiago-de-queretaro,Santiago de Querétaro,,MX,20.5881,-100.3881
+tijuana,Tijuana,Baja California,MX,32.5027,-117.0037
+torreon,Torreón,,MX,25.5439,-103.4190
+zapopan,Zapopan,,MX,20.7211,-103.3874
+george-town,George Town,Penang,MY,5.4112,100.3354
+ipoh,Ipoh,,MY,4.5841,101.0829
+johor-bahru,Johor Bahru,,MY,1.4655,103.7578
+kampung-baru-subang,Kampung Baru Subang,,MY,3.1500,101.5333
+kuala-lumpur,Kuala Lumpur,,MY,3.1412,101.6865
+petaling-jaya,Petaling Jaya,,MY,3.1073,101.6067
+shah-alam,Shah Alam,,MY,3.0851,101.5328
+subang-jaya,Subang Jaya,,MY,3.0438,101.5806
+maputo,Maputo,,MZ,-25.9655,32.5832
+matola,Matola,,MZ,-25.9622,32.4589
+nampula,Nampula,,MZ,-15.1165,39.2666
+windhoek,Windhoek,,NA,-22.5594,17.0832
+niamey,Niamey,,NE,13.5137,2.1098
+aba,Aba,,NG,5.1066,7.3667
+abeokuta,Abeokuta,,NG,7.1557,3.3451
+abuja,Abuja,,NG,9.0579,7.4951
+akure,Akure,,NG,7.2526,5.1931
+bauchi,Bauchi,,NG,10.3103,9.8439
+benin-city,Benin City,,NG,6.3381,5.6258
+enugu,Enugu,,NG,6.4413,7.4988
+ibadan,Ibadan,,NG,7.3776,3.9059
+ilorin,Ilorin,,NG,8.4966,4.5421
+jos,Jos,,NG,9.9285,8.8921
+kaduna,Kaduna,,NG,10.5264,7.4388
+kano,Kano,,NG,12.0001,8.5167
+lagos,Lagos,Lagos,NG,6.4541,3.3947
+maiduguri,Maiduguri,,NG,11.8469,13.1571
+onitsha,Onitsha,,NG,6.1498,6.7857
+oyo,Oyo,,NG,7.8537,3.9324
+port-harcourt,Port Harcourt,,NG,4.7774,7.0134
+sokoto,Sokoto,,NG,13.0627,5.2432
+warri,Warri,,NG,5.5174,5.7501
+zaria,Zaria,,NG,11.1113,7.7227
+managua,Managua,,NI,12.1328,-86.2504
+amsterdam,Amsterdam,,NL,52.3740,4.8897
+rotterdam,Rotterdam,,NL,51.9225,4.4792
+the-hague,The Hague,,NL,52.0767,4.2986
+bergen,Bergen,,NO,60.3930,5.3242
+oslo,Oslo,,NO,59.9127,10.7461
+kathmandu,Kathmandu,,NP,27.7017,85.3206
+pokhara,Pokhara,,NP,28.2669,83.9685
+yaren,Yaren,,NR,-0.5508,166.9252
+auckland,Auckland,,NZ,-36.8485,174.7635
+christchurch,Christchurch,,NZ,-43.5333,172.6333
+wellington,Wellington,,NZ,-41.2866,174.7756
+muscat,Muscat,,OM,23.5841,58.4078
+panama-city,Panama City,,PA,8.9936,-79.5197
+arequipa,Arequipa,Arequipa,PE,-16.3990,-71.5375
+callao,Callao,,PE,-12.0516,-77.1345
+cusco,Cusco,Cusco,PE,-13.5319,-71.9670
+lima,Lima,,PE,-12.0432,-77.0282
+trujillo,Trujillo,La Libertad,PE,-8.1160,-79.0300
+port-moresby,Port Moresby,,PG,-9.4772,147.1509
+antipolo,Antipolo,,PH,14.6258,121.1225
+budta,Budta,,PH,7.2042,124.4397
+cagayan-de-oro,Cagayan de Oro,,PH,8.4822,124.6472
+caloocan,Caloocan,,PH,14.6495,120.9679
+cebu-city,Cebu City,,PH,10.3167,123.8907
+davao,Davao,,PH,7.0731,125.6128
+general-santos,General Santos,,PH,6.1128,125.1717
+malingao,Malingao,,PH,7.1608,124.4750
+manila,Manila,,PH,14.6042,120.9822
+paranaque-city,Paranaque City,,PH,14.4816,121.0175
+pasig-city,Pasig City,,PH,14.5869,121.0614
+quezon-city,Quezon City,,PH,14.6488,121.0509
+taguig,Taguig,,PH,14.5243,121.0792
+valenzuela,Valenzuela,,PH,14.7000,120.9667
+zamboanga,Zamboanga,,PH,6.9103,122.0739
+arifwala,Arifwala,,PK,30.2906,73.0657
+bahawalpur,Bahawalpur,,PK,29.3978,71.6752
+bannu,Bannu,,PK,32.9853,70.6040
+battagram,Battagram,,PK,34.6772,73.0233
+dera-ismail-khan,Dera Ismail Khan,,PK,31.8313,70.9017
+faisalabad,Faisalabad,,PK,31.4155,73.0897
+gujranwala,Gujranwala,,PK,32.1557,74.1870
+islamabad,Islamabad,,PK,33.7215,73.0433
+karachi,Karachi,Sindh,PK,24.8608,67.0104
+lahore,Lahore,,PK,31.5580,74.3507
+multan,Multan,,PK,30.1968,71.4782
+muzaffarabad,Muzaffarābād,,PK,34.3700,73.4708
+peshawar,Peshawar,,PK,34.0080,71.5785
+quetta,Quetta,,PK,30.1841,67.0014
+rawalpindi,Rawalpindi,,PK,33.5973,73.0479
+sargodha,Sargodha,,PK,32.0859,72.6742
+sialkot,Sialkot,,PK,32.4927,74.5313
+gdansk,Gdańsk,Pomerania,PL,54.3523,18.6491
+krakow,Kraków,Lesser Poland,PL,50.0614,19.9366
+warsaw,Warsaw,,PL,52.2298,21.0118
+wrocaw,Wrocław,Lower Silesia,PL,51.1029,17.0301
+ramallah,Ramallah,,PS,31.8996,35.2042
+lisbon,Lisbon,,PT,38.7251,-9.1498
+porto,Porto,,PT,41.1485,-8.6110
+ngerulmud,Ngerulmud,,PW,7.5008,134.6238
+asuncion,Asunción,,PY,-25.2865,-57.6470
+doha,Doha,,QA,25.2855,51.5310
+bucharest,Bucharest,,RO,44.4323,26.1063
+cluj-napoca,Cluj-Napoca,,RO,46.7667,23.6000
+belgrade,Belgrade,,RS,44.8040,20.4651
+novi-sad,Novi Sad,,RS,45.2517,19.8369
+chelyabinsk,Chelyabinsk,,RU,55.1611,61.4288
+kazan,Kazan,,RU,55.7887,49.1221
+krasnodar,Krasnodar,,RU,45.0453,38.9818
+krasnoyarsk,Krasnoyarsk,,RU,56.0374,92.9314
+moscow,Moscow,,RU,55.7520,37.6178
+nizhniy-novgorod,Nizhniy Novgorod,,RU,56.3287,44.0020
+nizhny-novgorod,Nizhny Novgorod,,RU,56.3287,44.0020
+novosibirsk,Novosibirsk,,RU,55.0226,82.9317
+omsk,Omsk,,RU,54.9924,73.3686
+perm,Perm,,RU,58.0105,56.2502
+rostov-on-don,Rostov-on-Don,,RU,47.2200,39.7077
+saint-petersburg,Saint Petersburg,,RU,59.9386,30.3141
+samara,Samara,,RU,53.2077,50.1355
+saratov,Saratov,,RU,51.5405,45.9901
+tolyatti,Tolyatti,,RU,53.5303,49.3461
+tyumen,Tyumen,,RU,57.1522,65.5272
+ufa,Ufa,,RU,54.7431,55.9678
+vladivostok,Vladivostok,,RU,43.1056,131.8735
+volgograd,Volgograd,,RU,48.7138,44.4976
+voronezh,Voronezh,,RU,51.6683,39.1920
+yekaterinburg,Yekaterinburg,,RU,56.8573,60.6153
+kigali,Kigali,,RW,-1.9500,30.0588
+buraydah,Buraydah,,SA,26.3260,43.9750
+dammam,Dammam,,SA,26.4344,50.1033
+jeddah,Jeddah,Makkah,SA,21.4901,39.1862
+madinah,Madinah,,SA,24.4686,39.6142
+makkah,Makkah,,SA,21.4266,39.8256
+riyadh,Riyadh,,SA,24.6877,46.7219
+sultanah,Sulţānah,,SA,24.4926,39.5857
+honiara,Honiara,,SB,-9.4333,159.9500
+victoria,Victoria,,SC,-4.6200,55.4550
+khartoum,Khartoum,,SD,15.5518,32.5324
+khartoum-north,Khartoum North,,SD,15.6493,32.5346
+omdurman,Omdurman,,SD,15.6445,32.4777
+gothenburg,Gothenburg,,SE,57.7072,11.9668
+stockholm,Stockholm,,SE,59.3294,18.0687
+singapore,Singapore,,SG,1.2897,103.8501
+ljubljana,Ljubljana,,SI,46.0511,14.5051
+bratislava,Bratislava,,SK,48.1482,17.1067
+freetown,Freetown,,SL,8.4871,-13.2356
+san-marino,San Marino,,SM,43.9367,12.4464
+dakar,Dakar,,SN,14.6937,-17.4441
+pikine,Pikine,,SN,14.7646,-17.3907
+touba,Touba,,SN,14.8623,-15.8753
+mogadishu,Mogadishu,,SO,2.0371,45.3438
+paramaribo,Paramaribo,,SR,5.8664,-55.1668
+juba,Juba,,SS,4.8517,31.5825
+sao-tome,São Tomé,,ST,0.3376,6.7299
+san-salvador,San Salvador,,SV,13.6893,-89.1872
+aleppo,Aleppo,,SY,36.2012,37.1612
+damascus,Damascus,,SY,33.5102,36.2913
+homs,Homs,,SY,34.7240,36.7256
+latakia,Latakia,,SY,35.5312,35.7909
+mbabane,Mbabane,,SZ,-26.3167,31.1333
+n-djamena,N'Djamena,,TD,12.1067,15.0444
+lome,Lomé,,TG,6.1287,1.2215
+bangkok,Bangkok,,TH,13.7540,100.5014
+chiang-mai,Chiang Mai,,TH,18.7904,98.9847
+khon-kaen,Khon Kaen,,TH,16.4467,102.8330
+nakhon-ratchasima,Nakhon Ratchasima,,TH,14.9707,102.1020
+dushanbe,Dushanbe,,TJ,38.5358,68.7790
+dili,Dili,,TL,-8.5586,125.5736
+ashgabat,Ashgabat,,TM,37.9500,58.3833
+tunis,Tunis,,TN,36.8190,10.1658
+nukualofa,Nukuʻalofa,,TO,-21.1368,-175.2011
+adana,Adana,,TR,36.9862,35.3253
+ankara,Ankara,,TR,39.9199,32.8543
+antalya,Antalya,,TR,36.9081,30.6956
+bagclar,Bağcılar,,TR,41.0390,28.8567
+bursa,Bursa,,TR,40.1956,29.0601
+cankaya,Çankaya,,TR,39.9179,32.8627
+diyarbakr,Diyarbakır,,TR,37.9136,40.2172
+erzurum,Erzurum,,TR,39.9086,41.2769
+esenyurt,Esenyurt,,TR,41.0270,28.6773
+eskisehir,Eskişehir,,TR,39.7767,30.5206
+gaziantep,Gaziantep,,TR,37.0594,37.3825
+istanbul,Istanbul,,TR,41.0138,28.9497
+izmir,Izmir,,TR,38.4127,27.1384
+kayseri,Kayseri,,TR,38.7322,35.4853
+konya,Konya,,TR,37.8713,32.4846
+kucukcekmece,Küçükçekmece,,TR,40.9910,28.7712
+malatya,Malatya,,TR,38.3502,38.3167
+port-of-spain,Port of Spain,,TT,10.6667,-61.5189
+funafuti,Funafuti,,TV,-8.5243,179.1942
+dar-es-salaam,Dar es Salaam,,TZ,-6.8235,39.2695
+dodoma,Dodoma,,TZ,-6.1722,35.7395
+mwanza,Mwanza,,TZ,-2.5167,32.9000
+zanzibar,Zanzibar,,TZ,-6.1639,39.1979
+dnipro,Dnipro,,UA,48.4666,35.0407
+donetsk,Donetsk,,UA,48.0230,37.8022
+kharkiv,Kharkiv,,UA,49.9818,36.2548
+kyiv,Kyiv,,UA,50.4547,30.5238
+lviv,Lviv,,UA,49.8383,24.0232
+odesa,Odesa,,UA,46.4857,30.7438
+zaporizhzhya,Zaporizhzhya,,UA,47.8517,35.1171
+kampala,Kampala,,UG,0.3163,32.5822
+anchorage,Anchorage,Alaska,US,61.2181,-149.9003
+atlanta,Atlanta,Georgia,US,33.7490,-84.3880
+austin,Austin,Texas,US,30.2672,-97.7431
+baltimore,Baltimore,Maryland,US,39.2904,-76.6122
+boston,Boston,Massachusetts,US,42.3584,-71.0598
+brooklyn,Brooklyn,New York,US,40.6501,-73.9496
+buffalo,Buffalo,New York,US,42.8865,-78.8784
+charlotte,Charlotte,North Carolina,US,35.2271,-80.8431
+chicago,Chicago,Illinois,US,41.8500,-87.6500
+cincinnati,Cincinnati,Ohio,US,39.1271,-84.5144
+cleveland,Cleveland,Ohio,US,41.4995,-81.6954
+columbus,Columbus,Ohio,US,39.9612,-82.9988
+dallas,Dallas,Texas,US,32.7831,-96.8067
+denver,Denver,Colorado,US,39.7392,-104.9847
+detroit,Detroit,Michigan,US,42.3314,-83.0457
+fort-worth,Fort Worth,Texas,US,32.7254,-97.3208
+honolulu,Honolulu,Hawaii,US,21.3069,-157.8583
+houston,Houston,Texas,US,29.7633,-95.3633
+indianapolis,Indianapolis,Indiana,US,39.7684,-86.1580
+jacksonville,Jacksonville,Florida,US,30.3322,-81.6556
+kansas-city,Kansas City,Missouri,US,39.0997,-94.5786
+las-vegas,Las Vegas,Nevada,US,36.1750,-115.1372
+los-angeles,Los Angeles,California,US,34.0522,-118.2437
+louisville,Louisville,Kentucky,US,38.2542,-85.7594
+manhattan,Manhattan,New York,US,40.7834,-73.9663
+memphis,Memphis,Tennessee,US,35.1495,-90.0490
+miami,Miami,Florida,US,25.7743,-80.1937
+milwaukee,Milwaukee,Wisconsin,US,43.0389,-87.9065
+minneapolis,Minneapolis,Minnesota,US,44.9800,-93.2638
+nashville,Nashville,Tennessee,US,36.1659,-86.7844
+new-orleans,New Orleans,Louisiana,US,29.9547,-90.0751
+new-york-city,New York City,New York,US,40.7143,-74.0060
+orlando,Orlando,Florida,US,28.5383,-81.3792
+philadelphia,Philadelphia,Pennsylvania,US,39.9524,-75.1636
+phoenix,Phoenix,Arizona,US,33.4484,-112.0740
+pittsburgh,Pittsburgh,Pennsylvania,US,40.4406,-79.9959
+portland,Portland,Oregon,US,45.5234,-122.6762
+queens,Queens,New York,US,40.6815,-73.8365
+raleigh,Raleigh,North Carolina,US,35.7721,-78.6386
+sacramento,Sacramento,California,US,38.5816,-121.4944
+salt-lake-city,Salt Lake City,Utah,US,40.7608,-111.8911
+san-antonio,San Antonio,Texas,US,29.4241,-98.4936
+san-diego,San Diego,California,US,32.7157,-117.1647
+san-francisco,San Francisco,California,US,37.7749,-122.4194
+san-jose-us,San Jose,California,US,37.3394,-121.8950
+seattle,Seattle,Washington,US,47.6062,-122.3321
+st-louis,St. Louis,Missouri,US,38.6273,-90.1979
+tampa,Tampa,Florida,US,27.9475,-82.4584
+the-bronx,The Bronx,New York,US,40.8499,-73.8664
+tucson,Tucson,Arizona,US,32.2217,-110.9265
+washington,Washington,,US,38.8951,-77.0364
+washington-d-c,"Washington, D.C.",,US,38.9072,-77.0369
+montevideo,Montevideo,,UY,-34.9033,-56.1882
+andijon,Andijon,,UZ,40.7834,72.3507
+bukhara,Bukhara,,UZ,39.7703,64.4307
+namangan,Namangan,,UZ,40.9983,71.6726
+samarkand,Samarkand,,UZ,39.6546,66.9644
+tashkent,Tashkent,,UZ,41.2647,69.2163
+vatican-city,Vatican City,,VA,41.9027,12.4541
+kingstown,Kingstown,,VC,13.1553,-61.2274
+barquisimeto,Barquisimeto,,VE,10.0647,-69.3570
+caracas,Caracas,,VE,10.4880,-66.8792
+ciudad-guayana,Ciudad Guayana,,VE,8.3512,-62.6410
+maracaibo,Maracaibo,Zulia,VE,10.6423,-71.6109
+valencia-ve,Valencia,Carabobo,VE,10.1615,-68.0004
+bien-hoa,Biên Hòa,,VN,10.9447,106.8243
+can-tho,Can Tho,,VN,10.0371,105.7883
+da-nang,Da Nang,,VN,16.0678,108.2208
+hai-phong,Hai Phong,,VN,20.8648,106.6834
+haiphong,Haiphong,,VN,20.8648,106.6834
+hanoi,Hanoi,,VN,21.0245,105.8412
+ho-chi-minh-city,Ho Chi Minh City,,VN,10.8230,106.6296
+hue,Hue,,VN,16.4619,107.5955
+thanh-hoa,Thanh Hóa,,VN,19.8000,105.7667
+vinh,Vinh,,VN,18.6734,105.6923
+port-vila,Port Vila,,VU,-17.7365,168.3137
+apia,Apia,,WS,-13.8333,-171.7667
+aden,Aden,,YE,12.7796,45.0385
+al-hudaydah,Al Ḩudaydah,,YE,14.7978,42.9545
+ibb,Ibb,,YE,13.9667,44.1833
+sana-a,Sana'a,,YE,15.3545,44.2065
+sanaa,Sanaa,,YE,15.3545,44.2065
+taiz,Taiz,,YE,13.5795,44.0209
+cape-town,Cape Town,Western Cape,ZA,-33.9258,18.4232
+durban,Durban,KwaZulu-Natal,ZA,-29.8579,31.0292
+evaton,Evaton,,ZA,-26.5333,27.8500
+gqeberha,Gqeberha,,ZA,-33.9611,25.6149
+johannesburg,Johannesburg,Gauteng,ZA,-26.2023,28.0436
+pietermaritzburg,Pietermaritzburg,,ZA,-29.6168,30.3928
+pretoria,Pretoria,,ZA,-25.7449,28.1878
+soshanguve,Soshanguve,,ZA,-25.4729,28.0992
+soweto,Soweto,,ZA,-26.2678,27.8585
+lusaka,Lusaka,,ZM,-15.4067,28.2871
+bulawayo,Bulawayo,,ZW,-20.1500,28.5833
+harare,Harare,,ZW,-17.8277,31.0534

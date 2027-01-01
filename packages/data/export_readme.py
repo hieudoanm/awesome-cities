@@ -41,7 +41,7 @@ def wiki(name):
 
 
 def entry(city, country):
-    slug, name, prov, cc = city
+    slug, name, prov, cc = city[:4]
     is_capital = (cc, name.lower()) in capital_keys or country[3] == name
     bits = []
     if prov:

@@ -7,6 +7,8 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
     public let environment: String
     public let continent: String
     public let code: String
+    public let lat: Double?
+    public let lon: Double?
 
     public init(
         country: String,
@@ -14,7 +16,9 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         file: String,
         environment: String,
         continent: String = "Unspecified",
-        code: String = ""
+        code: String = "",
+        lat: Double? = nil,
+        lon: Double? = nil
     ) {
         self.country = country
         self.capital = capital
@@ -22,6 +26,8 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         self.environment = environment
         self.continent = continent
         self.code = code
+        self.lat = lat
+        self.lon = lon
     }
 
     public var id: String { file }
@@ -41,6 +47,8 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         case environment
         case continent
         case code
+        case lat
+        case lon
     }
 
     public init(from decoder: Decoder) throws {
@@ -51,6 +59,8 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         environment = try container.decode(String.self, forKey: .environment)
         continent = try container.decodeIfPresent(String.self, forKey: .continent) ?? "Unspecified"
         code = try container.decodeIfPresent(String.self, forKey: .code) ?? ""
+        lat = try container.decodeIfPresent(Double.self, forKey: .lat)
+        lon = try container.decodeIfPresent(Double.self, forKey: .lon)
     }
 }
 

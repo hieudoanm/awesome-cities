@@ -73,7 +73,9 @@ public final class CityStore {
                 file: city.file,
                 environment: city.environment,
                 continent: record.continent,
-                code: record.code
+                code: record.code,
+                lat: city.lat,
+                lon: city.lon
             )
         }
     }

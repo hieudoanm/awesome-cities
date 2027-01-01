@@ -13,6 +13,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         selection: selection
     )
     private let detailView = CityDetailView()
+    private let locationService = LocationService()
+    private let locationLabel = NSTextField(labelWithString: "")
     private let continentPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let cityPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let titleLabel = NSTextField(labelWithString: "AwesomeCities Capitals")
@@ -63,6 +65,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         installKeyboardMonitor()
         render()
+        startLocationDetection()
         mainWindow.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
     }
@@ -120,16 +123,28 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         pickerRow.orientation = .horizontal
         pickerRow.spacing = 10
 
+        locationLabel.font = .systemFont(ofSize: 11, weight: .medium)
+        locationLabel.textColor = .labelColor
+        locationLabel.lineBreakMode = .byTruncatingTail
+
+        let bottomSpacer = NSView()
+        bottomSpacer.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        let bottomBar = NSStackView(views: [locationLabel, bottomSpacer, hintLabel])
+        bottomBar.orientation = .horizontal
+        bottomBar.spacing = 12
+        bottomBar.alignment = .centerY
+
         let content = NSStackView(views: [
             titleLabel,
             pickerRow,
             detailView,
-            hintLabel,
+            bottomBar,
         ])
         content.orientation = .vertical
         content.alignment = .centerX
         content.spacing = 12
         content.edgeInsets = NSEdgeInsets(top: 34, left: 30, bottom: 22, right: 30)
+        bottomBar.widthAnchor.constraint(equalTo: content.widthAnchor, constant: -60).isActive = true
         return GlassEffect.windowBackground(containing: content)
     }
 
@@ -165,6 +180,25 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 "\(scope) · swipe the Touch Bar scrubber · ←/→ navigate · space random · \(assetState)"
         }
         touchBarController.render()
+    }
+
+    private func startLocationDetection() {
+        locationService.onLocation = { [weak self] latitude, longitude in
+            guard let self else { return }
+            guard let nearest = NearestCity.nearest(
+                toLatitude: latitude,
+                longitude: longitude,
+                in: cityStore.cities
+            ) else { return }
+            selection.select(index: nearest.index)
+            let km = Int(nearest.distanceKm.rounded())
+            locationLabel.stringValue =
+                "Near you: \(nearest.city.capital) — \(nearest.city.country) · ~\(km) km"
+        }
+        locationService.onUnavailable = { [weak self] in
+            self?.locationLabel.stringValue = ""
+        }
+        locationService.requestOnce()
     }
 
     private func installKeyboardMonitor() {

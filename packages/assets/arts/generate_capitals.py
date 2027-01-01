@@ -1122,6 +1122,8 @@ def build_corpus():
             'continent': country['continent'],
             'region': country['region'],
             'is_capital': is_capital,
+            'lat': float(city['lat']),
+            'lon': float(city['lon']),
             'env': env,
             'features': feature_names,
             'path': path,
@@ -1169,6 +1171,8 @@ def main():
             'code': entry['code'],
             'region': entry['region'],
             'is_capital': entry['is_capital'],
+            'lat': entry['lat'],
+            'lon': entry['lon'],
         })
         if selected and slugify(entry['city']) != selected:
             continue
