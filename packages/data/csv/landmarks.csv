@@ -124,6 +124,14 @@ gazipur,2,"National University, Bangladesh",23.94990,90.38080,6846,wikipedia
 gazipur,3,Islamic University of Technology,23.94806,90.37889,7127,wikipedia
 gazipur,4,"Dhaka University of Engineering & Technology, Gazipur",24.01929,90.41790,2365,wikipedia
 gazipur,5,Bangladesh Open University,23.95170,90.37980,6754,wikipedia
+gazipur,6,Baitur Rauf,,,,wikidata
+gazipur,7,Masjid Al Mustafa,,,,wikidata
+gazipur,8,Birulia Bridge,,,,wikidata
+gazipur,9,July Uprising Memorial Museum,,,,wikidata
+gazipur,10,Gulshan Central Mosque,,,,wikidata
+gazipur,11,Mayor Mohammad Hanif Jame Masjid,,,,wikidata
+gazipur,12,Zebun Nessa Mosque,,,,wikidata
+gazipur,13,Holy Rosary Church,,,,wikidata
 khulna,1,Khulna District,22.82550,89.55550,1970,wikipedia
 khulna,2,Diocese of Khulna,22.80910,89.56720,297,wikipedia
 khulna,3,Rupsa River,22.75000,89.55000,6811,wikipedia
@@ -373,19 +381,32 @@ baoshan,2,Fujin Road station,31.39226,121.42466,6419,wikipedia
 baoshan,3,Hulan Road station,31.33970,121.43771,9089,wikipedia
 baoshan,4,West Youyi Road station,31.38130,121.42795,6582,wikipedia
 baoshan,5,Gongfu Xincun station,31.35508,121.43406,7934,wikipedia
+baoshan,6,Shanghai Lu Xun Museum,,,,wikidata
+baoshan,7,Liu Haisu Art Museum,,,,wikidata
+baoshan,8,Ancient Opera Stage of Yuyuan Gardens,,,,wikidata
+baoshan,9,Zhang Chongren Memorial Museum,,,,wikidata
+baoshan,10,Yuz Museum Shanghai,,,,wikidata
+baoshan,11,Site of the First Congress of the Chinese Communist Party,,,,wikidata
+baoshan,12,Fuquanshan site,,,,wikidata
+baoshan,13,Saint Ignatius Cathedral,,,,wikidata
 baotou,1,Baogang Tailings Dam,,,,wikidata
 baotou,3,Machi City Ruins,,,,wikidata
+bayan-nur,1,Yinshan Rock Paintings,,,,wikidata
 bazhong,1,Southern Cliff Buddhist Sculptures,31.84595,106.75555,2816,wikipedia
 bazhong,2,Bazhong railway station,31.87623,106.76119,1766,wikipedia
-beijing,1,Chinese Museum of Medical History,,,,wikidata
-beijing,3,China Red Sandalwood Museum,,,,wikidata
-beijing,5,China Millennium Monument,,,,wikidata
-beijing,7,Haidian Christian Church,,,,wikidata
-beijing,9,Church of Our Lady of Mount Carmel,,,,wikidata
+beijing,1,Nandouya Mosque,,,,wikidata
+beijing,3,Historian Alley Museum,,,,wikidata
+beijing,5,Peace Garden Museum,,,,wikidata
+beijing,7,Anway Mosque,,,,wikidata
+beijing,9,Anheqiao Mosque,,,,wikidata
 bozhou,1,Bozhou South railway station,33.79550,115.79200,9303,wikipedia
 bozhou,2,Site of Gujing Gongjiu Liquor Brewery,,,,wikidata
 bozhou,4,Huaxilou,,,,wikidata
 bozhou,6,Huazu Temple,,,,wikidata
+bozhou,7,"Site of Taiqing Palace, Luyi",,,,wikidata
+bozhou,8,Zaolütai Site,,,,wikidata
+bozhou,9,Wangyoufang Site,,,,wikidata
+bozhou,10,Taiqinggong Changzikou Tomb in Luyi,,,,wikidata
 changchun,1,Manchukuo,43.88333,125.31667,616,wikipedia
 changchun,2,Kwantung Army,43.89400,125.31600,1649,wikipedia
 changchun,3,Jilin University,43.88000,125.30100,1747,wikipedia
@@ -396,6 +417,12 @@ changde,2,Battle of Changde,29.03330,111.68300,1503,wikipedia
 changde,3,"Wuling, Changde",29.01260,111.70440,2245,wikipedia
 changde,4,Nanpinggang,29.06694,111.68583,4063,wikipedia
 changde,5,Hunan University of Arts and Science,29.05167,111.66667,3775,wikipedia
+changde,6,Shanlonggang Site,,,,wikidata
+changde,7,Huachenggang Site,,,,wikidata
+changde,8,Sunjiagang Site,,,,wikidata
+changde,9,Chengtoushan,,,,wikidata
+changde,10,Maocaojie Bridge,,,,wikidata
+changde,11,Pengtoushan,,,,wikidata
 changsha,1,Changsha Metro,28.20350,112.95770,1399,wikipedia
 changsha,2,Mawangdui,28.20861,113.02167,5095,wikipedia
 changsha,3,Battle of Changsha (1939),28.20000,112.96700,409,wikipedia
@@ -453,6 +480,7 @@ datong,5,Feng Hetu,40.09871,113.22061,6048,wikipedia
 dazhou,1,Dazhou Heshi Airport,31.13111,107.43000,9383,wikipedia
 dazhou,2,Dazhou railway station,31.19852,107.45259,1674,wikipedia
 dazhou,3,"Cuiping Subdistrict, Dazhou",31.20194,107.50361,3971,wikipedia
+dazhou,4,Chengba Site,,,,wikidata
 dongguan,1,South China Mall,23.03750,113.72056,3605,wikipedia
 dongguan,2,Minying International Trade Center T2,23.01407,113.75822,1068,wikipedia
 dongguan,3,Dongguan TBA Tower,23.01650,113.75800,966,wikipedia
@@ -468,11 +496,21 @@ fushun,2,Fushun Leifeng Stadium,41.86483,123.86381,7039,wikipedia
 fushun,3,"Hebei Township, Liaoning",41.89361,123.93750,920,wikipedia
 fushun,4,"Yulin Subdistrict, Fushun",41.86944,123.94000,1942,wikipedia
 fushun,5,Xintun Subdistrict,41.83778,123.98111,6264,wikipedia
+fushun,6,Paleontological Museum of Liaoning,,,,wikidata
+fushun,7,Ring of Life,,,,wikidata
+fushun,8,Liu Laogen Grand Stage,,,,wikidata
+fushun,9,Fushun Lei Feng Memorial Hall,,,,wikidata
+fushun,10,Xinle,,,,wikidata
+fushun,11,Imperial Palace in Shenyang,,,,wikidata
+fushun,12,ShenYang History Museum,,,,wikidata
+fushun,13,Sarhu City Ruins,,,,wikidata
 fuyang,1,Fuyang Airport,32.88194,115.73444,7938,wikipedia
 fuyang,2,Quan River,32.90680,115.83570,1928,wikipedia
 fuyang,3,"Xiangyang Subdistrict, Fuyang",32.90556,115.85722,3833,wikipedia
 fuyang,4,Fuyang Normal University,32.89230,115.77980,3550,wikipedia
 fuyang,5,"Zhaoji, Funan County",32.91900,115.83000,2451,wikipedia
+fuyang,6,Taijiasi Site,,,,wikidata
+fuyang,7,Shuanggudui,,,,wikidata
 fuzhou,1,"Taijiang, Fuzhou",26.06444,119.30889,438,wikipedia
 fuzhou,2,"Jin'an, Fuzhou",26.10528,119.33111,5481,wikipedia
 fuzhou,3,Rockchip,26.11285,119.26496,7043,wikipedia
@@ -481,6 +519,7 @@ fuzhou,5,Fuzhou University,26.07680,119.26653,4307,wikipedia
 ganzhou,1,Dongjin Bridge,25.86782,114.94582,2705,wikipedia
 ganzhou,2,Jiangxi University of Science and Technology,25.86081,114.93556,1607,wikipedia
 ganzhou,3,Ganzhou Huangjin Airport (former),25.82667,114.91278,2975,wikipedia
+ganzhou,4,Qilizhen Kiln Site,,,,wikidata
 guangzhou,1,Guangzhou Metro,23.10890,113.26470,1736,wikipedia
 guangzhou,2,CITIC Plaza,23.14444,113.31944,7742,wikipedia
 guangzhou,3,Huaisheng Mosque,23.12528,113.25361,1023,wikipedia
@@ -491,6 +530,10 @@ guankou,2,"Hehua, Liuyang",28.12480,113.63560,3850,wikipedia
 guankou,3,Liuyang Confucius Temple,28.14324,113.63358,1822,wikipedia
 guankou,4,"Jili, Liuyang",28.15580,113.60850,1850,wikipedia
 guankou,5,Wenjin Temple,28.14354,113.63553,1868,wikipedia
+guankou,6,Liuyang Museum,,,,wikidata
+guankou,7,Li Tian Temple,,,,wikidata
+guankou,8,Ouyang Yuqian Grand Theater,,,,wikidata
+guankou,9,Lingsheng Temple,,,,wikidata
 guilin,1,Guangxi Normal University,25.28220,110.30020,442,wikipedia
 guilin,2,Reed Flute Cave,25.30444,110.27556,3415,wikipedia
 guilin,3,Sun and Moon Pagodas,25.27100,110.29500,1033,wikipedia
@@ -529,6 +572,7 @@ hefei,5,Hefei University of Technology,31.84744,117.29562,2304,wikipedia
 heze,1,Heze railway station,35.23111,115.50194,2731,wikipedia
 heze,2,Heze Museum,,,,wikidata
 heze,4,Anqiu Gudui Site,,,,wikidata
+heze,5,Tombs of Dingtao King,,,,wikidata
 hohhot,1,Suiyuan,40.81060,111.65200,17,wikipedia
 hohhot,2,"Saihan, Hohhot",40.79222,111.70194,4659,wikipedia
 hohhot,3,"Yuquan, Hohhot",40.75361,111.67389,6595,wikipedia
@@ -539,11 +583,15 @@ huai-an,2,"Qinghe District, Huai'an",33.58500,119.06400,4169,wikipedia
 huai-an,3,Qing Yan Garden,33.58636,119.01931,249,wikipedia
 huai-an,4,Ciyun Temple (Huai'an),33.59250,119.03194,1258,wikipedia
 huai-an,5,Tomb of Tei Bun'ei,,,,wikidata
+huai-an,6,Qingliangang Site,,,,wikidata
 huainan,1,Huainan railway station,32.54480,117.03590,9782,wikipedia
 huainan,2,"Sanhe, Huainan",32.58167,116.98361,5128,wikipedia
 huainan,3,Huainan Sports Stadium,32.56861,117.00917,6528,wikipedia
 huainan,4,Huainan Olympic Sports Center Stadium,32.63840,116.99350,1372,wikipedia
 huainan,5,"Datong, Anhui",32.63330,117.04660,4717,wikipedia
+huainan,6,Shouzhou Kiln Site,,,,wikidata
+huainan,7,Yuhuicun Site,,,,wikidata
+huainan,8,Site of Shouchun City,,,,wikidata
 huizhou,1,"Huicheng, Huizhou",23.07778,114.38528,4840,wikipedia
 huizhou,2,West Lake (Huizhou),23.09559,114.40467,2071,wikipedia
 huizhou,3,Huizhou North railway station,23.18453,114.37546,9081,wikipedia
@@ -554,6 +602,14 @@ jiading,2,North Jiading station,31.39330,121.23200,1458,wikipedia
 jiading,3,Meilan Lake station,31.40360,121.34500,9733,wikipedia
 jiading,4,"Huating, Shanghai",31.46787,121.28378,9854,wikipedia
 jiading,5,Qiuxia Garden,31.38880,121.24854,501,wikipedia
+jiading,6,West Bund Museum,,,,wikidata
+jiading,7,Cheng Shifa Art Museum,,,,wikidata
+jiading,8,Qinglongzhen Site,,,,wikidata
+jiading,9,Saint Peter's Church,,,,wikidata
+jiading,10,Shanghai Museum,,,,wikidata
+jiading,11,Saint Joseph's Church,,,,wikidata
+jiading,12,St. Francis Xavier Church,,,,wikidata
+jiading,13,Maqiao Site,,,,wikidata
 jiangmen,1,"Xinhui, Jiangmen",22.52810,113.03100,8156,wikipedia
 jiangmen,2,"Pengjiang, Jiangmen",22.59500,113.07861,1387,wikipedia
 jiangmen,3,"Jianghai, Jiangmen",22.57694,113.14667,6544,wikipedia
@@ -564,11 +620,27 @@ jiangyin,2,Jiangyin Sports Centre,31.92623,120.28828,2926,wikipedia
 jiangyin,3,China Maritime Satellite Telemetry and Control Department,31.94348,120.29003,4422,wikipedia
 jiangyin,4,Port of Jiangyin,31.91806,120.23472,2782,wikipedia
 jiangyin,5,Dongshancun Site,,,,wikidata
+jiangyin,6,Sidun Sites,,,,wikidata
+jiangyin,7,Gaochengdun Site,,,,wikidata
+jiangyin,8,Changzhou Christ Church,,,,wikidata
+jiangyin,9,Changzhou Mosque,,,,wikidata
+jiangyin,10,Wuxi Mosque,,,,wikidata
+jiangyin,11,Chunqiu Yancheng,,,,wikidata
+jiangyin,12,Former Residence of Qu Qiubai,,,,wikidata
+jiangyin,13,Former Residence of Zhang Tailei,,,,wikidata
 jieyang,1,"Jiedong, Jieyang",23.56667,116.41667,5876,wikipedia
 jieyang,2,Jieyang Tower,23.56770,116.38690,3594,wikipedia
 jieyang,3,Jinxianmen Gate Tower,23.53739,116.35304,1390,wikipedia
 jieyang,4,Former Residence of Ding Richang,23.54062,116.34713,1907,wikipedia
 jieyang,5,"Xima Subdistrict, Jieyang",23.54250,116.32722,3933,wikipedia
+jieyang,6,Shoude Charity Society,,,,wikidata
+jieyang,7,Jieyang Bridge,,,,wikidata
+jieyang,8,Jinxianmen Bridge,,,,wikidata
+jieyang,9,Bijiashan Chaozhou Kiln Site,,,,wikidata
+jieyang,10,Shantou Museum,,,,wikidata
+jieyang,11,Huaxia History Museum,,,,wikidata
+jieyang,12,Teochew Opera Art Museum,,,,wikidata
+jieyang,13,Queshi Bridge,,,,wikidata
 jilin,1,"Chuanying, Jilin City",43.83380,126.54090,2131,wikipedia
 jilin,2,"Longtan, Jilin City",43.91083,126.56222,7154,wikipedia
 jilin,3,Dongtuanshan Site,,,,wikidata
@@ -584,11 +656,26 @@ jinhua,2,Jinhua Stadium,29.09417,119.64944,1494,wikipedia
 jinhua,3,Zhejiang Normal University,29.13730,119.64100,3406,wikipedia
 jinhua,4,Sumeng Township,29.03240,119.63860,8291,wikipedia
 jinhua,5,Bailongqiao,29.07667,119.55167,9595,wikipedia
+jinhua,6,Relics of Tiedian Kiln,,,,wikidata
+jinhua,7,Lü Zuqian Tomb and Family Cemetery,,,,wikidata
+jinhua,8,Longyou Caves,,,,wikidata
+jinhua,9,Jinhua City Museum,,,,wikidata
+jinhua,10,Guyue Bridge,,,,wikidata
+jinhua,11,Tongji Bridge (Jinhua),,,,wikidata
+jinhua,12,Xijin Bridge,,,,wikidata
 jinjiang,1,Quanzhou Jinjiang International Airport,24.79889,118.58944,2788,wikipedia
 jinjiang,2,Qingjing Mosque,24.90278,118.59083,9378,wikipedia
 jinjiang,3,Jin River (Fujian),24.87834,118.59724,6912,wikipedia
 jinjiang,4,SM City Jinjiang,24.78073,118.55996,4576,wikipedia
 jinjiang,5,"Donghai Subdistrict, Quanzhou",24.88250,118.61944,8334,wikipedia
+jinjiang,6,Cizao Kiln Sites,,,,wikidata
+jinjiang,7,China Museum for Fujian-Taiwan Kinship,,,,wikidata
+jinjiang,8,Anshan Dune Site,,,,wikidata
+jinjiang,9,Remains of Deji Gate,,,,wikidata
+jinjiang,10,Chengtian Temple (Quanzhou),,,,wikidata
+jinjiang,11,Site of Maritime Trade Office (Quanzhou),,,,wikidata
+jinjiang,12,August 23 Artillery Battle Museum,,,,wikidata
+jinjiang,13,Lingshan Islamic Cemetery,,,,wikidata
 jinzhou,1,Jinzhou Xiaolingzi Airport,41.10139,121.06167,6744,wikipedia
 jinzhou,2,Battle of Jinzhou,41.09570,121.12580,1893,wikipedia
 jinzhou,3,Jinzhou railway station (Jinzhou),41.12500,121.14083,1914,wikipedia
@@ -617,6 +704,7 @@ lanzhou,5,Wuquan Mountain,36.03500,103.82170,2943,wikipedia
 lianjiang,1,"Lianjiang, Guangdong",21.73333,110.28333,9635,wikipedia
 lianjiang,2,Guangdong Institute of Arts and Sciences,21.73333,110.28333,9635,wikipedia
 lianjiang,3,"Chengbei Subdistrict, Lianjiang, Guangdong",21.62000,110.28167,2969,wikipedia
+lianjiang,4,Zhanjiang Museum,,,,wikidata
 lianyungang,1,Lianyungang railway station,34.60980,119.15780,5440,wikipedia
 lianyungang,2,Mount Huaguo,34.65411,119.28834,9092,wikipedia
 lianyungang,3,Jiangsu Ocean University,34.60750,119.22000,1089,wikipedia
@@ -627,6 +715,17 @@ linyi,2,Yinqueshan Han Tombs Bamboo Slips Museum,35.05419,118.34171,995,wikipedi
 linyi,3,Yinqueshan Han Slips,,,,wikidata
 linyi,5,Linyi Confucian Temple,,,,wikidata
 linyi,7,Ancient City of Xiaogucheng,,,,wikidata
+linyi,8,Beigoutou Site,,,,wikidata
+linyi,9,Site of Capital of the Zeng State,,,,wikidata
+linyi,10,Linyi museum,,,,wikidata
+linyi,11,Former residence of Wang Xizhi,,,,wikidata
+liupanshui,1,Nizhuhe Yunduan Glass Footbridge,,,,wikidata
+liupanshui,2,Zongqihe Bridge,,,,wikidata
+liupanshui,3,Zangkejiang Bridge,,,,wikidata
+liupanshui,4,Guniuhe Bridge,,,,wikidata
+liupanshui,5,Tianmen Bridge,,,,wikidata
+liupanshui,6,Liuzhi Bridge,,,,wikidata
+liupanshui,7,Wumengshan Bridge,,,,wikidata
 liuzhou,1,Liunan District,24.33660,109.37840,3219,wikipedia
 liuzhou,2,"Chengzhong District, Liuzhou",24.31110,109.41190,1518,wikipedia
 liuzhou,3,Liubei District,24.36930,109.39850,5110,wikipedia
@@ -636,6 +735,11 @@ luan,1,Battle of Fei River,31.73611,116.52000,299,wikipedia
 luan,2,Diocese of Lu'an,31.75000,116.48300,3583,wikipedia
 luan,3,Lu'an railway station,31.71655,116.49480,2976,wikipedia
 luan,4,West Anhui University,31.76200,116.47700,4780,wikipedia
+luan,5,Three Kingdoms Site Park,,,,wikidata
+luan,6,Anhui Museum,,,,wikidata
+luan,7,Foziling Dam,,,,wikidata
+luan,8,Hefei Mosque,,,,wikidata
+luan,9,Bailianya Dam,,,,wikidata
 luliang,1,"Chengbei Subdistrict, Lüliang",37.52361,111.15000,696,wikipedia
 luoyang,1,Longmen Grottoes,34.55556,112.46972,13456,wikipedia
 luoyang,2,White Horse Temple,34.72389,112.59972,15913,wikipedia
@@ -647,6 +751,13 @@ mianyang,2,Mianyang Nanjiao Airport,31.43000,104.73972,6925,wikipedia
 mianyang,3,"Qingyi, Sichuan",31.52833,104.70417,7060,wikipedia
 mianyang,4,"Gospel Church, Mianyang",31.45540,104.75580,7162,wikipedia
 mianyang,5,"Chengbei Subdistrict, Mianyang",31.46389,104.73750,5310,wikipedia
+mianyang,6,Yuquan Temple,,,,wikidata
+mianyang,7,Beichuan Earthquake Museum,,,,wikidata
+mianyang,8,Ruins of Ancient City Mianzhu,,,,wikidata
+mianyang,9,Kaixi Temple,,,,wikidata
+mianyang,10,Ma'an Temple,,,,wikidata
+mianyang,11,Huaqianggou cliff tombs,,,,wikidata
+mianyang,12,Mianyang Museum,,,,wikidata
 minhang,1,Shanghai Masters (tennis),31.04100,121.35500,7769,wikipedia
 minhang,2,"Minhang, Shanghai",31.11278,121.38167,797,wikipedia
 minhang,3,Shanghai South railway station,31.15442,121.42416,6921,wikipedia
@@ -696,14 +807,20 @@ ordos,1,Ordos Desert,39.58800,109.72700,5209,wikipedia
 ordos,2,Ordos International Circuit,39.62194,109.87083,7786,wikipedia
 ordos,3,Ordos Museum,39.60000,109.77840,995,wikipedia
 ordos,4,Ordos railway station,39.55975,109.83716,7223,wikipedia
-pudong,1,West Bund Museum,,,,wikidata
-pudong,3,Cheng Shifa Art Museum,,,,wikidata
-pudong,5,Saint Peter's Church,,,,wikidata
-pudong,7,Shanghai Museum,,,,wikidata
-pudong,9,Saint Joseph's Church,,,,wikidata
+pudong,1,Qibao Temple,,,,wikidata
+pudong,3,West Bund Museum,,,,wikidata
+pudong,5,Cheng Shifa Art Museum,,,,wikidata
+pudong,7,Saint Peter's Church,,,,wikidata
+pudong,9,Shanghai Museum,,,,wikidata
 puning,1,Puning railway station,23.27350,116.20890,5828,wikipedia
 puning,2,"Daba, Puning",23.37000,116.17778,6659,wikipedia
 puning,3,Chaoshan Vocational and Technical College,23.29222,116.13639,3887,wikipedia
+puning,4,Shoude Charity Society,,,,wikidata
+puning,5,Jieyang Bridge,,,,wikidata
+puning,6,Jinxianmen Bridge,,,,wikidata
+puning,7,Shiguang Church,,,,wikidata
+puning,8,Jieyang Tower,,,,wikidata
+puning,9,Jieyang Museum,,,,wikidata
 putian,1,"Licheng, Putian",25.43167,119.01583,1024,wikipedia
 putian,2,Guanghua Temple (Putian),25.42833,118.98472,2848,wikipedia
 putian,3,"Baitang, Fujian",25.44778,119.10083,9138,wikipedia
@@ -713,7 +830,7 @@ puxi,1,Shanghai,31.23250,121.46917,1327,wikipedia
 puxi,2,Shanghai World Financial Center,31.23667,121.50278,3602,wikipedia
 puxi,3,Oriental Pearl Tower,31.24167,121.49472,2753,wikipedia
 puxi,4,Pudong,31.23472,121.50639,3988,wikipedia
-puxi,5,West Bund Museum,,,,wikidata
+puxi,5,Long Museum West Bund,,,,wikidata
 puyang,1,Shangshan,,,,wikidata
 puyang,3,Pujiang Museum,,,,wikidata
 qingdao,1,Mount Lao,36.19167,120.59167,23637,wikipedia
@@ -723,11 +840,20 @@ qingdao,4,Qingdao Port,36.08330,120.31700,6054,wikipedia
 qingdao,5,Qingdao International Sailing Centre,36.05694,120.38611,1023,wikipedia
 qingyang,1,Qingyang railway station,35.69485,107.62354,2519,wikipedia
 qingyang,2,Longdong University,35.73620,107.66750,3596,wikipedia
+qingyang,3,Nanzuo,,,,wikidata
+qingyang,5,North Grotto Temple,,,,wikidata
+qingyang,6,Shijia Site,,,,wikidata
+qingyang,7,South Grotto Temple,,,,wikidata
+qingyang,8,Niujiaogou Site,,,,wikidata
+qingyang,9,Yucun Site,,,,wikidata
 qingyuan,1,"Qingcheng, Qingyuan",23.71722,113.03028,1940,wikipedia
 qingyuan,2,Qingyuan railway station,23.69625,113.12942,9796,wikipedia
 qingyuan,3,Feixia railway station,23.74399,113.07940,6778,wikipedia
 qingyuan,4,Qingcheng railway station (Guangdong),23.65591,113.06077,5645,wikipedia
 qingyuan,5,Yanhu railway station,23.67288,113.08418,5994,wikipedia
+qingyuan,6,Feilaixia Dam,,,,wikidata
+qingyuan,7,Feilai Temple (Qingyuan),,,,wikidata
+qingyuan,8,Qingyuan City Wall,,,,wikidata
 quanzhou,1,"Luojiang, Quanzhou",24.94444,118.66972,9118,wikipedia
 quanzhou,2,Kaiyuan Temple (Quanzhou),24.91680,118.58100,582,wikipedia
 quanzhou,3,Qingjing Mosque,24.90278,118.59083,1337,wikipedia
@@ -736,16 +862,18 @@ quanzhou,5,Mount Qingyuan,24.95472,118.60806,5064,wikipedia
 qujing,1,Qujing No.1 Middle School,25.49344,103.80074,2082,wikipedia
 qujing,2,Qujing Cultural and Sports Park,25.54660,103.81740,7826,wikipedia
 qujing,3,Qujing Museum,,,,wikidata
-shanghai,1,West Bund Museum,,,,wikidata
-shanghai,3,Cheng Shifa Art Museum,,,,wikidata
-shanghai,5,Saint Peter's Church,,,,wikidata
-shanghai,7,Shanghai Museum,,,,wikidata
-shanghai,9,Saint Joseph's Church,,,,wikidata
+qujing,4,Chengfang Bridge,,,,wikidata
+shanghai,1,Long Museum West Bund,,,,wikidata
+shanghai,3,Qibao Temple,,,,wikidata
+shanghai,5,West Bund Museum,,,,wikidata
+shanghai,7,Cheng Shifa Art Museum,,,,wikidata
+shanghai,9,Saint Peter's Church,,,,wikidata
 shangqiu,1,Shangqiu railway station,34.44423,115.65702,3329,wikipedia
 shangqiu,2,Pingtai Subdistrict,34.39750,115.70972,5262,wikipedia
 shangqiu,3,Capital of the Song State,,,,wikidata
 shangqiu,5,Site of Shangqiu Nanguan Dock of the Grand Canal,,,,wikidata
 shangqiu,7,Guide Fu Confucian Temple,,,,wikidata
+shangqiu,8,"Dongguan Mosque, Ningling",,,,wikidata
 shantou,1,"Longhu, Shantou",23.36056,116.71694,3944,wikipedia
 shantou,2,Diocese of Shantou,23.36670,116.70000,2531,wikipedia
 shantou,3,Shantou University,23.41560,116.63000,8388,wikipedia
@@ -780,6 +908,8 @@ suqian,1,"Sucheng, Suqian",33.94300,118.29550,690,wikipedia
 suqian,2,"Suyu, Suqian",33.93140,118.35850,6113,wikipedia
 suqian,3,Xiangli Subdistrict,33.94250,118.28972,932,wikipedia
 suqian,4,Xiaodian Qingdun Site,,,,wikidata
+suqian,5,Jianyaomiao cemetery,,,,wikidata
+suqian,6,Shunshanji Site,,,,wikidata
 suzhou,1,Humble Administrator's Garden,31.32672,120.62564,3818,wikipedia
 suzhou,2,Tiger Hill Pagoda,31.33806,120.57639,4185,wikipedia
 suzhou,3,"Gusu, Suzhou",31.31930,120.59180,1724,wikipedia
@@ -799,6 +929,11 @@ taizhou,1,"Hailing, Taizhou",32.48250,119.92070,1493,wikipedia
 taizhou,2,"Baima, Taizhou, Jiangsu",32.42167,119.97139,9705,wikipedia
 taizhou,3,Chinese People's Liberation Army Navy birthplace Memorial Hall,,,,wikidata
 taizhou,5,Taizhou Museum,,,,wikidata
+taizhou,6,Tomb of Puhaddin,,,,wikidata
+taizhou,7,Qingdun Site,,,,wikidata
+taizhou,8,Tianmushan Site,,,,wikidata
+taizhou,9,Qingyun Temple (Jiangsu),,,,wikidata
+taizhou,10,China Paper Cutting Museum,,,,wikidata
 tangshan,1,Tangshan railway station,39.62417,118.11278,6414,wikipedia
 tangshan,2,Jichang Road Subdistrict,39.65343,118.16982,1568,wikipedia
 tangshan,3,Tangshan South railway station,39.61232,118.19614,3671,wikipedia
@@ -819,6 +954,14 @@ wanzhou,2,Wanzhou Yangtze River Bridge,30.75961,108.41928,2299,wikipedia
 wanzhou,3,Wanzhou Railway Bridge,30.76978,108.41653,2056,wikipedia
 wanzhou,4,Second Wanzhou Yangtze River Bridge,30.82589,108.40478,6879,wikipedia
 wanzhou,5,Chongqing Three Gorges University,30.79462,108.38351,3552,wikipedia
+wanzhou,6,Yujiaba site,,,,wikidata
+wanzhou,7,Zhang Fei Temple,,,,wikidata
+wanzhou,8,Tianshengcheng City Ruins,,,,wikidata
+wanzhou,9,Waziping Site,,,,wikidata
+wanzhou,10,Changbang site,,,,wikidata
+wanzhou,11,Matuo Site,,,,wikidata
+wanzhou,12,Fengxiangbei site,,,,wikidata
+wanzhou,13,Jinshiwan cemetery,,,,wikidata
 weifang,1,Weifang Airport,36.64694,119.11861,7168,wikipedia
 weifang,2,Weifang railway station,36.69606,119.09193,1787,wikipedia
 weifang,3,"Dayu Subdistrict, Weifang",36.71972,119.12222,2110,wikipedia
@@ -839,6 +982,12 @@ wuhu,2,Wuhu Wanli Airport,31.39056,118.40944,4630,wikipedia
 wuhu,3,Wuhu Yangtze River Bridge,31.38778,118.33528,9763,wikipedia
 wuhu,4,"St. Joseph Cathedral, Wuhu",31.33000,118.33000,9778,wikipedia
 wuhu,5,Guandou Subdistrict,31.36820,118.39450,3749,wikipedia
+wuhu,6,The St. Jacobi Church in Wuhu,,,,wikidata
+wuhu,7,Tomb of Li Bai,,,,wikidata
+wuhu,8,Tomb of Zhu Ran,,,,wikidata
+wuhu,9,Ma'anshan Museum,,,,wikidata
+wuhu,10,Ma'anshan Yangtze River Rail-Road Bridge,,,,wikidata
+wuhu,11,Xuecheng Site,,,,wikidata
 wuxi,1,Sunway TaihuLight,31.54861,120.24804,4456,wikipedia
 wuxi,2,Nanchang District,31.54650,120.31350,3431,wikipedia
 wuxi,3,Beitang District,31.60300,120.27810,3920,wikipedia
@@ -868,6 +1017,7 @@ xining,4,Qinghai Normal University,36.63932,101.73981,2196,wikipedia
 xining,5,Xining Stadium,36.61940,101.77220,1485,wikipedia
 xinyang,1,Xinyang East railway station,32.15000,114.16000,9389,wikipedia
 xinyang,2,Xinyang railway station,32.13083,114.07611,1333,wikipedia
+xinyang,3,Xiahewan Iron Works Site,,,,wikidata
 yancheng,1,"Tinghu, Yancheng",33.39000,120.23100,7739,wikipedia
 yancheng,2,Yancheng Nanyang International Airport,33.42583,120.20306,8705,wikipedia
 yancheng,3,Yancheng railway station,33.37521,120.18026,2902,wikipedia
@@ -897,21 +1047,46 @@ yiwu,2,Yiwu railway station,29.38083,120.03778,8230,wikipedia
 yiwu,3,Yiwu International Trade City,29.33972,120.11111,4308,wikipedia
 yiwu,4,Yiwu Hospital,29.28680,120.08224,3191,wikipedia
 yiwu,5,Yiwu Gymnasium,29.30590,120.06900,1272,wikipedia
+yiwu,6,Shangshan,,,,wikidata
+yiwu,7,Pujiang Museum,,,,wikidata
+yiwu,8,Guyue Bridge,,,,wikidata
+yiwu,9,Dongyang Museum,,,,wikidata
+yiwu,10,Yiwu Museum,,,,wikidata
+yunfu,1,Zhaoqing Xijiang Bridge,,,,wikidata
 zaozhuang,1,Zaozhuang University,34.90100,117.53200,4516,wikipedia
 zaozhuang,2,Hongcun (Shandong),34.79908,117.60565,8677,wikipedia
 zaozhuang,3,Jianxin Site,,,,wikidata
 zaozhuang,5,Zhongchenhao Kiln Site,,,,wikidata
 zhangjiagang,1,"Xinqiao, Jiangyin",31.79861,120.51556,7704,wikipedia
+zhangjiagang,2,Dongshancun Site,,,,wikidata
+zhangjiagang,4,Zhangjinggao Yangtze River Bridge,,,,wikidata
+zhangjiagang,6,Zhangjinggao Yangtze River South Bridge,,,,wikidata
+zhangjiagang,8,Dazixugang Jiezhizha,,,,wikidata
+zhangjiagang,9,Hongshan Tombs,,,,wikidata
+zhangjiagang,10,China Audit Museum,,,,wikidata
+zhangjiagang,11,Sidun Sites,,,,wikidata
+zhangjiagang,12,Wuxi Mosque,,,,wikidata
+zhangjiagang,13,Nantong museum,,,,wikidata
+zhangjiagang,14,Former Residence of Gu Yuxiu,,,,wikidata
+zhangjiagang,15,China Abacus Museum,,,,wikidata
 zhanjiang,1,"Potou, Zhanjiang",21.21139,110.45000,6945,wikipedia
 zhanjiang,2,"Mazhang, Zhanjiang",21.26361,110.33361,6489,wikipedia
 zhanjiang,3,Zhanjiang Airport,21.21750,110.35778,3580,wikipedia
 zhanjiang,4,"Gongnong Subdistrict, Zhanjiang",21.19278,110.39889,4723,wikipedia
 zhanjiang,5,Port of Zhanjiang,21.17710,110.41530,6942,wikipedia
+zhanjiang,6,Zhanjiang Bay Bridge,,,,wikidata
+zhanjiang,7,South China Sea Fleet Military History Museum,,,,wikidata
+zhanjiang,8,Tongminghai Bridge,,,,wikidata
+zhanjiang,9,Zhanjiang Museum,,,,wikidata
 zhaoqing,1,"Gaoyao, Zhaoqing",23.03333,112.45000,2059,wikipedia
 zhaoqing,2,Guangning County,23.05000,112.45000,1122,wikipedia
 zhaoqing,3,"Duanzhou, Zhaoqing",23.05400,112.47947,1983,wikipedia
 zhaoqing,4,Jindu,23.03720,112.51510,5696,wikipedia
 zhaoqing,5,Seven Star Crags,23.07250,112.46810,2726,wikipedia
+zhaoqing,6,Guye Midden Site,,,,wikidata
+zhaoqing,7,Zhaoqing Yuejiang Bridge,,,,wikidata
+zhaoqing,8,Jinma Bridge,,,,wikidata
+zhaoqing,9,Zhaoqing Xijiang Bridge,,,,wikidata
 zhengzhou,1,Erligang culture,34.75400,113.67600,2539,wikipedia
 zhengzhou,2,Zhengzhou University,34.76667,113.65000,994,wikipedia
 zhengzhou,3,Zhongyuan Tower,34.72472,113.72278,7711,wikipedia
@@ -973,26 +1148,26 @@ nicosia,3,University of Cyprus,35.15972,33.37778,2605,wikipedia
 nicosia,4,Strovolos,35.14400,33.34357,3340,wikipedia
 nicosia,5,GSP Stadium,35.11444,33.36278,6538,wikipedia
 berlin,1,Berlin.de,52.52000,13.40500,615,wikipedia
-hamburg,1,Apostelkirche,,,,wikidata
-hamburg,3,Auferstehungskirche,,,,wikidata
-hamburg,5,Simon-Petrus-Kirche,,,,wikidata
-hamburg,7,St. Maria,,,,wikidata
-hamburg,9,Johanneskirche,,,,wikidata
+hamburg,1,Christuskirche,,,,wikidata
+hamburg,3,Apostelkirche,,,,wikidata
+hamburg,5,Auferstehungskirche,,,,wikidata
+hamburg,7,Simon-Petrus-Kirche,,,,wikidata
+hamburg,9,St. Maria,,,,wikidata
 munich,1,St. Elisabeth,,,,wikidata
-munich,3,Maria Rosenkranzkönigin,,,,wikidata
-munich,5,Church of the Nativity of the Virgin Mary,,,,wikidata
-munich,7,Himmelfahrtskirche,,,,wikidata
-munich,9,Church of the Visitation of the Blessed Virgin Mary,,,,wikidata
+munich,3,Friedenskirche,,,,wikidata
+munich,5,Maria Rosenkranzkönigin,,,,wikidata
+munich,7,Church of the Nativity of the Virgin Mary,,,,wikidata
+munich,9,Himmelfahrtskirche,,,,wikidata
 djibouti-city,1,Djibouti–Ambouli International Airport,11.54626,43.15921,3233,wikipedia
 djibouti-city,2,Diocese of Djibouti,11.60030,43.15110,3192,wikipedia
 djibouti-city,3,National Assembly (Djibouti),11.59590,43.14860,2667,wikipedia
 djibouti-city,4,El Hadj Hassan Gouled Aptidon Stadium,11.57417,43.13194,1505,wikipedia
 djibouti-city,5,People's Liberation Army Support Base in Djibouti,11.58747,43.06082,9392,wikipedia
 copenhagen,1,Capital of Denmark,55.67611,12.56833,179,wikipedia
-copenhagen,2,Trinitatis Church,,,,wikidata
-copenhagen,4,St. Peter's Church,,,,wikidata
-copenhagen,6,Bethlehem Church,,,,wikidata
-copenhagen,8,St. John's Church,,,,wikidata
+copenhagen,2,Bethlehem Church,,,,wikidata
+copenhagen,4,Church of Christ,,,,wikidata
+copenhagen,6,Immanuel Church,,,,wikidata
+copenhagen,8,Anna Church,,,,wikidata
 roseau,1,Morne Trois Pitons National Park,15.32500,-61.31667,8087,wikipedia
 roseau,2,House of Assembly of Dominica,15.29510,-61.38520,797,wikipedia
 roseau,3,"Soufrière, Dominica",15.23222,-61.35972,8304,wikipedia
@@ -1018,16 +1193,16 @@ quito,2,Central University of Ecuador,-0.19950,-78.50510,4031,wikipedia
 quito,3,Quito Canton,-0.21667,-78.51667,1730,wikipedia
 quito,4,Pedro Moncayo Canton,-0.21667,-78.51667,1730,wikipedia
 quito,5,Quito Metropolitan Cathedral,-0.22030,-78.51420,1599,wikipedia
-tallinn,1,Admiral Bridge,,,,wikidata
-tallinn,3,Building of the Mere Cultural Centre,,,,wikidata
-tallinn,5,Kumu,,,,wikidata
-tallinn,7,St. Nicholas' Church,,,,wikidata
-tallinn,9,Church of the Holy Spirit,,,,wikidata
+tallinn,1,Russalka Memorial,,,,wikidata
+tallinn,3,Aegna cemetery,,,,wikidata
+tallinn,5,Baltic Cotton Factory's church,,,,wikidata
+tallinn,7,Tallinn Mosque,,,,wikidata
+tallinn,9,Paul Keres memorial,,,,wikidata
 alexandria,1,Lighthouse of Alexandria,31.21480,29.88600,3181,wikipedia
 alexandria,2,Bibliotheca Alexandrina,31.20889,29.90917,1010,wikipedia
 alexandria,3,Abu al-Abbas al-Mursi Mosque,31.20556,29.88222,3221,wikipedia
-alexandria,4,Ibn Khaldun Mosque,,,,wikidata
-alexandria,6,Ayoob,,,,wikidata
+alexandria,4,Zamzam,,,,wikidata
+alexandria,6,Al Hoda 1,,,,wikidata
 cairo,1,Al-Azhar University,30.04583,31.26250,2235,wikipedia
 cairo,2,Egyptian Museum,30.04778,31.23333,2280,wikipedia
 cairo,3,Tahrir Square,30.04444,31.23583,2420,wikipedia
@@ -1043,11 +1218,6 @@ asmara,2,"Church of Our Lady of the Rosary, Asmara",15.33667,38.93778,661,wikipe
 asmara,3,National Museum of Eritrea,15.33333,38.92722,722,wikipedia
 asmara,4,Cinema Impero,15.33667,38.94028,923,wikipedia
 asmara,5,Cicero Stadium,15.34927,38.92126,1680,wikipedia
-barcelona,1,Parròquia de la Verge de Natzaret,,,,wikidata
-barcelona,3,Església de la Verge de la Pau,,,,wikidata
-barcelona,5,Església nova de Santa Eulàlia de Provençana,,,,wikidata
-barcelona,7,Monestir de Santa Maria de Montsió,,,,wikidata
-barcelona,9,Capella del castell de Cervelló,,,,wikidata
 madrid,1,"Church of San Juan de Ávila, Móstoles",,,,wikidata
 madrid,3,"Church of San Andrés Apóstol, Madrid",,,,wikidata
 madrid,5,"Iglesia de la Natividad de Nuestra Señora, Mejorada del Campo",,,,wikidata
@@ -1122,6 +1292,8 @@ malabo,5,National University of Equatorial Guinea,3.74680,8.77520,1234,wikipedia
 athens,1,Parthenon,37.97150,23.72660,1372,wikipedia
 athens,2,Acropolis of Athens,37.97167,23.72611,1357,wikipedia
 athens,3,Platonic Academy,37.99250,23.70806,1982,wikipedia
+athens,4,Hekatompedon temple,,,,wikidata
+athens,6,Church of Dormition (Kaisariani),,,,wikidata
 guatemala-city,1,La Aurora International Airport,14.58167,-90.52667,6720,wikipedia
 guatemala-city,2,Kaminaljuyu,14.63280,-90.54910,3950,wikipedia
 guatemala-city,3,Chinautla,14.70000,-90.50000,6747,wikipedia
@@ -1152,6 +1324,11 @@ port-au-prince,2,"Delmas, Haiti",18.54333,-72.30500,3563,wikipedia
 port-au-prince,3,Toussaint Louverture International Airport,18.57528,-72.29500,5814,wikipedia
 port-au-prince,4,Cité Soleil,18.57833,-72.33556,3888,wikipedia
 port-au-prince,5,National Palace (Haiti),18.54311,-72.33886,44,wikipedia
+budapest,1,Meat Industry Museum,,,,wikidata
+budapest,3,Ferenczy Museum,,,,wikidata
+budapest,5,Aeropark,,,,wikidata
+budapest,7,Fürdőmúzeum,,,,wikidata
+budapest,9,Gaál Imre Galéria,,,,wikidata
 bandung,1,Bandung Institute of Technology,-6.89090,107.61038,3501,wikipedia
 bandung,2,Husein Sastranegara Airport,-6.90056,107.57639,4140,wikipedia
 bandung,3,Diocese of Bandung,-6.91670,107.60000,977,wikipedia
@@ -1167,6 +1344,14 @@ depok,2,Ragunan Zoo,-6.31159,106.81992,9832,wikipedia
 depok,3,Beji,-6.37041,106.81756,3292,wikipedia
 depok,4,Dian Al-Mahri Mosque,-6.38410,106.77200,5444,wikipedia
 depok,5,Pasar Rebo,-6.32770,106.85450,8965,wikipedia
+depok,6,Church of Saint Robert Bellarmine,,,,wikidata
+depok,7,"Saint Peter and Paul Catholic Church, Mangga Besar",,,,wikidata
+depok,8,"Holy Family Church, Rawamangun",,,,wikidata
+depok,9,"Ignatius of Loyola Church, Jakarta",,,,wikidata
+depok,10,"Saint Bonaventure Church, Pulo Mas",,,,wikidata
+depok,11,"Saint Stephen Church, Cilandak",,,,wikidata
+depok,12,Peaceful Catholic Church of Christ,,,,wikidata
+depok,13,"Saint Christopher Church, Grogol",,,,wikidata
 jakarta,1,National Monument (Indonesia),-6.17539,106.82714,4791,wikipedia
 jakarta,2,North Jakarta,-6.18640,106.82940,3584,wikipedia
 jakarta,3,Central Jakarta,-6.18640,106.82940,3584,wikipedia
@@ -1197,6 +1382,14 @@ south-tangerang,2,Situ Gintung,-6.30500,106.76250,5256,wikipedia
 south-tangerang,3,Syarif Hidayatullah State Islamic University Jakarta,-6.30669,106.75615,4681,wikipedia
 south-tangerang,4,Pondok Aren,-6.28111,106.70194,1950,wikipedia
 south-tangerang,5,Pondok Cabe Airport,-6.33696,106.76500,7484,wikipedia
+south-tangerang,6,Church of Saint Robert Bellarmine,,,,wikidata
+south-tangerang,7,"Saint Peter and Paul Catholic Church, Mangga Besar",,,,wikidata
+south-tangerang,8,"Holy Family Church, Rawamangun",,,,wikidata
+south-tangerang,9,"Ignatius of Loyola Church, Jakarta",,,,wikidata
+south-tangerang,10,"Saint Bonaventure Church, Pulo Mas",,,,wikidata
+south-tangerang,11,"Saint Stephen Church, Cilandak",,,,wikidata
+south-tangerang,12,Peaceful Catholic Church of Christ,,,,wikidata
+south-tangerang,13,"Saint Christopher Church, Grogol",,,,wikidata
 surabaya,1,Suramadu Bridge,-7.18417,112.78028,7929,wikipedia
 surabaya,2,Operation Transom,-7.21103,112.73026,4811,wikipedia
 surabaya,3,Wonokromo,-7.30032,112.73751,5870,wikipedia
@@ -1207,6 +1400,16 @@ tangerang,2,Teluknaga,-6.09889,106.63806,8853,wikipedia
 tangerang,3,Kalideres,-6.14601,106.71096,9635,wikipedia
 tangerang,4,Pelita Harapan University,-6.22920,106.61080,6066,wikipedia
 tangerang,5,Swiss German University,-6.22552,106.65497,5952,wikipedia
+dublin,1,St. Joseph's Church,,,,wikidata
+dublin,3,Kill of the Grange,,,,wikidata
+dublin,5,"St. Paul's Church, Dublin",,,,wikidata
+dublin,7,"Manresa House, Dublin",,,,wikidata
+dublin,9,"Holy Redeemer Church, Bray",,,,wikidata
+jerusalem,1,Dome of the Rock,,,,wikidata
+jerusalem,3,Ecce Homo,,,,wikidata
+jerusalem,5,Chapel of the Ascension,,,,wikidata
+jerusalem,7,Monastery of the Holy Cross,,,,wikidata
+jerusalem,9,Lutheran Church of the Redeemer,,,,wikidata
 agra,1,Taj Mahal,27.17500,78.04190,2658,wikipedia
 agra,2,Agra Fort,27.17954,78.02110,603,wikipedia
 agra,3,Tomb of Akbar,27.22044,77.95031,7757,wikipedia
@@ -1217,11 +1420,21 @@ ahmedabad,2,Historic City of Ahmadabad,23.02556,72.58750,34,wikipedia
 ahmedabad,3,Sidi Bashir Mosque,23.02369,72.59978,1298,wikipedia
 ahmedabad,4,Indian Institute of Management Ahmedabad,23.03170,72.53610,5280,wikipedia
 ahmedabad,5,Diocese of Ahmedabad,23.03070,72.58470,606,wikipedia
+bengaluru,1,Museum of Art & Photography,,,,wikidata
+bengaluru,3,Inscription Stones of Bengaluru,,,,wikidata
+bengaluru,5,Indian Music Experience Museum,,,,wikidata
+bengaluru,7,Allalasandra inscriptions and hero stones,,,,wikidata
+bengaluru,9,Bileshivale inscriptions and hero stones,,,,wikidata
 bhopal,1,Bhopal disaster,23.27990,77.40990,2892,wikipedia
 bhopal,2,Raja Bhoj Airport,23.28750,77.33750,7611,wikipedia
 bhopal,3,Taj-ul-Masajid,23.26300,77.39300,1369,wikipedia
 bhopal,4,Bhojtal,23.25000,77.34000,6447,wikipedia
 bhopal,5,Van Vihar National Park,23.23000,77.36639,4632,wikipedia
+chennai,1,CSI Church of Christ the King,,,,wikidata
+chennai,3,Tamilnadu Science and Technology Center,,,,wikidata
+chennai,5,Kapaleeshwarar Temple,,,,wikidata
+chennai,7,"Memorial Pillar, Arasu Pannai",,,,wikidata
+chennai,9,Parthasarathy Temple,,,,wikidata
 coimbatore,1,Coimbatore district,11.01250,76.97140,970,wikipedia
 coimbatore,2,Kurichi,10.96000,77.01000,6969,wikipedia
 coimbatore,3,Roman Catholic Diocese of Coimbatore,10.99510,76.96520,1161,wikipedia
@@ -1230,11 +1443,21 @@ coimbatore,5,Vellakinar,11.08361,76.96111,8703,wikipedia
 delhi,1,Red Fort,28.65583,77.24083,1010,wikipedia
 delhi,2,Qutb Minar,28.52435,77.18525,14884,wikipedia
 delhi,3,Humayun's tomb,28.59328,77.25069,6782,wikipedia
+delhi,4,Rashtrapati Bhavan Museum,,,,wikidata
+delhi,6,Gyarah Murti,,,,wikidata
 faridabad,1,Faridabad district,28.40400,77.31900,981,wikipedia
 faridabad,2,"Mithapur, Delhi",28.49730,77.31800,9585,wikipedia
 faridabad,3,Tilpat,28.46750,77.32500,6366,wikipedia
 faridabad,4,Pul Pehladpur,28.49778,77.29472,9795,wikipedia
 faridabad,5,Faridabad Lok Sabha constituency,28.40400,77.31900,981,wikipedia
+faridabad,6,Old Yamuna Bridge,,,,wikidata
+faridabad,7,New Nizamuddin Bridge,,,,wikidata
+faridabad,8,Geeta Colony bridge,,,,wikidata
+faridabad,9,Alapur Kos Minar No. 18,,,,wikidata
+faridabad,10,Aurangabad Kos Minar No. 22,,,,wikidata
+faridabad,11,Bamani Khera Kos Minar No. 21,,,,wikidata
+faridabad,12,Buriya Nala Mughal bridge,,,,wikidata
+faridabad,13,Faridabad Kos Minar No. 10,,,,wikidata
 hyderabad,1,Charminar,17.36163,78.47467,3154,wikipedia
 hyderabad,2,Salar Jung Museum,17.37143,78.48035,2900,wikipedia
 hyderabad,3,Musi River (India),17.36667,78.46667,2214,wikipedia
@@ -1255,16 +1478,36 @@ jamshedpur,2,Mango (Jamshedpur),22.82750,86.21639,4191,wikipedia
 jamshedpur,3,Bagbera Colony,22.76800,86.19100,3910,wikipedia
 jamshedpur,4,Jugsalai,22.76944,86.18028,3747,wikipedia
 jamshedpur,5,Gadhra,22.74180,86.24360,9027,wikipedia
+jamshedpur,6,"Kana, West Bengal",,,,wikidata
+jamshedpur,7,Tribal Culture Centre,,,,wikidata
+jamshedpur,8,Chandil Dam,,,,wikidata
+jamshedpur,9,Pakbirra Museum,,,,wikidata
+jamshedpur,10,Pakbirra,,,,wikidata
+jamshedpur,11,Mukutmanipur Dam,,,,wikidata
+jamshedpur,12,Krishok Setu,,,,wikidata
+jamshedpur,13,Murguma Dam,,,,wikidata
+jamshedpur,14,Haripada Sahitya Mandir,,,,wikidata
 kallakurichi,1,Kallakurichi district,11.73800,78.96200,558,wikipedia
 kallakurichi,2,Kallakurichi Lok Sabha constituency,11.70000,79.00000,5819,wikipedia
 kallakurichi,3,Veerasolapuram,11.74748,79.02936,7788,wikipedia
 kallakurichi,4,Somandargudi,11.73893,78.97386,1695,wikipedia
 kallakurichi,5,Kallakurichi Assembly constituency,11.73800,78.96200,558,wikipedia
+kallakurichi,6,Gomukhinadi Dam,,,,wikidata
+kallakurichi,7,"Our Lady of Rosary Church, Kallakurichi",,,,wikidata
+kallakurichi,8,Cholapandiyapuram,,,,wikidata
+kallakurichi,9,"Khutba Mosque, Pondicherry",,,,wikidata
+kallakurichi,10,Perianayagi Madha Shrine,,,,wikidata
+kallakurichi,11,Adhirangam Ranganathaswamy temple,,,,wikidata
 kanpur,1,Ramganga,26.47250,80.33110,2031,wikipedia
 kanpur,2,Dainik Jagran,26.48050,80.30200,5053,wikipedia
 kanpur,3,Gangaghat,26.49944,80.40278,6504,wikipedia
 kanpur,4,Chakeri,26.41000,80.41000,8579,wikipedia
 kanpur,5,Kanpur Central railway station,26.45390,80.35120,1264,wikipedia
+kolkata,1,Paikpara Dharmatala Shiv Temple,,,,wikidata
+kolkata,3,Nayabad Hari Temple,,,,wikidata
+kolkata,5,Mathurapur Paschim Kali Temple,,,,wikidata
+kolkata,7,Mathurapur Battala Shiv Temple,,,,wikidata
+kolkata,9,Sundari Temple,,,,wikidata
 lucknow,1,Awadh,26.90000,80.90000,7128,wikipedia
 lucknow,2,Lucknow division,26.85000,80.92000,1229,wikipedia
 lucknow,3,Uttar Pradesh Legislative Assembly,26.84361,80.94417,2144,wikipedia
@@ -1295,6 +1538,14 @@ najafgarh,2,Mundka,28.67944,77.02835,9135,wikipedia
 najafgarh,3,Ghevra,28.68950,76.99430,9040,wikipedia
 najafgarh,4,Guru Gobind Singh Indraprastha University,28.59502,77.01894,4134,wikipedia
 najafgarh,5,Quammruddin Nagar,28.66900,77.05000,9547,wikipedia
+najafgarh,6,New Nizamuddin Bridge,,,,wikidata
+najafgarh,7,Geeta Colony bridge,,,,wikidata
+najafgarh,8,Buriya Nala Mughal bridge,,,,wikidata
+najafgarh,9,Akbarpur Barota Mughal Kos Minar,,,,wikidata
+najafgarh,10,Faridabad Kos Minar No. 10,,,,wikidata
+najafgarh,11,Faridabad Kos Minar No. 11,,,,wikidata
+najafgarh,12,Ganaur Mughal Kos Minar,,,,wikidata
+najafgarh,13,Group of  Monuments at Jhajjar,,,,wikidata
 nashik,1,Nasik Caves,19.94120,73.74860,7652,wikipedia
 nashik,2,Roman Catholic Diocese of Nashik,19.96300,73.83890,6293,wikipedia
 nashik,3,Kalaram Temple,20.00694,73.79550,1170,wikipedia
@@ -1305,6 +1556,11 @@ navi-mumbai,2,Taloje Panchnand,19.08330,73.08330,8778,wikipedia
 navi-mumbai,3,Navi Mumbai International Airport,18.99194,73.06167,6937,wikipedia
 navi-mumbai,4,Bhabha Atomic Research Centre,19.01700,72.92500,9796,wikipedia
 navi-mumbai,5,Kharghar,19.03615,73.06172,4828,wikipedia
+new-delhi,1,New Okhla Barrage,,,,wikidata
+new-delhi,3,"Shanti Stupa, Delhi",,,,wikidata
+new-delhi,5,Rashtrapati Bhavan Museum,,,,wikidata
+new-delhi,7,Gyarah Murti,,,,wikidata
+new-delhi,9,"Partition Museum, Delhi",,,,wikidata
 patna,1,Pataliputra,25.61250,85.12833,2172,wikipedia
 patna,2,Jay Prakash Narayan Airport,25.59139,85.08917,4666,wikipedia
 patna,3,Mahatma Gandhi Setu,25.62194,85.20714,7813,wikipedia
@@ -1315,6 +1571,14 @@ pimpri-chinchwad,2,Savitribai Phule Pune University,18.55230,73.82460,7705,wikip
 pimpri-chinchwad,3,Shree Shiv Chhatrapati Sports Complex,18.57475,73.76098,6645,wikipedia
 pimpri-chinchwad,4,Syro-Malankara Catholic Eparchy of St. Ephrem of Khadki,18.56790,73.83210,6393,wikipedia
 pimpri-chinchwad,5,Tathavade,18.62890,73.74810,5967,wikipedia
+pimpri-chinchwad,6,Pimpri Chinchwad Science Park,,,,wikidata
+pimpri-chinchwad,7,Saint Patrick's Churchyard,,,,wikidata
+pimpri-chinchwad,8,Dilawar Khan's Tomb and Mosque,,,,wikidata
+pimpri-chinchwad,9,Raja Dinkar Kelkar Museum,,,,wikidata
+pimpri-chinchwad,10,Bharat Itihas Sanshodhak Mandal,,,,wikidata
+pimpri-chinchwad,11,Jangli Maharaj Samadhi Complex,,,,wikidata
+pimpri-chinchwad,12,Kumbharves Dam,,,,wikidata
+pimpri-chinchwad,13,Mahatma Phule Wada,,,,wikidata
 pune,1,Pune Airport,18.58222,73.91972,9719,wikipedia
 pune,2,Shaniwar Wada,18.51907,73.85545,59,wikipedia
 pune,3,COEP Technological University,18.53056,73.85679,1228,wikipedia
@@ -1330,6 +1594,14 @@ rasapudipalem,2,Visakhapatnam railway station,17.72210,83.28970,3062,wikipedia
 rasapudipalem,3,RK Beach,17.71423,83.32363,2241,wikipedia
 rasapudipalem,4,TU 142 Aircraft Museum,17.71800,83.32981,2213,wikipedia
 rasapudipalem,5,Visakha Museum,17.72071,83.33383,2321,wikipedia
+rasapudipalem,6,Bavikonda,,,,wikidata
+rasapudipalem,7,Simhachalam Temple,,,,wikidata
+rasapudipalem,8,Telugu Talli Flyover,,,,wikidata
+rasapudipalem,9,Devipuram,,,,wikidata
+rasapudipalem,10,Vizianagaram Fort,,,,wikidata
+rasapudipalem,11,"Sai Shiva Balaji Mandir, Dharmapuri",,,,wikidata
+rasapudipalem,12,Sri Sri Nookambika Ammavari Temple,,,,wikidata
+rasapudipalem,13,"St. Stephens Orthodox Church, Visakhapatnam",,,,wikidata
 surat,1,Surat Airport,21.11766,72.74526,12381,wikipedia
 surat,2,Utran,21.23000,72.87000,5603,wikipedia
 surat,3,Ichchhapor,21.19252,72.73836,9529,wikipedia
@@ -1410,6 +1682,16 @@ reykjavik,2,Althing,64.14667,-21.94028,2506,wikipedia
 reykjavik,3,Hallgrímskirkja,64.14170,-21.92660,1663,wikipedia
 reykjavik,4,Icelandic Phallological Museum,64.14862,-21.93583,2444,wikipedia
 reykjavik,5,Laugardalsvöllur,64.14361,-21.87889,1206,wikipedia
+milan,1,Purificazione di Maria Church,,,,wikidata
+milan,3,Nativity of Mary’s Church,,,,wikidata
+milan,5,Santi Pietro e Paolo Church,,,,wikidata
+milan,7,Santa Maria Assunta Church,,,,wikidata
+milan,9,San Martino Church,,,,wikidata
+rome,1,Santa Chiara alla Borghesiana,,,,wikidata
+rome,3,Sant'Antonio,,,,wikidata
+rome,5,Santissimo Sacramento,,,,wikidata
+rome,7,Santa Maria della Presentazione,,,,wikidata
+rome,9,Church of the Pious Schools,,,,wikidata
 kingston,1,"Kingston, Jamaica",17.97139,-76.79306,2848,wikipedia
 kingston,2,University of the West Indies,18.00298,-76.74457,5228,wikipedia
 kingston,3,Norman Manley International Airport,17.93556,-76.78750,6863,wikipedia
@@ -1435,11 +1717,21 @@ kobe,2,Noevir Stadium Kobe,34.65667,135.16889,4061,wikipedia
 kobe,3,Kobe Mosque,34.69611,135.18778,691,wikipedia
 kobe,4,Kobe Airport,34.63278,135.22389,7505,wikipedia
 kobe,5,Kobe Port Tower,34.68264,135.18669,1021,wikipedia
+kyoto,1,Kyoto City Disaster Prevention Center,,,,wikidata
+kyoto,3,Saga Arashiyama Museum of Arts and Culture,,,,wikidata
+kyoto,5,Fukuda Art Museum,,,,wikidata
+kyoto,7,Kyoto Japanese Folk Dolls Museum,,,,wikidata
+kyoto,9,Kameoka Museum of Culture,,,,wikidata
 nagoya,1,Aichi Prefecture,35.17861,136.91389,753,wikipedia
 nagoya,2,Nagoya Castle,35.18556,136.89861,839,wikipedia
 nagoya,3,Nagoya Station,35.17077,136.88160,2550,wikipedia
 nagoya,4,"Naka-ku, Nagoya",35.16861,136.91028,1476,wikipedia
 nagoya,5,Diocese of Nagoya,35.17284,136.92389,1858,wikipedia
+osaka,1,Asahigaoka Site,,,,wikidata
+osaka,3,Osaka Mosque,,,,wikidata
+osaka,5,White Church,,,,wikidata
+osaka,7,Takarazuka Grand Theater,,,,wikidata
+osaka,9,Shima-no-kami District Office and Temple Site,,,,wikidata
 saitama,1,Saitama (city),35.86139,139.64556,5288,wikipedia
 saitama,2,Ageo,35.97739,139.59319,9589,wikipedia
 saitama,3,Hasuda,35.99450,139.66239,9621,wikipedia
@@ -1666,6 +1958,10 @@ nouakchott,3,Nouakchott-Nord region,18.10000,-15.91667,6724,wikipedia
 nouakchott,4,Nouakchott-Sud region,18.05000,-16.00000,4584,wikipedia
 nouakchott,5,Nouakchott-Ouest region,18.10000,-16.00000,2767,wikipedia
 valletta,1,Malta,35.90000,14.51667,171,wikipedia
+valletta,2,Chapel of our Lady of Victory,,,,wikidata
+valletta,4,Chapel of Santa Margerita,,,,wikidata
+valletta,6,Church of Our Lady of Divine Providence,,,,wikidata
+valletta,8,Chapel of the Madonna of Mount Carmel,,,,wikidata
 port-louis,1,Port Louis District,-20.16667,57.51667,1929,wikipedia
 port-louis,2,University of Mauritius,-20.23389,57.49703,8007,wikipedia
 port-louis,3,"Moka, Mauritius",-20.21900,57.49600,6356,wikipedia
@@ -1736,6 +2032,11 @@ zapopan,2,Estadio Jalisco,20.70500,-103.32806,6427,wikipedia
 zapopan,3,Coliseo GNP Seguros,20.69389,-103.41611,4251,wikipedia
 zapopan,4,Sistema de Tren Eléctrico Urbano,20.73028,-103.35222,3798,wikipedia
 zapopan,5,Archdiocese of Guadalajara,20.67140,-103.35600,6419,wikipedia
+kuala-lumpur,1,Al Mujaheddin Mosque,,,,wikidata
+kuala-lumpur,3,Al Taqwa Mosque,,,,wikidata
+kuala-lumpur,5,Amru Al-As Mosque,,,,wikidata
+kuala-lumpur,7,Darul Ehsan Mosque,,,,wikidata
+kuala-lumpur,9,Al-Ikhlas Mosque,,,,wikidata
 maputo,1,Portuguese Mozambique,-25.91530,32.57640,5623,wikipedia
 maputo,2,Maputo International Airport,-25.92083,32.57250,5081,wikipedia
 maputo,3,Eduardo Mondlane University,-25.96670,32.58330,134,wikipedia
@@ -1799,6 +2100,11 @@ managua,5,National Autonomous University of Nicaragua,12.10560,-86.27370,3945,wi
 amsterdam,1,AFC Ajax,52.31417,4.94194,7541,wikipedia
 amsterdam,2,Almere,52.36667,5.21667,22213,wikipedia
 amsterdam,3,Amsterdam Airport Schiphol,52.30000,4.76500,11810,wikipedia
+oslo,1,St Mary's Church,,,,wikidata
+oslo,3,Trinity Church,,,,wikidata
+oslo,5,Ullern Church,,,,wikidata
+oslo,7,St. Margaret's Church,,,,wikidata
+oslo,9,Akershus slottskirke,,,,wikidata
 kathmandu,1,Pashupatinath Temple,27.70972,85.34861,2898,wikipedia
 kathmandu,2,Kingdom of Nepal,27.70000,85.31667,431,wikipedia
 kathmandu,3,Dharahara,27.70070,85.31190,864,wikipedia
@@ -1809,6 +2115,11 @@ yaren,2,Boe district,-0.54167,166.91417,1593,wikipedia
 yaren,3,Nibok,-0.51722,166.92083,3765,wikipedia
 yaren,4,Buada district,-0.53333,166.91667,2162,wikipedia
 yaren,5,Baitsi,-0.50694,166.93167,4929,wikipedia
+auckland,1,Liberal Catholic Church of St Francis,,,,wikidata
+auckland,3,Dominion Road Methodist Church,,,,wikidata
+auckland,5,Greyfriars Presbyterian Church,,,,wikidata
+auckland,7,Pitt Street Church,,,,wikidata
+auckland,9,Ponsonby Baptist Church,,,,wikidata
 wellington,1,Te Papa,-41.29060,174.78190,689,wikipedia
 wellington,2,Victoria University of Wellington,-41.28889,174.76833,658,wikipedia
 wellington,3,Dominion of New Zealand,-41.28890,174.77720,289,wikipedia
@@ -1835,18 +2146,33 @@ port-moresby,3,Archdiocese of Port Moresby,-9.46670,147.16700,2117,wikipedia
 port-moresby,4,Sir Hubert Murray Stadium,-9.46632,147.15667,1365,wikipedia
 port-moresby,5,PNG Football Stadium,-9.46833,147.19833,5295,wikipedia
 caloocan,1,Manila,14.59580,120.97720,6054,wikipedia
+caloocan,2,Marikina Shoe Museum,,,,wikidata
+caloocan,4,Charles IV Monument,,,,wikidata
+caloocan,6,Legazpi–Urdaneta Monument,,,,wikidata
+caloocan,8,Carriedo Fountain replica,,,,wikidata
 davao,1,Davao City,7.06623,125.60944,849,wikipedia
 davao,2,Davao Region,7.08000,125.58000,3700,wikipedia
 davao,3,Francisco Bangoy International Airport,7.12528,125.64583,6852,wikipedia
 davao,4,Archdiocese of Davao,7.06460,125.60900,1034,wikipedia
 davao,5,Ateneo de Davao University,7.07222,125.61306,102,wikipedia
+manila,1,Armed Forces of the Philippines Museum,,,,wikidata
+manila,3,Battle of Imus Monument,,,,wikidata
+manila,5,PLM Chapel,,,,wikidata
+manila,7,Mira-Nila House,,,,wikidata
+manila,9,Gomburza Monument,,,,wikidata
 quezon-city,1,"Bagumbayan, Quezon City",14.65000,121.04750,389,wikipedia
 quezon-city,2,"Central, Quezon City",14.65000,121.04750,389,wikipedia
+quezon-city,3,Christ the King Parish Church,,,,wikidata
+quezon-city,5,Makati–Mandaluyong Bridge,,,,wikidata
+quezon-city,7,Marikina Shoe Museum,,,,wikidata
 bannu,1,Bannu District,33.06048,70.55218,9655,wikipedia
 bannu,2,Bannu Airport,32.97194,70.52472,7543,wikipedia
 bannu,3,Bannu Museum,32.98647,70.61350,896,wikipedia
 bannu,4,Lalozai,33.02139,70.61000,4052,wikipedia
 bannu,5,Baka Khel Tehsil,32.95528,70.50500,9820,wikipedia
+bannu,6,Akra,,,,wikidata
+bannu,7,Thal Gumbad Mosque,,,,wikidata
+bannu,8,Kand Dam,,,,wikidata
 faisalabad,1,Faisalabad District,31.41808,73.07757,1186,wikipedia
 faisalabad,2,"Clock Tower, Faisalabad",31.41867,73.07914,1062,wikipedia
 faisalabad,3,Faisalabad railway station,31.41722,73.09667,688,wikipedia
@@ -1857,6 +2183,9 @@ gujranwala,2,Naroki,32.09726,74.14419,7647,wikipedia
 gujranwala,3,"Gondlanwala, Gujranwala",32.19878,74.12700,7405,wikipedia
 gujranwala,4,"University of the Punjab, Gujranwala",32.19034,74.15299,5008,wikipedia
 gujranwala,5,"Clock Tower, Gujranwala",32.15870,74.18031,713,wikipedia
+gujranwala,6,St. Mary's Catholic Church,,,,wikidata
+gujranwala,7,Khanki Headworks,,,,wikidata
+gujranwala,8,Haveli of Maharaja Ranjit Singh,,,,wikidata
 islamabad,1,Faisal Mosque,33.72972,73.03722,1073,wikipedia
 islamabad,2,Benazir Bhutto International Airport,33.61639,73.09917,12780,wikipedia
 islamabad,3,"Lal Masjid, Islamabad",33.71286,73.08697,4152,wikipedia
@@ -1902,6 +2231,11 @@ ramallah,2,Al-Bireh,31.90528,35.21500,1199,wikipedia
 ramallah,3,Jerusalem International Airport,31.86472,35.21917,4128,wikipedia
 ramallah,4,Ai (Canaan),31.91694,35.26111,5708,wikipedia
 ramallah,5,Gibeon (ancient city),31.84750,35.18639,6032,wikipedia
+lisbon,1,Igreja Matriz da Costa de Caparica,,,,wikidata
+lisbon,3,Igreja Paroquial da Costa de Caparica,,,,wikidata
+lisbon,5,Igreja de Nossa Senhora da Natividade,,,,wikidata
+lisbon,7,Igreja de Caselas,,,,wikidata
+lisbon,9,Igreja de Nossa Senhora de Belém,,,,wikidata
 ngerulmud,1,Babeldaob,7.53028,134.56472,7291,wikipedia
 ngerulmud,2,Mount Ngerchelchuus,7.56528,134.56944,9344,wikipedia
 ngerulmud,3,Capitol of Palau,7.50020,134.62430,87,wikipedia
@@ -1917,11 +2251,31 @@ doha,2,"Museum of Islamic Art, Doha",25.29502,51.53927,1346,wikipedia
 doha,3,ATP Qatar Open,25.31200,51.51400,3406,wikipedia
 doha,4,Suheim bin Hamad Stadium,25.31715,51.51237,3987,wikipedia
 doha,5,Grand Hamad Stadium,25.25871,51.52051,3160,wikipedia
+bucharest,1,St. Elijah–Rahova Church,,,,wikidata
+bucharest,3,"Saints Constantine and Helena Church, Bucharest",,,,wikidata
+bucharest,5,Manea Brutaru Church,,,,wikidata
+bucharest,7,Mântuleasa Church,,,,wikidata
+bucharest,9,Scaune Church,,,,wikidata
+belgrade,1,Crkva svetog Luke u Krnjači,,,,wikidata
+belgrade,3,Museum of the Banjica Concentration Camp,,,,wikidata
+belgrade,5,Church of the Ascension,,,,wikidata
+belgrade,7,Starčevo Museum,,,,wikidata
+belgrade,9,Roman Catholic Church of Saint Maurice,,,,wikidata
+moscow,1,Church of the Theotokos of Iviron on Polyanka,,,,wikidata
+moscow,3,Church of the Theotokos of the Sign in Krasnogorsk,,,,wikidata
+moscow,5,Saint Nicholas Church in Pavshino,,,,wikidata
+moscow,7,"Church of Theotokos of Bogolyubovo, Pavshino",,,,wikidata
+moscow,9,Church of the Theotokos of Iviron at Nikolo-Perervinsky Monastery,,,,wikidata
 novosibirsk,1,Tolmachevo Airport,55.01250,82.65056,17958,wikipedia
 novosibirsk,2,Novosibirsk State University,54.84600,83.09400,22206,wikipedia
 novosibirsk,3,Inya (river),54.97320,82.97630,6186,wikipedia
 novosibirsk,4,Novosibirsk railway station,55.03580,82.90000,2497,wikipedia
 novosibirsk,5,Novosibirsk Opera and Ballet Theatre,55.03056,82.92444,998,wikipedia
+saint-petersburg,1,Armenian Resurrection church,,,,wikidata
+saint-petersburg,3,"Resurrection church, Shushary (Saint Petersburg)",,,,wikidata
+saint-petersburg,5,"Znamenie Old Believers church, Kazanskoe cemetery (Rybatskoe, Saint Petersburg)",,,,wikidata
+saint-petersburg,7,Saint Seraphim of Sarov church (Saint Petersburg),,,,wikidata
+saint-petersburg,9,Saint Peter and Paul church in Engineers' Castle,,,,wikidata
 yekaterinburg,1,Central Stadium (Yekaterinburg),56.83250,60.57361,3746,wikipedia
 yekaterinburg,2,Koltsovo International Airport,56.74139,60.80361,17251,wikipedia
 yekaterinburg,3,Ural Federal University,56.84400,60.65390,2774,wikipedia
@@ -2052,6 +2406,11 @@ lome,2,Kégué Stadium,6.20220,1.23970,8417,wikipedia
 lome,3,Togo National Museum,6.13040,1.21740,491,wikipedia
 lome,4,University of Science and Technology of Togo,6.18140,1.17260,7973,wikipedia
 lome,5,"Sacred Heart Cathedral, Lomé",6.12500,1.22600,646,wikipedia
+bangkok,1,Bang Ao Mosque,,,,wikidata
+bangkok,3,Sunthorn Phu Museum,,,,wikidata
+bangkok,5,Patpong Museum,,,,wikidata
+bangkok,7,Haroon Mosque,,,,wikidata
+bangkok,9,Victory Monument,,,,wikidata
 dushanbe,1,Supreme Assembly (Tajikistan),38.57390,68.78780,4305,wikipedia
 dushanbe,2,Markazii Jumhuriyavii Stadium,38.58591,68.76951,5632,wikipedia
 dushanbe,3,Tajikistan National Museum,38.56340,68.79910,3532,wikipedia
@@ -2107,6 +2466,11 @@ gaziantep,2,Gaziantep University,37.03480,37.31740,6392,wikipedia
 gaziantep,3,Gaziantep Castle,37.06640,37.38330,782,wikipedia
 gaziantep,4,Şehitkamil,37.07472,37.39750,2162,wikipedia
 gaziantep,5,Gaziantep Stadium,37.12389,37.38250,7171,wikipedia
+istanbul,1,Davud Paşa Mosque,,,,wikidata
+istanbul,3,Bayezid-i Cedid Mosque,,,,wikidata
+istanbul,5,Akbıyık Mosque,,,,wikidata
+istanbul,7,Gaspirali Sokak Cami,,,,wikidata
+istanbul,9,Katip Kasım Mosque,,,,wikidata
 izmir,1,İzmir,38.42444,27.13222,1412,wikipedia
 izmir,2,Smyrna,38.41861,27.13917,661,wikipedia
 izmir,3,"Konak, İzmir",38.41894,27.12848,1108,wikipedia
@@ -2147,6 +2511,11 @@ kharkiv,2,Freedom Square (Kharkiv),50.00444,36.23333,2949,wikipedia
 kharkiv,3,Donetsk–Krivoy Rog Soviet Republic,49.90000,36.30000,9654,wikipedia
 kharkiv,4,Kharkov Governorate,50.00000,36.22920,2729,wikipedia
 kharkiv,5,Kharkiv (river),49.98530,36.22390,2243,wikipedia
+kyiv,1,"Church of the Intercession, Hatne",,,,wikidata
+kyiv,3,Church from Kanora,,,,wikidata
+kyiv,5,Saint Michael church from Zelene,,,,wikidata
+kyiv,7,church of Saint Theodosius from Chernihiv,,,,wikidata
+kyiv,9,Our Lady of the Life-Giving Spring church in Holosiivska Poustyn,,,,wikidata
 kampala,1,Makerere University,0.33500,32.56750,2645,wikipedia
 kampala,2,"Central Region, Uganda",0.31667,32.58333,132,wikipedia
 kampala,3,Mandela National Stadium,0.34778,32.65917,9246,wikipedia
@@ -2163,6 +2532,15 @@ chicago,3,United Center,41.88056,-87.67417,3943,wikipedia
 chicago,4,Soldier Field,41.86230,-87.61670,3078,wikipedia
 chicago,5,University of Illinois Chicago,41.87167,-87.64917,2410,wikipedia
 dallas,1,Assassination of John F. Kennedy,32.77928,-96.80850,457,wikipedia
+dallas,2,Dallas Museum of Art,,,,wikidata
+dallas,4,Chapel of Thanks-Giving,,,,wikidata
+dallas,6,Central Congregational Church,,,,wikidata
+dallas,8,Pioneer Park Cemetery,,,,wikidata
+houston,1,Washington Cemetery,,,,wikidata
+houston,3,Paradise North Cemetery,,,,wikidata
+houston,5,Hollywood Cemetery,,,,wikidata
+houston,7,Glendale Cemetery,,,,wikidata
+houston,9,Evergreen Negro Cemetery,,,,wikidata
 los-angeles,1,Dolby Theatre,34.10278,-118.34028,10524,wikipedia
 los-angeles,2,Crypto.com Arena,34.04306,-118.26722,2394,wikipedia
 los-angeles,3,Hollywood Sign,34.13406,-118.32159,11589,wikipedia
@@ -2188,11 +2566,26 @@ phoenix,2,Chase Field,33.44528,-112.06694,741,wikipedia
 phoenix,3,Diocese of Phoenix,33.45000,-112.06667,703,wikipedia
 phoenix,4,Chase Tower (Phoenix),33.45090,-112.07310,290,wikipedia
 phoenix,5,St. Mary's Basilica (Phoenix),33.45070,-112.06940,498,wikipedia
+queens,1,St. Francis Church,,,,wikidata
+queens,3,Church of Our Lady of Sorrows,,,,wikidata
+queens,5,Grace Church,,,,wikidata
+queens,7,Germania Theatre,,,,wikidata
+queens,9,St. George's Church,,,,wikidata
 san-antonio,1,Battle of the Alamo,29.42556,-98.48611,743,wikipedia
 san-antonio,2,Alamo Mission,29.42583,-98.48611,750,wikipedia
 san-antonio,3,San Antonio International Airport,29.52667,-98.47194,11596,wikipedia
 san-antonio,4,Archdiocese of San Antonio,29.42460,-98.49420,80,wikipedia
 san-antonio,5,Lackland Air Force Base,29.38800,-98.62070,12950,wikipedia
+san-diego,1,Sheila and Hughes Potiker Theatre,,,,wikidata
+san-diego,3,Museum of Contemporary Art San Diego (La Jolla branch),,,,wikidata
+san-diego,5,College Avenue Baptist Church,,,,wikidata
+san-diego,7,"Mary, Star of the Sea Catholic Church",,,,wikidata
+san-diego,9,St. James By-The-Sea Episcopal Church,,,,wikidata
+the-bronx,1,Trinity Church,,,,wikidata
+the-bronx,3,St. Francis Church,,,,wikidata
+the-bronx,5,Good Shepherd Lutheran Church,,,,wikidata
+the-bronx,7,Judson Memorial Church,,,,wikidata
+the-bronx,9,Church of the Transfiguration,,,,wikidata
 washington-d-c,1,United States Capitol,38.88972,-77.00889,3107,wikipedia
 washington-d-c,2,National Geographic Society,38.90510,-77.03790,249,wikipedia
 washington-d-c,3,National Museum of Natural History,38.89130,-77.02590,2008,wikipedia
@@ -2208,6 +2601,11 @@ tashkent,2,Tashkent International Airport,41.25778,69.28111,5472,wikipedia
 tashkent,3,Tashkent Tower,41.34557,69.28460,10650,wikipedia
 tashkent,4,Oliy Majlis,41.31444,69.26528,6880,wikipedia
 tashkent,5,Kukeldash Madrasah (Tashkent),41.32306,69.23583,6691,wikipedia
+vatican-city,1,Sacra Famiglia,,,,wikidata
+vatican-city,3,Santa Maria in Palmis,,,,wikidata
+vatican-city,5,San Benedetto,,,,wikidata
+vatican-city,7,Santi Aquila e Priscilla,,,,wikidata
+vatican-city,9,Santa Galla,,,,wikidata
 kingstown,1,"Saint Andrew Parish, Saint Vincent and the Grenadines",13.20000,-61.26611,6502,wikipedia
 kingstown,2,"Saint George Parish, Saint Vincent and the Grenadines",13.15972,-61.22528,543,wikipedia
 kingstown,3,"Saint Patrick Parish, Saint Vincent and the Grenadines",13.23306,-61.26694,9648,wikipedia
@@ -2224,6 +2622,9 @@ maracaibo,3,Archdiocese of Maracaibo,10.64160,-71.60690,444,wikipedia
 maracaibo,4,Viasa Flight 742,10.69400,-71.63700,6417,wikipedia
 maracaibo,5,"San Francisco Municipality, Zulia",10.56000,-71.64000,9688,wikipedia
 valencia-ve,1,Arturo Michelena International Airport,10.15000,-67.92778,8051,wikipedia
+valencia-ve,2,Templo Parroquial Nuestra Señora de Begoña Naguanagua,,,,wikidata
+valencia-ve,4,Dique Las Delicias,,,,wikidata
+valencia-ve,6,Teatro Municipal de Valencia,,,,wikidata
 can-tho,1,Cần Thơ,10.03333,105.78333,686,wikipedia
 can-tho,2,Can Tho International Airport,10.08528,105.71194,9929,wikipedia
 can-tho,3,Mekong Delta,10.04000,105.80000,1321,wikipedia
@@ -2285,6 +2686,10 @@ durban,3,Umgeni River,-29.81000,31.03556,5361,wikipedia
 durban,4,Durban International Airport,-29.96861,30.94778,14599,wikipedia
 durban,5,Kings Park Stadium,-29.82500,31.02972,3659,wikipedia
 johannesburg,1,Visitor attractions in Johannesburg,-26.20444,28.04556,308,wikipedia
+johannesburg,2,Joburg Contemporary Art Foundation,,,,wikidata
+johannesburg,4,Market Theatre,,,,wikidata
+johannesburg,6,Our Lady Of Lebanon Church,,,,wikidata
+johannesburg,8,The Flame of Democracy,,,,wikidata
 pretoria,1,Loftus Versfeld Stadium,-25.75333,28.22278,3626,wikipedia
 pretoria,2,University of Pretoria,-25.75361,28.22972,4309,wikipedia
 pretoria,3,University of South Africa,-25.76722,28.19944,2742,wikipedia

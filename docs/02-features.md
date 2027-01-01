@@ -9,7 +9,7 @@ including Retina 2× backing where 1 point = 4 physical pixels exactly.
 
 ## City collection
 
-1,024 city skylines across 195 countries, one PNG per city in the nested
+512 city skylines across 195 countries, one PNG per city in the nested
 `packages/assets/arts/cities/<continent>/<region>/<country>/` tree. Each scene
 composes a transparent-background skyline silhouette with city-specific or
 regionally appropriate landmarks plus environmental artifacts — trees, palms,
@@ -23,7 +23,7 @@ machines in Japan, yellow taxis in the US — renders in front of the skyline.
 ## Searchable picker window
 
 The main window's **Choose City…** button (or ⌘F) opens a separate picker window
-for the 1,024-city corpus. It searches case- and diacritic-insensitively across
+for the 512-city corpus. It searches case- and diacritic-insensitively across
 city, country, region, continent, ISO code, and filename. Cascading popup
 filters narrow results by continent, then region, then country: selecting a
 continent restricts the region list, and selecting a region restricts the

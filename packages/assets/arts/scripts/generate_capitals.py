@@ -9076,6 +9076,35 @@ LANDMARK_RULES = [
         ("takht sri", "temple"),  # sikh takht shrines
         ("sports complex", "stadium"),
         ("pandavleni", "monument"),  # rock-cut buddhist cave monuments
+        ("masjid", "mosque"),  # arabic: mosque — real vocabulary
+        ("masajid", "mosque"),  # plural form (taj-ul-masajid)
+        ("site", "monument"),  # archaeological sites (dongtuanshan site etc.)
+        ("qing yan", "pagoda"),  # huai'an classical garden
+        ("diaolou", "towerhouses"),  # kaiping fortified watchtower houses — exact match
+        ("congtai", "monument"),  # handan's historic terrace platform
+        ("xiangtangshan", "monument"),  # rock-cut buddhist cave complex
+        ("tombs", "monument"),  # plural word-boundary fix
+        ("cemetery", "monument"),  # memorial grounds
+        ("flyover", "bridge"),
+        ("gumbad", "dome"),  # persian/urdu domed tomb
+        ("haveli", "palace"),  # traditional mansion
+        ("ring of life", "monument"),  # fushun's giant ring
+        ("dam", "monument"),  # monumental civil structures
+        ("rock paintings", "monument"),  # archaeological rock art
+        ("former residence", "museum"),  # historic house-museums
+        ("international circuit", "stadium"),  # f1-grade racing venue
+        ("qiuxia", "pagoda"),  # jiading classical garden
+        ("war criminals management centre", "museum"),  # fushun heritage museum
+        ("chengtoushan", "monument"),  # neolithic city-site museum complex
+        ("city wall", "fort"),  # defensive wall fabric
+        ("stad linite", "stadium"),  # seychellois creole: the national stadium
+        ("sports park", "stadium"),
+        ("baitur rauf", "mosque"),  # the architecturally famous dhaka mosque
+        ("science park", "museum"),  # science museum complexes
+        ("churchyard", "monument"),  # like cemetery
+        ("civic centre", "government"),  # municipal administration
+        ("ins kursura", "museum"),  # vizag's submarine museum — literally
+        ("bavikonda", "monument"),  # buddhist hill site
     ("centro cultural", "museum"),
     ("ark of bukhara", "fort"),
     ("chor minor", "mosque"),
@@ -10772,6 +10801,7 @@ CURATED_TITLES = {
         "Bursa City Walls",
         "Bursa Ataturk Stadium",
         "Emir Sultan Mosque",
+        "Green Tomb Bursa",
     ],
     "antalya": [
         "Yivli Minaret",
@@ -11772,7 +11802,7 @@ CURATED_TITLES = {
         "Denigomodu Church",
         "Nauru National Stadium",
         "Christ the King Cathedral",
-        "Buada Lagoon",
+        "Nauru Civic Centre",
     ],
     "south-tarawa": [
         "Maneaba ni Maungatabu",
@@ -12326,6 +12356,363 @@ CURATED_TITLES = {
         "Chase Tower Phoenix",
         "Phoenix Cathedral",
         "State Farm Stadium",
+    ],
+    "baoshan": [
+        "Wusong Fort Baoshan",
+        "Baoshan Museum",
+        "Baoshan Stadium",
+        "Baoshan Temple",
+        "Baoshan Church",
+    ],
+    "huai-an": [
+        "Ciyun Temple (Huai'an)",
+        "Qing Yan Garden",
+        "Huai'an Museum",
+        "Huai'an Stadium",
+        "Zhou Enlai Memorial Hall",
+    ],
+    "bazhong": [
+        "Southern Cliff Buddhist Sculptures",
+        "Bazhong Museum",
+        "Bazhong Stadium",
+        "Bazhong Confucius Temple",
+        "Bazhong Church",
+    ],
+    "lianjiang": [
+        "Lianjiang Museum",
+        "Lianjiang Stadium",
+        "Lianjiang Confucius Temple",
+        "Lianjiang Mosque",
+        "Lianjiang Church",
+    ],
+    "qujing": [
+        "Qujing Cultural and Sports Park",
+        "Qujing Museum",
+        "Qujing Confucius Temple",
+        "Qujing Mosque",
+        "Qujing Church",
+    ],
+    "jinjiang": [
+        "Jinjiang Museum",
+        "Jinjiang Stadium",
+        "Jinjiang Confucius Temple",
+        "Jinjiang Mosque",
+        "Jinjiang Church",
+    ],
+    "shangqiu": [
+        "Guide Fu Confucian Temple",
+        "Shangqiu Museum",
+        "Shangqiu Stadium",
+        "Shangqiu Mosque",
+        "Shangqiu Church",
+    ],
+    "suqian": [
+        "Suqian Museum",
+        "Suqian Stadium",
+        "Suqian Confucius Temple",
+        "Suqian Mosque",
+        "Suqian Church",
+    ],
+    "heze": [
+        "Heze Museum",
+        "Heze Stadium",
+        "Heze Confucius Temple",
+        "Heze Mosque",
+        "Heze Church",
+    ],
+    "puning": [
+        "Puning Museum",
+        "Puning Stadium",
+        "Puning Confucius Temple",
+        "Puning Mosque",
+        "Puning Church",
+    ],
+    "fushun": [
+        "Ring of Life",
+        "Fushun War Criminals Management Centre",
+        "Fushun Museum",
+        "Fushun Stadium",
+        "Fushun Mosque",
+    ],
+    "gazipur": [
+        "Baitur Rauf",
+        "Masjid Al Mustafa",
+        "Gazipur Stadium",
+        "Gazipur Central Mosque",
+        "Gazipur Church",
+    ],
+    "kallakurichi": [
+        "Our Lady of Rosary Church Kallakurichi",
+        "Kallakurichi Stadium",
+        "Kallakurichi Temple",
+        "Kallakurichi Mosque",
+        "Kallakurichi Museum",
+    ],
+    "pimpri-chinchwad": [
+        "Pimpri Chinchwad Science Park",
+        "Saint Patrick's Churchyard",
+        "Dilawar Khan's Tomb and Mosque",
+        "Pimpri Chinchwad Stadium",
+        "Pimpri Chinchwad Temple",
+    ],
+    "faridabad": [
+        "Faridabad Stadium",
+        "Faridabad Central Mosque",
+        "Faridabad Temple",
+        "Faridabad Church",
+        "Faridabad Museum",
+    ],
+    "najafgarh": [
+        "Najafgarh Stadium",
+        "Najafgarh Mosque",
+        "Najafgarh Temple",
+        "Najafgarh Church",
+        "Najafgarh Fort",
+    ],
+    "bannu": [
+        "Thal Gumbad Mosque",
+        "Bannu Museum",
+        "Bannu Stadium",
+        "Bannu Fort",
+        "Bannu Church",
+    ],
+    "gujranwala": [
+        "St. Mary's Catholic Church Gujranwala",
+        "Haveli of Maharaja Ranjit Singh",
+        "Gujranwala Stadium",
+        "Gujranwala Central Mosque",
+        "Gujranwala Clock Tower",
+    ],
+    "al-mawsil-al-jadidah": [
+        "Mosul Grand Mosque",
+        "Mosul Museum",
+        "Mosul Stadium",
+        "Mosul Old City Wall",
+        "Mosul Church",
+    ],
+    "south-tangerang": [
+        "South Tangerang Stadium",
+        "South Tangerang Grand Mosque",
+        "South Tangerang Church",
+        "South Tangerang City Hall",
+        "South Tangerang Museum",
+    ],
+    "depok": [
+        "Depok Grand Mosque",
+        "Depok Stadium",
+        "Depok Church",
+        "Depok City Hall",
+        "Depok Museum",
+    ],
+    "bayan-nur": [
+        "Yinshan Rock Paintings",
+        "Bayannur Museum",
+        "Bayannur Stadium",
+        "Bayannur Mosque",
+        "Bayannur Catholic Church",
+    ],
+    "luliang": [
+        "Luliang Museum",
+        "Luliang Stadium",
+        "Luliang Confucius Temple",
+        "Luliang Mosque",
+        "Luliang Church",
+    ],
+    "xinyang": [
+        "Xiahewan Iron Works Site",
+        "Xinyang Museum",
+        "Xinyang Stadium",
+        "Xinyang Confucius Temple",
+        "Xinyang Mosque",
+    ],
+    "changde": [
+        "Chengtoushan",
+        "Changde Museum",
+        "Changde Stadium",
+        "Changde Confucius Temple",
+        "Changde Mosque",
+    ],
+    "dazhou": [
+        "Dazhou Museum",
+        "Dazhou Stadium",
+        "Dazhou Confucius Temple",
+        "Dazhou Mosque",
+        "Dazhou Church",
+    ],
+    "fuyang": [
+        "Fuyang Museum",
+        "Fuyang Stadium",
+        "Fuyang Confucius Temple",
+        "Fuyang Mosque",
+        "Fuyang Christian Church",
+    ],
+    "yiwu": [
+        "Yiwu Museum",
+        "Yiwu Stadium",
+        "Yiwu Mosque",
+        "Yiwu Catholic Church",
+        "Guyue Bridge",
+    ],
+    "zhaoqing": [
+        "Zhaoqing Yuejiang Bridge",
+        "Zhaoqing Museum",
+        "Zhaoqing Stadium",
+        "Zhaoqing Confucius Temple",
+        "Chongxi Pagoda",
+    ],
+    "zhanjiang": [
+        "Zhanjiang Bay Bridge",
+        "South China Sea Fleet Military History Museum",
+        "Zhanjiang Stadium",
+        "Zhanjiang Catholic Church",
+        "Zhanjiang Confucius Temple",
+    ],
+    "yancheng": [
+        "Yancheng Museum",
+        "Yancheng Stadium",
+        "Yancheng Confucius Temple",
+        "Yancheng Mosque",
+        "Yancheng Christian Church",
+    ],
+    "yunfu": [
+        "Yunfu Museum",
+        "Yunfu Stadium",
+        "Yunfu Confucius Temple",
+        "Yunfu Mosque",
+        "Yunfu Church",
+    ],
+    "qingyuan": [
+        "Feilai Temple (Qingyuan)",
+        "Qingyuan City Wall",
+        "Qingyuan Museum",
+        "Qingyuan Stadium",
+        "Qingyuan Mosque",
+    ],
+    "mianyang": [
+        "Yuquan Temple",
+        "Beichuan Earthquake Museum",
+        "Mianyang Museum",
+        "Mianyang Stadium",
+        "Mianyang Mosque",
+    ],
+    "jinhua": [
+        "Bayong Tower",
+        "Jinhua Museum",
+        "Jinhua Stadium",
+        "Jinhua Confucius Temple",
+        "Taiping Tianguo Palace",
+    ],
+    "changshu": [
+        "Xingfu Temple (Changshu)",
+        "Changshu Museum",
+        "Changshu Christian Church",
+        "Tomb of Yanzi",
+        "Changshu Stadium",
+    ],
+    "cixi": [
+        "Cixi Museum",
+        "Tongji Bridge",
+        "Ningbo Cixi Stadium",
+        "Cixi Temple",
+        "Cixi Catholic Church",
+    ],
+    "chengtangcun": [
+        "Tengzhou Museum",
+        "Tengzhou Olympic Center Stadium",
+        "Tengzhou Pagoda",
+        "Tengzhou Confucius Temple",
+        "Tengzhou Church",
+    ],
+    "taian": [
+        "Dai Temple",
+        "Taishan Red Gate Temple",
+        "Taian Museum",
+        "Taian Stadium",
+        "Taishan Azure Clouds Temple",
+    ],
+    "quanzhou": [
+        "Kaiyuan Temple Quanzhou",
+        "Qingjing Mosque",
+        "Luoyang Bridge",
+        "Quanzhou Museum",
+        "Quanzhou Stadium",
+    ],
+    "chaozhou": [
+        "Guangji Bridge",
+        "Kaiyuan Temple Chaozhou",
+        "Chaozhou Museum",
+        "Chaozhou Stadium",
+        "Chaozhou Paifang Gate",
+    ],
+    "handan": [
+        "Congtai Terrace",
+        "Xiangtangshan Caves",
+        "Handan Museum",
+        "Handan Stadium",
+        "Handan Confucius Temple",
+    ],
+    "daqing": [
+        "Iron Man Wang Jinxi Memorial",
+        "Daqing Museum",
+        "Daqing Olympic Stadium",
+        "Daqing Oil Field Monument",
+        "Daqing Radio Tv Tower",
+    ],
+    "baoji": [
+        "Famen Temple",
+        "Baoji Bronze Ware Museum",
+        "Baoji Stadium",
+        "Baoji Confucius Temple",
+        "Jintai Temple",
+    ],
+    "putian": [
+        "Meizhou Mazu Temple",
+        "Putian Museum",
+        "Putian Sports Center Stadium",
+        "Guanghua Temple",
+        "Putian Bell Tower",
+    ],
+    "jinzhou": [
+        "Guangji Temple Pagoda Jinzhou",
+        "Jinzhou Museum",
+        "Jinzhou Stadium",
+        "Fengguo Temple",
+        "Jinzhou Confucius Temple",
+    ],
+    "liuzhou": [
+        "Liuzhou Museum",
+        "Yufeng Mountain Temple",
+        "Liuzhou Sports Center Stadium",
+        "Liuzhou Confucius Temple",
+        "Xilai Temple",
+    ],
+    "nanyang": [
+        "Nanyang Wuhou Temple",
+        "Nanyang Museum",
+        "Nanyang Stadium",
+        "Nanyang Confucius Temple",
+        "Nanyang Tower",
+    ],
+    "jilin": [
+        "Jilin Confucius Temple",
+        "Beishan Temple",
+        "Jilin Museum",
+        "Jilin Stadium",
+        "Jilin Catholic Church",
+    ],
+    "jiangmen": [
+        "Kaiping Diaolou",
+        "Chikan Ancient Town",
+        "Jiangmen Museum",
+        "Jiangmen Sports Center Stadium",
+        "Cha'an Temple",
+    ],
+    "nanchong": [
+        "Langzhong Ancient City",
+        "Nanchong Museum",
+        "Nanchong Sports Center Stadium",
+        "Nanchong Confucius Temple",
+        "White Pagoda Nanchong",
     ],
     "tangerang": [
         "Benteng Heritage Museum",

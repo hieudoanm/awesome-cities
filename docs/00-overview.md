@@ -15,8 +15,8 @@ artifacts. What the user sees is exactly what was authored, pixel for pixel.
 ## Scope
 
 - Native macOS menu-bar (`NSStatusItem`) app written in Swift/AppKit
-- A bundled collection of 180×60 pixel-art city skylines — 1,024 cities across
-  195 countries in `packages/assets/arts/cities/`
+- A bundled collection of 180×60 pixel-art city skylines — 512 cities across 195
+  countries in `packages/assets/arts/cities/`
 - A generator pipeline (stdlib-only Python) that authors new scenes
   deterministically — no image editor, no external art dependencies
 - Fully offline: no network access, no telemetry, no accounts

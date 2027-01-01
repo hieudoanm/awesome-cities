@@ -154,17 +154,19 @@ def main():
             added += 1
         if added:
             gained += 1
-            print(f"  {city['id']}: +{added} ({'; '.join(l for l in labels[:3])})", flush=True)
+            print(f"  {city['id']}: +{added} ({'; '.join(labels[:3])})", flush=True)
         by_city[city["id"]] = existing
         write_all(cities, by_city)
         if index % 20 == 0:
             print(f"  {index}/{len(needy)} cities queried", flush=True)
         time.sleep(0.8)  # WDQS fair-use pacing
 
+
     write_all(cities, by_city)
     full = sum(1 for c in cities if len(by_city.get(c["id"], [])) >= TARGET)
+    total = sum(len(by_city.get(c["id"], [])) for c in cities)
     print(
-        f"landmarks.csv topped up: {len(out)} rows — {full} full, "
+        f"landmarks.csv topped up: {total} rows — {full} full, "
         f"{len(cities) - full} partial; {gained} cities gained wikidata entries"
     )
 
