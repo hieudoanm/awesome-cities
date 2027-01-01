@@ -669,10 +669,26 @@ def windows(c, x0, y0, x1, y1, step=4, color=GLASS_LIGHT):
 
 
 def feature_towers(c, x, base, rng):
-    for dx, w, h in [(-14, 9, 26), (-3, 10, 35), (10, 8, 22)]:
+    for index, (dx, w, h) in enumerate([(-14, 9, 26), (-3, 10, 35), (10, 8, 22)]):
         c.fill_rect(x + dx, base - h, x + dx + w, base, GLASS_DARK)
         c.fill_rect(x + dx + 1, base - h + 1, x + dx + w - 1, base, GLASS)
+        # spandrel banding every few storeys gives the curtain wall its rhythm
+        for band in range(base - h + 5, base - 2, 7):
+            c.line(x + dx + 1, band, x + dx + w - 1, band, GLASS_DARK)
         windows(c, x + dx + 2, base - h + 4, x + dx + w - 2, base - 3, 4)
+        crown_x = x + dx + w // 2
+        if index == 0:
+            c.line(crown_x, base - h, crown_x, base - h - 4, CONCRETE_DARK)
+            c.set(crown_x, base - h - 5, RED)
+        elif index == 1:
+            c.fill_rect(x + dx + 2, base - h - 2, x + dx + w - 2, base - h, GLASS_DARK)
+            c.line(crown_x, base - h - 2, crown_x, base - h - 6, CONCRETE_DARK)
+            c.set(crown_x, base - h - 7, RED)
+        else:
+            c.fill_poly(
+                [(x + dx + 1, base - h), (crown_x, base - h - 4), (x + dx + w - 1, base - h)],
+                GLASS_DARK,
+            )
 
 
 def feature_skyscraper(c, x, base, rng):
@@ -808,15 +824,32 @@ def feature_cathedral(c, x, base, rng):
             [(tx - 1, base - 24), (tx + 2, base - 34), (tx + 5, base - 24)], ROOF
         )
     c.circle(x, base - 11, 3, GOLD)
+    # rose-window tracery: spokes over the gold disc
+    c.line(x - 2, base - 11, x + 2, base - 11, INK)
+    c.line(x, base - 13, x, base - 9, INK)
+    for wx in (x - 6, x + 6):
+        c.line(wx, base - 3, wx, base - 7, INK)
+        c.set(wx, base - 8, INK)
     windows(c, x - 6, base - 9, x + 6, base - 4, 5, WHITE)
 
 
 def feature_church(c, x, base, rng):
     c.fill_rect(x - 8, base - 13, x + 8, base, STONE)
     c.fill_poly([(x - 9, base - 13), (x, base - 20), (x + 9, base - 13)], ROOF)
+    # lancet doorway and windows — tall pointed openings read as ecclesiastic
+    # even at four pixels
+    c.line(x, base, x, base - 5, INK)
+    c.set(x - 1, base - 5, INK)
+    c.set(x + 1, base - 5, INK)
+    c.set(x, base - 6, INK)
+    for wx in (x - 5, x + 5):
+        c.line(wx, base - 4, wx, base - 8, INK)
+        c.set(wx, base - 9, INK)
     c.fill_rect(x - 2, base - 25, x + 2, base - 13, STONE)
+    c.line(x, base - 16, x, base - 21, INK)
     c.fill_poly([(x - 3, base - 25), (x, base - 36), (x + 3, base - 25)], ROOF)
     c.line(x, base - 36, x, base - 39, GOLD)
+    c.line(x - 1, base - 38, x + 1, base - 38, GOLD)
 
 
 def feature_modern_church(c, x, base, rng):
@@ -857,13 +890,30 @@ def feature_basilica(c, x, base, rng):
 
 
 def feature_mosque(c, x, base, rng):
-    c.fill_rect(x - 12, base - 10, x + 12, base, rgb(212, 199, 163))
+    wall = rgb(212, 199, 163)
+    c.fill_rect(x - 12, base - 10, x + 12, base, wall)
+    # arched doorway and flanking arched windows — the openings that make a
+    # prayer hall read as a mosque rather than a warehouse with a dome
+    c.line(x - 2, base, x - 2, base - 5, INK)
+    c.line(x + 2, base, x + 2, base - 5, INK)
+    c.line(x - 2, base - 5, x, base - 7, INK)
+    c.line(x + 2, base - 5, x, base - 7, INK)
+    for wx in (x - 8, x + 8):
+        c.line(wx, base - 3, wx, base - 6, INK)
+        c.set(wx, base - 7, INK)
+    # drum band, then the dome with its finial
+    c.fill_rect(x - 7, base - 12, x + 7, base - 10, shade(wall, 0.82))
     c.fill_ellipse(x, base - 12, 9, 7, rgb(91, 143, 151))
     c.line(x, base - 19, x, base - 23, GOLD)
+    c.set(x, base - 24, GOLD)
+    c.set(x - 1, base - 23, GOLD)
+    c.set(x + 1, base - 23, GOLD)
     for tx in [x - 16, x + 16]:
-        c.line(tx, base, tx, base - 25, rgb(212, 199, 163))
+        c.line(tx, base, tx, base - 25, wall)
         c.line(tx - 1, base - 17, tx + 1, base - 17, STONE_DARK)
+        c.line(tx - 1, base - 21, tx + 1, base - 21, STONE_DARK)
         c.fill_poly([(tx - 2, base - 25), (tx, base - 30), (tx + 2, base - 25)], ROOF)
+        c.set(tx, base - 31, GOLD)
 
 
 def feature_minaret(c, x, base, rng):
@@ -908,11 +958,23 @@ def feature_castle(c, x, base, rng):
 
 
 def feature_fort(c, x, base, rng):
-    c.fill_rect(x - 17, base - 10, x + 17, base, rgb(154, 119, 83))
-    c.fill_rect(x - 19, base - 14, x - 12, base, rgb(154, 119, 83))
-    c.fill_rect(x + 12, base - 14, x + 19, base, rgb(154, 119, 83))
+    wall = rgb(154, 119, 83)
+    c.fill_rect(x - 17, base - 10, x + 17, base, wall)
+    c.fill_rect(x - 19, base - 14, x - 12, base, wall)
+    c.fill_rect(x + 12, base - 14, x + 19, base, wall)
     for dx in range(-16, 17, 6):
-        c.fill_rect(x + dx, base - 13, x + dx + 3, base - 10, rgb(154, 119, 83))
+        c.fill_rect(x + dx, base - 13, x + dx + 3, base - 10, wall)
+    for tx in (x - 19, x + 12):
+        for dx in range(0, 7, 3):
+            c.fill_rect(tx + dx, base - 16, tx + dx + 1, base - 14, wall)
+    for sx in range(x - 14, x + 15, 5):
+        c.set(sx, base - 7, shade(wall, 0.55))
+        c.set(sx, base - 6, shade(wall, 0.55))
+    c.line(x - 1, base, x - 1, base - 4, shade(wall, 0.5))
+    c.line(x + 1, base, x + 1, base - 4, shade(wall, 0.5))
+    c.line(x - 1, base - 4, x + 1, base - 4, shade(wall, 0.5))
+    c.fill_rect(x + 16, base - 9, x + 17, base, shade(wall, 0.78))
+    c.fill_rect(x + 18, base - 13, x + 19, base, shade(wall, 0.78))
 
 
 def feature_palace(c, x, base, rng):
@@ -976,8 +1038,13 @@ def feature_obelisk(c, x, base, rng):
 def feature_monument(c, x, base, rng):
     c.fill_rect(x - 5, base - 3, x + 5, base, STONE_DARK)
     c.fill_rect(x - 3, base - 7, x + 3, base - 3, STONE)
-    c.fill_rect(x - 1, base - 25, x + 1, base - 7, CONCRETE)
+    c.line(x - 3, base - 6, x + 3, base - 6, INK)
+    # tapered column — wider at the foot like a real commemorative pillar
+    c.fill_rect(x - 2, base - 10, x + 2, base - 7, CONCRETE)
+    c.fill_rect(x - 1, base - 25, x + 1, base - 10, shade(CONCRETE, 1.0))
+    c.line(x - 1, base - 24, x + 1, base - 24, CONCRETE_DARK)
     c.fill_circle(x, base - 28, 3, GOLD)
+    c.set(x, base - 31, GOLD)
 
 
 def feature_statue(c, x, base, rng):
