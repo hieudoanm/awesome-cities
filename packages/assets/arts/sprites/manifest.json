@@ -11601,28 +11601,28 @@
           "luxembourg": {
             "adolphe-bridge": {
               "file": "landmarks/europe/western-europe/luxembourg/luxembourg/adolphe-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 30,
+              "height": 8
             },
             "grand-ducal-palace-luxembourg": {
               "file": "landmarks/europe/western-europe/luxembourg/luxembourg/grand-ducal-palace-luxembourg.png",
-              "width": 41,
-              "height": 28
+              "width": 23,
+              "height": 22
             },
             "mudam": {
               "file": "landmarks/europe/western-europe/luxembourg/luxembourg/mudam.png",
-              "width": 27,
+              "width": 29,
               "height": 15
             },
             "notre-dame-cathedral-luxembourg": {
               "file": "landmarks/europe/western-europe/luxembourg/luxembourg/notre-dame-cathedral-luxembourg.png",
-              "width": 25,
-              "height": 34
+              "width": 17,
+              "height": 32
             },
             "stade-de-luxembourg": {
               "file": "landmarks/europe/western-europe/luxembourg/luxembourg/stade-de-luxembourg.png",
               "width": 29,
-              "height": 16
+              "height": 12
             }
           }
         },
