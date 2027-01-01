@@ -8572,28 +8572,28 @@
           "thane": {
             "kopineshwar-temple": {
               "file": "landmarks/asia/southern-asia/india/thane/kopineshwar-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "st-john-the-baptist-church-thane": {
-              "file": "landmarks/asia/southern-asia/india/thane/st-john-the-baptist-church-thane.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 35
             },
             "thane-ghantali-temple": {
               "file": "landmarks/asia/southern-asia/india/thane/thane-ghantali-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 21,
+              "height": 25
+            },
+            "st-john-the-baptist-church-thane": {
+              "file": "landmarks/asia/southern-asia/india/thane/st-john-the-baptist-church-thane.png",
+              "width": 25,
+              "height": 34
             },
             "thane-municipal-stadium": {
               "file": "landmarks/asia/southern-asia/india/thane/thane-municipal-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 18
             },
             "thane-museum": {
               "file": "landmarks/asia/southern-asia/india/thane/thane-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 18
             }
           },
           "tirunelveli": {
