@@ -10677,28 +10677,28 @@
           "helsinki": {
             "helsinki-cathedral": {
               "file": "landmarks/europe/northern-europe/finland/helsinki/helsinki-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 24,
+              "height": 25
             },
             "helsinki-olympic-stadium": {
               "file": "landmarks/europe/northern-europe/finland/helsinki/helsinki-olympic-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 30,
+              "height": 31
             },
             "sibelius-monument": {
               "file": "landmarks/europe/northern-europe/finland/helsinki/sibelius-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 21,
+              "height": 23
             },
             "temppeliaukio-church": {
               "file": "landmarks/europe/northern-europe/finland/helsinki/temppeliaukio-church.png",
-              "width": 19,
-              "height": 40
+              "width": 27,
+              "height": 11
             },
             "uspenski-cathedral": {
               "file": "landmarks/europe/northern-europe/finland/helsinki/uspenski-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 23
             }
           }
         },
