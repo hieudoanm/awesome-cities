@@ -10880,28 +10880,28 @@
           "london": {
             "big-ben": {
               "file": "landmarks/europe/northern-europe/united-kingdom/london/big-ben.png",
-              "width": 13,
-              "height": 44
+              "width": 9,
+              "height": 48
             },
             "emirates-stadium": {
               "file": "landmarks/europe/northern-europe/united-kingdom/london/emirates-stadium.png",
-              "width": 44,
-              "height": 27
+              "width": 31,
+              "height": 11
             },
             "tower-bridge": {
               "file": "landmarks/europe/northern-europe/united-kingdom/london/tower-bridge.png",
               "width": 41,
-              "height": 32
+              "height": 28
             },
             "wembley-stadium": {
               "file": "landmarks/europe/northern-europe/united-kingdom/london/wembley-stadium.png",
-              "width": 47,
-              "height": 38
+              "width": 32,
+              "height": 29
             },
             "westminster-abbey": {
               "file": "landmarks/europe/northern-europe/united-kingdom/london/westminster-abbey.png",
-              "width": 19,
-              "height": 40
+              "width": 23,
+              "height": 20
             }
           }
         }
@@ -14556,11 +14556,6 @@
       "file": "props/vehicles.png",
       "width": 510,
       "height": 112
-    },
-    "landmarks": {
-      "file": "landmarks/landmarks.png",
-      "width": 1254,
-      "height": 22690
     }
   },
   "counts": {
