@@ -2,8 +2,8 @@
 
 import { PiMoon, PiSun } from 'react-icons/pi';
 
-const LIGHT = 'open-pad-light';
-const DARK = 'open-pad-dark';
+const LIGHT = 'awesome-cities-light';
+const DARK = 'awesome-cities-dark';
 
 // Stateless: both icons are always rendered and CSS keyed off html[data-theme]
 // decides which is visible, so there is no hydration mismatch and no effect.

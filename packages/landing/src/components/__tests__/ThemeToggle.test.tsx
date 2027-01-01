@@ -9,17 +9,17 @@ describe('ThemeToggle', () => {
   });
 
   it('switches from dark to light and persists the choice', () => {
-    document.documentElement.dataset.theme = 'open-pad-dark';
+    document.documentElement.dataset.theme = 'awesome-cities-dark';
     render(<ThemeToggle />);
     fireEvent.click(screen.getByRole('button', { name: /toggle theme/i }));
-    expect(document.documentElement.dataset.theme).toBe('open-pad-light');
-    expect(localStorage.getItem('theme')).toBe('open-pad-light');
+    expect(document.documentElement.dataset.theme).toBe('awesome-cities-light');
+    expect(localStorage.getItem('theme')).toBe('awesome-cities-light');
   });
 
   it('switches back to dark', () => {
-    document.documentElement.dataset.theme = 'open-pad-light';
+    document.documentElement.dataset.theme = 'awesome-cities-light';
     render(<ThemeToggle />);
     fireEvent.click(screen.getByRole('button', { name: /toggle theme/i }));
-    expect(document.documentElement.dataset.theme).toBe('open-pad-dark');
+    expect(document.documentElement.dataset.theme).toBe('awesome-cities-dark');
   });
 });

@@ -18,9 +18,9 @@ const CITIES: Array<{ name: string; path: string; note: string }> = [
     note: 'statue of liberty · empire state',
   },
   {
-    name: 'san francisco',
-    path: 'north-america/northern-america/united-states/san-francisco',
-    note: 'golden gate · transamerica',
+    name: 'chicago',
+    path: 'north-america/northern-america/united-states/chicago',
+    note: 'willis tower · skyline corkscrews',
   },
   {
     name: 'ho chi minh city',
@@ -33,9 +33,9 @@ const CITIES: Array<{ name: string; path: string; note: string }> = [
     note: 'temple of literature · mausoleum',
   },
   {
-    name: 'liverpool',
-    path: 'europe/northern-europe/united-kingdom/liverpool',
-    note: 'anfield floodlights · cathedral',
+    name: 'toronto',
+    path: 'north-america/northern-america/canada/toronto',
+    note: 'cn tower · rom crystal',
   },
   {
     name: 'paris',
@@ -77,7 +77,7 @@ export const CityGallery = () => (
           the corpus, live
         </span>
         <h2 className="m-0 text-3xl font-bold tracking-tight md:text-4xl">
-          1,024 city skylines — these stream from the repo itself
+          512 city skylines — these stream from the repo itself
         </h2>
         <p className="text-base-content/60 mx-auto mt-4 max-w-2xl">
           Every card below loads its scene straight from{' '}
