@@ -10023,7 +10023,10 @@ def draw_casa_rosada(c, x, base):
         )
     # central tower-like section rising over the entrance
     c.fill_rect(x - 3, base - 12, x + 3, base - 9, pink)
-    c.fill_poly([(x - 4, base - 12), (x, base - 15), (x + 4, base - 12)], rgb(104, 108, 120))
+    c.fill_poly(
+        [(x - 4, base - 12), (x, base - 15), (x + 4, base - 12)],
+        rgb(104, 108, 120),
+    )
     # the tall central arch — the loggia the whole facade is built around
     c.fill_rect(x - 1, base - 5, x + 1, base, rgb(96, 52, 56))
     c.set(x - 1, base - 6, rgb(96, 52, 56))
@@ -10060,7 +10063,8 @@ def draw_teatro_colon(c, x, base):
     c.line(x - 13, base - 10, x + 13, base - 10, dark)
     # the great hipped roof mass of the auditorium + taller stage house
     c.fill_poly(
-        [(x - 12, base - 10), (x - 9, base - 13), (x + 9, base - 13), (x + 12, base - 10)],
+        [(x - 12, base - 10), (x - 9, base - 13),
+         (x + 9, base - 13), (x + 12, base - 10)],
         slate,
     )
     c.fill_rect(x + 4, base - 16, x + 11, base - 13, rgb(100, 94, 84))
@@ -10090,7 +10094,8 @@ def draw_la_bombonera(c, x, base):
     for i in range(4):
         step_x = x - 2 + i * 4
         step_h = 13 - i * 3
-        c.fill_rect(step_x, base - step_h, step_x + 3, base, blue if i % 2 == 0 else rgb(48, 74, 156))
+        shade_i = blue if i % 2 == 0 else rgb(48, 74, 156)
+        c.fill_rect(step_x, base - step_h, step_x + 3, base, shade_i)
         c.line(step_x, base - step_h, step_x + 3, base - step_h, yellow)
 
 
