@@ -2667,28 +2667,28 @@
           "tashkent": {
             "amir-timur-monument": {
               "file": "landmarks/asia/central-asia/uzbekistan/tashkent/amir-timur-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 19,
+              "height": 26
             },
             "bunyodkor-stadium": {
               "file": "landmarks/asia/central-asia/uzbekistan/tashkent/bunyodkor-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 13
             },
             "hazrati-imam-mosque": {
               "file": "landmarks/asia/central-asia/uzbekistan/tashkent/hazrati-imam-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 36
             },
             "minor-mosque-tashkent": {
               "file": "landmarks/asia/central-asia/uzbekistan/tashkent/minor-mosque-tashkent.png",
-              "width": 37,
-              "height": 32
+              "width": 31,
+              "height": 31
             },
             "tashkent-tv-tower": {
               "file": "landmarks/asia/central-asia/uzbekistan/tashkent/tashkent-tv-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 23,
+              "height": 56
             }
           }
         }
