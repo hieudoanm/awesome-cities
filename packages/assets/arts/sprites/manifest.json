@@ -7787,30 +7787,30 @@
             }
           },
           "ahmedabad": {
+            "adalaj-stepwell-steps": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/adalaj-stepwell-steps.png",
+              "width": 35,
+              "height": 23
+            },
             "jama-masjid-ahmedabad": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/jama-masjid-ahmedabad.png",
-              "width": 37,
+              "width": 35,
               "height": 32
             },
             "narendra-modi-stadium": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/narendra-modi-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 14
             },
             "sabarmati-ashram-memorial": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/sabarmati-ashram-memorial.png",
-              "width": 11,
-              "height": 32
-            },
-            "sidi-bashir-mosque": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-bashir-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 31,
+              "height": 16
             },
             "sidi-saiyyed-mosque": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-saiyyed-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 29,
+              "height": 22
             }
           },
           "bengaluru": {
@@ -7978,28 +7978,28 @@
           "hyderabad": {
             "charminar": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/charminar.png",
-              "width": 37,
-              "height": 32
+              "width": 27,
+              "height": 42
             },
             "falaknuma-palace": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/falaknuma-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 33,
+              "height": 31
             },
             "golconda-fort": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/golconda-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 33,
+              "height": 30
             },
             "mecca-masjid": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/mecca-masjid.png",
               "width": 37,
-              "height": 32
+              "height": 35
             },
             "rajiv-gandhi-stadium-hyderabad": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/rajiv-gandhi-stadium-hyderabad.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 23
             }
           },
           "indore": {
@@ -9153,28 +9153,28 @@
           "yerevan": {
             "blue-mosque-yerevan": {
               "file": "landmarks/asia/western-asia/armenia/yerevan/blue-mosque-yerevan.png",
-              "width": 37,
-              "height": 32
+              "width": 20,
+              "height": 15
             },
             "cascade-steps-yerevan": {
               "file": "landmarks/asia/western-asia/armenia/yerevan/cascade-steps-yerevan.png",
-              "width": 37,
-              "height": 28
+              "width": 21,
+              "height": 14
             },
             "mother-armenia-statue": {
               "file": "landmarks/asia/western-asia/armenia/yerevan/mother-armenia-statue.png",
-              "width": 14,
-              "height": 22
+              "width": 11,
+              "height": 18
             },
             "vazgen-sargsyan-stadium": {
               "file": "landmarks/asia/western-asia/armenia/yerevan/vazgen-sargsyan-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "yerevan-opera-theatre": {
               "file": "landmarks/asia/western-asia/armenia/yerevan/yerevan-opera-theatre.png",
-              "width": 39,
-              "height": 23
+              "width": 19,
+              "height": 9
             }
           }
         },
@@ -9182,28 +9182,28 @@
           "baku": {
             "baku-crystal-hall": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/baku-crystal-hall.png",
-              "width": 29,
-              "height": 16
+              "width": 21,
+              "height": 10
             },
             "baku-olympic-stadium": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/baku-olympic-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "flame-towers": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/flame-towers.png",
-              "width": 33,
-              "height": 43
+              "width": 21,
+              "height": 21
             },
             "heydar-mosque": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/heydar-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 25,
+              "height": 23
             },
             "maiden-tower-baku": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/maiden-tower-baku.png",
-              "width": 15,
-              "height": 35
+              "width": 10,
+              "height": 17
             }
           }
         },
@@ -9240,28 +9240,28 @@
           "nicosia": {
             "gsp-stadium": {
               "file": "landmarks/asia/western-asia/cyprus/nicosia/gsp-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "kyrenia-gate": {
               "file": "landmarks/asia/western-asia/cyprus/nicosia/kyrenia-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 13,
+              "height": 8
             },
             "nicosia-cathedral": {
               "file": "landmarks/asia/western-asia/cyprus/nicosia/nicosia-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 15,
+              "height": 14
             },
             "selimiye-mosque-nicosia": {
               "file": "landmarks/asia/western-asia/cyprus/nicosia/selimiye-mosque-nicosia.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 20
             },
             "shacolas-tower": {
               "file": "landmarks/asia/western-asia/cyprus/nicosia/shacolas-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 7,
+              "height": 21
             }
           }
         },
@@ -9269,28 +9269,28 @@
           "tbilisi": {
             "boris-paichadze-stadium": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/boris-paichadze-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "metekhi-church": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/metekhi-church.png",
-              "width": 19,
-              "height": 40
+              "width": 13,
+              "height": 15
             },
             "mother-of-georgia-statue": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/mother-of-georgia-statue.png",
-              "width": 14,
-              "height": 22
+              "width": 11,
+              "height": 17
             },
             "narikala-fortress": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/narikala-fortress.png",
-              "width": 39,
-              "height": 17
+              "width": 22,
+              "height": 12
             },
             "sameba-cathedral": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/sameba-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 16
             }
           }
         },
@@ -9298,28 +9298,28 @@
           "al-mawsil-al-jadidah": {
             "mosul-church": {
               "file": "landmarks/asia/western-asia/iraq/al-mawsil-al-jadidah/mosul-church.png",
-              "width": 19,
-              "height": 40
+              "width": 14,
+              "height": 13
             },
             "mosul-grand-mosque": {
               "file": "landmarks/asia/western-asia/iraq/al-mawsil-al-jadidah/mosul-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 16
             },
             "mosul-museum": {
               "file": "landmarks/asia/western-asia/iraq/al-mawsil-al-jadidah/mosul-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 7
             },
             "mosul-old-city-wall": {
               "file": "landmarks/asia/western-asia/iraq/al-mawsil-al-jadidah/mosul-old-city-wall.png",
-              "width": 39,
-              "height": 17
+              "width": 15,
+              "height": 10
             },
             "mosul-stadium": {
               "file": "landmarks/asia/western-asia/iraq/al-mawsil-al-jadidah/mosul-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             }
           },
           "baghdad": {
@@ -9352,55 +9352,55 @@
           "basra": {
             "basra-grand-mosque": {
               "file": "landmarks/asia/western-asia/iraq/basra/basra-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 20
             },
             "basra-international-stadium": {
               "file": "landmarks/asia/western-asia/iraq/basra/basra-international-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "basra-museum": {
               "file": "landmarks/asia/western-asia/iraq/basra/basra-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 9
             },
             "sayyid-ali-mosque": {
               "file": "landmarks/asia/western-asia/iraq/basra/sayyid-ali-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 17,
+              "height": 15
             },
             "shatt-al-arab-bridge": {
               "file": "landmarks/asia/western-asia/iraq/basra/shatt-al-arab-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 25,
+              "height": 6
             }
           },
           "basrah": {
             "basra-grand-mosque": {
               "file": "landmarks/asia/western-asia/iraq/basrah/basra-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 20
             },
             "basra-international-stadium": {
               "file": "landmarks/asia/western-asia/iraq/basrah/basra-international-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "basra-museum": {
               "file": "landmarks/asia/western-asia/iraq/basrah/basra-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 9
             },
             "sayyid-ali-mosque": {
               "file": "landmarks/asia/western-asia/iraq/basrah/sayyid-ali-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 17,
+              "height": 15
             },
             "shatt-al-arab-bridge": {
               "file": "landmarks/asia/western-asia/iraq/basrah/shatt-al-arab-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 25,
+              "height": 6
             }
           },
           "erbil": {
