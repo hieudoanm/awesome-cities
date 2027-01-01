@@ -22,7 +22,7 @@ export const Hero = () => (
             Pixel-art skylines, living in your menu bar.
           </h1>
           <p className="text-base-content/60 mt-6 max-w-xl text-xl leading-8">
-            Open Pixel Bar puts a crisp pixel-art city skyline next to your
+            Awesome Cities puts a crisp pixel-art city skyline next to your
             clock — every world capital, rendered nearest-neighbor at exact
             pixels. Native, offline, no accounts. The artwork is the app.
           </p>

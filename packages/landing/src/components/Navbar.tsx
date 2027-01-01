@@ -9,7 +9,7 @@ export const Navbar = () => (
         <span className="bg-base-100 text-base-content border-base-300 rounded-field flex h-8 w-8 items-center justify-center border">
           <PiCity className="h-5 w-5" />
         </span>
-        Open Pixel Bar
+        Awesome Cities
       </a>
       <div className="ml-6 hidden items-center gap-1 md:flex">
         <a href="#features" className="btn btn-ghost btn-sm">

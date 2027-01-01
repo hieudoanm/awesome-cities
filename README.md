@@ -1,4 +1,4 @@
-# Open Pixel Bar
+# Awesome Cities
 
 A native macOS menu-bar app for pixel art — tiny animated pixel-art scenes
 living in your menu bar.

@@ -1,8 +1,8 @@
-# open-pixel-bar-landing
+# awesome-cities-landing
 
-The Open Pixel Bar landing page — Next.js static export, Tailwind CSS v4,
+The Awesome Cities landing page — Next.js static export, Tailwind CSS v4,
 DaisyUI 5. Deployed to GitHub Pages at
-<https://hieudoanm.github.io/open.pixel.bar/>.
+<https://hieudoanm.github.io/awesome-cities/>.
 
 ## Develop
 
@@ -21,9 +21,9 @@ pnpm lint && pnpm typecheck
 
 Single page, flat and monochrome: black/white neutrals with a single accent —
 blue in the light theme, red in the dark theme
-(`open-pixel-bar-light`/`open-pixel-bar-dark` in `src/app/globals.css`). Fully
+(`awesome-cities-light`/`awesome-cities-dark` in `src/app/globals.css`). Fully
 rounded buttons, no shadows, no outline buttons. Theme toggle persists to
 `localStorage` and is applied before first paint by an inline script.
 
-Downloads are served from GitHub Releases (`OpenPixelBar-macos.zip`) — the app is a zipped .app bundle;
+Downloads are served from GitHub Releases (`AwesomeCities-macos.zip`) — the app is a zipped .app bundle;
 nothing binary lives in this package.

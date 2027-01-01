@@ -1,6 +1,6 @@
 # scripts/
 
-Maintenance and release helpers for Open Pixel Bar.
+Maintenance and release helpers for Awesome Cities.
 
 | Script             | What it does                                                              |
 | ------------------ | ------------------------------------------------------------------------- |

@@ -1,6 +1,6 @@
 # docs/
 
-Open Pixel Bar documentation series. These documents are normative: when code
+Awesome Cities documentation series. These documents are normative: when code
 and docs disagree, resolve explicitly rather than silently choosing.
 
 | Doc                                                      | Covers                                                 |

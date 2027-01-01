@@ -13,7 +13,7 @@ export const Download = () => (
       <div className="mx-auto max-w-6xl px-5">
         <div className="mx-auto mb-10 max-w-2xl text-center">
           <h2 className="m-0 text-3xl font-bold tracking-tight text-balance md:text-4xl">
-            Download Open Pixel Bar
+            Download Awesome Cities
           </h2>
           <p className="text-base-content/60 mt-4 text-lg leading-8">
             macOS only — the menu bar is the platform. Early builds are
@@ -40,7 +40,7 @@ export const Download = () => (
               <PiInfo className="h-7 w-7" />
               <h3 className="m-0 text-xl font-semibold">Honest status</h3>
               <p className="text-base-content/60 m-0 text-sm">
-                Open Pixel Bar is early: the asset pipeline is done and tested,
+                Awesome Cities is early: the asset pipeline is done and tested,
                 the native shell is being built. Releases land on GitHub as they
                 ship — no waitlist, no newsletter.
               </p>

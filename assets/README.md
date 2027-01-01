@@ -1,6 +1,6 @@
 # assets/
 
-Canonical branding for Open Pixel Bar, plus the conversion pipeline.
+Canonical branding for Awesome Cities, plus the conversion pipeline.
 
 | Path             | What it is                                                                                                                               |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |

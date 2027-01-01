@@ -1,11 +1,11 @@
 # 06 — API Specification
 
-Open Pixel Bar exposes no network API. This document specifies the internal
+Awesome Cities exposes no network API. This document specifies the internal
 contracts that the shell, assets, and pipeline must honor.
 
 ## Generator contract
 
-`generate_capitals.py` and `draw_pixel_bar.py` must satisfy:
+`generate_capitals.py` and `draw_awesome_cities.py` must satisfy:
 
 1. **Determinism** — identical inputs produce byte-identical PNGs. Any random
    ness is seeded explicitly per scene, never from wall-clock or system entropy.

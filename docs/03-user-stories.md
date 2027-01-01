@@ -2,7 +2,7 @@
 
 ## US-1: first launch
 
-A user downloads `OpenPixelBar.app`, moves it to `/Applications`, and launches
+A user downloads `AwesomeCities.app`, moves it to `/Applications`, and launches
 it. A default skyline appears in the menu bar within a second. There is no
 onboarding, no account, no permission prompt.
 

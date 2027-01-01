@@ -2,7 +2,7 @@
  * E2E screenshot capture — renders the static export (out/) in headless
  * Chromium and saves PNGs into ../screenshots/.
  *
- * The production build lives under the `/open.pixel.bar` basePath, so this script
+ * The production build lives under the `/awesome-cities` basePath, so this script
  * serves `out/` with that prefix stripped — same URLs GitHub Pages uses.
  *
  * Usage: pnpm e2e:screenshots   (run `pnpm build` first if out/ is stale)
@@ -40,7 +40,7 @@ if (!chromium) {
 const ROOT = fileURLToPath(new URL('..', import.meta.url)); // packages/landing/
 const OUT_DIR = join(ROOT, 'out');
 const SHOTS_DIR = join(ROOT, 'screenshots');
-const BASE_PATH = '/open.pixel.bar';
+const BASE_PATH = '/awesome-cities';
 
 // The landing is a single long page: capture the hero viewport plus the
 // feature/how-it-works/download sections by anchor, and one full-page shot.

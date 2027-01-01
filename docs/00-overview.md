@@ -2,7 +2,7 @@
 
 ## Vision
 
-Open Pixel Bar puts pixel art in the macOS menu bar: a small city skyline —
+Awesome Cities puts pixel art in the macOS menu bar: a small city skyline —
 crisp, animated, unmistakably pixel-art — living next to the clock. Pick a city,
 and its skyline sits in the menu bar; click it, and a popover offers the rest of
 the collection.

@@ -1,7 +1,7 @@
 /* TEAM */
-Project: open.pixel.bar
-Site: https://hieudoanm.github.io/open.pixel.bar/
-Source: https://github.com/hieudoanm/open.pixel.bar
+Project: awesome-cities
+Site: https://hieudoanm.github.io/awesome-cities/
+Source: https://github.com/hieudoanm/awesome-cities
 
 /* SITE */
 Last update: 2026/12/31

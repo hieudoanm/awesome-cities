@@ -64,7 +64,7 @@ jobs:
 
       - name: Build landing (Next.js static export)
         working-directory: packages/landing
-        run: NEXT_PUBLIC_BASE_PATH=/open.pixel.bar pnpm build
+        run: NEXT_PUBLIC_BASE_PATH=/awesome-cities pnpm build
 
       - name: Delete stale Pages artifacts
         if: github.ref == 'refs/heads/master'

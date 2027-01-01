@@ -9,25 +9,25 @@ const JSON_LD = {
   '@graph': [
     {
       '@type': 'WebSite',
-      name: 'open.pixel.bar',
-      url: 'https://hieudoanm.github.io/open.pixel.bar/',
+      name: 'awesome-cities',
+      url: 'https://hieudoanm.github.io/awesome-cities/',
       description: DESCRIPTION,
     },
     {
       '@type': 'SoftwareApplication',
-      name: 'Open Pixel Bar',
+      name: 'Awesome Cities',
       applicationCategory: 'LifestyleApplication',
       operatingSystem: 'macOS',
       description: DESCRIPTION,
-      url: 'https://hieudoanm.github.io/open.pixel.bar/',
+      url: 'https://hieudoanm.github.io/awesome-cities/',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     },
   ],
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hieudoanm.github.io/open.pixel.bar/'),
-  title: 'Open Pixel Bar — pixel-art skylines in your menu bar',
+  metadataBase: new URL('https://hieudoanm.github.io/awesome-cities/'),
+  title: 'Awesome Cities — pixel-art skylines in your menu bar',
   description: DESCRIPTION,
   keywords: [
     'pixel-art',
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     'hieudoanm',
   ],
   openGraph: {
-    title: 'Open Pixel Bar — pixel-art skylines in your menu bar',
+    title: 'Awesome Cities — pixel-art skylines in your menu bar',
     description: DESCRIPTION,
-    url: 'https://hieudoanm.github.io/open.pixel.bar/',
+    url: 'https://hieudoanm.github.io/awesome-cities/',
     images: ['/og.png'],
   },
   twitter: { card: 'summary_large_image', images: ['/og.png'] },
@@ -55,9 +55,9 @@ const themeScript = `(() => {
   try {
     const stored = localStorage.getItem('theme');
     const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.dataset.theme = stored || (dark ? 'open-pixel-bar-dark' : 'open-pixel-bar-light');
+    document.documentElement.dataset.theme = stored || (dark ? 'awesome-cities-dark' : 'awesome-cities-light');
   } catch {
-    document.documentElement.dataset.theme = 'open-pixel-bar-light';
+    document.documentElement.dataset.theme = 'awesome-cities-light';
   }
 })();`;
 
@@ -67,7 +67,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" data-theme="open-pixel-bar-light">
+    <html lang="en" data-theme="awesome-cities-light">
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

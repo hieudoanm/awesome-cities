@@ -5,7 +5,7 @@
 Direct download — no App Store. `scripts/release.sh <version>`:
 
 1. builds the app in Release configuration via `xcodebuild`
-2. zips `OpenPixelBar.app` with `ditto --sequesterRsrc` (preserving the bundle
+2. zips `AwesomeCities.app` with `ditto --sequesterRsrc` (preserving the bundle
    exactly)
 3. publishes a GitHub release with the zip and its SHA-256
 
@@ -31,5 +31,5 @@ a CI step — the scripts are structured so the zip step doesn't change.
 
 `packages/landing` is a static GitHub Pages export (not yet scaffolded).
 Deployment follows the fleet pattern: `output: "export"`,
-`basePath: "/open.pixel.bar"`, deployed by a `ci-landing.yaml` workflow when the
+`basePath: "/awesome-cities"`, deployed by a `ci-landing.yaml` workflow when the
 landing exists.

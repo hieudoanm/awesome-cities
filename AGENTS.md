@@ -1,6 +1,6 @@
-# AGENTS.md — open.pixel.bar
+# AGENTS.md — awesome-cities
 
-Open Pixel Bar: a native macOS menu-bar app for pixel art.
+Awesome Cities: a native macOS menu-bar app for pixel art.
 
 ## Structure
 
@@ -20,7 +20,7 @@ scripts/install-local.sh   # build + install the macOS app via xcodebuild
 
 ## Conventions
 
-- pnpm workspace + Turborepo; packages scoped `@open.pixel.bar/*`.
+- pnpm workspace + Turborepo; packages scoped `@awesome-cities/*`.
 - The macOS app is native Swift/AppKit — do not replace it with a webview or
   Electron shell.
 - Pixel-art assets are source-of-truth in `packages/assets/arts`; keep them

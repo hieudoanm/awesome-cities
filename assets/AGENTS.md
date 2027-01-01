@@ -1,6 +1,6 @@
 # AGENTS.md — assets/
 
-Branding pipeline rules for Open Pixel Bar.
+Branding pipeline rules for Awesome Cities.
 
 ## Rules
 
@@ -16,7 +16,7 @@ Branding pipeline rules for Open Pixel Bar.
 - `og.svg` is a full 1280×640 layout (Arial fallback stack, grid pattern) — keep
   text within the documented header/main/footer bands when editing copy.
 - The macOS app icon
-  (`packages/apps/native/desktop/macos/Resources/OpenPixelBar.icns`) is
+  (`packages/apps/native/desktop/macos/Resources/AwesomeCities.icns`) is
   generated from `square.svg` via `iconutil`; regenerate it when the mark
   changes.
 

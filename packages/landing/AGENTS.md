@@ -1,8 +1,8 @@
 # AGENTS.md — packages/landing
 
 Next.js (App Router) static-export landing page + Tailwind CSS v4 + DaisyUI 5,
-deployed to GitHub Pages at `https://hieudoanm.github.io/open.pixel.bar/`
-(project site — `basePath: "/open.pixel.bar"` in production).
+deployed to GitHub Pages at `https://hieudoanm.github.io/awesome-cities/`
+(project site — `basePath: "/awesome-cities"` in production).
 
 ## Commands
 
@@ -26,9 +26,9 @@ pnpm e2e:screenshots     # capture screenshots/ from the built out/ export
   always rendered and CSS keyed off `html[data-theme]` picks the visible one, so
   there is no client state, no effect, no hydration mismatch.
 - `src/app/globals.css` — Tailwind v4 import + the custom DaisyUI
-  `open-pixel-bar-light`/`open-pixel-bar-dark` themes + smooth-scroll rules.
+  `awesome-cities-light`/`awesome-cities-dark` themes + smooth-scroll rules.
 - `e2e/screenshots.mjs` — playwright capture of `out/` into `screenshots/`
-  (strips the `/open.pixel.bar` basePath when serving locally).
+  (strips the `/awesome-cities` basePath when serving locally).
 - `public/` — branding synced from `assets/branding` (`logo.svg`, `og.png`, …).
 
 ## Conventions
@@ -43,11 +43,11 @@ pnpm e2e:screenshots     # capture screenshots/ from the built out/ export
   Buttons and fields are fully rounded (`--radius-field: 100rem`). Never use
   `btn-outline` — `btn-primary` for the main action, `btn-neutral` or
   `btn-ghost` for secondary.
-- Themes are `open-pixel-bar-light` (default) and `open-pixel-bar-dark`; the
+- Themes are `awesome-cities-light` (default) and `awesome-cities-dark`; the
   toggle persists the choice in `localStorage` under `theme`, and the inline
   script in `layout.tsx` applies it before first paint.
 - Download links point at GitHub release assets
-  (`releases/latest/download/OpenPixelBar-macos.zip`) — never commit binaries
+  (`releases/latest/download/AwesomeCities-macos.zip`) — never commit binaries
   into `public/`.
 - Icons: `react-icons/pi` (Phosphor) only.
 - Formatting: prettier + prettier-plugin-tailwindcss (`.prettierrc.json`); run

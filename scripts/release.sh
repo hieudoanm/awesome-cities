@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Package and publish a GitHub release of Open Pixel Bar.
+# Package and publish a GitHub release of Awesome Cities.
 #
 # Usage: scripts/release.sh <version>   e.g. scripts/release.sh 0.1.0
 set -euo pipefail
@@ -15,14 +15,14 @@ scripts/install-local.sh >/dev/null 2>&1 || {
   exit 1
 }
 
-app="build/DerivedData/Build/Products/Release/OpenPixelBar.app"
-zip="build/OpenPixelBar-$tag-macos.zip"
+app="build/DerivedData/Build/Products/Release/AwesomeCities.app"
+zip="build/AwesomeCities-$tag-macos.zip"
 mkdir -p build
 ditto -c -k --sequesterRsrc --keepParent "$app" "$zip"
 shasum -a 256 "$zip" >"$zip.sha256"
 
 echo "==> publishing $tag"
 gh release create "$tag" "$zip" "$zip.sha256" \
-  --title "Open Pixel Bar $tag" \
+  --title "Awesome Cities $tag" \
   --generate-notes
 echo "Released $tag"

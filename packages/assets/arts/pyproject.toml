@@ -1,7 +1,7 @@
 [project]
-name = "open-pixel-arts"
+name = "awesome-cities-arts"
 version = "0.0.1"
-description = "Deterministic pixel-art city skyline generator for Open Pixel Bar"
+description = "Deterministic pixel-art city skyline generator for Awesome Cities"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []

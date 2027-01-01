@@ -14,7 +14,7 @@
 │   cities/*.png  →  asset catalog            │
 ├─────────────────────────────────────────────┤
 │ packages/assets/arts (build-time only)      │
-│   draw_pixel_bar.py / generate_capitals.py  │
+│   draw_awesome_cities.py / generate_capitals.py  │
 └─────────────────────────────────────────────┘
 ```
 

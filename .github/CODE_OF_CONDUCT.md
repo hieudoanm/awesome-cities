@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement via the
-[issue tracker](https://github.com/hieudoanm/open.pixel.bar/issues) or by
+[issue tracker](https://github.com/hieudoanm/awesome-cities/issues) or by
 contacting the maintainer directly. All complaints will be reviewed and
 investigated promptly and fairly.
 

@@ -1,11 +1,11 @@
-# Contributing to Open Pixel Bar
+# Contributing to Awesome Cities
 
-Thanks for contributing to Open Pixel Bar — trackpad edges as volume and
+Thanks for contributing to Awesome Cities — trackpad edges as volume and
 brightness dials.
 
 ## Product boundary
 
-Open Pixel Bar is local-only and passive: it reads raw trackpad contacts and
+Awesome Cities is local-only and passive: it reads raw trackpad contacts and
 writes volume/brightness settings — nothing else. It must never intercept
 keystrokes, observe screen contents, hijack normal cursor movement, or phone
 home. Do not add telemetry, accounts, or network calls without an explicit
@@ -24,8 +24,8 @@ design discussion.
 ## Setup
 
 ```bash
-git clone https://github.com/hieudoanm/open.pixel.bar.git
-cd open.pixel.bar
+git clone https://github.com/hieudoanm/awesome-cities.git
+cd awesome-cities
 pnpm install        # installs husky hooks (lint-staged + commitlint)
 ```
 

@@ -10,7 +10,7 @@
 
   <!-- Header -->
   <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
-    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">OPEN.PIXEL.BAR</text>
+    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">AWESOME CITIES</text>
     <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#737373">HIEUDOANM.GITHUB.IO</text>
   </g>
   <path d="M76 100H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
@@ -26,7 +26,7 @@
   <!-- Main -->
   <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
     <text x="530" y="215" font-size="16" letter-spacing="3" fill="#737373">PIXEL ART IN YOUR MENU BAR</text>
-    <text x="524" y="305" font-size="64" font-weight="700" letter-spacing="-3">open.pixel.bar</text>
+    <text x="524" y="305" font-size="64" font-weight="700" letter-spacing="-3">awesome-cities</text>
     <text x="530" y="375" font-size="23" fill="#555555">Crisp pixel-art city skylines living in the</text>
     <text x="530" y="411" font-size="23" fill="#555555">macOS menu bar. Native, offline, exact.</text>
   </g>
@@ -35,6 +35,6 @@
   <path d="M76 570H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
   <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#737373" letter-spacing="1.5">
     <text x="76" y="598">swift · appkit · macos</text>
-    <text x="1204" y="598" text-anchor="end">HIEUDOANM.GITHUB.IO/OPEN.PIXEL.BAR/</text>
+    <text x="1204" y="598" text-anchor="end">HIEUDOANM.GITHUB.IO/AWESOME CITIES/</text>
   </g>
 </svg>

@@ -18,7 +18,7 @@ any relevant logs with secrets and personal data removed.
 
 ## Security posture
 
-Open Pixel Bar monitors multi-touch input on the trackpad — an input-event
+Awesome Cities monitors multi-touch input on the trackpad — an input-event
 stream:
 
 - the capture stream is processed in memory only and is never logged, stored or

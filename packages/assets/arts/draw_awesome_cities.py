@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate open-pixel-bar.png: a 180x60 colored pixel-art London skyline."""
+"""Generate awesome-cities.png: a 180x60 colored pixel-art London skyline."""
 import struct
 import zlib
 
@@ -274,5 +274,5 @@ def write_png(path, width=W, height=H, data=pixels, scale=1):
         f.write(png)
 
 
-write_png('/Users/hieudoan/git/github.com/hieudoanm/open.pixel.bar/packages/assets/arts/cities/london.png')
+write_png('/Users/hieudoan/git/github.com/hieudoanm/awesome-cities/packages/assets/arts/cities/london.png')
 print('wrote cities/london.png')

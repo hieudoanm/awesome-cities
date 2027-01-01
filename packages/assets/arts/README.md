@@ -8,7 +8,7 @@ Pixel Bar. Scenes are **authored in code, never in an image editor**.
 | Path                   | What it is                                                                                                                                                  |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `generate_capitals.py` | The capitals collection generator — 195 world-capital skylines, seeded per city (`random.Random(country:capital)`) so output is byte-for-byte deterministic |
-| `draw_pixel_bar.py`    | The original hand-written London scene generator                                                                                                            |
+| `draw_awesome_cities.py`    | The original hand-written London scene generator                                                                                                            |
 | `cities/`              | Generated PNGs (180×60, opaque RGBA) + `manifest.json` catalog                                                                                              |
 | `tests/`               | Invariant suite: dimensions/alpha decode, slug naming, byte-identical regeneration, manifest consistency                                                    |
 

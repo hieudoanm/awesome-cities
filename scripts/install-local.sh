@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build and install Open Pixel Bar from this checkout.
+# Build and install Awesome Cities from this checkout.
 #
 # The app is a native macOS menu-bar app under
 # packages/apps/native/desktop/macos. This script builds it with
@@ -15,14 +15,14 @@ if ! compgen -G "$APP_DIR/*.xcodeproj" >/dev/null && ! compgen -G "$APP_DIR/*.xc
   exit 1
 fi
 
-echo "==> building Open Pixel Bar (Release)"
+echo "==> building Awesome Cities (Release)"
 xcodebuild -project "$APP_DIR"/*.xcodeproj \
-  -scheme OpenPixelBar \
+  -scheme AwesomeCities \
   -configuration Release \
   -derivedDataPath build/DerivedData \
   build
 
-APP_PATH="build/DerivedData/Build/Products/Release/OpenPixelBar.app"
+APP_PATH="build/DerivedData/Build/Products/Release/AwesomeCities.app"
 if [ ! -d "$APP_PATH" ]; then
   echo "error: expected app bundle at $APP_PATH" >&2
   exit 1
@@ -30,4 +30,4 @@ fi
 
 echo "==> installing to /Applications"
 cp -R "$APP_PATH" /Applications/
-echo "Installed Open Pixel Bar — launch it from /Applications or Spotlight."
+echo "Installed Awesome Cities — launch it from /Applications or Spotlight."

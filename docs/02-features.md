@@ -22,7 +22,7 @@ swaps without restart.
 
 ## Generator pipeline
 
-`packages/assets/arts/draw_pixel_bar.py` (the original London scene) and
+`packages/assets/arts/draw_awesome_cities.py` (the original London scene) and
 `generate_capitals.py` (the capitals collection) write PNGs directly through
 `struct`/`zlib` — hand-rolled PNG encoding with zero imaging dependencies. This
 is a deliberate invariant: the pipeline must stay auditable and deterministic,

@@ -11,8 +11,8 @@ const STEPS = [
 ];
 
 const BUILD_COMMANDS = [
-  'git clone https://github.com/hieudoanm/open.pixel.bar.git',
-  'cd open.pixel.bar/packages/assets/arts',
+  'git clone https://github.com/hieudoanm/awesome-cities.git',
+  'cd awesome-cities/packages/assets/arts',
   'uv run pytest',
   'python3 generate_capitals.py --only london --force',
 ];

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Install the latest Open Pixel Bar release from GitHub.
+# Install the latest Awesome Cities release from GitHub.
 set -euo pipefail
 
-REPO="hieudoanm/open.pixel.bar"
+REPO="hieudoanm/awesome-cities"
 
 echo "==> resolving latest release"
 asset_url=$(curl -fsSL "https://api.github.com/repos/$REPO/releases/latest" |
@@ -18,15 +18,15 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
 echo "==> downloading $asset_url"
-curl -fsSL "$asset_url" -o "$tmp/open-pixel-bar.zip"
-unzip -q "$tmp/open-pixel-bar.zip" -d "$tmp"
+curl -fsSL "$asset_url" -o "$tmp/awesome-cities.zip"
+unzip -q "$tmp/awesome-cities.zip" -d "$tmp"
 
-app=$(find "$tmp" -maxdepth 2 -name 'OpenPixelBar.app' | head -1)
+app=$(find "$tmp" -maxdepth 2 -name 'AwesomeCities.app' | head -1)
 if [ -z "$app" ]; then
-  echo "error: archive did not contain OpenPixelBar.app" >&2
+  echo "error: archive did not contain AwesomeCities.app" >&2
   exit 1
 fi
 
 echo "==> installing to /Applications"
 cp -R "$app" /Applications/
-echo "Installed Open Pixel Bar — launch it from /Applications or Spotlight."
+echo "Installed Awesome Cities — launch it from /Applications or Spotlight."
