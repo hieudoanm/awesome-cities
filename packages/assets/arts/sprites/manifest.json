@@ -10969,28 +10969,28 @@
           "sarajevo": {
             "avaz-twist-tower": {
               "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/avaz-twist-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 29
             },
             "gazi-husrev-beg-mosque": {
               "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/gazi-husrev-beg-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 22,
+              "height": 23
             },
             "latin-bridge": {
               "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/latin-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 30,
+              "height": 8
             },
             "sacred-heart-cathedral-sarajevo": {
               "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/sacred-heart-cathedral-sarajevo.png",
               "width": 25,
-              "height": 34
+              "height": 26
             },
             "vijecnica": {
               "file": "landmarks/europe/southern-europe/bosnia-and-herzegovina/sarajevo/vijecnica.png",
-              "width": 29,
-              "height": 35
+              "width": 21,
+              "height": 16
             }
           }
         },
