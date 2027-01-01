@@ -7677,28 +7677,28 @@
           "gazipur": {
             "baitur-rauf": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/baitur-rauf.png",
-              "width": 37,
+              "width": 33,
+              "height": 22
+            },
+            "masjid-al-mustafa": {
+              "file": "landmarks/asia/southern-asia/bangladesh/gazipur/masjid-al-mustafa.png",
+              "width": 35,
               "height": 32
+            },
+            "gazipur-stadium": {
+              "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-stadium.png",
+              "width": 35,
+              "height": 20
             },
             "gazipur-central-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-central-mosque.png",
               "width": 37,
-              "height": 32
+              "height": 35
             },
             "gazipur-church": {
               "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-church.png",
-              "width": 19,
-              "height": 40
-            },
-            "gazipur-stadium": {
-              "file": "landmarks/asia/southern-asia/bangladesh/gazipur/gazipur-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "masjid-al-mustafa": {
-              "file": "landmarks/asia/southern-asia/bangladesh/gazipur/masjid-al-mustafa.png",
-              "width": 37,
-              "height": 32
+              "width": 27,
+              "height": 35
             }
           },
           "khulna": {
