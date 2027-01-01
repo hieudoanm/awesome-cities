@@ -21,7 +21,7 @@ build: check
 	swift build -c release --arch arm64 --arch x86_64
 	rm -rf "$(APP)"
 	mkdir -p "$(APP)/Contents/MacOS" "$(RESOURCES)/cities" "$(RESOURCES)/sprites"
-	cp ".build/release/$(APP_NAME)" "$(APP)/Contents/MacOS/$(APP_NAME)"
+	cp "$$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path 2>/dev/null)/$(APP_NAME)" "$(APP)/Contents/MacOS/$(APP_NAME)"
 	cp Info.plist "$(APP)/Contents/Info.plist"
 	cp "$(COUNTRIES_CSV)" "$(RESOURCES)/countries.csv"
 	cp "$(CITIES_CSV)" "$(RESOURCES)/cities.csv"
