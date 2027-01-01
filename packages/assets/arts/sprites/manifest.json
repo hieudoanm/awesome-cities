@@ -11142,27 +11142,27 @@
             "cathedral-of-the-resurrection-of-christ-podgorica": {
               "file": "landmarks/europe/southern-europe/montenegro/podgorica/cathedral-of-the-resurrection-of-christ-podgorica.png",
               "width": 25,
-              "height": 34
+              "height": 24
             },
             "millennium-bridge": {
               "file": "landmarks/europe/southern-europe/montenegro/podgorica/millennium-bridge.png",
-              "width": 41,
+              "width": 29,
               "height": 21
             },
             "podgorica-city-stadium": {
               "file": "landmarks/europe/southern-europe/montenegro/podgorica/podgorica-city-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "podgorica-clock-tower": {
               "file": "landmarks/europe/southern-europe/montenegro/podgorica/podgorica-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 34
             },
             "ribnica-fortress": {
               "file": "landmarks/europe/southern-europe/montenegro/podgorica/ribnica-fortress.png",
-              "width": 39,
-              "height": 17
+              "width": 25,
+              "height": 11
             }
           }
         },
