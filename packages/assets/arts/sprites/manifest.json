@@ -12769,27 +12769,27 @@
             "astrodome-stadium": {
               "file": "landmarks/north-america/northern-america/united-states/houston/astrodome-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 13
             },
             "houston-city-hall": {
               "file": "landmarks/north-america/northern-america/united-states/houston/houston-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 27,
+              "height": 23
             },
             "houston-museum-of-fine-arts": {
               "file": "landmarks/north-america/northern-america/united-states/houston/houston-museum-of-fine-arts.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 16
             },
             "jpmorgan-chase-tower": {
               "file": "landmarks/north-america/northern-america/united-states/houston/jpmorgan-chase-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 21,
+              "height": 45
             },
             "williams-tower": {
               "file": "landmarks/north-america/northern-america/united-states/houston/williams-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 52
             }
           },
           "los-angeles": {
