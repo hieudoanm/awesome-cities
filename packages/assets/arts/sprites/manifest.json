@@ -8462,30 +8462,30 @@
             }
           },
           "pune": {
-            "shaniwar-wada-fort": {
-              "file": "landmarks/asia/southern-asia/india/pune/shaniwar-wada-fort.png",
-              "width": 39,
-              "height": 19
+            "aga-khan-palace": {
+              "file": "landmarks/asia/southern-asia/india/pune/aga-khan-palace.png",
+              "width": 33,
+              "height": 20
             },
             "dagadusheth-halwai-ganapati-temple": {
               "file": "landmarks/asia/southern-asia/india/pune/dagadusheth-halwai-ganapati-temple.png",
               "width": 30,
               "height": 35
             },
-            "aga-khan-palace": {
-              "file": "landmarks/asia/southern-asia/india/pune/aga-khan-palace.png",
-              "width": 33,
-              "height": 20
-            },
-            "sinhagad-fort": {
-              "file": "landmarks/asia/southern-asia/india/pune/sinhagad-fort.png",
-              "width": 34,
-              "height": 30
+            "shaniwar-wada-fort": {
+              "file": "landmarks/asia/southern-asia/india/pune/shaniwar-wada-fort.png",
+              "width": 39,
+              "height": 19
             },
             "shree-shiv-chhatrapati-stadium": {
               "file": "landmarks/asia/southern-asia/india/pune/shree-shiv-chhatrapati-stadium.png",
               "width": 31,
               "height": 19
+            },
+            "sinhagad-fort": {
+              "file": "landmarks/asia/southern-asia/india/pune/sinhagad-fort.png",
+              "width": 34,
+              "height": 30
             }
           },
           "rajkot": {
