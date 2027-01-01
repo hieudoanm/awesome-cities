@@ -6953,28 +6953,28 @@
           "palembang": {
             "al-munawwar-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/palembang/al-munawwar-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "ampera-bridge": {
               "file": "landmarks/asia/southeast-asia/indonesia/palembang/ampera-bridge.png",
-              "width": 41,
-              "height": 21
+              "height": 21,
+              "width": 35
             },
             "great-mosque-of-palembang": {
               "file": "landmarks/asia/southeast-asia/indonesia/palembang/great-mosque-of-palembang.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "kuto-besak-fortress": {
               "file": "landmarks/asia/southeast-asia/indonesia/palembang/kuto-besak-fortress.png",
-              "width": 39,
-              "height": 17
+              "height": 16,
+              "width": 29
             },
             "sriwijaya-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/palembang/sriwijaya-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "semarang": {
