@@ -2941,28 +2941,28 @@
           "bozhou": {
             "bozhou-museum": {
               "file": "landmarks/asia/east-asia/china/bozhou/bozhou-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 15,
+              "width": 35
+            },
+            "cao-cao-underground-troop-passage": {
+              "file": "landmarks/asia/east-asia/china/bozhou/cao-cao-underground-troop-passage.png",
+              "height": 12,
+              "width": 33
             },
             "huaxilou-flower-theatre": {
               "file": "landmarks/asia/east-asia/china/bozhou/huaxilou-flower-theatre.png",
-              "width": 27,
-              "height": 15
+              "height": 29,
+              "width": 29
             },
             "huazu-temple": {
               "file": "landmarks/asia/east-asia/china/bozhou/huazu-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 17,
+              "width": 31
             },
-            "site-of-gujing-gongjiu-liquor-brewery": {
-              "file": "landmarks/asia/east-asia/china/bozhou/site-of-gujing-gongjiu-liquor-brewery.png",
-              "width": 11,
-              "height": 32
-            },
-            "site-of-taiqing-palace-luyi": {
-              "file": "landmarks/asia/east-asia/china/bozhou/site-of-taiqing-palace-luyi.png",
-              "width": 11,
-              "height": 32
+            "nanjing-lane-money-house": {
+              "file": "landmarks/asia/east-asia/china/bozhou/nanjing-lane-money-house.png",
+              "height": 8,
+              "width": 33
             }
           },
           "changchun": {
