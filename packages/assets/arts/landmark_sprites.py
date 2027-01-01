@@ -9,31 +9,101 @@ the same taxonomy slot as the city's skyline scene — reusing the corpus build
 for the path mapping so the two trees can never drift apart.
 """
 
+import random
+
 import generate_capitals as gen
 from export_sprites import OUT, trim, write_png
 
 LANDMARKS_ROOT = OUT / "landmarks"
 
 
+def slugify_title(title):
+    """'Statue of Liberty (New York)' -> 'statue-of-liberty'."""
+    import re
+    import unicodedata
+
+    text = title.split("(")[0].strip().lower()
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    text = re.sub(r"[^a-z0-9]+", "-", text)
+    return text.strip("-")
+
+
+def target_countries():
+    """country code set driven by CLI-ish constant — pilot scope."""
+    return {"VN", "US", "GB"}
+
+
 def main():
     gen.validate_capitals()
-    paths = {entry["id"]: entry["path"].parent for entry in gen.build_corpus()}
+    plan = gen.build_corpus()
+    paths = {entry["id"]: entry["path"].parent for entry in plan}
+    entries = {entry["id"]: entry for entry in plan}
+    landmarks = gen.load_landmarks()
 
     written = 0
-    for city_id, sprites in sorted(gen.BESPOKE_LANDMARKS.items()):
+    skipped_unclassified = 0
+    stats = {}
+
+    for entry in plan:
+        if entry["code"] not in target_countries():
+            continue
+        city_id = entry["id"]
         target_dir = LANDMARKS_ROOT / paths[city_id] / city_id
-        target_dir.mkdir(parents=True, exist_ok=True)
-        for slug, draw, _x in sorted(sprites):
+        bespoke = {slug: draw for slug, draw, _x in gen.BESPOKE_LANDMARKS.get(city_id, [])}
+        emitted = set()
+
+        # csv-driven: top-5 landmarks, archetype-classified, bespoke override
+        # when a hand-authored portrait exists for the same slug
+        rows = landmarks.get(city_id, [])[:5]
+        city_written = 0
+        for _rank, title in rows:
+            slug = slugify_title(title)
+            if not slug or slug in emitted:
+                continue
+            draw_bespoke = bespoke.get(slug)
+            if draw_bespoke is None:
+                feature = gen.classify_landmark(title)
+                if feature is None or feature not in gen.FEATURES:
+                    skipped_unclassified += 1
+                    continue
+                draw_feature = gen.FEATURES[feature]
+            canvas = gen.Canvas()
+            rng = random.Random(f"landmark:{city_id}:{slug}")
+            if draw_bespoke is not None:
+                draw_bespoke(canvas, gen.W // 2, gen.BASE_Y)
+            else:
+                draw_feature(canvas, gen.W // 2, gen.BASE_Y, rng)
+            result = trim(canvas)
+            if result is None:
+                continue
+            target_dir.mkdir(parents=True, exist_ok=True)
+            pixels, width, height = result
+            write_png(pixels, width, height, target_dir / f"{slug}.png")
+            emitted.add(slug)
+            written += 1
+            city_written += 1
+
+        # curated bespoke sprites always export, csv coverage or not
+        for slug, draw in bespoke.items():
+            if slug in emitted:
+                continue
             canvas = gen.Canvas()
             draw(canvas, gen.W // 2, gen.BASE_Y)
             result = trim(canvas)
             if result is None:
-                print(f"  WARNING empty landmark sprite: {city_id}/{slug}")
                 continue
+            target_dir.mkdir(parents=True, exist_ok=True)
             pixels, width, height = result
             write_png(pixels, width, height, target_dir / f"{slug}.png")
             written += 1
-    print(f"landmark sprites: {written} written -> {LANDMARKS_ROOT}")
+            city_written += 1
+        stats[city_id] = city_written
+
+    empty = [c for c, n in stats.items() if n == 0]
+    print(f"landmark sprites: {written} written across {len(stats)} cities")
+    print(f"unclassified titles skipped: {skipped_unclassified}")
+    if empty:
+        print(f"cities with zero sprites: {len(empty)} -> {empty[:8]}")
 
 
 if __name__ == "__main__":
