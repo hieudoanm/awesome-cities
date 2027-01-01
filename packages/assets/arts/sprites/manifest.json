@@ -11544,27 +11544,27 @@
             "allianz-arena": {
               "file": "landmarks/europe/western-europe/germany/munich/allianz-arena.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "munich-frauenkirche": {
               "file": "landmarks/europe/western-europe/germany/munich/munich-frauenkirche.png",
-              "width": 25,
-              "height": 34
+              "width": 29,
+              "height": 28
             },
             "munich-new-town-hall": {
               "file": "landmarks/europe/western-europe/germany/munich/munich-new-town-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 23,
+              "height": 31
             },
             "nymphenburg-palace": {
               "file": "landmarks/europe/western-europe/germany/munich/nymphenburg-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 31,
+              "height": 14
             },
             "olympiaturm": {
               "file": "landmarks/europe/western-europe/germany/munich/olympiaturm.png",
-              "width": 13,
-              "height": 45
+              "width": 7,
+              "height": 40
             }
           }
         },
