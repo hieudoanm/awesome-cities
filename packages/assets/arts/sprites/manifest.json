@@ -8489,30 +8489,30 @@
             }
           },
           "rajkot": {
-            "iskcon-rajkot-temple": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/iskcon-rajkot-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "rajkot-city-hall": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-city-hall.png",
+            "watson-museum": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/watson-museum.png",
               "width": 29,
-              "height": 35
+              "height": 20
             },
             "rajkot-clock-tower": {
               "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-clock-tower.png",
               "width": 13,
-              "height": 44
+              "height": 37
+            },
+            "iskcon-rajkot-temple": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/iskcon-rajkot-temple.png",
+              "width": 27,
+              "height": 33
             },
             "saurashtra-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/india/rajkot/saurashtra-cricket-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 21
             },
-            "watson-museum": {
-              "file": "landmarks/asia/southern-asia/india/rajkot/watson-museum.png",
+            "rajkot-city-hall": {
+              "file": "landmarks/asia/southern-asia/india/rajkot/rajkot-city-hall.png",
               "width": 27,
-              "height": 15
+              "height": 21
             }
           },
           "rasapudipalem": {
