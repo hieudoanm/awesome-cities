@@ -6845,28 +6845,28 @@
           "depok": {
             "depok-church": {
               "file": "landmarks/asia/southeast-asia/indonesia/depok/depok-church.png",
-              "width": 19,
-              "height": 40
+              "height": 25,
+              "width": 23
             },
             "depok-city-hall": {
               "file": "landmarks/asia/southeast-asia/indonesia/depok/depok-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 19,
+              "width": 31
             },
             "depok-grand-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/depok/depok-grand-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "depok-museum": {
               "file": "landmarks/asia/southeast-asia/indonesia/depok/depok-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 14,
+              "width": 27
             },
             "depok-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/depok/depok-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "jakarta": {
