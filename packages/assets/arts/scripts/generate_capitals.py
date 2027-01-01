@@ -7088,20 +7088,6 @@ CURATED_TITLES = {
         "Nahar Singh Cricket Stadium",
         "Anangpur Dam",
     ],
-    "jamshedpur": [
-        "Tata Steel Works",
-        "Jubilee Park Fountain",
-        "Keenan Stadium",
-        "Bhuvaneshwari Temple Jamshedpur",
-        "Russi Mody Centre for Excellence",
-    ],
-    "rasapudipalem": [
-        "Simhachalam Temple",
-        "Kailasagiri Shiva Statue",
-        "INS Kursura Submarine Museum",
-        "TU-142 Aircraft Museum",
-        "Visakha Museum",
-    ],
     "najafgarh": [
         "Najafgarh Fort",
         "Pavapuri Jain Temple",
