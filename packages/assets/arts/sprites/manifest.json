@@ -11257,28 +11257,28 @@
           "belgrade": {
             "avala-tower": {
               "file": "landmarks/europe/southern-europe/serbia/belgrade/avala-tower.png",
-              "width": 15,
+              "width": 13,
               "height": 35
             },
             "church-of-saint-sava": {
               "file": "landmarks/europe/southern-europe/serbia/belgrade/church-of-saint-sava.png",
-              "width": 19,
-              "height": 40
+              "width": 21,
+              "height": 24
             },
             "gardos-tower": {
               "file": "landmarks/europe/southern-europe/serbia/belgrade/gardos-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 9,
+              "height": 26
             },
             "kalemegdan-fortress": {
               "file": "landmarks/europe/southern-europe/serbia/belgrade/kalemegdan-fortress.png",
-              "width": 39,
+              "width": 29,
               "height": 17
             },
             "red-star-stadium": {
               "file": "landmarks/europe/southern-europe/serbia/belgrade/red-star-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 12
             }
           }
         },
