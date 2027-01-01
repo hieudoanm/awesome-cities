@@ -10735,28 +10735,28 @@
           "dublin": {
             "aviva-stadium": {
               "file": "landmarks/europe/northern-europe/ireland/dublin/aviva-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 21
             },
             "dublin-castle": {
               "file": "landmarks/europe/northern-europe/ireland/dublin/dublin-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 36,
+              "height": 27
             },
             "ha-penny-bridge": {
               "file": "landmarks/europe/northern-europe/ireland/dublin/ha-penny-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 37,
+              "height": 20
             },
             "spire-of-dublin": {
               "file": "landmarks/europe/northern-europe/ireland/dublin/spire-of-dublin.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 50
             },
             "st-patrick-s-cathedral-dublin": {
               "file": "landmarks/europe/northern-europe/ireland/dublin/st-patrick-s-cathedral-dublin.png",
-              "width": 25,
-              "height": 34
+              "width": 34,
+              "height": 37
             }
           }
         },
