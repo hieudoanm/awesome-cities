@@ -9636,28 +9636,28 @@
           "doha": {
             "aspire-tower": {
               "file": "landmarks/asia/western-asia/qatar/doha/aspire-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 17,
+              "height": 47
             },
             "khalifa-international-stadium": {
               "file": "landmarks/asia/western-asia/qatar/doha/khalifa-international-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 26
             },
             "museum-of-islamic-art-doha": {
               "file": "landmarks/asia/western-asia/qatar/doha/museum-of-islamic-art-doha.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 21
             },
             "national-museum-of-qatar": {
               "file": "landmarks/asia/western-asia/qatar/doha/national-museum-of-qatar.png",
-              "width": 27,
-              "height": 15
+              "width": 28,
+              "height": 18
             },
             "souq-waqif-gate": {
               "file": "landmarks/asia/western-asia/qatar/doha/souq-waqif-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 27,
+              "height": 11
             }
           }
         },
@@ -13098,55 +13098,55 @@
           "brisbane": {
             "brisbane-city-hall": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/brisbane/brisbane-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 23,
+              "height": 33
             },
             "st-john-s-cathedral-brisbane": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/brisbane/st-john-s-cathedral-brisbane.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 29
             },
             "story-bridge": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/brisbane/story-bridge.png",
-              "width": 41,
-              "height": 23
+              "width": 40,
+              "height": 11
             },
             "suncorp-stadium": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/brisbane/suncorp-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 11
             },
             "wheel-of-brisbane": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/brisbane/wheel-of-brisbane.png",
-              "width": 35,
-              "height": 35
+              "width": 21,
+              "height": 23
             }
           },
           "canberra": {
             "australian-war-memorial": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/canberra/australian-war-memorial.png",
-              "width": 11,
-              "height": 32
+              "width": 27,
+              "height": 16
             },
             "national-carillon": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/canberra/national-carillon.png",
-              "width": 13,
-              "height": 44
+              "width": 9,
+              "height": 37
             },
             "national-gallery-of-australia": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/canberra/national-gallery-of-australia.png",
-              "width": 27,
-              "height": 15
+              "width": 23,
+              "height": 13
             },
             "parliament-house-canberra": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/canberra/parliament-house-canberra.png",
-              "width": 35,
-              "height": 28
+              "width": 33,
+              "height": 30
             },
             "telstra-tower": {
               "file": "landmarks/oceania/australia-and-new-zealand/australia/canberra/telstra-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 42
             }
           },
           "melbourne": {
