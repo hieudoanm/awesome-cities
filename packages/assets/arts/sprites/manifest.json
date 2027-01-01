@@ -8792,28 +8792,28 @@
           "male": {
             "grand-friday-mosque-male": {
               "file": "landmarks/asia/southern-asia/maldives/male/grand-friday-mosque-male.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 33
             },
             "hukuru-miskiy-mosque": {
               "file": "landmarks/asia/southern-asia/maldives/male/hukuru-miskiy-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 27
             },
             "male-islamic-centre": {
               "file": "landmarks/asia/southern-asia/maldives/male/male-islamic-centre.png",
-              "width": 37,
-              "height": 32
+              "width": 32,
+              "height": 38
             },
             "male-national-stadium": {
               "file": "landmarks/asia/southern-asia/maldives/male/male-national-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 13
             },
             "tsunami-monument": {
               "file": "landmarks/asia/southern-asia/maldives/male/tsunami-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 33,
+              "height": 36
             }
           }
         },
