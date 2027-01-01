@@ -64,14 +64,14 @@ curl -fsSL https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/scr
 
 ## Explore regions
 
-| Continent     | Regions | Cities |
-| ------------- | ------: | -----: |
-| Africa        |       5 |    129 |
-| Asia          |       5 |    561 |
-| Europe        |       4 |    135 |
-| North America |       3 |    113 |
-| Oceania       |       4 |     22 |
-| South America |       1 |     64 |
+| Continent     | Regions | Countries | Cities |
+| ------------- | ------: | --------: | -----: |
+| Africa        |       5 |        54 |    129 |
+| Asia          |       5 |        48 |    561 |
+| Europe        |       4 |        44 |    135 |
+| North America |       3 |        23 |    113 |
+| Oceania       |       4 |        14 |     22 |
+| South America |       1 |        12 |     64 |
 
 ## City directory
 

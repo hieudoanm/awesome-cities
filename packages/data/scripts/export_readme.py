@@ -95,7 +95,10 @@ toc_regions = []
 for continent in sorted(tree):
     regions = tree[continent]
     total = sum(len(v) for v in regions.values())
-    continent_tables.append((continent, len(regions), total))
+    n_countries_continent = len(
+        {country[0] for region_rows in regions.values() for _city, country in region_rows}
+    )
+    continent_tables.append((continent, len(regions), n_countries_continent, total))
     section = [f"## {continent}", ""]
     for region in sorted(regions):
         rows = sorted(regions[region], key=lambda rc: (rc[1][1], rc[0][1].lower()))
@@ -181,7 +184,11 @@ curl -fsSL https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/scr
 
 ## Explore regions
 
-{markdown_table(("Continent", "Regions", "Cities"), continent_tables, right_aligned={1, 2})}
+{markdown_table(
+        ("Continent", "Regions", "Countries", "Cities"),
+        continent_tables,
+        right_aligned={1, 2, 3},
+    )}
 
 ## City directory
 
