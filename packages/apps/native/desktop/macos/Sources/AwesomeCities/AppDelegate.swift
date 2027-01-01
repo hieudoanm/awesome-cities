@@ -14,16 +14,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     )
     private let detailView = CityDetailView()
     private let locationService = LocationService()
-    private let locationLabel = NSTextField(labelWithString: "")
+    private let cityNameLabel = NSTextField(labelWithString: "")
     private let weatherLabel = NSTextField(labelWithString: "")
     private let weatherIconView = NSImageView()
+    private lazy var bottomStrip = TouchBarCityStrip(cityStore: cityStore, selection: selection)
+    private var bottomBarWindow: BottomBarWindow?
     private var weatherTask: Task<Void, Never>?
     private var statusItem: NSStatusItem?
     private var currentWeather: WeatherCondition?
     private let continentPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let cityPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let titleLabel = NSTextField(labelWithString: "AwesomeCities Capitals")
-    private let hintLabel = NSTextField(labelWithString: "")
 
     func applicationDidFinishLaunching(_: Notification) {
         NSApp.setActivationPolicy(.regular)
@@ -55,9 +56,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         selection.onChange = { [weak self] in
             self?.render()
         }
-        touchBarController.onSelectCity = { [weak self] index in
-            self?.selection.select(index: index)
-        }
         detailView.onPrevious = { [weak self] in
             self?.selection.move(by: -1)
         }
@@ -67,6 +65,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         detailView.onRandom = { [weak self] in
             self?.selection.selectRandom()
         }
+
+        bottomStrip.onSelectCity = { [weak self] index in
+            self?.selection.select(index: index)
+        }
+        installBottomBar()
 
         installKeyboardMonitor()
         observeWindowClose(mainWindow)
@@ -184,17 +187,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func makeContentView() -> NSView {
         titleLabel.font = .systemFont(ofSize: 28, weight: .bold)
         titleLabel.alignment = .center
-        hintLabel.font = .systemFont(ofSize: 11)
-        hintLabel.textColor = .secondaryLabelColor
-        hintLabel.alignment = .center
 
         let pickerRow = NSStackView(views: [continentPopup, cityPopup])
         pickerRow.orientation = .horizontal
         pickerRow.spacing = 10
 
-        locationLabel.font = .systemFont(ofSize: 11, weight: .medium)
-        locationLabel.textColor = .labelColor
-        locationLabel.lineBreakMode = .byTruncatingTail
+        cityNameLabel.font = .systemFont(ofSize: 11, weight: .semibold)
+        cityNameLabel.textColor = .labelColor
+        cityNameLabel.lineBreakMode = .byTruncatingTail
         weatherLabel.font = .systemFont(ofSize: 11, weight: .medium)
         weatherLabel.textColor = .labelColor
         weatherIconView.imageScaling = .scaleProportionallyDown
@@ -204,7 +204,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         let bottomSpacer = NSView()
         bottomSpacer.setContentHuggingPriority(.defaultLow, for: .horizontal)
-        let bottomBar = NSStackView(views: [locationLabel, weatherIconView, weatherLabel, bottomSpacer, hintLabel])
+        let bottomBar = NSStackView(views: [cityNameLabel, weatherIconView, weatherLabel, bottomSpacer])
         bottomBar.orientation = .horizontal
         bottomBar.spacing = 12
         bottomBar.alignment = .centerY
@@ -243,19 +243,24 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             continentPopup.selectItem(at: 0)
         }
 
-        if let loadError = cityStore.loadError {
-            hintLabel.stringValue = loadError
+        if let city {
+            cityNameLabel.stringValue = city.displayName
+        } else if let loadError = cityStore.loadError {
+            cityNameLabel.stringValue = loadError
         } else if let countriesLoadError = cityStore.countriesLoadError {
-            hintLabel.stringValue = countriesLoadError
+            cityNameLabel.stringValue = countriesLoadError
         } else {
-            let missing = cityStore.missingImageFiles().count
-            let assetState = missing == 0 ? "all artwork bundled" : "\(missing) images missing"
-            let scope = selection.selectedContinent ?? "all continents"
-            hintLabel.stringValue =
-                "\(scope) · swipe the Touch Bar scrubber · ←/→ navigate · space random · \(assetState)"
+            cityNameLabel.stringValue = ""
         }
         touchBarController.render()
+        bottomStrip.render()
         refreshWeather()
+    }
+
+    private func installBottomBar() {
+        let bar = BottomBarWindow(contentView: bottomStrip)
+        bar.orderFrontRegardless()
+        bottomBarWindow = bar
     }
 
     /// Weather follows the selected city. Latest-wins: a slow response for a
@@ -302,13 +307,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 in: cityStore.cities
             ) else { return }
             selection.select(index: nearest.index)
-            let km = Int(nearest.distanceKm.rounded())
-            locationLabel.stringValue =
-                "Near you: \(nearest.city.capital) — \(nearest.city.country) · ~\(km) km"
         }
-        locationService.onUnavailable = { [weak self] in
-            self?.locationLabel.stringValue = ""
-        }
+        locationService.onUnavailable = {}
         locationService.requestOnce()
     }
 

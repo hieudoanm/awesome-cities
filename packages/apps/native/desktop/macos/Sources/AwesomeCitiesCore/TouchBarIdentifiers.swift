@@ -1,8 +1,8 @@
 import AppKit
 
 extension NSTouchBarItem.Identifier {
-    static let cityStrip = NSTouchBarItem.Identifier(
-        "com.hieudoanm.awesomecities.cities"
+    static let selectedCity = NSTouchBarItem.Identifier(
+        "com.hieudoanm.awesomecities.selected-city"
     )
     static let weather = NSTouchBarItem.Identifier(
         "com.hieudoanm.awesomecities.weather"

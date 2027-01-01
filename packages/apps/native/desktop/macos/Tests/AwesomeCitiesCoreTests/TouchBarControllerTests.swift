@@ -4,10 +4,10 @@ import XCTest
 
 @MainActor
 final class TouchBarControllerTests: XCTestCase {
-    func testTouchBarDeclaresWeatherThenCityStrip() {
+    func testTouchBarDeclaresWeatherThenSelectedCity() {
         let context = makeContext()
         let touchBar = context.controller.makeTouchBar()
-        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.weather, .cityStrip])
+        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.weather, .selectedCity])
     }
 
     func testWeatherItemRendersConditionAndClears() {
@@ -16,54 +16,32 @@ final class TouchBarControllerTests: XCTestCase {
         let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .weather)
         XCTAssertNotNil(item?.view)
         context.controller.renderWeather(WeatherCondition(temperatureC: 28.4, weatherCode: 2))
+        XCTAssertEqual(context.controller.testWeatherText, "28°")
         context.controller.renderWeather(nil)
-        // Nil collapses the item without throwing — the strip keeps full width.
+        XCTAssertEqual(context.controller.testWeatherText, "")
     }
 
-    func testCityItemUsesSharedStripAndUnknownIdentifierReturnsNil() {
+    func testSelectedCityItemShowsOnlyTheCurrentCity() {
         let context = makeContext()
         let touchBar = context.controller.makeTouchBar()
-        let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .cityStrip)
-        XCTAssertTrue(item?.view === context.controller.testCityStrip)
+        let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .selectedCity)
+        XCTAssertNotNil(item?.view)
+        context.controller.render()
+        XCTAssertEqual(context.controller.testCityText, "London")
+        XCTAssertTrue(context.controller.testCityImagePresent)
+
+        context.selection.select(index: 2)
+        context.controller.render()
+        XCTAssertEqual(context.controller.testCityText, "Tokyo")
+    }
+
+    func testUnknownIdentifierReturnsNil() {
+        let context = makeContext()
+        let touchBar = context.controller.makeTouchBar()
         XCTAssertNil(context.controller.touchBar(
             touchBar,
             makeItemForIdentifier: NSTouchBarItem.Identifier("unknown")
         ))
-    }
-
-    func testStripUsesVisibleCitiesAndForwardsGlobalSelectionIndex() {
-        let context = makeContext()
-        var selected: [Int] = []
-        context.controller.onSelectCity = { selected.append($0) }
-        context.controller.render()
-
-        XCTAssertEqual(context.controller.testCityStrip.testVisibleCount, 3)
-        XCTAssertEqual(context.controller.testCityStrip.numberOfItems, 3)
-        context.controller.testCityStrip.scrubber(
-            context.controller.testCityStrip,
-            didSelectItemAt: 1
-        )
-        XCTAssertEqual(selected, [1])
-    }
-
-
-    func testScrubberItemViewUsesCapitalArtworkShape() {
-        let context = makeContext()
-        context.controller.render()
-        let view = context.controller.testCityStrip.scrubber(
-            context.controller.testCityStrip,
-            viewForItemAt: 0
-        )
-        XCTAssertTrue(view is NSScrubberImageItemView)
-    }
-
-    func testContinentFilterScopesScrubberItems() {
-        let context = makeContext()
-        context.selection.selectContinent("Europe")
-        context.controller.render()
-
-        XCTAssertEqual(context.controller.testCityStrip.testVisibleCount, 2)
-        XCTAssertEqual(context.controller.testCityStrip.numberOfItems, 2)
     }
 
     func testMakeTouchBarCachesInstance() {
@@ -77,17 +55,57 @@ final class TouchBarControllerTests: XCTestCase {
     }
 
     private func makeContext() -> Context {
-        let cities = [
-            City(country: "United Kingdom", capital: "London", file: "london.png", environment: "river", continent: "Europe"),
-            City(country: "France", capital: "Paris", file: "paris.png", environment: "river", continent: "Europe"),
-            City(country: "Japan", capital: "Tokyo", file: "tokyo.png", environment: "urban", continent: "Asia"),
-        ]
-        let store = CityStore(cities: cities)
+        let store = CityStore(cities: Self.fixtureCities)
         let defaults = UserDefaults(suiteName: "AwesomeCitiesTouchBarTests.\(UUID().uuidString)")!
-        let selection = CitySelectionController(cities: cities, userDefaults: defaults)
+        let selection = CitySelectionController(cities: Self.fixtureCities, userDefaults: defaults)
         return Context(
             selection: selection,
             controller: TouchBarController(cityStore: store, selection: selection)
         )
+    }
+
+    static let fixtureCities = [
+        City(country: "United Kingdom", capital: "London", file: "europe/northern-europe/united-kingdom/london.png", environment: "river", continent: "Europe"),
+        City(country: "France", capital: "Paris", file: "paris.png", environment: "river", continent: "Europe"),
+        City(country: "Japan", capital: "Tokyo", file: "tokyo.png", environment: "urban", continent: "Asia"),
+    ]
+}
+
+@MainActor
+final class CityStripTests: XCTestCase {
+    func testStripUsesVisibleCitiesAndForwardsGlobalSelectionIndex() {
+        let (strip, _) = makeStrip()
+        var selected: [Int] = []
+        strip.onSelectCity = { selected.append($0) }
+        strip.render()
+
+        XCTAssertEqual(strip.testVisibleCount, 3)
+        XCTAssertEqual(strip.numberOfItems, 3)
+        strip.scrubber(strip, didSelectItemAt: 1)
+        XCTAssertEqual(selected, [1])
+    }
+
+    func testScrubberItemViewUsesCapitalArtworkShape() {
+        let (strip, _) = makeStrip()
+        strip.render()
+        let view = strip.scrubber(strip, viewForItemAt: 0)
+        XCTAssertTrue(view is NSScrubberImageItemView)
+    }
+
+    func testContinentFilterScopesScrubberItems() {
+        let (strip, selection) = makeStrip()
+        selection.selectContinent("Europe")
+        strip.render()
+
+        XCTAssertEqual(strip.testVisibleCount, 2)
+        XCTAssertEqual(strip.numberOfItems, 2)
+    }
+
+    private func makeStrip() -> (TouchBarCityStrip, CitySelectionController) {
+        let cities = TouchBarControllerTests.fixtureCities
+        let store = CityStore(cities: cities)
+        let defaults = UserDefaults(suiteName: "AwesomeCitiesStripTests.\(UUID().uuidString)")!
+        let selection = CitySelectionController(cities: cities, userDefaults: defaults)
+        return (TouchBarCityStrip(cityStore: store, selection: selection), selection)
     }
 }

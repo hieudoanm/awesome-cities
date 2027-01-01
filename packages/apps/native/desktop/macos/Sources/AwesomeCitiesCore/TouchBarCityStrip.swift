@@ -1,16 +1,16 @@
 import AppKit
 
 @MainActor
-final class TouchBarCityStrip: NSScrubber, NSScrubberDataSource, NSScrubberDelegate {
+public final class TouchBarCityStrip: NSScrubber, NSScrubberDataSource, NSScrubberDelegate {
     private static let itemIdentifier = NSUserInterfaceItemIdentifier("capital-city")
 
-    var onSelectCity: ((Int) -> Void)?
+    public var onSelectCity: ((Int) -> Void)?
 
     private let cityStore: CityStore
     private let selection: CitySelectionController
     private var renderedVisibleIndices: [Int] = []
 
-    init(cityStore: CityStore, selection: CitySelectionController) {
+    public init(cityStore: CityStore, selection: CitySelectionController) {
         self.cityStore = cityStore
         self.selection = selection
         super.init(frame: NSRect(x: 0, y: 0, width: 800, height: 30))
@@ -35,11 +35,11 @@ final class TouchBarCityStrip: NSScrubber, NSScrubberDataSource, NSScrubberDeleg
     }
 
     @available(*, unavailable)
-    required init(coder _: NSCoder) {
+    public required init(coder _: NSCoder) {
         fatalError("init(coder:) is not supported")
     }
 
-    func render() {
+    public func render() {
         let indices = selection.visibleCityIndices
         if indices != renderedVisibleIndices {
             renderedVisibleIndices = indices
@@ -53,11 +53,11 @@ final class TouchBarCityStrip: NSScrubber, NSScrubberDataSource, NSScrubberDeleg
         scrollItem(at: visiblePosition, to: .center)
     }
 
-    func numberOfItems(for _: NSScrubber) -> Int {
+    public func numberOfItems(for _: NSScrubber) -> Int {
         selection.visibleCityIndices.count
     }
 
-    func scrubber(_ scrubber: NSScrubber, viewForItemAt index: Int) -> NSScrubberItemView {
+    public func scrubber(_ scrubber: NSScrubber, viewForItemAt index: Int) -> NSScrubberItemView {
         let visible = selection.visibleCityIndices
         guard visible.indices.contains(index) else { return NSScrubberItemView() }
         let city = selection.cities[visible[index]]
@@ -77,7 +77,7 @@ final class TouchBarCityStrip: NSScrubber, NSScrubberDataSource, NSScrubberDeleg
         return item
     }
 
-    func scrubber(_: NSScrubber, didSelectItemAt selectedIndex: Int) {
+    public func scrubber(_: NSScrubber, didSelectItemAt selectedIndex: Int) {
         let visible = selection.visibleCityIndices
         guard visible.indices.contains(selectedIndex) else { return }
         onSelectCity?(visible[selectedIndex])
