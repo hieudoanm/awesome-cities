@@ -2551,28 +2551,28 @@
           "astana": {
             "ak-orda-presidential-palace": {
               "file": "landmarks/asia/central-asia/kazakhstan/astana/ak-orda-presidential-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 18
             },
             "bayterek-tower": {
               "file": "landmarks/asia/central-asia/kazakhstan/astana/bayterek-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 13,
+              "height": 28
             },
             "hazrat-sultan-mosque": {
               "file": "landmarks/asia/central-asia/kazakhstan/astana/hazrat-sultan-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 22
             },
             "khan-shatyr": {
               "file": "landmarks/asia/central-asia/kazakhstan/astana/khan-shatyr.png",
-              "width": 49,
-              "height": 25
+              "width": 31,
+              "height": 22
             },
             "palace-of-peace-and-reconciliation": {
               "file": "landmarks/asia/central-asia/kazakhstan/astana/palace-of-peace-and-reconciliation.png",
-              "width": 41,
-              "height": 28
+              "width": 31,
+              "height": 23
             }
           }
         },
@@ -6453,28 +6453,28 @@
           "tokyo": {
             "mode-gakuen-cocoon-tower": {
               "file": "landmarks/asia/east-asia/japan/tokyo/mode-gakuen-cocoon-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 34
             },
             "senso-ji-pagoda": {
               "file": "landmarks/asia/east-asia/japan/tokyo/senso-ji-pagoda.png",
-              "width": 31,
-              "height": 27
+              "width": 21,
+              "height": 36
             },
             "tokyo-metropolitan-government-building": {
               "file": "landmarks/asia/east-asia/japan/tokyo/tokyo-metropolitan-government-building.png",
-              "width": 29,
-              "height": 35
+              "width": 19,
+              "height": 27
             },
             "tokyo-skytree": {
               "file": "landmarks/asia/east-asia/japan/tokyo/tokyo-skytree.png",
               "width": 13,
-              "height": 45
+              "height": 47
             },
             "tokyo-tower": {
               "file": "landmarks/asia/east-asia/japan/tokyo/tokyo-tower.png",
-              "width": 23,
-              "height": 45
+              "width": 17,
+              "height": 36
             }
           },
           "yokohama": {
@@ -7924,27 +7924,27 @@
           "delhi": {
             "humayun-s-tomb": {
               "file": "landmarks/asia/southern-asia/india/delhi/humayun-s-tomb.png",
-              "width": 11,
-              "height": 32
+              "width": 25,
+              "height": 20
             },
             "india-gate": {
               "file": "landmarks/asia/southern-asia/india/delhi/india-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 21,
+              "height": 26
             },
             "lotus-temple": {
               "file": "landmarks/asia/southern-asia/india/delhi/lotus-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 21,
+              "height": 14
             },
             "qutub-minar": {
               "file": "landmarks/asia/southern-asia/india/delhi/qutub-minar.png",
-              "width": 7,
-              "height": 41
+              "width": 9,
+              "height": 32
             },
             "red-fort": {
               "file": "landmarks/asia/southern-asia/india/delhi/red-fort.png",
-              "width": 39,
+              "width": 33,
               "height": 17
             }
           },
@@ -10103,28 +10103,28 @@
           "dubai": {
             "burj-al-arab": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/burj-al-arab.png",
-              "width": 15,
-              "height": 36
+              "width": 21,
+              "height": 30
             },
             "burj-khalifa": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/burj-khalifa.png",
-              "width": 15,
-              "height": 36
+              "width": 19,
+              "height": 52
             },
             "cayan-tower": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/cayan-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 10,
+              "height": 33
             },
             "dubai-frame": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/dubai-frame.png",
-              "width": 25,
-              "height": 22
+              "width": 23,
+              "height": 26
             },
             "emirates-towers": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/emirates-towers.png",
-              "width": 33,
-              "height": 43
+              "width": 19,
+              "height": 28
             }
           },
           "sharjah": {
@@ -11402,28 +11402,28 @@
           "vienna": {
             "hofburg-palace": {
               "file": "landmarks/europe/western-europe/austria/vienna/hofburg-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 35,
+              "height": 27
             },
             "schonbrunn-palace": {
               "file": "landmarks/europe/western-europe/austria/vienna/schonbrunn-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 39,
+              "height": 19
             },
             "stephansdom": {
               "file": "landmarks/europe/western-europe/austria/vienna/stephansdom.png",
-              "width": 25,
-              "height": 34
+              "width": 37,
+              "height": 50
             },
             "vienna-state-opera": {
               "file": "landmarks/europe/western-europe/austria/vienna/vienna-state-opera.png",
-              "width": 39,
-              "height": 23
+              "width": 37,
+              "height": 18
             },
             "wiener-riesenrad": {
               "file": "landmarks/europe/western-europe/austria/vienna/wiener-riesenrad.png",
               "width": 35,
-              "height": 35
+              "height": 36
             }
           }
         },
@@ -12795,28 +12795,28 @@
           "los-angeles": {
             "cathedral-of-our-lady-of-the-angels": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/cathedral-of-our-lady-of-the-angels.png",
-              "width": 25,
-              "height": 34
+              "width": 24,
+              "height": 17
             },
             "griffith-observatory": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/griffith-observatory.png",
-              "width": 15,
-              "height": 19
+              "width": 27,
+              "height": 14
             },
             "los-angeles-city-hall": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/los-angeles-city-hall.png",
-              "width": 29,
-              "height": 35
+              "width": 19,
+              "height": 42
             },
             "sixth-street-viaduct-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/sixth-street-viaduct-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 35,
+              "height": 11
             },
             "wilshire-grand-tower": {
               "file": "landmarks/north-america/northern-america/united-states/los-angeles/wilshire-grand-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 49
             }
           },
           "manhattan": {
@@ -14170,28 +14170,28 @@
           "bogota": {
             "estadio-el-campin": {
               "file": "landmarks/south-america/south-america/colombia/bogota/estadio-el-campin.png",
-              "width": 29,
+              "width": 37,
               "height": 16
             },
             "monserrate-sanctuary": {
               "file": "landmarks/south-america/south-america/colombia/bogota/monserrate-sanctuary.png",
-              "width": 19,
-              "height": 40
+              "width": 25,
+              "height": 18
             },
             "museo-del-oro": {
               "file": "landmarks/south-america/south-america/colombia/bogota/museo-del-oro.png",
-              "width": 27,
-              "height": 15
+              "width": 25,
+              "height": 12
             },
             "primatial-cathedral-of-bogota": {
               "file": "landmarks/south-america/south-america/colombia/bogota/primatial-cathedral-of-bogota.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 17
             },
             "torre-colpatria": {
               "file": "landmarks/south-america/south-america/colombia/bogota/torre-colpatria.png",
-              "width": 15,
-              "height": 35
+              "width": 5,
+              "height": 31
             }
           },
           "cali": {
