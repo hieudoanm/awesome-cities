@@ -7148,28 +7148,28 @@
           "naypyidaw": {
             "national-museum-naypyidaw": {
               "file": "landmarks/asia/southeast-asia/myanmar/naypyidaw/national-museum-naypyidaw.png",
-              "width": 27,
-              "height": 15
+              "height": 16,
+              "width": 29
             },
             "naypyidaw-parliament-complex": {
               "file": "landmarks/asia/southeast-asia/myanmar/naypyidaw/naypyidaw-parliament-complex.png",
-              "width": 35,
-              "height": 28
+              "height": 22,
+              "width": 31
             },
             "thatta-thattaha-maha-bawdi-pagoda": {
               "file": "landmarks/asia/southeast-asia/myanmar/naypyidaw/thatta-thattaha-maha-bawdi-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 30,
+              "width": 15
             },
             "uppatasanti-pagoda": {
               "file": "landmarks/asia/southeast-asia/myanmar/naypyidaw/uppatasanti-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 33,
+              "width": 17
             },
             "wunna-theikdi-stadium": {
               "file": "landmarks/asia/southeast-asia/myanmar/naypyidaw/wunna-theikdi-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           },
           "yangon": {
