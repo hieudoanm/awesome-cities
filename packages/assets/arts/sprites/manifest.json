@@ -12958,27 +12958,27 @@
             "alamo-mission": {
               "file": "landmarks/north-america/northern-america/united-states/san-antonio/alamo-mission.png",
               "width": 19,
-              "height": 40
+              "height": 18
             },
             "at-t-center": {
               "file": "landmarks/north-america/northern-america/united-states/san-antonio/at-t-center.png",
               "width": 29,
-              "height": 16
+              "height": 14
             },
             "cathedral-of-san-fernando": {
               "file": "landmarks/north-america/northern-america/united-states/san-antonio/cathedral-of-san-fernando.png",
               "width": 25,
-              "height": 34
+              "height": 25
             },
             "san-antonio-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/san-antonio/san-antonio-museum-of-art.png",
               "width": 27,
-              "height": 15
+              "height": 17
             },
             "tower-of-the-americas": {
               "file": "landmarks/north-america/northern-america/united-states/san-antonio/tower-of-the-americas.png",
               "width": 13,
-              "height": 45
+              "height": 46
             }
           },
           "san-diego": {
