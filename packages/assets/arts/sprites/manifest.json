@@ -9325,28 +9325,28 @@
           "baghdad": {
             "al-kadhimiya-mosque": {
               "file": "landmarks/asia/western-asia/iraq/baghdad/al-kadhimiya-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 25
             },
             "al-shaheed-monument": {
               "file": "landmarks/asia/western-asia/iraq/baghdad/al-shaheed-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 27,
+              "height": 14
             },
             "baghdad-tower": {
               "file": "landmarks/asia/western-asia/iraq/baghdad/baghdad-tower.png",
               "width": 15,
-              "height": 35
+              "height": 54
             },
             "mustansiriya-madrasa": {
               "file": "landmarks/asia/western-asia/iraq/baghdad/mustansiriya-madrasa.png",
-              "width": 37,
-              "height": 32
+              "width": 27,
+              "height": 19
             },
             "zawraa-stadium": {
               "file": "landmarks/asia/western-asia/iraq/baghdad/zawraa-stadium.png",
               "width": 29,
-              "height": 16
+              "height": 13
             }
           },
           "basra": {
@@ -12714,28 +12714,28 @@
           "chicago": {
             "chicago-water-tower": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/chicago-water-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 32
             },
             "dusable-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/dusable-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 35,
+              "height": 12
             },
             "john-hancock-center-tower": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/john-hancock-center-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 13,
+              "height": 44
             },
             "museum-of-science-and-industry": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/museum-of-science-and-industry.png",
-              "width": 27,
-              "height": 15
+              "width": 33,
+              "height": 18
             },
             "willis-tower": {
               "file": "landmarks/north-america/northern-america/united-states/chicago/willis-tower.png",
               "width": 15,
-              "height": 35
+              "height": 51
             }
           },
           "dallas": {
