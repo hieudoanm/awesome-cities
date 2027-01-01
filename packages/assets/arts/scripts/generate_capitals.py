@@ -339,8 +339,15 @@ def draw_skyline(c, env, features, rng, landmark_xs=None):
 def draw_tree(c, x, y, palm=False):
     if palm:
         trunk = rgb(121, 82, 50)
+        trunk_dark = rgb(94, 62, 36)
         c.line(x, y, x + 1, y - 8, trunk)
         c.line(x + 1, y, x + 1, y - 8, trunk)
+        # ring ridges up the trunk — the palm's segmented bark
+        for ry in (y - 2, y - 4, y - 6):
+            c.set(x, ry, trunk_dark)
+        # coconuts tucked under the crown
+        c.set(x, y - 7, rgb(88, 58, 32))
+        c.set(x + 2, y - 7, rgb(88, 58, 32))
         for dx, dy, color in [
             (-6, -1, DARK_GREEN),
             (-4, -4, GREEN),
@@ -353,12 +360,17 @@ def draw_tree(c, x, y, palm=False):
     else:
         c.fill_rect(x - 1, y - 5, x, y, rgb(104, 69, 43))
         c.line(x - 1, y - 2, x, y - 4, rgb(80, 51, 30))
+        c.set(x - 1, y, rgb(80, 51, 30))
         c.fill_circle(x, y - 8, 4, GREEN)
         c.fill_circle(x - 3, y - 6, 3, DARK_GREEN)
         c.fill_circle(x + 3, y - 6, 3, DARK_GREEN)
         c.fill_circle(x, y - 5, 2, rgb(38, 96, 60))
-        for hx, hy in [(-1, -10), (2, -8), (-3, -7), (1, -11)]:
+        # leaf-cluster dithering: bright flecks on the lit upper-left, deep
+        # shadow flecks lower-right — flat circles become foliage
+        for hx, hy in [(-1, -10), (2, -8), (-3, -7), (1, -11), (-2, -9), (0, -7)]:
             c.set(x + hx, y + hy, rgb(96, 160, 96))
+        for hx, hy in [(3, -6), (1, -5), (-4, -5), (2, -10)]:
+            c.set(x + hx, y + hy, rgb(26, 84, 48))
 
 
 def draw_bush(c, x, y):
@@ -366,6 +378,11 @@ def draw_bush(c, x, y):
     c.fill_circle(x, y - 2, 3, GREEN)
     c.fill_circle(x + 3, y - 1, 2, DARK_GREEN)
     c.fill_rect(x - 5, y - 1, x + 5, y, DARK_GREEN)
+    # sunlit leaf flecks on the dome, shadow flecks near the ground
+    for hx, hy in [(-2, -3), (0, -4), (2, -3), (-4, -2)]:
+        c.set(x + hx, y + hy, rgb(92, 158, 94))
+    for hx in (-3, 0, 3):
+        c.set(x + hx, y, rgb(22, 66, 38))
 
 
 def draw_cactus(c, x, y):
@@ -429,17 +446,26 @@ def draw_dead_tree(c, x, y):
 
 def draw_flowers(c, x, y):
     """A small patch of wildflowers on green stems."""
+    stem = rgb(46, 118, 60)
     petals = [
         rgb(226, 84, 92),
         rgb(246, 205, 82),
         rgb(178, 124, 220),
         rgb(238, 238, 240),
     ]
+    # leafy base first so the patch reads as a plant, not floating dots
+    for bx in range(x - 5, x + 6):
+        c.set(bx, y, stem)
+    c.set(x - 3, y - 1, stem)
+    c.set(x + 3, y - 1, stem)
+    c.set(x, y - 1, stem)
     for i, (dx, height) in enumerate([(-4, 3), (-1, 4), (1, 3), (4, 4), (2, 2)]):
-        c.line(x + dx, y, x + dx, y - height, rgb(46, 118, 60))
-        c.set(x + dx, y - height - 1, petals[i % len(petals)])
-        c.set(x + dx - 1, y - height, petals[i % len(petals)])
-    c.set(x - 2, y, rgb(46, 118, 60))
+        c.line(x + dx, y, x + dx, y - height, stem)
+        color = petals[i % len(petals)]
+        # two-petal blooms: a bright pair at the stem tip
+        c.set(x + dx, y - height - 1, color)
+        c.set(x + dx - 1, y - height, color)
+        c.set(x + dx + 1, y - height, shade(color, 0.85))
 
 
 def draw_grass(c, x, y):
@@ -517,17 +543,17 @@ def draw_signpost(c, x, y):
     board_dark = rgb(28, 78, 124)
     c.line(x, y, x, y - 10, post)
     c.line(x - 1, y, x + 1, y, rgb(70, 76, 84))
-    # top arrow pointing right — flat end at the post, arrowhead out
-    c.fill_rect(x - 1, y - 10, x + 4, y - 9, board)
-    c.fill_poly([(x + 4, y - 11), (x + 7, y - 9), (x + 4, y - 8)], board)
-    c.line(x - 1, y - 8, x + 4, y - 8, board_dark)
-    for bx in range(x, x + 3):
+    # top arrow pointing right — long board with a small triangular tip
+    c.fill_rect(x - 1, y - 10, x + 5, y - 9, board)
+    c.fill_poly([(x + 5, y - 10), (x + 7, y - 9), (x + 5, y - 8)], board)
+    c.line(x - 1, y - 8, x + 5, y - 8, board_dark)
+    for bx in range(x, x + 4):
         c.set(bx, y - 9, WHITE)
     # lower arrow pointing left, well separated
-    c.fill_rect(x - 4, y - 6, x + 1, y - 5, rgb(196, 55, 55))
-    c.fill_poly([(x - 4, y - 7), (x - 7, y - 5), (x - 4, y - 4)], rgb(196, 55, 55))
-    c.line(x - 4, y - 4, x + 1, y - 4, rgb(140, 38, 38))
-    for bx in range(x - 3, x):
+    c.fill_rect(x - 5, y - 6, x + 1, y - 5, rgb(196, 55, 55))
+    c.fill_poly([(x - 5, y - 6), (x - 7, y - 5), (x - 5, y - 4)], rgb(196, 55, 55))
+    c.line(x - 5, y - 4, x + 1, y - 4, rgb(140, 38, 38))
+    for bx in range(x - 4, x):
         c.set(bx, y - 5, WHITE)
 
 
@@ -974,22 +1000,28 @@ def draw_helicopter(c, x, y):
 
 def draw_motorcycle(c, x, y):
     frame = rgb(196, 55, 55)
-    # chunky wheel pairs, rear and front
+    frame_dark = rgb(148, 36, 40)
+    leathers = rgb(40, 48, 60)
+    # wheels stay visible: everything else lives above the tire rows
     c.fill_rect(x - 4, y - 1, x - 3, y, INK)
     c.fill_rect(x + 2, y - 1, x + 3, y, INK)
-    # low red frame rail connecting the wheels, with tank and seat
-    c.line(x - 2, y - 2, x + 2, y - 2, frame)
+    # frame rail bridging the wheels, tank hump, kicked-up tail cowl
+    c.line(x - 2, y - 2, x + 1, y - 2, frame)
     c.set(x, y - 3, frame)
-    c.set(x + 1, y - 3, frame)
-    c.set(x - 2, y - 3, INK)
-    c.set(x - 1, y - 3, INK)
-    # front fork and handlebar
-    c.line(x + 2, y - 3, x + 1, y - 5, INK)
-    c.set(x + 1, y - 6, INK)
-    # rider leaning forward, dark leathers, bright full-face helmet
-    c.fill_rect(x - 2, y - 6, x - 1, y - 4, rgb(40, 48, 60))
-    c.set(x, y - 5, rgb(40, 48, 60))
-    c.fill_circle(x, y - 8, 1, rgb(232, 238, 242))
+    c.set(x - 1, y - 3, frame)
+    c.set(x - 2, y - 3, frame_dark)
+    c.set(x - 3, y - 2, frame_dark)
+    # nose fairing over the front wheel and the fork angling to its axle
+    c.line(x + 1, y - 3, x + 2, y - 2, frame)
+    c.line(x + 1, y - 3, x + 2, y - 1, INK)
+    c.set(x, y - 4, INK)
+    # rider in the racer crouch: torso leaning forward along the tank,
+    # bright full-face helmet low over the bars
+    c.line(x - 2, y - 4, x, y - 4, leathers)
+    c.set(x - 2, y - 5, leathers)
+    c.set(x + 1, y - 5, rgb(232, 238, 242))
+    c.set(x + 1, y - 4, rgb(210, 216, 222))
+    c.line(x - 3, y - 4, x - 2, y - 3, leathers)
     c.set(x + 1, y - 8, GLASS_DARK)
 
 
@@ -1367,39 +1399,71 @@ def feature_bridge(c, x, base, rng):
     stone = rgb(148, 142, 130)
     c.fill_rect(x - 19, base - 7, x + 19, base - 4, rgb(64, 70, 80))
     c.line(x - 20, base - 8, x + 20, base - 8, WATER_DARK)
-    for tx in [x - 11, x + 11]:
-        c.fill_rect(tx - 2, base - 22, tx + 2, base - 4, stone)
-        c.fill_rect(tx - 2, base - 24, tx + 2, base - 22, stone)
-    c.line(x - 19, base - 8, x - 11, base - 21, steel)
-    c.line(x - 11, base - 21, x + 11, base - 21, steel)
-    c.line(x + 11, base - 21, x + 19, base - 8, steel)
-    for dx in [-15, -5, 0, 5, 15]:
-        c.line(
-            x + dx, base - 16 if abs(dx) < 12 else base - 12, x + dx, base - 8, steel
-        )
-
+    kind = rng.randrange(3)
+    if kind == 0:
+        # suspension: twin towers, draped main cable, vertical hangers
+        for tx in [x - 11, x + 11]:
+            c.fill_rect(tx - 2, base - 22, tx + 2, base - 4, stone)
+            c.fill_rect(tx - 2, base - 24, tx + 2, base - 22, stone)
+        c.line(x - 19, base - 8, x - 11, base - 21, steel)
+        c.line(x - 11, base - 21, x + 11, base - 21, steel)
+        c.line(x + 11, base - 21, x + 19, base - 8, steel)
+        for dx in [-15, -5, 0, 5, 15]:
+            c.line(
+                x + dx, base - 16 if abs(dx) < 12 else base - 12, x + dx, base - 8,
+                    steel
+            )
+    elif kind == 1:
+        # masonry arch: piers and a semicircular arch ring under the deck
+        arches = 2 + rng.randrange(2)
+        span = 38 // arches
+        for a in range(arches):
+            cx = x - 19 + span * a + span // 2
+            c.fill_circle(cx, base - 4, span // 2 - 1, stone)
+            c.fill_circle(cx, base - 3, span // 2 - 2, rgb(64, 70, 80))
+    else:
+        # cable-stayed: single pylon with fan stays
+        c.fill_rect(x - 2, base - 26, x + 2, base - 4, stone)
+        for dx in (-16, -10, -5, 5, 10, 16):
+            c.line(x, base - 24, x + dx, base - 8, steel)
 
 def feature_cathedral(c, x, base, rng):
-    c.fill_rect(x - 11, base - 14, x + 11, base, STONE)
-    c.fill_poly([(x - 12, base - 14), (x, base - 22), (x + 12, base - 14)], STONE_DARK)
-    for tx in [x - 9, x + 5]:
-        c.fill_rect(tx, base - 24, tx + 4, base, STONE)
-        c.fill_poly(
-            [(tx - 1, base - 24), (tx + 2, base - 34), (tx + 5, base - 24)], ROOF
-        )
-    c.circle(x, base - 11, 3, GOLD)
-    # rose-window tracery: spokes over the gold disc
-    c.line(x - 2, base - 11, x + 2, base - 11, INK)
-    c.line(x, base - 13, x, base - 9, INK)
+    nave_half = 10 + rng.randrange(3)
+    c.fill_rect(x - nave_half, base - 14, x + nave_half, base, STONE)
+    apex = base - 20 - rng.randrange(4)
+    c.fill_poly([(x - nave_half - 1, base - 14), (x, apex), (x + nave_half + 1,
+        base - 14)], STONE_DARK)
+    # twin-tower west front is the type specimen, but tower height and the
+    # rose window honestly vary per cathedral
+    tower_h = 22 + rng.randrange(7)
+    spire = rng.random() < 0.6
+    for tx in [x - nave_half + 2, x + nave_half - 6]:
+        c.fill_rect(tx, base - tower_h, tx + 4, base, STONE)
+        if spire:
+            c.fill_poly(
+                [(tx - 1, base - tower_h), (tx + 2, base - tower_h - 9), (tx + 5,
+                    base - tower_h)], ROOF
+            )
+        else:
+            c.fill_rect(tx, base - tower_h - 2, tx + 4, base - tower_h, STONE_DARK)
+    if rng.random() < 0.7:
+        c.circle(x, base - 11, 3, GOLD)
+        # rose-window tracery: spokes over the gold disc
+        c.line(x - 2, base - 11, x + 2, base - 11, INK)
+        c.line(x, base - 13, x, base - 9, INK)
+    else:
+        c.line(x, base, x - 1, base - 5, INK)
+        c.line(x, base, x + 1, base - 5, INK)
+        c.line(x - 1, base - 5, x + 1, base - 5, INK)
     for wx in (x - 6, x + 6):
         c.line(wx, base - 3, wx, base - 7, INK)
         c.set(wx, base - 8, INK)
     windows(c, x - 6, base - 9, x + 6, base - 4, 5, WHITE)
 
-
 def feature_church(c, x, base, rng):
     c.fill_rect(x - 8, base - 13, x + 8, base, STONE)
-    c.fill_poly([(x - 9, base - 13), (x, base - 20), (x + 9, base - 13)], ROOF)
+    roof_apex = base - 18 - rng.randrange(4)
+    c.fill_poly([(x - 9, base - 13), (x, roof_apex), (x + 9, base - 13)], ROOF)
     # lancet doorway and windows — tall pointed openings read as ecclesiastic
     # even at four pixels
     c.line(x, base, x, base - 5, INK)
@@ -1409,12 +1473,23 @@ def feature_church(c, x, base, rng):
     for wx in (x - 5, x + 5):
         c.line(wx, base - 4, wx, base - 8, INK)
         c.set(wx, base - 9, INK)
-    c.fill_rect(x - 2, base - 25, x + 2, base - 13, STONE)
-    c.line(x, base - 16, x, base - 21, INK)
-    c.fill_poly([(x - 3, base - 25), (x, base - 36), (x + 3, base - 25)], ROOF)
-    c.line(x, base - 36, x, base - 39, GOLD)
-    c.line(x - 1, base - 38, x + 1, base - 38, GOLD)
-
+    # tower placement varies honestly: central, offset single, or twin front
+    layout = rng.randrange(3)
+    spire_h = 8 + rng.randrange(6)
+    if layout == 2:
+        for tx in (x - 7, x + 4):
+            c.fill_rect(tx, base - 20, tx + 3, base, STONE)
+            c.fill_poly([(tx - 1, base - 20), (tx + 1, base - 20 - spire_h), (tx + 4,
+                base - 20)], ROOF)
+            c.set(tx + 1, base - 20 - spire_h - 1, GOLD)
+    else:
+        tx = x - 2 if layout == 0 else x + 5
+        c.fill_rect(tx, base - 25, tx + 4, base - 13 if layout == 0 else base, STONE)
+        c.line(tx + 2, base - 16, tx + 2, base - 21, INK)
+        c.fill_poly([(tx - 1, base - 25), (tx + 2, base - 25 - spire_h), (tx + 5,
+            base - 25)], ROOF)
+        c.line(tx + 2, base - 25 - spire_h, tx + 2, base - 25 - spire_h - 3, GOLD)
+        c.line(tx + 1, base - 25 - spire_h - 2, tx + 3, base - 25 - spire_h - 2, GOLD)
 
 def feature_modern_church(c, x, base, rng):
     c.fill_poly(
@@ -1455,30 +1530,53 @@ def feature_basilica(c, x, base, rng):
 
 def feature_mosque(c, x, base, rng):
     wall = rgb(212, 199, 163)
-    c.fill_rect(x - 12, base - 10, x + 12, base, wall)
+    hall_half = 10 + rng.randrange(4)  # prayer halls differ in breadth
+    hall_h = 9 + rng.randrange(3)
+    c.fill_rect(x - hall_half, base - hall_h, x + hall_half, base, wall)
     # arched doorway and flanking arched windows — the openings that make a
     # prayer hall read as a mosque rather than a warehouse with a dome
     c.line(x - 2, base, x - 2, base - 5, INK)
     c.line(x + 2, base, x + 2, base - 5, INK)
     c.line(x - 2, base - 5, x, base - 7, INK)
     c.line(x + 2, base - 5, x, base - 7, INK)
-    for wx in (x - 8, x + 8):
+    for wx in (x - hall_half + 4, x + hall_half - 4):
         c.line(wx, base - 3, wx, base - 6, INK)
         c.set(wx, base - 7, INK)
-    # drum band, then the dome with its finial
-    c.fill_rect(x - 7, base - 12, x + 7, base - 10, shade(wall, 0.82))
-    c.fill_ellipse(x, base - 12, 9, 7, rgb(91, 143, 151))
-    c.line(x, base - 19, x, base - 23, GOLD)
-    c.set(x, base - 24, GOLD)
-    c.set(x - 1, base - 23, GOLD)
-    c.set(x + 1, base - 23, GOLD)
-    for tx in [x - 16, x + 16]:
-        c.line(tx, base, tx, base - 25, wall)
-        c.line(tx - 1, base - 17, tx + 1, base - 17, STONE_DARK)
-        c.line(tx - 1, base - 21, tx + 1, base - 21, STONE_DARK)
-        c.fill_poly([(tx - 2, base - 25), (tx, base - 30), (tx + 2, base - 25)], ROOF)
-        c.set(tx, base - 31, GOLD)
-
+    # dome family varies by region honestly: teal ceramic, green, lead gray
+    dome_color = rng.choice([rgb(91, 143, 151), rgb(74, 130, 92), rgb(128, 136, 148)])
+    drum_half = max(5, hall_half - 4)
+    c.fill_rect(x - drum_half, base - hall_h - 2, x + drum_half, base - hall_h,
+        shade(wall, 0.82))
+    onion = rng.random() < 0.4
+    if onion:
+        c.fill_ellipse(x, base - hall_h - 3, drum_half - 1, drum_half - 2, dome_color)
+        c.fill_poly(
+            [(x - 2, base - hall_h - drum_half - 1), (x, base - hall_h - drum_half - 5),
+                (x + 2, base - hall_h - drum_half - 1)],
+            dome_color,
+        )
+        finial = base - hall_h - drum_half - 5
+    else:
+        c.fill_ellipse(x, base - hall_h - 2, drum_half + 2, drum_half - 1, dome_color)
+        finial = base - hall_h - drum_half - 3
+    c.line(x, finial, x, finial - 3, GOLD)
+    c.set(x, finial - 4, GOLD)
+    # minaret count honestly varies: none, one, or a flanking pair
+    minarets = rng.choice([0, 1, 2, 2])
+    tower_xs = []
+    if minarets == 1:
+        tower_xs = [x + hall_half + 4 if rng.random() < 0.5 else x - hall_half - 4]
+    elif minarets == 2:
+        tower_xs = [x - hall_half - 4, x + hall_half + 4]
+    shaft_h = 20 + rng.randrange(8)
+    for tx in tower_xs:
+        c.line(tx, base, tx, base - shaft_h, wall)
+        c.line(tx - 1, base - shaft_h * 2 // 3, tx + 1, base - shaft_h * 2 // 3,
+            STONE_DARK)
+        c.line(tx - 1, base - shaft_h + 4, tx + 1, base - shaft_h + 4, STONE_DARK)
+        c.fill_poly([(tx - 2, base - shaft_h), (tx, base - shaft_h - 5), (tx + 2,
+            base - shaft_h)], ROOF)
+        c.set(tx, base - shaft_h - 6, GOLD)
 
 def feature_minaret(c, x, base, rng):
     c.fill_rect(x - 2, base - 30, x + 2, base, rgb(210, 194, 155))
@@ -1489,26 +1587,40 @@ def feature_minaret(c, x, base, rng):
 
 def feature_pagoda(c, x, base, rng):
     colors = [rgb(159, 66, 51), rgb(190, 91, 55)]
-    for level in range(4):
-        y = base - level * 8
-        half = 13 - level * 2
-        c.fill_rect(x - half + 3, y - 6, x + half - 3, y, colors[level % 2])
-        c.line(x - half, y - 6, x + half, y - 6, ROOF)
-        c.line(x - half, y - 6, x - half + 3, y - 9, ROOF)
-        c.line(x + half, y - 6, x + half - 3, y - 9, ROOF)
-    c.line(x, base - 31, x, base - 36, GOLD)
-
+    # tier count and taper both vary — three, four, or five eaves
+    levels = 3 + rng.randrange(3)
+    taper = 2 + rng.randrange(2)
+    for level in range(levels):
+        y = base - level * 7
+        half = 13 - level * taper
+        if half < 4:
+            break
+        c.fill_rect(x - half + 3, y - 5, x + half - 3, y, colors[level % 2])
+        c.line(x - half, y - 5, x + half, y - 5, ROOF)
+        c.line(x - half, y - 5, x - half + 3, y - 8, ROOF)
+        c.line(x + half, y - 5, x + half - 3, y - 8, ROOF)
+    c.line(x, base - levels * 7 + 1, x, base - levels * 7 - 4, GOLD)
 
 def feature_temple(c, x, base, rng):
-    c.fill_rect(x - 12, base - 7, x + 12, base, rgb(180, 87, 56))
-    c.line(x - 15, base - 7, x + 15, base - 7, GOLD)
-    c.line(x - 15, base - 7, x - 10, base - 11, GOLD)
-    c.line(x + 15, base - 7, x + 10, base - 11, GOLD)
-    c.fill_rect(x - 8, base - 15, x + 8, base - 7, rgb(197, 108, 62))
-    c.line(x - 11, base - 15, x + 11, base - 15, GOLD)
-    c.fill_poly([(x - 8, base - 15), (x, base - 22), (x + 8, base - 15)], ROOF)
-    c.line(x, base - 22, x, base - 26, GOLD)
-
+    # tiered massing varies: one to three roof layers, swept ridges
+    tiers = 1 + rng.randrange(3)
+    width = 12 + rng.randrange(4)
+    wall = rgb(180, 87, 56)
+    wall_hi = rgb(197, 108, 62)
+    y = base
+    for tier in range(tiers):
+        h = 6 if tier == 0 else 5
+        half = width - tier * 4
+        c.fill_rect(x - half, y - h, x + half, y, wall if tier % 2 == 0 else wall_hi)
+        sweep = 3 + rng.randrange(2)
+        c.line(x - half - 3, y - h, x + half + 3, y - h, GOLD)
+        c.line(x - half - 3, y - h, x - half + 2, y - h - sweep, GOLD)
+        c.line(x + half + 3, y - h, x + half - 2, y - h - sweep, GOLD)
+        if tier == tiers - 1:
+            c.fill_poly([(x - half + 1, y - h - 1), (x, y - h - 6), (x + half - 1,
+                y - h - 1)], ROOF)
+            c.line(x, y - h - 6, x, y - h - 9 - rng.randrange(3), GOLD)
+        y -= h
 
 def feature_castle(c, x, base, rng):
     c.fill_rect(x - 15, base - 12, x + 15, base, rgb(142, 133, 119))
@@ -1805,31 +1917,61 @@ def feature_lighthouse(c, x, base, rng):
 
 
 def feature_stadium(c, x, base, rng):
-    c.fill_ellipse(x, base - 3, 14, 4, CONCRETE)
-    c.fill_ellipse(x, base - 4, 11, 3, rgb(78, 148, 82))
+    # bowl proportions, roofline, and floodlight count vary per venue
+    rx = 12 + rng.randrange(5)
+    ry = 3 + rng.randrange(2)
+    c.fill_ellipse(x, base - 3, rx, ry, CONCRETE)
+    c.fill_ellipse(x, base - 4, rx - 3, ry - 1, rgb(78, 148, 82))
     c.line(x, base - 5, x, base - 1, WHITE)
     c.fill_circle(x, base - 3, 1, WHITE)
-    for fx in (x - 13, x + 13):
+    if rng.random() < 0.5:
+        # roof rim over the stands — covered bowls vs open ones
+        c.line(x - rx, base - 5, x - rx + 4, base - 8, CONCRETE_DARK)
+        c.line(x + rx, base - 5, x + rx - 4, base - 8, CONCRETE_DARK)
+        c.line(x - rx + 4, base - 8, x + rx - 4, base - 8, CONCRETE_DARK)
+    masts = rng.choice([0, 2, 4])
+    mast_xs = {
+        0: [],
+        2: [x - rx - 1, x + rx + 1],
+        4: [x - rx - 1, x + rx + 1, x - rx // 2, x + rx // 2],
+    }[masts]
+    for fx in mast_xs:
         c.line(fx, base - 5, fx, base - 14, INK)
         c.fill_rect(fx - 1, base - 15, fx + 1, base - 14, rgb(238, 240, 226))
 
-
 def feature_museum(c, x, base, rng):
-    width = 11
-    top = base - 10
-    c.fill_rect(x - 13, base - 1, x + 13, base, CONCRETE_DARK)
-    c.fill_rect(x - 12, base - 2, x + 12, base - 2, CONCRETE)
-    c.fill_rect(x - width, top + 2, x + width, base - 3, STONE)
-    for cx in range(x - width + 2, x + width - 1, 4):
-        c.line(cx, top + 3, cx, base - 3, STONE_DARK)
-    c.fill_poly(
-        [(x - width - 1, top + 2), (x + width + 1, top + 2), (x, top - 4)],
-        STONE,
-    )
-    c.line(x - width - 1, top + 2, x, top - 4, STONE_DARK)
-    c.line(x + width + 1, top + 2, x, top - 4, STONE_DARK)
-    c.set(x, top - 2, GOLD)
-
+    # three honest massing traditions: colonnaded temple-form, modern slab,
+    # and stepped block — museums are not one silhouette
+    style = rng.randrange(3)
+    if style == 0:
+        width = 10 + rng.randrange(3)
+        top = base - 10
+        c.fill_rect(x - width - 2, base - 1, x + width + 2, base, CONCRETE_DARK)
+        c.fill_rect(x - width - 1, base - 2, x + width + 1, base - 2, CONCRETE)
+        c.fill_rect(x - width, top + 2, x + width, base - 3, STONE)
+        for cx in range(x - width + 2, x + width - 1, 4):
+            c.line(cx, top + 3, cx, base - 3, STONE_DARK)
+        c.fill_poly(
+            [(x - width - 1, top + 2), (x + width + 1, top + 2), (x, top - 4)],
+            STONE,
+        )
+        c.line(x - width - 1, top + 2, x, top - 4, STONE_DARK)
+        c.line(x + width + 1, top + 2, x, top - 4, STONE_DARK)
+        c.set(x, top - 2, GOLD)
+    elif style == 1:
+        width = 11 + rng.randrange(4)
+        height = 11 + rng.randrange(5)
+        c.fill_rect(x - width, base - height, x + width, base, CONCRETE)
+        c.fill_rect(x - width, base - height - 1, x + width, base - height,
+            CONCRETE_DARK)
+        windows(c, x - width + 2, base - height + 2, x + width - 2, base - 2, 3, INK)
+    else:
+        width = 13 + rng.randrange(3)
+        c.fill_rect(x - width, base - 5, x + width, base, STONE)
+        c.fill_rect(x - width + 3, base - 9, x + width - 3, base - 5, shade(STONE,
+            1.06))
+        c.fill_rect(x - width + 6, base - 13, x + width - 6, base - 9, STONE)
+        c.fill_rect(x - 2, base - 4, x + 2, base, INK)
 
 def feature_windmill(c, x, base, rng):
     c.fill_poly(
