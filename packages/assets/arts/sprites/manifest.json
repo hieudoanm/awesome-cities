@@ -577,12 +577,231 @@
   "landmarks": {
     "africa": {
       "eastern-africa": {
+        "burundi": {
+          "bujumbura": {
+            "bujumbura-cathedral": {
+              "file": "landmarks/africa/eastern-africa/burundi/bujumbura/bujumbura-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "central-mosque-bujumbura": {
+              "file": "landmarks/africa/eastern-africa/burundi/bujumbura/central-mosque-bujumbura.png",
+              "width": 37,
+              "height": 32
+            },
+            "living-museum-bujumbura": {
+              "file": "landmarks/africa/eastern-africa/burundi/bujumbura/living-museum-bujumbura.png",
+              "width": 27,
+              "height": 15
+            },
+            "monument-de-l-unite": {
+              "file": "landmarks/africa/eastern-africa/burundi/bujumbura/monument-de-l-unite.png",
+              "width": 11,
+              "height": 32
+            },
+            "prince-louis-rwagasore-stadium": {
+              "file": "landmarks/africa/eastern-africa/burundi/bujumbura/prince-louis-rwagasore-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "gitega": {
+            "gitega-cathedral": {
+              "file": "landmarks/africa/eastern-africa/burundi/gitega/gitega-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "gitega-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/burundi/gitega/gitega-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "gitega-national-museum": {
+              "file": "landmarks/africa/eastern-africa/burundi/gitega/gitega-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "ingoma-stadium": {
+              "file": "landmarks/africa/eastern-africa/burundi/gitega/ingoma-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "royal-palace-of-gitega": {
+              "file": "landmarks/africa/eastern-africa/burundi/gitega/royal-palace-of-gitega.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "comoros": {
+          "moroni": {
+            "ancienne-mosquee-monument": {
+              "file": "landmarks/africa/eastern-africa/comoros/moroni/ancienne-mosquee-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "grande-mosquee-du-vendredi": {
+              "file": "landmarks/africa/eastern-africa/comoros/moroni/grande-mosquee-du-vendredi.png",
+              "width": 37,
+              "height": 32
+            },
+            "moroni-cathedral": {
+              "file": "landmarks/africa/eastern-africa/comoros/moroni/moroni-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "moroni-lighthouse": {
+              "file": "landmarks/africa/eastern-africa/comoros/moroni/moroni-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "stade-de-moroni": {
+              "file": "landmarks/africa/eastern-africa/comoros/moroni/stade-de-moroni.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "djibouti": {
+          "djibouti-city": {
+            "djibouti-cathedral": {
+              "file": "landmarks/africa/eastern-africa/djibouti/djibouti-city/djibouti-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "djibouti-port-lighthouse": {
+              "file": "landmarks/africa/eastern-africa/djibouti/djibouti-city/djibouti-port-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "hamoudi-mosque": {
+              "file": "landmarks/africa/eastern-africa/djibouti/djibouti-city/hamoudi-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "people-s-palace-djibouti": {
+              "file": "landmarks/africa/eastern-africa/djibouti/djibouti-city/people-s-palace-djibouti.png",
+              "width": 41,
+              "height": 28
+            },
+            "stade-du-ville": {
+              "file": "landmarks/africa/eastern-africa/djibouti/djibouti-city/stade-du-ville.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "eritrea": {
+          "asmara": {
+            "al-khulafa-al-rashiudin-mosque": {
+              "file": "landmarks/africa/eastern-africa/eritrea/asmara/al-khulafa-al-rashiudin-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "asmara-cathedral": {
+              "file": "landmarks/africa/eastern-africa/eritrea/asmara/asmara-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "cinema-impero-tower": {
+              "file": "landmarks/africa/eastern-africa/eritrea/asmara/cinema-impero-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "enda-mariam-orthodox-cathedral": {
+              "file": "landmarks/africa/eastern-africa/eritrea/asmara/enda-mariam-orthodox-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "fiat-tagliero-tower": {
+              "file": "landmarks/africa/eastern-africa/eritrea/asmara/fiat-tagliero-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          }
+        },
+        "ethiopia": {
+          "addis-ababa": {
+            "addis-ababa-stadium": {
+              "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/addis-ababa-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "holy-trinity-cathedral-addis-ababa": {
+              "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/holy-trinity-cathedral-addis-ababa.png",
+              "width": 25,
+              "height": 34
+            },
+            "menelik-palace": {
+              "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/menelik-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "meskel-square-monument": {
+              "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/meskel-square-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "national-museum-of-ethiopia": {
+              "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/national-museum-of-ethiopia.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
         "kenya": {
+          "kakamega": {
+            "bukhungu-stadium": {
+              "file": "landmarks/africa/eastern-africa/kenya/kakamega/bukhungu-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "crying-stone-monument": {
+              "file": "landmarks/africa/eastern-africa/kenya/kakamega/crying-stone-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "kakamega-cathedral": {
+              "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "kakamega-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "kakamega-forest-gate": {
+              "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-forest-gate.png",
+              "width": 31,
+              "height": 21
+            }
+          },
           "mombasa": {
             "fort-jesus": {
               "file": "landmarks/africa/eastern-africa/kenya/mombasa/fort-jesus.png",
               "width": 39,
               "height": 17
+            },
+            "holy-ghost-cathedral-mombasa": {
+              "file": "landmarks/africa/eastern-africa/kenya/mombasa/holy-ghost-cathedral-mombasa.png",
+              "width": 25,
+              "height": 34
+            },
+            "mombasa-lighthouse": {
+              "file": "landmarks/africa/eastern-africa/kenya/mombasa/mombasa-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "mombasa-municipal-stadium": {
+              "file": "landmarks/africa/eastern-africa/kenya/mombasa/mombasa-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "mombasa-tusks-monument": {
+              "file": "landmarks/africa/eastern-africa/kenya/mombasa/mombasa-tusks-monument.png",
+              "width": 11,
+              "height": 32
             }
           },
           "nairobi": {
@@ -612,10 +831,903 @@
               "height": 26
             }
           }
+        },
+        "madagascar": {
+          "antananarivo": {
+            "andafiavaratra-palace": {
+              "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/andafiavaratra-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "cathedral-of-the-immaculate-conception-antananarivo": {
+              "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/cathedral-of-the-immaculate-conception-antananarivo.png",
+              "width": 25,
+              "height": 34
+            },
+            "lake-anosy-monument": {
+              "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/lake-anosy-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "mahamasina-stadium": {
+              "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/mahamasina-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "rova-of-antananarivo": {
+              "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/rova-of-antananarivo.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "malawi": {
+          "blantyre": {
+            "blantyre-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/malawi/blantyre/blantyre-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "chichiri-monument": {
+              "file": "landmarks/africa/eastern-africa/malawi/blantyre/chichiri-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "kamuzu-stadium": {
+              "file": "landmarks/africa/eastern-africa/malawi/blantyre/kamuzu-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "mandala-house-museum": {
+              "file": "landmarks/africa/eastern-africa/malawi/blantyre/mandala-house-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-michael-and-all-angels-church": {
+              "file": "landmarks/africa/eastern-africa/malawi/blantyre/st-michael-and-all-angels-church.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "lilongwe": {
+            "bingu-national-stadium": {
+              "file": "landmarks/africa/eastern-africa/malawi/lilongwe/bingu-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "kamuzu-mausoleum": {
+              "file": "landmarks/africa/eastern-africa/malawi/lilongwe/kamuzu-mausoleum.png",
+              "width": 29,
+              "height": 26
+            },
+            "lilongwe-cathedral": {
+              "file": "landmarks/africa/eastern-africa/malawi/lilongwe/lilongwe-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "lilongwe-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/malawi/lilongwe/lilongwe-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "parliament-of-malawi": {
+              "file": "landmarks/africa/eastern-africa/malawi/lilongwe/parliament-of-malawi.png",
+              "width": 35,
+              "height": 28
+            }
+          }
+        },
+        "mauritius": {
+          "port-louis": {
+            "aapravasi-ghat-museum": {
+              "file": "landmarks/africa/eastern-africa/mauritius/port-louis/aapravasi-ghat-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "fort-adelaide": {
+              "file": "landmarks/africa/eastern-africa/mauritius/port-louis/fort-adelaide.png",
+              "width": 39,
+              "height": 17
+            },
+            "jummah-mosque": {
+              "file": "landmarks/africa/eastern-africa/mauritius/port-louis/jummah-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "port-louis-theatre": {
+              "file": "landmarks/africa/eastern-africa/mauritius/port-louis/port-louis-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-louis-cathedral-port-louis": {
+              "file": "landmarks/africa/eastern-africa/mauritius/port-louis/st-louis-cathedral-port-louis.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "mozambique": {
+          "maputo": {
+            "estadio-do-zimpeto": {
+              "file": "landmarks/africa/eastern-africa/mozambique/maputo/estadio-do-zimpeto.png",
+              "width": 29,
+              "height": 16
+            },
+            "fortress-of-maputo": {
+              "file": "landmarks/africa/eastern-africa/mozambique/maputo/fortress-of-maputo.png",
+              "width": 39,
+              "height": 17
+            },
+            "maputo-cathedral": {
+              "file": "landmarks/africa/eastern-africa/mozambique/maputo/maputo-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "maputo-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/mozambique/maputo/maputo-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "natural-history-museum-maputo": {
+              "file": "landmarks/africa/eastern-africa/mozambique/maputo/natural-history-museum-maputo.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "matola": {
+            "matola-cathedral": {
+              "file": "landmarks/africa/eastern-africa/mozambique/matola/matola-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "matola-cement-tower": {
+              "file": "landmarks/africa/eastern-africa/mozambique/matola/matola-cement-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "matola-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/mozambique/matola/matola-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "matola-monument-of-the-great-war": {
+              "file": "landmarks/africa/eastern-africa/mozambique/matola/matola-monument-of-the-great-war.png",
+              "width": 11,
+              "height": 32
+            },
+            "matola-rio-stadium": {
+              "file": "landmarks/africa/eastern-africa/mozambique/matola/matola-rio-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "nampula": {
+            "estadio-25-de-junho": {
+              "file": "landmarks/africa/eastern-africa/mozambique/nampula/estadio-25-de-junho.png",
+              "width": 29,
+              "height": 16
+            },
+            "museu-nacional-de-etnologia": {
+              "file": "landmarks/africa/eastern-africa/mozambique/nampula/museu-nacional-de-etnologia.png",
+              "width": 27,
+              "height": 15
+            },
+            "nampula-cathedral": {
+              "file": "landmarks/africa/eastern-africa/mozambique/nampula/nampula-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "nampula-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/mozambique/nampula/nampula-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "nampula-railway-tower": {
+              "file": "landmarks/africa/eastern-africa/mozambique/nampula/nampula-railway-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          }
+        },
+        "rwanda": {
+          "kigali": {
+            "amahoro-stadium": {
+              "file": "landmarks/africa/eastern-africa/rwanda/kigali/amahoro-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "kigali-city-tower": {
+              "file": "landmarks/africa/eastern-africa/rwanda/kigali/kigali-city-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "kigali-convention-centre": {
+              "file": "landmarks/africa/eastern-africa/rwanda/kigali/kigali-convention-centre.png",
+              "width": 29,
+              "height": 26
+            },
+            "kigali-genocide-memorial": {
+              "file": "landmarks/africa/eastern-africa/rwanda/kigali/kigali-genocide-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "sainte-famille-cathedral": {
+              "file": "landmarks/africa/eastern-africa/rwanda/kigali/sainte-famille-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "seychelles": {
+          "victoria": {
+            "arulmigu-navasakti-temple": {
+              "file": "landmarks/africa/eastern-africa/seychelles/victoria/arulmigu-navasakti-temple.png",
+              "width": 31,
+              "height": 27
+            },
+            "immaculate-conception-cathedral-victoria": {
+              "file": "landmarks/africa/eastern-africa/seychelles/victoria/immaculate-conception-cathedral-victoria.png",
+              "width": 25,
+              "height": 34
+            },
+            "national-museum-seychelles": {
+              "file": "landmarks/africa/eastern-africa/seychelles/victoria/national-museum-seychelles.png",
+              "width": 27,
+              "height": 15
+            },
+            "victoria-clocktower": {
+              "file": "landmarks/africa/eastern-africa/seychelles/victoria/victoria-clocktower.png",
+              "width": 13,
+              "height": 44
+            }
+          }
+        },
+        "somalia": {
+          "mogadishu": {
+            "arba-a-rukun-mosque": {
+              "file": "landmarks/africa/eastern-africa/somalia/mogadishu/arba-a-rukun-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "cathedral-of-mogadishu-ruins": {
+              "file": "landmarks/africa/eastern-africa/somalia/mogadishu/cathedral-of-mogadishu-ruins.png",
+              "width": 25,
+              "height": 34
+            },
+            "mogadishu-lighthouse": {
+              "file": "landmarks/africa/eastern-africa/somalia/mogadishu/mogadishu-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "mogadishu-stadium": {
+              "file": "landmarks/africa/eastern-africa/somalia/mogadishu/mogadishu-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "union-mosque-mogadishu": {
+              "file": "landmarks/africa/eastern-africa/somalia/mogadishu/union-mosque-mogadishu.png",
+              "width": 37,
+              "height": 32
+            }
+          }
+        },
+        "south-sudan": {
+          "juba": {
+            "dr-john-garang-mausoleum": {
+              "file": "landmarks/africa/eastern-africa/south-sudan/juba/dr-john-garang-mausoleum.png",
+              "width": 29,
+              "height": 26
+            },
+            "juba-cathedral": {
+              "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "juba-clock-tower": {
+              "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-clock-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "juba-grand-mosque": {
+              "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-grand-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "juba-national-stadium": {
+              "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-national-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "tanzania": {
+          "dar-es-salaam": {
+            "askari-monument-dar-es-salaam": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dar-es-salaam/askari-monument-dar-es-salaam.png",
+              "width": 11,
+              "height": 32
+            },
+            "azania-front-church": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dar-es-salaam/azania-front-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "benjamin-mkapa-stadium": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dar-es-salaam/benjamin-mkapa-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "ppf-tower": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dar-es-salaam/ppf-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "st-joseph-cathedral-dar-es-salaam": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dar-es-salaam/st-joseph-cathedral-dar-es-salaam.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "dodoma": {
+            "bunge-parliament-tanzania": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dodoma/bunge-parliament-tanzania.png",
+              "width": 35,
+              "height": 28
+            },
+            "dodoma-cathedral": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dodoma/dodoma-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "dodoma-museum": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dodoma/dodoma-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "gaddafi-mosque-dodoma": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dodoma/gaddafi-mosque-dodoma.png",
+              "width": 37,
+              "height": 32
+            },
+            "jamhuri-stadium-dodoma": {
+              "file": "landmarks/africa/eastern-africa/tanzania/dodoma/jamhuri-stadium-dodoma.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "mwanza": {
+            "bismarck-rock-monument": {
+              "file": "landmarks/africa/eastern-africa/tanzania/mwanza/bismarck-rock-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "ccm-kirumba-stadium": {
+              "file": "landmarks/africa/eastern-africa/tanzania/mwanza/ccm-kirumba-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "mwanza-central-mosque": {
+              "file": "landmarks/africa/eastern-africa/tanzania/mwanza/mwanza-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "st-anthony-cathedral-mwanza": {
+              "file": "landmarks/africa/eastern-africa/tanzania/mwanza/st-anthony-cathedral-mwanza.png",
+              "width": 25,
+              "height": 34
+            },
+            "sukuma-museum": {
+              "file": "landmarks/africa/eastern-africa/tanzania/mwanza/sukuma-museum.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "zanzibar": {
+            "amaan-stadium": {
+              "file": "landmarks/africa/eastern-africa/tanzania/zanzibar/amaan-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "anglican-cathedral-zanzibar": {
+              "file": "landmarks/africa/eastern-africa/tanzania/zanzibar/anglican-cathedral-zanzibar.png",
+              "width": 25,
+              "height": 34
+            },
+            "house-of-wonders": {
+              "file": "landmarks/africa/eastern-africa/tanzania/zanzibar/house-of-wonders.png",
+              "width": 41,
+              "height": 28
+            },
+            "malindi-mosque-zanzibar": {
+              "file": "landmarks/africa/eastern-africa/tanzania/zanzibar/malindi-mosque-zanzibar.png",
+              "width": 37,
+              "height": 32
+            },
+            "old-fort-zanzibar": {
+              "file": "landmarks/africa/eastern-africa/tanzania/zanzibar/old-fort-zanzibar.png",
+              "width": 39,
+              "height": 17
+            }
+          }
+        },
+        "uganda": {
+          "kampala": {
+            "kasubi-royal-tombs": {
+              "file": "landmarks/africa/eastern-africa/uganda/kampala/kasubi-royal-tombs.png",
+              "width": 11,
+              "height": 32
+            },
+            "mandela-national-stadium": {
+              "file": "landmarks/africa/eastern-africa/uganda/kampala/mandela-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "namirembe-cathedral": {
+              "file": "landmarks/africa/eastern-africa/uganda/kampala/namirembe-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "uganda-museum": {
+              "file": "landmarks/africa/eastern-africa/uganda/kampala/uganda-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "uganda-national-mosque": {
+              "file": "landmarks/africa/eastern-africa/uganda/kampala/uganda-national-mosque.png",
+              "width": 37,
+              "height": 32
+            }
+          }
+        },
+        "zambia": {
+          "lusaka": {
+            "cathedral-of-the-holy-cross-lusaka": {
+              "file": "landmarks/africa/eastern-africa/zambia/lusaka/cathedral-of-the-holy-cross-lusaka.png",
+              "width": 25,
+              "height": 34
+            },
+            "freedom-statue-lusaka": {
+              "file": "landmarks/africa/eastern-africa/zambia/lusaka/freedom-statue-lusaka.png",
+              "width": 14,
+              "height": 22
+            },
+            "national-heroes-stadium": {
+              "file": "landmarks/africa/eastern-africa/zambia/lusaka/national-heroes-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-museum-lusaka": {
+              "file": "landmarks/africa/eastern-africa/zambia/lusaka/national-museum-lusaka.png",
+              "width": 27,
+              "height": 15
+            },
+            "nkwazi-house-tower": {
+              "file": "landmarks/africa/eastern-africa/zambia/lusaka/nkwazi-house-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          }
+        },
+        "zimbabwe": {
+          "bulawayo": {
+            "barbourfields-stadium": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/bulawayo/barbourfields-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "bulawayo-city-hall": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/bulawayo/bulawayo-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "bulawayo-railway-museum": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/bulawayo/bulawayo-railway-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "natural-history-museum-zimbabwe": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/bulawayo/natural-history-museum-zimbabwe.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-mary-cathedral-bulawayo": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/bulawayo/st-mary-cathedral-bulawayo.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "harare": {
+            "anglican-cathedral-harare": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/harare/anglican-cathedral-harare.png",
+              "width": 25,
+              "height": 34
+            },
+            "harare-museum": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/harare/harare-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "kopje-monument": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/harare/kopje-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "national-heroes-acre": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/harare/national-heroes-acre.png",
+              "width": 11,
+              "height": 32
+            },
+            "national-sports-stadium-zimbabwe": {
+              "file": "landmarks/africa/eastern-africa/zimbabwe/harare/national-sports-stadium-zimbabwe.png",
+              "width": 29,
+              "height": 16
+            }
+          }
         }
       },
       "middle-africa": {
+        "angola": {
+          "kikolo": {
+            "estadio-da-cidadela": {
+              "file": "landmarks/africa/middle-africa/angola/kikolo/estadio-da-cidadela.png",
+              "width": 29,
+              "height": 16
+            },
+            "kikolo-church": {
+              "file": "landmarks/africa/middle-africa/angola/kikolo/kikolo-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "kikolo-market-gate": {
+              "file": "landmarks/africa/middle-africa/angola/kikolo/kikolo-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "kikolo-municipal-stadium": {
+              "file": "landmarks/africa/middle-africa/angola/kikolo/kikolo-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "luanda-railway-monument": {
+              "file": "landmarks/africa/middle-africa/angola/kikolo/luanda-railway-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "luanda": {
+            "agostinho-neto-mausoleum": {
+              "file": "landmarks/africa/middle-africa/angola/luanda/agostinho-neto-mausoleum.png",
+              "width": 29,
+              "height": 26
+            },
+            "estadio-11-de-novembro": {
+              "file": "landmarks/africa/middle-africa/angola/luanda/estadio-11-de-novembro.png",
+              "width": 29,
+              "height": 16
+            },
+            "fortress-of-sao-miguel-luanda": {
+              "file": "landmarks/africa/middle-africa/angola/luanda/fortress-of-sao-miguel-luanda.png",
+              "width": 39,
+              "height": 17
+            },
+            "iron-palace-luanda": {
+              "file": "landmarks/africa/middle-africa/angola/luanda/iron-palace-luanda.png",
+              "width": 41,
+              "height": 28
+            },
+            "luanda-cathedral": {
+              "file": "landmarks/africa/middle-africa/angola/luanda/luanda-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "maianga": {
+            "agostinho-neto-mausoleum": {
+              "file": "landmarks/africa/middle-africa/angola/maianga/agostinho-neto-mausoleum.png",
+              "width": 29,
+              "height": 26
+            },
+            "estadio-11-de-novembro": {
+              "file": "landmarks/africa/middle-africa/angola/maianga/estadio-11-de-novembro.png",
+              "width": 29,
+              "height": 16
+            },
+            "fortress-of-sao-miguel-luanda": {
+              "file": "landmarks/africa/middle-africa/angola/maianga/fortress-of-sao-miguel-luanda.png",
+              "width": 39,
+              "height": 17
+            },
+            "iron-palace-luanda": {
+              "file": "landmarks/africa/middle-africa/angola/maianga/iron-palace-luanda.png",
+              "width": 41,
+              "height": 28
+            },
+            "luanda-cathedral": {
+              "file": "landmarks/africa/middle-africa/angola/maianga/luanda-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "mulenvos": {
+            "cazenga-market-monument": {
+              "file": "landmarks/africa/middle-africa/angola/mulenvos/cazenga-market-monument.png",
+              "width": 27,
+              "height": 15
+            },
+            "cazenga-municipal-stadium": {
+              "file": "landmarks/africa/middle-africa/angola/mulenvos/cazenga-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "estadio-da-cidadela": {
+              "file": "landmarks/africa/middle-africa/angola/mulenvos/estadio-da-cidadela.png",
+              "width": 29,
+              "height": 16
+            },
+            "hoji-ya-henda-memorial": {
+              "file": "landmarks/africa/middle-africa/angola/mulenvos/hoji-ya-henda-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "mulenvos-church": {
+              "file": "landmarks/africa/middle-africa/angola/mulenvos/mulenvos-church.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "viana": {
+            "kikuxi-monument": {
+              "file": "landmarks/africa/middle-africa/angola/viana/kikuxi-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "viana-cathedral": {
+              "file": "landmarks/africa/middle-africa/angola/viana/viana-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "viana-city-hall": {
+              "file": "landmarks/africa/middle-africa/angola/viana/viana-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "viana-cultural-centre": {
+              "file": "landmarks/africa/middle-africa/angola/viana/viana-cultural-centre.png",
+              "width": 27,
+              "height": 15
+            },
+            "viana-municipal-stadium": {
+              "file": "landmarks/africa/middle-africa/angola/viana/viana-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "cameroon": {
+          "douala": {
+            "bonanjo-maritime-museum": {
+              "file": "landmarks/africa/middle-africa/cameroon/douala/bonanjo-maritime-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "cathedral-of-sts-peter-and-paul-douala": {
+              "file": "landmarks/africa/middle-africa/cameroon/douala/cathedral-of-sts-peter-and-paul-douala.png",
+              "width": 25,
+              "height": 34
+            },
+            "la-pagode-douala": {
+              "file": "landmarks/africa/middle-africa/cameroon/douala/la-pagode-douala.png",
+              "width": 27,
+              "height": 37
+            },
+            "reunification-stadium": {
+              "file": "landmarks/africa/middle-africa/cameroon/douala/reunification-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "wouri-bridge": {
+              "file": "landmarks/africa/middle-africa/cameroon/douala/wouri-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          },
+          "yaounde": {
+            "ahmadou-ahidjo-stadium": {
+              "file": "landmarks/africa/middle-africa/cameroon/yaounde/ahmadou-ahidjo-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "cathedral-of-our-lady-of-victories-yaounde": {
+              "file": "landmarks/africa/middle-africa/cameroon/yaounde/cathedral-of-our-lady-of-victories-yaounde.png",
+              "width": 25,
+              "height": 34
+            },
+            "hilton-yaounde-tower": {
+              "file": "landmarks/africa/middle-africa/cameroon/yaounde/hilton-yaounde-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "monument-of-reunification": {
+              "file": "landmarks/africa/middle-africa/cameroon/yaounde/monument-of-reunification.png",
+              "width": 11,
+              "height": 32
+            },
+            "yaounde-central-mosque": {
+              "file": "landmarks/africa/middle-africa/cameroon/yaounde/yaounde-central-mosque.png",
+              "width": 37,
+              "height": 32
+            }
+          }
+        },
+        "central-african-republic": {
+          "bangui": {
+            "bangui-cathedral": {
+              "file": "landmarks/africa/middle-africa/central-african-republic/bangui/bangui-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "barthelemy-boganda-stadium": {
+              "file": "landmarks/africa/middle-africa/central-african-republic/bangui/barthelemy-boganda-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "central-mosque-bangui": {
+              "file": "landmarks/africa/middle-africa/central-african-republic/bangui/central-mosque-bangui.png",
+              "width": 37,
+              "height": 32
+            },
+            "monument-of-independence-bangui": {
+              "file": "landmarks/africa/middle-africa/central-african-republic/bangui/monument-of-independence-bangui.png",
+              "width": 11,
+              "height": 32
+            },
+            "notre-dame-of-fatima-church": {
+              "file": "landmarks/africa/middle-africa/central-african-republic/bangui/notre-dame-of-fatima-church.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "chad": {
+          "n-djamena": {
+            "grand-mosque-of-n-djamena": {
+              "file": "landmarks/africa/middle-africa/chad/n-djamena/grand-mosque-of-n-djamena.png",
+              "width": 37,
+              "height": 32
+            },
+            "monument-de-la-nation": {
+              "file": "landmarks/africa/middle-africa/chad/n-djamena/monument-de-la-nation.png",
+              "width": 11,
+              "height": 32
+            },
+            "n-djamena-cathedral": {
+              "file": "landmarks/africa/middle-africa/chad/n-djamena/n-djamena-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "national-museum-of-chad": {
+              "file": "landmarks/africa/middle-africa/chad/n-djamena/national-museum-of-chad.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-idriss-deby": {
+              "file": "landmarks/africa/middle-africa/chad/n-djamena/stade-idriss-deby.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "congo": {
+          "brazzaville": {
+            "basilique-sainte-anne-brazzaville": {
+              "file": "landmarks/africa/middle-africa/congo/brazzaville/basilique-sainte-anne-brazzaville.png",
+              "width": 37,
+              "height": 34
+            },
+            "corniche-bridge": {
+              "file": "landmarks/africa/middle-africa/congo/brazzaville/corniche-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "felix-eboue-stadium": {
+              "file": "landmarks/africa/middle-africa/congo/brazzaville/felix-eboue-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "nabemba-tower": {
+              "file": "landmarks/africa/middle-africa/congo/brazzaville/nabemba-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "pierre-savorgnan-de-brazza-memorial": {
+              "file": "landmarks/africa/middle-africa/congo/brazzaville/pierre-savorgnan-de-brazza-memorial.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "pointe-noire": {
+            "gare-de-pointe-noire-tower": {
+              "file": "landmarks/africa/middle-africa/congo/pointe-noire/gare-de-pointe-noire-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "grand-mosque-of-pointe-noire": {
+              "file": "landmarks/africa/middle-africa/congo/pointe-noire/grand-mosque-of-pointe-noire.png",
+              "width": 37,
+              "height": 32
+            },
+            "pointe-noire-cathedral": {
+              "file": "landmarks/africa/middle-africa/congo/pointe-noire/pointe-noire-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "pointe-noire-lighthouse": {
+              "file": "landmarks/africa/middle-africa/congo/pointe-noire/pointe-noire-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "stade-municipal-pointe-noire": {
+              "file": "landmarks/africa/middle-africa/congo/pointe-noire/stade-municipal-pointe-noire.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
         "democratic-republic-of-the-congo": {
+          "bukavu": {
+            "bukavu-cathedral-notre-dame": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/bukavu/bukavu-cathedral-notre-dame.png",
+              "width": 25,
+              "height": 34
+            },
+            "bukavu-central-mosque": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/bukavu/bukavu-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "bukavu-stadium": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/bukavu/bukavu-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "kahuzi-biega-gate-monument": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/bukavu/kahuzi-biega-gate-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "lake-kivu-pier-tower": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/bukavu/lake-kivu-pier-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "kananga": {
+            "kananga-cathedral": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kananga/kananga-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "kananga-central-mosque": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kananga/kananga-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "kananga-museum": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kananga/kananga-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "kananga-stadium": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kananga/kananga-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "lulua-river-bridge": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kananga/lulua-river-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          },
           "kinshasa": {
             "basilique-sainte-anne-du-congo": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kinshasa/basilique-sainte-anne-du-congo.png",
@@ -644,48 +1756,312 @@
             }
           },
           "kisangani": {
-            "our-lady-of-the-rosary-cathedral-kisangani": {
-              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/our-lady-of-the-rosary-cathedral-kisangani.png",
+            "kisangani-cathedral": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-cathedral.png",
               "width": 25,
               "height": 34
-            }
-          },
-          "lubumbashi": {
-            "frederic-kibassa-maliba-stadium": {
-              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/frederic-kibassa-maliba-stadium.png",
+            },
+            "kisangani-central-mosque": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "kisangani-stadium": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-stadium.png",
               "width": 29,
               "height": 16
             },
-            "national-museum-of-lubumbashi": {
-              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/national-museum-of-lubumbashi.png",
+            "tshopo-river-bridge": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/tshopo-river-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "wagenia-falls-monument": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/wagenia-falls-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "kolwezi": {
+            "kolwezi-cathedral": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kolwezi/kolwezi-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "kolwezi-city-hall": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kolwezi/kolwezi-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "kolwezi-mining-monument": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kolwezi/kolwezi-mining-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "kolwezi-stadium": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kolwezi/kolwezi-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "lualaba-river-bridge": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kolwezi/lualaba-river-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          },
+          "lubumbashi": {
+            "cathedral-of-sts-peter-and-paul-lubumbashi": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/cathedral-of-sts-peter-and-paul-lubumbashi.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-lubumbashi": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/grand-mosque-lubumbashi.png",
+              "width": 37,
+              "height": 32
+            },
+            "lubumbashi-national-museum": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/lubumbashi-national-museum.png",
               "width": 27,
               "height": 15
             },
-            "sts-peter-and-paul-cathedral-lubumbashi": {
-              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/sts-peter-and-paul-cathedral-lubumbashi.png",
-              "width": 25,
-              "height": 34
+            "lubumbashi-zoo-gate": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/lubumbashi-zoo-gate.png",
+              "width": 31,
+              "height": 21
             },
             "tp-mazembe-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/tp-mazembe-stadium.png",
               "width": 29,
               "height": 16
             }
+          },
+          "mbuji-mayi": {
+            "kasai-oriental-museum": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/kasai-oriental-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "mbuji-mayi-cathedral": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "mbuji-mayi-central-mosque": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "mbuji-mayi-stadium": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "tshibwe-bridge-monument": {
+              "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/tshibwe-bridge-monument.png",
+              "width": 41,
+              "height": 21
+            }
+          }
+        },
+        "equatorial-guinea": {
+          "malabo": {
+            "estadio-de-malabo": {
+              "file": "landmarks/africa/middle-africa/equatorial-guinea/malabo/estadio-de-malabo.png",
+              "width": 29,
+              "height": 16
+            },
+            "independence-monument-malabo": {
+              "file": "landmarks/africa/middle-africa/equatorial-guinea/malabo/independence-monument-malabo.png",
+              "width": 11,
+              "height": 32
+            },
+            "la-paz-tower-malabo": {
+              "file": "landmarks/africa/middle-africa/equatorial-guinea/malabo/la-paz-tower-malabo.png",
+              "width": 15,
+              "height": 35
+            },
+            "malabo-cathedral": {
+              "file": "landmarks/africa/middle-africa/equatorial-guinea/malabo/malabo-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "malabo-grand-mosque": {
+              "file": "landmarks/africa/middle-africa/equatorial-guinea/malabo/malabo-grand-mosque.png",
+              "width": 37,
+              "height": 32
+            }
+          }
+        },
+        "gabon": {
+          "libreville": {
+            "hassan-ii-mosque-libreville": {
+              "file": "landmarks/africa/middle-africa/gabon/libreville/hassan-ii-mosque-libreville.png",
+              "width": 37,
+              "height": 32
+            },
+            "ministry-of-mines-tower": {
+              "file": "landmarks/africa/middle-africa/gabon/libreville/ministry-of-mines-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "national-museum-gabon": {
+              "file": "landmarks/africa/middle-africa/gabon/libreville/national-museum-gabon.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-michael-cathedral-libreville": {
+              "file": "landmarks/africa/middle-africa/gabon/libreville/st-michael-cathedral-libreville.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-omar-bongo": {
+              "file": "landmarks/africa/middle-africa/gabon/libreville/stade-omar-bongo.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "sao-tome-and-principe": {
+          "sao-tome": {
+            "estadio-12-de-julho": {
+              "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/estadio-12-de-julho.png",
+              "width": 29,
+              "height": 16
+            },
+            "fort-sao-sebastao": {
+              "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/fort-sao-sebastao.png",
+              "width": 39,
+              "height": 17
+            },
+            "independence-monument-sao-tome": {
+              "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/independence-monument-sao-tome.png",
+              "width": 11,
+              "height": 32
+            },
+            "presidential-palace-sao-tome": {
+              "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/presidential-palace-sao-tome.png",
+              "width": 41,
+              "height": 28
+            },
+            "sao-tome-cathedral": {
+              "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/sao-tome-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
           }
         }
       },
       "northern-africa": {
-        "egypt": {
-          "alexandria": {
-            "abu-al-abbas-al-mursi-mosque": {
-              "file": "landmarks/africa/northern-africa/egypt/alexandria/abu-al-abbas-al-mursi-mosque.png",
+        "algeria": {
+          "algiers": {
+            "casbah-of-algiers-gate": {
+              "file": "landmarks/africa/northern-africa/algeria/algiers/casbah-of-algiers-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "ketchaoua-mosque": {
+              "file": "landmarks/africa/northern-africa/algeria/algiers/ketchaoua-mosque.png",
               "width": 37,
               "height": 32
             },
-            "lighthouse-of-alexandria": {
-              "file": "landmarks/africa/northern-africa/egypt/alexandria/lighthouse-of-alexandria.png",
+            "maqam-echahid-monument": {
+              "file": "landmarks/africa/northern-africa/algeria/algiers/maqam-echahid-monument.png",
               "width": 11,
-              "height": 30
+              "height": 32
+            },
+            "notre-dame-d-afrique-basilica": {
+              "file": "landmarks/africa/northern-africa/algeria/algiers/notre-dame-d-afrique-basilica.png",
+              "width": 37,
+              "height": 34
+            },
+            "stade-5-juillet": {
+              "file": "landmarks/africa/northern-africa/algeria/algiers/stade-5-juillet.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "constantine": {
+            "constantine-monument-of-the-dead": {
+              "file": "landmarks/africa/northern-africa/algeria/constantine/constantine-monument-of-the-dead.png",
+              "width": 11,
+              "height": 32
+            },
+            "emir-abdelkader-mosque": {
+              "file": "landmarks/africa/northern-africa/algeria/constantine/emir-abdelkader-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "mohamed-hamlaoui-stadium": {
+              "file": "landmarks/africa/northern-africa/algeria/constantine/mohamed-hamlaoui-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "palace-of-ahmed-bey": {
+              "file": "landmarks/africa/northern-africa/algeria/constantine/palace-of-ahmed-bey.png",
+              "width": 41,
+              "height": 28
+            },
+            "sidi-m-cid-bridge": {
+              "file": "landmarks/africa/northern-africa/algeria/constantine/sidi-m-cid-bridge.png",
+              "width": 41,
+              "height": 21
+            }
+          },
+          "oran": {
+            "oran-cathedral": {
+              "file": "landmarks/africa/northern-africa/algeria/oran/oran-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "oran-city-hall": {
+              "file": "landmarks/africa/northern-africa/algeria/oran/oran-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "pacha-mosque-oran": {
+              "file": "landmarks/africa/northern-africa/algeria/oran/pacha-mosque-oran.png",
+              "width": 37,
+              "height": 32
+            },
+            "santa-cruz-fort-oran": {
+              "file": "landmarks/africa/northern-africa/algeria/oran/santa-cruz-fort-oran.png",
+              "width": 39,
+              "height": 17
+            },
+            "stade-ahmed-zabana": {
+              "file": "landmarks/africa/northern-africa/algeria/oran/stade-ahmed-zabana.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "egypt": {
+          "alexandria": {
+            "alexandria-stadium": {
+              "file": "landmarks/africa/northern-africa/egypt/alexandria/alexandria-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "bibliotheca-alexandrina": {
+              "file": "landmarks/africa/northern-africa/egypt/alexandria/bibliotheca-alexandrina.png",
+              "width": 27,
+              "height": 15
+            },
+            "citadel-of-qaitbay": {
+              "file": "landmarks/africa/northern-africa/egypt/alexandria/citadel-of-qaitbay.png",
+              "width": 39,
+              "height": 17
+            },
+            "montaza-palace": {
+              "file": "landmarks/africa/northern-africa/egypt/alexandria/montaza-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "pompey-pillar": {
+              "file": "landmarks/africa/northern-africa/egypt/alexandria/pompey-pillar.png",
+              "width": 11,
+              "height": 32
             }
           },
           "cairo": {
@@ -716,86 +2092,747 @@
             }
           },
           "giza": {
+            "30-june-stadium-cairo": {
+              "file": "landmarks/africa/northern-africa/egypt/giza/30-june-stadium-cairo.png",
+              "width": 29,
+              "height": 16
+            },
+            "egyptian-museum-annex": {
+              "file": "landmarks/africa/northern-africa/egypt/giza/egyptian-museum-annex.png",
+              "width": 27,
+              "height": 15
+            },
             "great-pyramid-of-giza": {
               "file": "landmarks/africa/northern-africa/egypt/giza/great-pyramid-of-giza.png",
               "width": 49,
               "height": 25
             },
-            "mosque-of-ibn-tulun": {
-              "file": "landmarks/africa/northern-africa/egypt/giza/mosque-of-ibn-tulun.png",
-              "width": 37,
-              "height": 32
-            },
             "pyramid-of-khafre": {
               "file": "landmarks/africa/northern-africa/egypt/giza/pyramid-of-khafre.png",
               "width": 49,
               "height": 25
+            },
+            "sphinx-of-giza": {
+              "file": "landmarks/africa/northern-africa/egypt/giza/sphinx-of-giza.png",
+              "width": 11,
+              "height": 32
             }
           },
           "port-said": {
-            "al-masry-club-stadium": {
-              "file": "landmarks/africa/northern-africa/egypt/port-said/al-masry-club-stadium.png",
+            "de-lesseps-statue-base": {
+              "file": "landmarks/africa/northern-africa/egypt/port-said/de-lesseps-statue-base.png",
+              "width": 14,
+              "height": 22
+            },
+            "port-said-lighthouse": {
+              "file": "landmarks/africa/northern-africa/egypt/port-said/port-said-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "port-said-military-museum": {
+              "file": "landmarks/africa/northern-africa/egypt/port-said/port-said-military-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "port-said-stadium": {
+              "file": "landmarks/africa/northern-africa/egypt/port-said/port-said-stadium.png",
               "width": 29,
+              "height": 16
+            },
+            "suez-canal-authority-building": {
+              "file": "landmarks/africa/northern-africa/egypt/port-said/suez-canal-authority-building.png",
+              "width": 31,
               "height": 16
             }
           },
           "shubra-al-khaymah": {
-            "al-hakim-mosque": {
-              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/al-hakim-mosque.png",
+            "el-khazindara-clock-tower": {
+              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/el-khazindara-clock-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "mostorod-mosque": {
+              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/mostorod-mosque.png",
               "width": 37,
               "height": 32
             },
-            "saint-mark-s-coptic-orthodox-cathedral": {
-              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/saint-mark-s-coptic-orthodox-cathedral.png",
-              "width": 25,
-              "height": 34
+            "shubra-palace": {
+              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/shubra-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "shubra-stadium": {
+              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/shubra-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-mary-church-shubra": {
+              "file": "landmarks/africa/northern-africa/egypt/shubra-al-khaymah/st-mary-church-shubra.png",
+              "width": 19,
+              "height": 40
             }
           },
           "suez": {
+            "ahmed-hamdi-tunnel-gate": {
+              "file": "landmarks/africa/northern-africa/egypt/suez/ahmed-hamdi-tunnel-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "port-tawfiq-lighthouse": {
+              "file": "landmarks/africa/northern-africa/egypt/suez/port-tawfiq-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "suez-canal-monument": {
+              "file": "landmarks/africa/northern-africa/egypt/suez/suez-canal-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "suez-national-museum": {
+              "file": "landmarks/africa/northern-africa/egypt/suez/suez-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
             "suez-stadium": {
               "file": "landmarks/africa/northern-africa/egypt/suez/suez-stadium.png",
               "width": 29,
               "height": 16
             }
           }
+        },
+        "libya": {
+          "benghazi": {
+            "28-march-stadium": {
+              "file": "landmarks/africa/northern-africa/libya/benghazi/28-march-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "benghazi-cathedral": {
+              "file": "landmarks/africa/northern-africa/libya/benghazi/benghazi-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "benghazi-lighthouse": {
+              "file": "landmarks/africa/northern-africa/libya/benghazi/benghazi-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "juliana-bridge-benghazi": {
+              "file": "landmarks/africa/northern-africa/libya/benghazi/juliana-bridge-benghazi.png",
+              "width": 41,
+              "height": 21
+            },
+            "omar-al-mukhtar-monument": {
+              "file": "landmarks/africa/northern-africa/libya/benghazi/omar-al-mukhtar-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "tripoli": {
+            "al-fateh-tower": {
+              "file": "landmarks/africa/northern-africa/libya/tripoli/al-fateh-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "gurgi-mosque": {
+              "file": "landmarks/africa/northern-africa/libya/tripoli/gurgi-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "marcus-aurelius-arch": {
+              "file": "landmarks/africa/northern-africa/libya/tripoli/marcus-aurelius-arch.png",
+              "width": 25,
+              "height": 22
+            },
+            "red-castle-museum": {
+              "file": "landmarks/africa/northern-africa/libya/tripoli/red-castle-museum.png",
+              "width": 33,
+              "height": 26
+            },
+            "tripoli-grand-stadium": {
+              "file": "landmarks/africa/northern-africa/libya/tripoli/tripoli-grand-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "morocco": {
+          "agadir": {
+            "adrar-stadium": {
+              "file": "landmarks/africa/northern-africa/morocco/agadir/adrar-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "agadir-marina-tower": {
+              "file": "landmarks/africa/northern-africa/morocco/agadir/agadir-marina-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "agadir-memory-museum": {
+              "file": "landmarks/africa/northern-africa/morocco/agadir/agadir-memory-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "agadir-oufella-kasbah": {
+              "file": "landmarks/africa/northern-africa/morocco/agadir/agadir-oufella-kasbah.png",
+              "width": 21,
+              "height": 19
+            },
+            "grand-mosque-agadir": {
+              "file": "landmarks/africa/northern-africa/morocco/agadir/grand-mosque-agadir.png",
+              "width": 37,
+              "height": 32
+            }
+          },
+          "casablanca": {
+            "casablanca-cathedral": {
+              "file": "landmarks/africa/northern-africa/morocco/casablanca/casablanca-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "hassan-ii-mosque": {
+              "file": "landmarks/africa/northern-africa/morocco/casablanca/hassan-ii-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "old-medina-gate-casablanca": {
+              "file": "landmarks/africa/northern-africa/morocco/casablanca/old-medina-gate-casablanca.png",
+              "width": 31,
+              "height": 21
+            },
+            "stade-mohammed-v": {
+              "file": "landmarks/africa/northern-africa/morocco/casablanca/stade-mohammed-v.png",
+              "width": 29,
+              "height": 16
+            },
+            "twin-center-casablanca": {
+              "file": "landmarks/africa/northern-africa/morocco/casablanca/twin-center-casablanca.png",
+              "width": 18,
+              "height": 42
+            }
+          },
+          "fes": {
+            "al-attarine-madrasa": {
+              "file": "landmarks/africa/northern-africa/morocco/fes/al-attarine-madrasa.png",
+              "width": 37,
+              "height": 32
+            },
+            "al-qarawiyyin-mosque": {
+              "file": "landmarks/africa/northern-africa/morocco/fes/al-qarawiyyin-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "bab-bou-jeloud": {
+              "file": "landmarks/africa/northern-africa/morocco/fes/bab-bou-jeloud.png",
+              "width": 31,
+              "height": 21
+            },
+            "bou-inania-madrasa": {
+              "file": "landmarks/africa/northern-africa/morocco/fes/bou-inania-madrasa.png",
+              "width": 37,
+              "height": 32
+            },
+            "fes-stadium": {
+              "file": "landmarks/africa/northern-africa/morocco/fes/fes-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "marrakech": {
+            "bab-agnaou": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakech/bab-agnaou.png",
+              "width": 31,
+              "height": 21
+            },
+            "bahia-palace": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakech/bahia-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "ben-youssef-madrasa": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakech/ben-youssef-madrasa.png",
+              "width": 37,
+              "height": 32
+            },
+            "koutoubia-mosque": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakech/koutoubia-mosque.png",
+              "width": 7,
+              "height": 41
+            },
+            "stade-de-marrakech": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakech/stade-de-marrakech.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "marrakesh": {
+            "bab-agnaou": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakesh/bab-agnaou.png",
+              "width": 31,
+              "height": 21
+            },
+            "bahia-palace": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakesh/bahia-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "ben-youssef-madrasa": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakesh/ben-youssef-madrasa.png",
+              "width": 37,
+              "height": 32
+            },
+            "koutoubia-mosque": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakesh/koutoubia-mosque.png",
+              "width": 7,
+              "height": 41
+            },
+            "stade-de-marrakech": {
+              "file": "landmarks/africa/northern-africa/morocco/marrakesh/stade-de-marrakech.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "meknes": {
+            "bab-mansour": {
+              "file": "landmarks/africa/northern-africa/morocco/meknes/bab-mansour.png",
+              "width": 31,
+              "height": 21
+            },
+            "bou-inania-madrasa-meknes": {
+              "file": "landmarks/africa/northern-africa/morocco/meknes/bou-inania-madrasa-meknes.png",
+              "width": 37,
+              "height": 32
+            },
+            "heri-es-souani-granary": {
+              "file": "landmarks/africa/northern-africa/morocco/meknes/heri-es-souani-granary.png",
+              "width": 11,
+              "height": 32
+            },
+            "honneur-stadium-meknes": {
+              "file": "landmarks/africa/northern-africa/morocco/meknes/honneur-stadium-meknes.png",
+              "width": 29,
+              "height": 16
+            },
+            "moulay-ismail-mausoleum": {
+              "file": "landmarks/africa/northern-africa/morocco/meknes/moulay-ismail-mausoleum.png",
+              "width": 29,
+              "height": 26
+            }
+          },
+          "rabat": {
+            "chellah-gate": {
+              "file": "landmarks/africa/northern-africa/morocco/rabat/chellah-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "hassan-tower": {
+              "file": "landmarks/africa/northern-africa/morocco/rabat/hassan-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "kasbah-of-the-udayas": {
+              "file": "landmarks/africa/northern-africa/morocco/rabat/kasbah-of-the-udayas.png",
+              "width": 21,
+              "height": 19
+            },
+            "mausoleum-of-mohammed-v": {
+              "file": "landmarks/africa/northern-africa/morocco/rabat/mausoleum-of-mohammed-v.png",
+              "width": 29,
+              "height": 26
+            },
+            "prince-moulay-abdellah-stadium": {
+              "file": "landmarks/africa/northern-africa/morocco/rabat/prince-moulay-abdellah-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "sale": {
+            "bab-el-mrisa-gate": {
+              "file": "landmarks/africa/northern-africa/morocco/sale/bab-el-mrisa-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "borj-adoumoue-tower": {
+              "file": "landmarks/africa/northern-africa/morocco/sale/borj-adoumoue-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "great-mosque-of-sale": {
+              "file": "landmarks/africa/northern-africa/morocco/sale/great-mosque-of-sale.png",
+              "width": 37,
+              "height": 32
+            },
+            "sale-medina-wall": {
+              "file": "landmarks/africa/northern-africa/morocco/sale/sale-medina-wall.png",
+              "width": 39,
+              "height": 17
+            },
+            "stade-boubker-ammar": {
+              "file": "landmarks/africa/northern-africa/morocco/sale/stade-boubker-ammar.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "tangier": {
+            "cape-spartel-lighthouse": {
+              "file": "landmarks/africa/northern-africa/morocco/tangier/cape-spartel-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "grand-socco-gate": {
+              "file": "landmarks/africa/northern-africa/morocco/tangier/grand-socco-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "ibn-battouta-stadium": {
+              "file": "landmarks/africa/northern-africa/morocco/tangier/ibn-battouta-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "kasbah-of-tangier": {
+              "file": "landmarks/africa/northern-africa/morocco/tangier/kasbah-of-tangier.png",
+              "width": 21,
+              "height": 19
+            },
+            "st-andrew-church-tangier": {
+              "file": "landmarks/africa/northern-africa/morocco/tangier/st-andrew-church-tangier.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "sudan": {
+          "khartoum": {
+            "khartoum-cathedral": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum/khartoum-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "khartoum-stadium": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum/khartoum-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-museum-of-sudan": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum/national-museum-of-sudan.png",
+              "width": 27,
+              "height": 15
+            },
+            "nilian-mosque": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum/nilian-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "republican-palace-khartoum": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum/republican-palace-khartoum.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "khartoum-north": {
+            "bahri-grand-mosque": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum-north/bahri-grand-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "bahri-railway-bridge": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum-north/bahri-railway-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "bahri-stadium": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum-north/bahri-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "blue-nile-bridge-bahri": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum-north/blue-nile-bridge-bahri.png",
+              "width": 41,
+              "height": 21
+            },
+            "hamed-el-nil-mosque": {
+              "file": "landmarks/africa/northern-africa/sudan/khartoum-north/hamed-el-nil-mosque.png",
+              "width": 37,
+              "height": 32
+            }
+          },
+          "omdurman": {
+            "al-nilin-mosque": {
+              "file": "landmarks/africa/northern-africa/sudan/omdurman/al-nilin-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "khalifa-house-museum": {
+              "file": "landmarks/africa/northern-africa/sudan/omdurman/khalifa-house-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "mahdi-tomb-omdurman": {
+              "file": "landmarks/africa/northern-africa/sudan/omdurman/mahdi-tomb-omdurman.png",
+              "width": 11,
+              "height": 32
+            },
+            "omdurman-grand-market-gate": {
+              "file": "landmarks/africa/northern-africa/sudan/omdurman/omdurman-grand-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "omdurman-stadium": {
+              "file": "landmarks/africa/northern-africa/sudan/omdurman/omdurman-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "tunisia": {
+          "tunis": {
+            "bab-el-bahr-gate": {
+              "file": "landmarks/africa/northern-africa/tunisia/tunis/bab-el-bahr-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "bardo-national-museum": {
+              "file": "landmarks/africa/northern-africa/tunisia/tunis/bardo-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "cathedral-of-st-vincent-de-paul": {
+              "file": "landmarks/africa/northern-africa/tunisia/tunis/cathedral-of-st-vincent-de-paul.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-olympique-rades": {
+              "file": "landmarks/africa/northern-africa/tunisia/tunis/stade-olympique-rades.png",
+              "width": 29,
+              "height": 16
+            },
+            "zitouna-mosque": {
+              "file": "landmarks/africa/northern-africa/tunisia/tunis/zitouna-mosque.png",
+              "width": 37,
+              "height": 32
+            }
+          }
         }
       },
       "southern-africa": {
+        "botswana": {
+          "gaborone": {
+            "botswana-national-stadium": {
+              "file": "landmarks/africa/southern-africa/botswana/gaborone/botswana-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "christ-the-king-cathedral-gaborone": {
+              "file": "landmarks/africa/southern-africa/botswana/gaborone/christ-the-king-cathedral-gaborone.png",
+              "width": 25,
+              "height": 34
+            },
+            "national-museum-botswana": {
+              "file": "landmarks/africa/southern-africa/botswana/gaborone/national-museum-botswana.png",
+              "width": 27,
+              "height": 15
+            },
+            "parliament-of-botswana": {
+              "file": "landmarks/africa/southern-africa/botswana/gaborone/parliament-of-botswana.png",
+              "width": 35,
+              "height": 28
+            },
+            "three-dikgosi-monument": {
+              "file": "landmarks/africa/southern-africa/botswana/gaborone/three-dikgosi-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          }
+        },
+        "eswatini": {
+          "mbabane": {
+            "king-sobhuza-ii-memorial": {
+              "file": "landmarks/africa/southern-africa/eswatini/mbabane/king-sobhuza-ii-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "mbabane-mosque": {
+              "file": "landmarks/africa/southern-africa/eswatini/mbabane/mbabane-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "our-lady-of-the-assumption-cathedral-mbabane": {
+              "file": "landmarks/africa/southern-africa/eswatini/mbabane/our-lady-of-the-assumption-cathedral-mbabane.png",
+              "width": 25,
+              "height": 34
+            },
+            "parliament-of-eswatini": {
+              "file": "landmarks/africa/southern-africa/eswatini/mbabane/parliament-of-eswatini.png",
+              "width": 35,
+              "height": 28
+            },
+            "somhlolo-national-stadium": {
+              "file": "landmarks/africa/southern-africa/eswatini/mbabane/somhlolo-national-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "lesotho": {
+          "maseru": {
+            "basotho-hat-tower": {
+              "file": "landmarks/africa/southern-africa/lesotho/maseru/basotho-hat-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "cathedral-of-our-lady-of-victories-maseru": {
+              "file": "landmarks/africa/southern-africa/lesotho/maseru/cathedral-of-our-lady-of-victories-maseru.png",
+              "width": 25,
+              "height": 34
+            },
+            "maseru-central-mosque": {
+              "file": "landmarks/africa/southern-africa/lesotho/maseru/maseru-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "parliament-of-lesotho": {
+              "file": "landmarks/africa/southern-africa/lesotho/maseru/parliament-of-lesotho.png",
+              "width": 35,
+              "height": 28
+            },
+            "setsoto-stadium": {
+              "file": "landmarks/africa/southern-africa/lesotho/maseru/setsoto-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "namibia": {
+          "windhoek": {
+            "alte-feste-fort": {
+              "file": "landmarks/africa/southern-africa/namibia/windhoek/alte-feste-fort.png",
+              "width": 39,
+              "height": 17
+            },
+            "christ-church-windhoek": {
+              "file": "landmarks/africa/southern-africa/namibia/windhoek/christ-church-windhoek.png",
+              "width": 19,
+              "height": 40
+            },
+            "independence-memorial-museum": {
+              "file": "landmarks/africa/southern-africa/namibia/windhoek/independence-memorial-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "independence-stadium-windhoek": {
+              "file": "landmarks/africa/southern-africa/namibia/windhoek/independence-stadium-windhoek.png",
+              "width": 29,
+              "height": 16
+            },
+            "tintenpalast": {
+              "file": "landmarks/africa/southern-africa/namibia/windhoek/tintenpalast.png",
+              "width": 35,
+              "height": 28
+            }
+          }
+        },
         "south-africa": {
           "cape-town": {
+            "bo-kaap-museum": {
+              "file": "landmarks/africa/southern-africa/south-africa/cape-town/bo-kaap-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "cape-town-stadium": {
+              "file": "landmarks/africa/southern-africa/south-africa/cape-town/cape-town-stadium.png",
+              "width": 29,
+              "height": 16
+            },
             "castle-of-good-hope": {
               "file": "landmarks/africa/southern-africa/south-africa/cape-town/castle-of-good-hope.png",
               "width": 33,
               "height": 26
             },
-            "parliament-of-south-africa": {
-              "file": "landmarks/africa/southern-africa/south-africa/cape-town/parliament-of-south-africa.png",
-              "width": 35,
-              "height": 28
+            "city-hall-cape-town": {
+              "file": "landmarks/africa/southern-africa/south-africa/cape-town/city-hall-cape-town.png",
+              "width": 29,
+              "height": 35
+            },
+            "table-mountain-aerial-tower": {
+              "file": "landmarks/africa/southern-africa/south-africa/cape-town/table-mountain-aerial-tower.png",
+              "width": 15,
+              "height": 35
             }
           },
           "durban": {
-            "kings-park-stadium": {
-              "file": "landmarks/africa/southern-africa/south-africa/durban/kings-park-stadium.png",
+            "durban-city-hall": {
+              "file": "landmarks/africa/southern-africa/south-africa/durban/durban-city-hall.png",
               "width": 29,
-              "height": 16
+              "height": 35
+            },
+            "emmanuel-cathedral": {
+              "file": "landmarks/africa/southern-africa/south-africa/durban/emmanuel-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "kwa-muhle-museum": {
+              "file": "landmarks/africa/southern-africa/south-africa/durban/kwa-muhle-museum.png",
+              "width": 27,
+              "height": 15
             },
             "moses-mabhida-stadium": {
               "file": "landmarks/africa/southern-africa/south-africa/durban/moses-mabhida-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "wilson-wharf-tower": {
+              "file": "landmarks/africa/southern-africa/south-africa/durban/wilson-wharf-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "evaton": {
+            "evaton-library-monument": {
+              "file": "landmarks/africa/southern-africa/south-africa/evaton/evaton-library-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "evaton-plaza-tower": {
+              "file": "landmarks/africa/southern-africa/south-africa/evaton/evaton-plaza-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "evaton-stadium": {
+              "file": "landmarks/africa/southern-africa/south-africa/evaton/evaton-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-john-apostolic-church": {
+              "file": "landmarks/africa/southern-africa/south-africa/evaton/st-john-apostolic-church.png",
+              "width": 19,
+              "height": 40
             }
           },
           "gqeberha": {
-            "epru-stadium": {
-              "file": "landmarks/africa/southern-africa/south-africa/gqeberha/epru-stadium.png",
-              "width": 29,
-              "height": 16
+            "campanile-gqeberha": {
+              "file": "landmarks/africa/southern-africa/south-africa/gqeberha/campanile-gqeberha.png",
+              "width": 13,
+              "height": 44
+            },
+            "donkin-reserve-lighthouse": {
+              "file": "landmarks/africa/southern-africa/south-africa/gqeberha/donkin-reserve-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "fort-frederick": {
+              "file": "landmarks/africa/southern-africa/south-africa/gqeberha/fort-frederick.png",
+              "width": 39,
+              "height": 17
             },
             "nelson-mandela-bay-stadium": {
               "file": "landmarks/africa/southern-africa/south-africa/gqeberha/nelson-mandela-bay-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "st-mary-cathedral-gqeberha": {
+              "file": "landmarks/africa/southern-africa/south-africa/gqeberha/st-mary-cathedral-gqeberha.png",
+              "width": 25,
+              "height": 34
             }
           },
           "johannesburg": {
@@ -826,10 +2863,25 @@
             }
           },
           "pietermaritzburg": {
+            "church-of-the-vow": {
+              "file": "landmarks/africa/southern-africa/south-africa/pietermaritzburg/church-of-the-vow.png",
+              "width": 19,
+              "height": 40
+            },
             "harry-gwala-stadium": {
               "file": "landmarks/africa/southern-africa/south-africa/pietermaritzburg/harry-gwala-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "kwazulu-natal-museum": {
+              "file": "landmarks/africa/southern-africa/south-africa/pietermaritzburg/kwazulu-natal-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "old-prison-tower": {
+              "file": "landmarks/africa/southern-africa/south-africa/pietermaritzburg/old-prison-tower.png",
+              "width": 15,
+              "height": 35
             },
             "pietermaritzburg-city-hall": {
               "file": "landmarks/africa/southern-africa/south-africa/pietermaritzburg/pietermaritzburg-city-hall.png",
@@ -838,9 +2890,24 @@
             }
           },
           "pretoria": {
+            "church-square-pretoria": {
+              "file": "landmarks/africa/southern-africa/south-africa/pretoria/church-square-pretoria.png",
+              "width": 19,
+              "height": 40
+            },
             "loftus-versfeld-stadium": {
               "file": "landmarks/africa/southern-africa/south-africa/pretoria/loftus-versfeld-stadium.png",
               "width": 29,
+              "height": 16
+            },
+            "pretoria-city-hall": {
+              "file": "landmarks/africa/southern-africa/south-africa/pretoria/pretoria-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "union-buildings": {
+              "file": "landmarks/africa/southern-africa/south-africa/pretoria/union-buildings.png",
+              "width": 31,
               "height": 16
             },
             "voortrekker-monument": {
@@ -859,18 +2926,306 @@
               "file": "landmarks/africa/southern-africa/south-africa/soshanguve/odi-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "soshanguve-crossing-tower": {
+              "file": "landmarks/africa/southern-africa/south-africa/soshanguve/soshanguve-crossing-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "soshanguve-giant-stadium": {
+              "file": "landmarks/africa/southern-africa/south-africa/soshanguve/soshanguve-giant-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-charles-lwanga-church": {
+              "file": "landmarks/africa/southern-africa/south-africa/soshanguve/st-charles-lwanga-church.png",
+              "width": 19,
+              "height": 40
             }
           },
           "soweto": {
-            "orlando-stadium": {
-              "file": "landmarks/africa/southern-africa/south-africa/soweto/orlando-stadium.png",
+            "fnb-stadium": {
+              "file": "landmarks/africa/southern-africa/south-africa/soweto/fnb-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "hector-pieterson-memorial": {
+              "file": "landmarks/africa/southern-africa/south-africa/soweto/hector-pieterson-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "orlando-towers": {
+              "file": "landmarks/africa/southern-africa/south-africa/soweto/orlando-towers.png",
+              "width": 33,
+              "height": 43
+            },
+            "regina-mundi-church": {
+              "file": "landmarks/africa/southern-africa/south-africa/soweto/regina-mundi-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "vilakazi-street-museum": {
+              "file": "landmarks/africa/southern-africa/south-africa/soweto/vilakazi-street-museum.png",
+              "width": 27,
+              "height": 15
             }
           }
         }
       },
       "western-africa": {
+        "benin": {
+          "porto-novo": {
+            "grande-mosquee-porto-novo": {
+              "file": "landmarks/africa/western-africa/benin/porto-novo/grande-mosquee-porto-novo.png",
+              "width": 37,
+              "height": 32
+            },
+            "palais-des-congres": {
+              "file": "landmarks/africa/western-africa/benin/porto-novo/palais-des-congres.png",
+              "width": 41,
+              "height": 28
+            },
+            "porto-novo-cathedral": {
+              "file": "landmarks/africa/western-africa/benin/porto-novo/porto-novo-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "royal-palace-museum": {
+              "file": "landmarks/africa/western-africa/benin/porto-novo/royal-palace-museum.png",
+              "width": 41,
+              "height": 28
+            },
+            "stade-charles-de-gaulle": {
+              "file": "landmarks/africa/western-africa/benin/porto-novo/stade-charles-de-gaulle.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "burkina-faso": {
+          "bobo-dioulasso": {
+            "bobo-dioulasso-cathedral": {
+              "file": "landmarks/africa/western-africa/burkina-faso/bobo-dioulasso/bobo-dioulasso-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-bobo-dioulasso": {
+              "file": "landmarks/africa/western-africa/burkina-faso/bobo-dioulasso/grand-mosque-of-bobo-dioulasso.png",
+              "width": 37,
+              "height": 32
+            },
+            "konsa-house-tower": {
+              "file": "landmarks/africa/western-africa/burkina-faso/bobo-dioulasso/konsa-house-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "museum-of-music-bobo": {
+              "file": "landmarks/africa/western-africa/burkina-faso/bobo-dioulasso/museum-of-music-bobo.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-municipal-bobo": {
+              "file": "landmarks/africa/western-africa/burkina-faso/bobo-dioulasso/stade-municipal-bobo.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "ouagadougou": {
+            "grand-mosque-of-ouagadougou": {
+              "file": "landmarks/africa/western-africa/burkina-faso/ouagadougou/grand-mosque-of-ouagadougou.png",
+              "width": 37,
+              "height": 32
+            },
+            "monument-of-national-heroes": {
+              "file": "landmarks/africa/western-africa/burkina-faso/ouagadougou/monument-of-national-heroes.png",
+              "width": 11,
+              "height": 32
+            },
+            "ouagadougou-cathedral": {
+              "file": "landmarks/africa/western-africa/burkina-faso/ouagadougou/ouagadougou-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "ouagadougou-city-hall": {
+              "file": "landmarks/africa/western-africa/burkina-faso/ouagadougou/ouagadougou-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "stade-du-4-aout": {
+              "file": "landmarks/africa/western-africa/burkina-faso/ouagadougou/stade-du-4-aout.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "cabo-verde": {
+          "praia": {
+            "estadio-da-varzea": {
+              "file": "landmarks/africa/western-africa/cabo-verde/praia/estadio-da-varzea.png",
+              "width": 29,
+              "height": 16
+            },
+            "farol-de-donga-maria": {
+              "file": "landmarks/africa/western-africa/cabo-verde/praia/farol-de-donga-maria.png",
+              "width": 11,
+              "height": 30
+            },
+            "fort-real-de-sao-filipe": {
+              "file": "landmarks/africa/western-africa/cabo-verde/praia/fort-real-de-sao-filipe.png",
+              "width": 39,
+              "height": 17
+            },
+            "nossa-senhora-da-graca-cathedral-praia": {
+              "file": "landmarks/africa/western-africa/cabo-verde/praia/nossa-senhora-da-graca-cathedral-praia.png",
+              "width": 25,
+              "height": 34
+            },
+            "presidential-palace-praia": {
+              "file": "landmarks/africa/western-africa/cabo-verde/praia/presidential-palace-praia.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "cote-d-ivoire": {
+          "abidjan": {
+            "felix-houphouet-boigny-stadium": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/felix-houphouet-boigny-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "grand-mosque-of-abidjan": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/grand-mosque-of-abidjan.png",
+              "width": 37,
+              "height": 32
+            },
+            "houphouet-boigny-bridge": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/houphouet-boigny-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "la-pyramide-abidjan": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/la-pyramide-abidjan.png",
+              "width": 49,
+              "height": 25
+            },
+            "st-paul-s-cathedral-abidjan": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/st-paul-s-cathedral-abidjan.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "abobo": {
+            "abobo-central-mosque": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abobo/abobo-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "abobo-cultural-centre": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abobo/abobo-cultural-centre.png",
+              "width": 27,
+              "height": 15
+            },
+            "abobo-market-gate": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abobo/abobo-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "abobo-municipal-stadium": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abobo/abobo-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-jean-cathedral-abobo": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/abobo/st-jean-cathedral-abobo.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "bouake": {
+            "bouake-central-mosque": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/bouake/bouake-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "bouake-city-hall": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/bouake/bouake-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "bouake-regional-museum": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/bouake/bouake-regional-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "st-michael-cathedral-bouake": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/bouake/st-michael-cathedral-bouake.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-de-bouake": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/bouake/stade-de-bouake.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "yamoussoukro": {
+            "basilica-of-our-lady-of-peace": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/yamoussoukro/basilica-of-our-lady-of-peace.png",
+              "width": 37,
+              "height": 34
+            },
+            "grand-mosque-yamoussoukro": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/yamoussoukro/grand-mosque-yamoussoukro.png",
+              "width": 37,
+              "height": 32
+            },
+            "museum-of-civilisations-of-cote-divoire": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/yamoussoukro/museum-of-civilisations-of-cote-divoire.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-de-yamoussoukro": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/yamoussoukro/stade-de-yamoussoukro.png",
+              "width": 29,
+              "height": 16
+            },
+            "yamoussoukro-presidential-palace": {
+              "file": "landmarks/africa/western-africa/cote-d-ivoire/yamoussoukro/yamoussoukro-presidential-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "gambia": {
+          "banjul": {
+            "albert-market-gate": {
+              "file": "landmarks/africa/western-africa/gambia/banjul/albert-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "arch-22": {
+              "file": "landmarks/africa/western-africa/gambia/banjul/arch-22.png",
+              "width": 25,
+              "height": 22
+            },
+            "independence-stadium-gambia": {
+              "file": "landmarks/africa/western-africa/gambia/banjul/independence-stadium-gambia.png",
+              "width": 29,
+              "height": 16
+            },
+            "king-fahad-mosque": {
+              "file": "landmarks/africa/western-africa/gambia/banjul/king-fahad-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "st-joseph-cathedral-banjul": {
+              "file": "landmarks/africa/western-africa/gambia/banjul/st-joseph-cathedral-banjul.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
         "ghana": {
           "accra": {
             "independence-arch": {
@@ -900,10 +3255,914 @@
             }
           },
           "kumasi": {
+            "asafo-market-gate": {
+              "file": "landmarks/africa/western-africa/ghana/kumasi/asafo-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
             "baba-yara-stadium": {
               "file": "landmarks/africa/western-africa/ghana/kumasi/baba-yara-stadium.png",
               "width": 29,
               "height": 16
+            },
+            "kumasi-cathedral": {
+              "file": "landmarks/africa/western-africa/ghana/kumasi/kumasi-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "kumasi-central-mosque": {
+              "file": "landmarks/africa/western-africa/ghana/kumasi/kumasi-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "manhyia-palace": {
+              "file": "landmarks/africa/western-africa/ghana/kumasi/manhyia-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          }
+        },
+        "guinea": {
+          "camayenne": {
+            "camayenne-beach-lighthouse": {
+              "file": "landmarks/africa/western-africa/guinea/camayenne/camayenne-beach-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "camayenne-cultural-centre": {
+              "file": "landmarks/africa/western-africa/guinea/camayenne/camayenne-cultural-centre.png",
+              "width": 27,
+              "height": 15
+            },
+            "camayenne-mosque": {
+              "file": "landmarks/africa/western-africa/guinea/camayenne/camayenne-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "camayenne-stadium": {
+              "file": "landmarks/africa/western-africa/guinea/camayenne/camayenne-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "hotel-camayenne-tower": {
+              "file": "landmarks/africa/western-africa/guinea/camayenne/hotel-camayenne-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "conakry": {
+            "cathedral-of-st-mary-conakry": {
+              "file": "landmarks/africa/western-africa/guinea/conakry/cathedral-of-st-mary-conakry.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-conakry": {
+              "file": "landmarks/africa/western-africa/guinea/conakry/grand-mosque-of-conakry.png",
+              "width": 37,
+              "height": 32
+            },
+            "monument-du-22-novembre": {
+              "file": "landmarks/africa/western-africa/guinea/conakry/monument-du-22-novembre.png",
+              "width": 11,
+              "height": 32
+            },
+            "national-museum-guinea": {
+              "file": "landmarks/africa/western-africa/guinea/conakry/national-museum-guinea.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-du-28-septembre": {
+              "file": "landmarks/africa/western-africa/guinea/conakry/stade-du-28-septembre.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "guinea-bissau": {
+          "bissau": {
+            "bissau-cathedral": {
+              "file": "landmarks/africa/western-africa/guinea-bissau/bissau/bissau-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "bissau-central-mosque": {
+              "file": "landmarks/africa/western-africa/guinea-bissau/bissau/bissau-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "estadio-24-de-setembro": {
+              "file": "landmarks/africa/western-africa/guinea-bissau/bissau/estadio-24-de-setembro.png",
+              "width": 29,
+              "height": 16
+            },
+            "fortaleza-d-amura": {
+              "file": "landmarks/africa/western-africa/guinea-bissau/bissau/fortaleza-d-amura.png",
+              "width": 39,
+              "height": 17
+            },
+            "monumento-dos-herois-da-independencia": {
+              "file": "landmarks/africa/western-africa/guinea-bissau/bissau/monumento-dos-herois-da-independencia.png",
+              "width": 11,
+              "height": 32
+            }
+          }
+        },
+        "liberia": {
+          "monrovia": {
+            "antoinette-tubman-stadium": {
+              "file": "landmarks/africa/western-africa/liberia/monrovia/antoinette-tubman-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "executive-mansion-liberia": {
+              "file": "landmarks/africa/western-africa/liberia/monrovia/executive-mansion-liberia.png",
+              "width": 31,
+              "height": 16
+            },
+            "monrovia-cathedral": {
+              "file": "landmarks/africa/western-africa/liberia/monrovia/monrovia-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "monrovia-grand-mosque": {
+              "file": "landmarks/africa/western-africa/liberia/monrovia/monrovia-grand-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "providence-baptist-church": {
+              "file": "landmarks/africa/western-africa/liberia/monrovia/providence-baptist-church.png",
+              "width": 19,
+              "height": 40
+            }
+          }
+        },
+        "mali": {
+          "bamako": {
+            "bamako-cathedral": {
+              "file": "landmarks/africa/western-africa/mali/bamako/bamako-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-bamako": {
+              "file": "landmarks/africa/western-africa/mali/bamako/grand-mosque-of-bamako.png",
+              "width": 37,
+              "height": 32
+            },
+            "monument-de-l-independance-bamako": {
+              "file": "landmarks/africa/western-africa/mali/bamako/monument-de-l-independance-bamako.png",
+              "width": 11,
+              "height": 32
+            },
+            "national-museum-of-mali": {
+              "file": "landmarks/africa/western-africa/mali/bamako/national-museum-of-mali.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-du-26-mars": {
+              "file": "landmarks/africa/western-africa/mali/bamako/stade-du-26-mars.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "mauritania": {
+          "nouakchott": {
+            "cathedral-of-st-joseph-nouakchott": {
+              "file": "landmarks/africa/western-africa/mauritania/nouakchott/cathedral-of-st-joseph-nouakchott.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-nouakchott": {
+              "file": "landmarks/africa/western-africa/mauritania/nouakchott/grand-mosque-of-nouakchott.png",
+              "width": 37,
+              "height": 32
+            },
+            "national-museum-of-mauritania": {
+              "file": "landmarks/africa/western-africa/mauritania/nouakchott/national-museum-of-mauritania.png",
+              "width": 27,
+              "height": 15
+            },
+            "olympic-stadium-nouakchott": {
+              "file": "landmarks/africa/western-africa/mauritania/nouakchott/olympic-stadium-nouakchott.png",
+              "width": 29,
+              "height": 16
+            },
+            "port-de-l-amitie-lighthouse": {
+              "file": "landmarks/africa/western-africa/mauritania/nouakchott/port-de-l-amitie-lighthouse.png",
+              "width": 11,
+              "height": 30
+            }
+          }
+        },
+        "niger": {
+          "niamey": {
+            "cathedral-of-our-lady-of-perpetual-help-niamey": {
+              "file": "landmarks/africa/western-africa/niger/niamey/cathedral-of-our-lady-of-perpetual-help-niamey.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-niamey": {
+              "file": "landmarks/africa/western-africa/niger/niamey/grand-mosque-of-niamey.png",
+              "width": 37,
+              "height": 32
+            },
+            "kennedy-bridge-niamey": {
+              "file": "landmarks/africa/western-africa/niger/niamey/kennedy-bridge-niamey.png",
+              "width": 41,
+              "height": 21
+            },
+            "national-museum-of-niger": {
+              "file": "landmarks/africa/western-africa/niger/niamey/national-museum-of-niger.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-general-seyni-kountche": {
+              "file": "landmarks/africa/western-africa/niger/niamey/stade-general-seyni-kountche.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "nigeria": {
+          "aba": {
+            "aba-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/aba/aba-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "aba-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/aba/aba-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "ariaria-market-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/aba/ariaria-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "sacred-heart-cathedral-aba": {
+              "file": "landmarks/africa/western-africa/nigeria/aba/sacred-heart-cathedral-aba.png",
+              "width": 25,
+              "height": 34
+            },
+            "st-andrews-cathedral-aba": {
+              "file": "landmarks/africa/western-africa/nigeria/aba/st-andrews-cathedral-aba.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "abeokuta": {
+            "ake-palace": {
+              "file": "landmarks/africa/western-africa/nigeria/abeokuta/ake-palace.png",
+              "width": 41,
+              "height": 28
+            },
+            "cathedral-of-st-peter-abeokuta": {
+              "file": "landmarks/africa/western-africa/nigeria/abeokuta/cathedral-of-st-peter-abeokuta.png",
+              "width": 25,
+              "height": 34
+            },
+            "centenary-hall-abeokuta": {
+              "file": "landmarks/africa/western-africa/nigeria/abeokuta/centenary-hall-abeokuta.png",
+              "width": 29,
+              "height": 35
+            },
+            "moshood-abiola-stadium-abeokuta": {
+              "file": "landmarks/africa/western-africa/nigeria/abeokuta/moshood-abiola-stadium-abeokuta.png",
+              "width": 29,
+              "height": 16
+            },
+            "olumo-rock": {
+              "file": "landmarks/africa/western-africa/nigeria/abeokuta/olumo-rock.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "abuja": {
+            "aso-rock": {
+              "file": "landmarks/africa/western-africa/nigeria/abuja/aso-rock.png",
+              "width": 11,
+              "height": 32
+            },
+            "moshood-abiola-national-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/abuja/moshood-abiola-national-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-christian-centre": {
+              "file": "landmarks/africa/western-africa/nigeria/abuja/national-christian-centre.png",
+              "width": 19,
+              "height": 40
+            },
+            "nigerian-national-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/abuja/nigerian-national-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "zuma-rock": {
+              "file": "landmarks/africa/western-africa/nigeria/abuja/zuma-rock.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "akure": {
+            "akure-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/akure/akure-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "akure-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/akure/akure-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "akure-township-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/akure/akure-township-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "deji-palace-akure": {
+              "file": "landmarks/africa/western-africa/nigeria/akure/deji-palace-akure.png",
+              "width": 41,
+              "height": 28
+            },
+            "st-david-cathedral-akure": {
+              "file": "landmarks/africa/western-africa/nigeria/akure/st-david-cathedral-akure.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "bauchi": {
+            "abubakar-tafawa-balewa-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/bauchi/abubakar-tafawa-balewa-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "bauchi-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/bauchi/bauchi-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "bauchi-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/bauchi/bauchi-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "emir-palace-bauchi": {
+              "file": "landmarks/africa/western-africa/nigeria/bauchi/emir-palace-bauchi.png",
+              "width": 41,
+              "height": 28
+            },
+            "yankari-gate-monument": {
+              "file": "landmarks/africa/western-africa/nigeria/bauchi/yankari-gate-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "benin-city": {
+            "benin-city-national-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/benin-city/benin-city-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "emotan-statue": {
+              "file": "landmarks/africa/western-africa/nigeria/benin-city/emotan-statue.png",
+              "width": 14,
+              "height": 22
+            },
+            "holy-cross-cathedral-benin": {
+              "file": "landmarks/africa/western-africa/nigeria/benin-city/holy-cross-cathedral-benin.png",
+              "width": 25,
+              "height": 34
+            },
+            "oba-palace-benin": {
+              "file": "landmarks/africa/western-africa/nigeria/benin-city/oba-palace-benin.png",
+              "width": 41,
+              "height": 28
+            },
+            "samuel-ogbemudia-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/benin-city/samuel-ogbemudia-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "enugu": {
+            "enugu-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/enugu/enugu-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "enugu-national-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/enugu/enugu-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "holy-ghost-cathedral-enugu": {
+              "file": "landmarks/africa/western-africa/nigeria/enugu/holy-ghost-cathedral-enugu.png",
+              "width": 25,
+              "height": 34
+            },
+            "milliken-hill-monument": {
+              "file": "landmarks/africa/western-africa/nigeria/enugu/milliken-hill-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "nnamdi-azikiwe-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/enugu/nnamdi-azikiwe-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "ibadan": {
+            "bower-memorial-tower": {
+              "file": "landmarks/africa/western-africa/nigeria/ibadan/bower-memorial-tower.png",
+              "width": 11,
+              "height": 32
+            },
+            "cocoa-house": {
+              "file": "landmarks/africa/western-africa/nigeria/ibadan/cocoa-house.png",
+              "width": 15,
+              "height": 36
+            },
+            "ibadan-national-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/ibadan/ibadan-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "mapo-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/ibadan/mapo-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "tower-of-hope-ibadan": {
+              "file": "landmarks/africa/western-africa/nigeria/ibadan/tower-of-hope-ibadan.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "ilorin": {
+            "emir-palace-ilorin": {
+              "file": "landmarks/africa/western-africa/nigeria/ilorin/emir-palace-ilorin.png",
+              "width": 41,
+              "height": 28
+            },
+            "ilorin-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/ilorin/ilorin-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "ilorin-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/ilorin/ilorin-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "kwara-state-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/ilorin/kwara-state-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "okuta-ilorin-monument": {
+              "file": "landmarks/africa/western-africa/nigeria/ilorin/okuta-ilorin-monument.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "jos": {
+            "jos-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/jos/jos-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "jos-national-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/jos/jos-national-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "jos-wildlife-park-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/jos/jos-wildlife-park-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "rwang-pam-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/jos/rwang-pam-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-piran-cathedral-jos": {
+              "file": "landmarks/africa/western-africa/nigeria/jos/st-piran-cathedral-jos.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "kaduna": {
+            "ahmadu-bello-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/kaduna/ahmadu-bello-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "kaduna-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/kaduna/kaduna-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "kaduna-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/kaduna/kaduna-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "kajuru-castle": {
+              "file": "landmarks/africa/western-africa/nigeria/kaduna/kajuru-castle.png",
+              "width": 33,
+              "height": 26
+            },
+            "lord-lugard-tower": {
+              "file": "landmarks/africa/western-africa/nigeria/kaduna/lord-lugard-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "kano": {
+            "emir-palace-kano": {
+              "file": "landmarks/africa/western-africa/nigeria/kano/emir-palace-kano.png",
+              "width": 41,
+              "height": 28
+            },
+            "gidan-makama-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/kano/gidan-makama-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "kano-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/kano/kano-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "kano-city-wall-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/kano/kano-city-wall-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "sani-abacha-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/kano/sani-abacha-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "lagos": {
+            "cathedral-church-of-christ-lagos": {
+              "file": "landmarks/africa/western-africa/nigeria/lagos/cathedral-church-of-christ-lagos.png",
+              "width": 25,
+              "height": 34
+            },
+            "national-stadium-lagos": {
+              "file": "landmarks/africa/western-africa/nigeria/lagos/national-stadium-lagos.png",
+              "width": 29,
+              "height": 16
+            },
+            "national-theatre-lagos": {
+              "file": "landmarks/africa/western-africa/nigeria/lagos/national-theatre-lagos.png",
+              "width": 27,
+              "height": 15
+            },
+            "third-mainland-bridge": {
+              "file": "landmarks/africa/western-africa/nigeria/lagos/third-mainland-bridge.png",
+              "width": 41,
+              "height": 21
+            },
+            "tinubu-square-fountain": {
+              "file": "landmarks/africa/western-africa/nigeria/lagos/tinubu-square-fountain.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "maiduguri": {
+            "borno-state-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/maiduguri/borno-state-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "maiduguri-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/maiduguri/maiduguri-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "maiduguri-monday-market-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/maiduguri/maiduguri-monday-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "ramat-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/maiduguri/ramat-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "shehu-palace-maiduguri": {
+              "file": "landmarks/africa/western-africa/nigeria/maiduguri/shehu-palace-maiduguri.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "onitsha": {
+            "basilica-of-the-most-holy-trinity": {
+              "file": "landmarks/africa/western-africa/nigeria/onitsha/basilica-of-the-most-holy-trinity.png",
+              "width": 37,
+              "height": 34
+            },
+            "holy-trinity-cathedral-onitsha": {
+              "file": "landmarks/africa/western-africa/nigeria/onitsha/holy-trinity-cathedral-onitsha.png",
+              "width": 25,
+              "height": 34
+            },
+            "niger-bridge-onitsha": {
+              "file": "landmarks/africa/western-africa/nigeria/onitsha/niger-bridge-onitsha.png",
+              "width": 41,
+              "height": 21
+            },
+            "onitsha-city-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/onitsha/onitsha-city-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "onitsha-main-market-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/onitsha/onitsha-main-market-gate.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "oyo": {
+            "alaafin-palace-oyo": {
+              "file": "landmarks/africa/western-africa/nigeria/oyo/alaafin-palace-oyo.png",
+              "width": 41,
+              "height": 28
+            },
+            "atiba-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/oyo/atiba-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "obafemi-awolowo-stadium-oyo": {
+              "file": "landmarks/africa/western-africa/nigeria/oyo/obafemi-awolowo-stadium-oyo.png",
+              "width": 29,
+              "height": 16
+            },
+            "oyo-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/oyo/oyo-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "oyo-town-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/oyo/oyo-town-hall.png",
+              "width": 29,
+              "height": 35
+            }
+          },
+          "port-harcourt": {
+            "bonny-camp-fort": {
+              "file": "landmarks/africa/western-africa/nigeria/port-harcourt/bonny-camp-fort.png",
+              "width": 39,
+              "height": 17
+            },
+            "corpus-christi-cathedral-port-harcourt": {
+              "file": "landmarks/africa/western-africa/nigeria/port-harcourt/corpus-christi-cathedral-port-harcourt.png",
+              "width": 25,
+              "height": 34
+            },
+            "liberation-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/port-harcourt/liberation-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "port-harcourt-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/port-harcourt/port-harcourt-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "port-harcourt-pleasure-park-tower": {
+              "file": "landmarks/africa/western-africa/nigeria/port-harcourt/port-harcourt-pleasure-park-tower.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "sokoto": {
+            "giginya-memorial-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/sokoto/giginya-memorial-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "hubbare-museum": {
+              "file": "landmarks/africa/western-africa/nigeria/sokoto/hubbare-museum.png",
+              "width": 27,
+              "height": 15
+            },
+            "sokoto-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/sokoto/sokoto-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "sokoto-city-wall-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/sokoto/sokoto-city-wall-gate.png",
+              "width": 31,
+              "height": 21
+            },
+            "sultan-palace-sokoto": {
+              "file": "landmarks/africa/western-africa/nigeria/sokoto/sultan-palace-sokoto.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "warri": {
+            "effurun-market-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/warri/effurun-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "palace-of-the-olu-of-warri": {
+              "file": "landmarks/africa/western-africa/nigeria/warri/palace-of-the-olu-of-warri.png",
+              "width": 41,
+              "height": 28
+            },
+            "sacred-heart-cathedral-warri": {
+              "file": "landmarks/africa/western-africa/nigeria/warri/sacred-heart-cathedral-warri.png",
+              "width": 25,
+              "height": 34
+            },
+            "warri-city-hall": {
+              "file": "landmarks/africa/western-africa/nigeria/warri/warri-city-hall.png",
+              "width": 29,
+              "height": 35
+            },
+            "warri-township-stadium": {
+              "file": "landmarks/africa/western-africa/nigeria/warri/warri-township-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "zaria": {
+            "ahmadu-bello-stadium-zaria": {
+              "file": "landmarks/africa/western-africa/nigeria/zaria/ahmadu-bello-stadium-zaria.png",
+              "width": 29,
+              "height": 16
+            },
+            "emir-palace-zaria": {
+              "file": "landmarks/africa/western-africa/nigeria/zaria/emir-palace-zaria.png",
+              "width": 41,
+              "height": 28
+            },
+            "kufena-hill-monument": {
+              "file": "landmarks/africa/western-africa/nigeria/zaria/kufena-hill-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "zaria-central-mosque": {
+              "file": "landmarks/africa/western-africa/nigeria/zaria/zaria-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "zaria-city-wall-gate": {
+              "file": "landmarks/africa/western-africa/nigeria/zaria/zaria-city-wall-gate.png",
+              "width": 31,
+              "height": 21
+            }
+          }
+        },
+        "senegal": {
+          "dakar": {
+            "african-renaissance-monument": {
+              "file": "landmarks/africa/western-africa/senegal/dakar/african-renaissance-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "cathedral-of-our-lady-of-victories": {
+              "file": "landmarks/africa/western-africa/senegal/dakar/cathedral-of-our-lady-of-victories.png",
+              "width": 25,
+              "height": 34
+            },
+            "grand-mosque-of-dakar": {
+              "file": "landmarks/africa/western-africa/senegal/dakar/grand-mosque-of-dakar.png",
+              "width": 37,
+              "height": 32
+            },
+            "museum-of-black-civilisations": {
+              "file": "landmarks/africa/western-africa/senegal/dakar/museum-of-black-civilisations.png",
+              "width": 27,
+              "height": 15
+            },
+            "stade-leopold-senghor": {
+              "file": "landmarks/africa/western-africa/senegal/dakar/stade-leopold-senghor.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "pikine": {
+            "pikine-central-mosque": {
+              "file": "landmarks/africa/western-africa/senegal/pikine/pikine-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "pikine-cultural-centre": {
+              "file": "landmarks/africa/western-africa/senegal/pikine/pikine-cultural-centre.png",
+              "width": 27,
+              "height": 15
+            },
+            "pikine-market-gate": {
+              "file": "landmarks/africa/western-africa/senegal/pikine/pikine-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "pikine-municipal-stadium": {
+              "file": "landmarks/africa/western-africa/senegal/pikine/pikine-municipal-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-charles-church-pikine": {
+              "file": "landmarks/africa/western-africa/senegal/pikine/st-charles-church-pikine.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "touba": {
+            "great-mosque-of-touba": {
+              "file": "landmarks/africa/western-africa/senegal/touba/great-mosque-of-touba.png",
+              "width": 37,
+              "height": 32
+            },
+            "serigne-touba-mausoleum": {
+              "file": "landmarks/africa/western-africa/senegal/touba/serigne-touba-mausoleum.png",
+              "width": 29,
+              "height": 26
+            },
+            "touba-library-tower": {
+              "file": "landmarks/africa/western-africa/senegal/touba/touba-library-tower.png",
+              "width": 15,
+              "height": 35
+            },
+            "touba-market-gate": {
+              "file": "landmarks/africa/western-africa/senegal/touba/touba-market-gate.png",
+              "width": 27,
+              "height": 15
+            },
+            "touba-stadium": {
+              "file": "landmarks/africa/western-africa/senegal/touba/touba-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "sierra-leone": {
+          "freetown": {
+            "cape-sierra-leone-lighthouse": {
+              "file": "landmarks/africa/western-africa/sierra-leone/freetown/cape-sierra-leone-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "cotton-tree-monument": {
+              "file": "landmarks/africa/western-africa/sierra-leone/freetown/cotton-tree-monument.png",
+              "width": 11,
+              "height": 32
+            },
+            "freetown-central-mosque": {
+              "file": "landmarks/africa/western-africa/sierra-leone/freetown/freetown-central-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "national-stadium-sierra-leone": {
+              "file": "landmarks/africa/western-africa/sierra-leone/freetown/national-stadium-sierra-leone.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-george-cathedral-freetown": {
+              "file": "landmarks/africa/western-africa/sierra-leone/freetown/st-george-cathedral-freetown.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "togo": {
+          "lome": {
+            "independence-monument-lome": {
+              "file": "landmarks/africa/western-africa/togo/lome/independence-monument-lome.png",
+              "width": 11,
+              "height": 32
+            },
+            "lome-grand-mosque": {
+              "file": "landmarks/africa/western-africa/togo/lome/lome-grand-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "sacred-heart-cathedral-lome": {
+              "file": "landmarks/africa/western-africa/togo/lome/sacred-heart-cathedral-lome.png",
+              "width": 25,
+              "height": 34
+            },
+            "stade-de-kegue": {
+              "file": "landmarks/africa/western-africa/togo/lome/stade-de-kegue.png",
+              "width": 29,
+              "height": 16
+            },
+            "togo-national-museum": {
+              "file": "landmarks/africa/western-africa/togo/lome/togo-national-museum.png",
+              "width": 27,
+              "height": 15
             }
           }
         }
@@ -4974,8 +8233,8 @@
             },
             "petronas-twin-towers": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/petronas-twin-towers.png",
-              "width": 18,
-              "height": 42
+              "width": 33,
+              "height": 43
             },
             "sultan-abdul-samad-building": {
               "file": "landmarks/asia/southeast-asia/malaysia/kuala-lumpur/sultan-abdul-samad-building.png",
@@ -6772,8 +10031,8 @@
           "warangal": {
             "thousand-pillar-temple": {
               "file": "landmarks/asia/southern-asia/india/warangal/thousand-pillar-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 11,
+              "height": 32
             }
           }
         },
@@ -7111,15 +10370,15 @@
             }
           },
           "faisalabad": {
-            "cathedral-of-sts-peter-and-paul-faisalabad": {
-              "file": "landmarks/asia/southern-asia/pakistan/faisalabad/cathedral-of-sts-peter-and-paul-faisalabad.png",
-              "width": 25,
-              "height": 34
-            },
             "clock-tower-faisalabad": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/clock-tower-faisalabad.png",
               "width": 13,
               "height": 44
+            },
+            "gumti-water-fountain": {
+              "file": "landmarks/asia/southern-asia/pakistan/faisalabad/gumti-water-fountain.png",
+              "width": 11,
+              "height": 32
             },
             "iqbal-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/faisalabad/iqbal-stadium.png",
@@ -8710,6 +11969,11 @@
               "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/dubai-frame.png",
               "width": 25,
               "height": 22
+            },
+            "emirates-towers": {
+              "file": "landmarks/asia/western-asia/united-arab-emirates/dubai/emirates-towers.png",
+              "width": 33,
+              "height": 43
             }
           },
           "sharjah": {
@@ -8834,6 +12098,11 @@
               "file": "landmarks/asia/western-asia/yemen/taiz/al-shuhada-stadium-taiz.png",
               "width": 29,
               "height": 16
+            },
+            "bab-al-kabir-taiz": {
+              "file": "landmarks/asia/western-asia/yemen/taiz/bab-al-kabir-taiz.png",
+              "width": 31,
+              "height": 21
             },
             "great-mosque-of-taiz": {
               "file": "landmarks/asia/western-asia/yemen/taiz/great-mosque-of-taiz.png",
@@ -9091,8 +12360,8 @@
             },
             "neptune-fountain-gdansk": {
               "file": "landmarks/europe/eastern-europe/poland/gdansk/neptune-fountain-gdansk.png",
-              "width": 14,
-              "height": 22
+              "width": 11,
+              "height": 32
             },
             "st-mary-s-church-gdansk": {
               "file": "landmarks/europe/eastern-europe/poland/gdansk/st-mary-s-church-gdansk.png",
@@ -10988,8 +14257,8 @@
           "bologna": {
             "neptune-fountain-bologna": {
               "file": "landmarks/europe/southern-europe/italy/bologna/neptune-fountain-bologna.png",
-              "width": 14,
-              "height": 22
+              "width": 11,
+              "height": 32
             },
             "san-petronio-basilica": {
               "file": "landmarks/europe/southern-europe/italy/bologna/san-petronio-basilica.png",
@@ -12594,6 +15863,93 @@
     },
     "north-america": {
       "caribbean": {
+        "antigua-and-barbuda": {
+          "saint-john-s": {
+            "cathedral-of-the-holy-family": {
+              "file": "landmarks/north-america/caribbean/antigua-and-barbuda/saint-john-s/cathedral-of-the-holy-family.png",
+              "width": 19,
+              "height": 13
+            },
+            "fort-james-antigua": {
+              "file": "landmarks/north-america/caribbean/antigua-and-barbuda/saint-john-s/fort-james-antigua.png",
+              "width": 25,
+              "height": 10
+            },
+            "government-house-antigua": {
+              "file": "landmarks/north-america/caribbean/antigua-and-barbuda/saint-john-s/government-house-antigua.png",
+              "width": 23,
+              "height": 12
+            },
+            "museum-of-antigua-and-barbuda": {
+              "file": "landmarks/north-america/caribbean/antigua-and-barbuda/saint-john-s/museum-of-antigua-and-barbuda.png",
+              "width": 19,
+              "height": 12
+            },
+            "st-john-s-cathedral-antigua": {
+              "file": "landmarks/north-america/caribbean/antigua-and-barbuda/saint-john-s/st-john-s-cathedral-antigua.png",
+              "width": 23,
+              "height": 20
+            }
+          }
+        },
+        "bahamas": {
+          "nassau": {
+            "atlantis-royal-towers": {
+              "file": "landmarks/north-america/caribbean/bahamas/nassau/atlantis-royal-towers.png",
+              "width": 15,
+              "height": 19
+            },
+            "fort-fincastle": {
+              "file": "landmarks/north-america/caribbean/bahamas/nassau/fort-fincastle.png",
+              "width": 21,
+              "height": 14
+            },
+            "government-house-nassau": {
+              "file": "landmarks/north-america/caribbean/bahamas/nassau/government-house-nassau.png",
+              "width": 21,
+              "height": 13
+            },
+            "parliament-square-nassau": {
+              "file": "landmarks/north-america/caribbean/bahamas/nassau/parliament-square-nassau.png",
+              "width": 27,
+              "height": 12
+            },
+            "queen-s-staircase": {
+              "file": "landmarks/north-america/caribbean/bahamas/nassau/queen-s-staircase.png",
+              "width": 17,
+              "height": 16
+            }
+          }
+        },
+        "barbados": {
+          "bridgetown": {
+            "chamberlain-bridge": {
+              "file": "landmarks/north-america/caribbean/barbados/bridgetown/chamberlain-bridge.png",
+              "width": 30,
+              "height": 8
+            },
+            "garrison-savannah-clock-tower": {
+              "file": "landmarks/north-america/caribbean/barbados/bridgetown/garrison-savannah-clock-tower.png",
+              "width": 9,
+              "height": 19
+            },
+            "independence-arch-bridgetown": {
+              "file": "landmarks/north-america/caribbean/barbados/bridgetown/independence-arch-bridgetown.png",
+              "width": 21,
+              "height": 16
+            },
+            "parliament-buildings-barbados": {
+              "file": "landmarks/north-america/caribbean/barbados/bridgetown/parliament-buildings-barbados.png",
+              "width": 25,
+              "height": 18
+            },
+            "st-michael-s-cathedral-barbados": {
+              "file": "landmarks/north-america/caribbean/barbados/bridgetown/st-michael-s-cathedral-barbados.png",
+              "width": 21,
+              "height": 22
+            }
+          }
+        },
         "cuba": {
           "havana": {
             "el-capitolio": {
@@ -12629,9 +15985,483 @@
               "height": 26
             }
           }
+        },
+        "dominica": {
+          "roseau": {
+            "dominica-museum": {
+              "file": "landmarks/north-america/caribbean/dominica/roseau/dominica-museum.png",
+              "width": 19,
+              "height": 12
+            },
+            "fort-young": {
+              "file": "landmarks/north-america/caribbean/dominica/roseau/fort-young.png",
+              "width": 23,
+              "height": 12
+            },
+            "morne-bruce-cross": {
+              "file": "landmarks/north-america/caribbean/dominica/roseau/morne-bruce-cross.png",
+              "width": 11,
+              "height": 11
+            },
+            "roseau-bayfront-bandstand": {
+              "file": "landmarks/north-america/caribbean/dominica/roseau/roseau-bayfront-bandstand.png",
+              "width": 13,
+              "height": 14
+            },
+            "roseau-cathedral": {
+              "file": "landmarks/north-america/caribbean/dominica/roseau/roseau-cathedral.png",
+              "width": 21,
+              "height": 22
+            }
+          }
+        },
+        "dominican-republic": {
+          "santiago-de-los-caballeros": {
+            "estadio-cibao-fc": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santiago-de-los-caballeros/estadio-cibao-fc.png",
+              "width": 29,
+              "height": 16
+            },
+            "estadio-cibao": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santiago-de-los-caballeros/estadio-cibao.png",
+              "width": 29,
+              "height": 16
+            },
+            "fortaleza-san-luis": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santiago-de-los-caballeros/fortaleza-san-luis.png",
+              "width": 39,
+              "height": 17
+            },
+            "monumento-de-santiago": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santiago-de-los-caballeros/monumento-de-santiago.png",
+              "width": 11,
+              "height": 32
+            }
+          },
+          "santo-domingo": {
+            "alcazar-de-colon": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo/alcazar-de-colon.png",
+              "width": 25,
+              "height": 12
+            },
+            "catedral-primada-de-america": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo/catedral-primada-de-america.png",
+              "width": 24,
+              "height": 17
+            },
+            "faro-a-colon": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo/faro-a-colon.png",
+              "width": 31,
+              "height": 13
+            },
+            "fortaleza-ozama": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo/fortaleza-ozama.png",
+              "width": 23,
+              "height": 22
+            },
+            "panteon-nacional-de-la-republica-dominicana": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo/panteon-nacional-de-la-republica-dominicana.png",
+              "width": 19,
+              "height": 17
+            }
+          },
+          "santo-domingo-este": {
+            "cathedral-of-santo-domingo": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo-este/cathedral-of-santo-domingo.png",
+              "width": 25,
+              "height": 34
+            },
+            "fortaleza-ozama": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo-este/fortaleza-ozama.png",
+              "width": 39,
+              "height": 17
+            },
+            "national-palace": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo-este/national-palace.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "santo-domingo-oeste": {
+            "estadio-quisqueya-juan-marichal": {
+              "file": "landmarks/north-america/caribbean/dominican-republic/santo-domingo-oeste/estadio-quisqueya-juan-marichal.png",
+              "width": 29,
+              "height": 16
+            }
+          }
+        },
+        "grenada": {
+          "saint-george-s": {
+            "cathedral-of-the-immaculate-conception-grenada": {
+              "file": "landmarks/north-america/caribbean/grenada/saint-george-s/cathedral-of-the-immaculate-conception-grenada.png",
+              "width": 19,
+              "height": 23
+            },
+            "fort-george-grenada": {
+              "file": "landmarks/north-america/caribbean/grenada/saint-george-s/fort-george-grenada.png",
+              "width": 27,
+              "height": 9
+            },
+            "grenada-national-museum": {
+              "file": "landmarks/north-america/caribbean/grenada/saint-george-s/grenada-national-museum.png",
+              "width": 25,
+              "height": 12
+            },
+            "sendall-tunnel": {
+              "file": "landmarks/north-america/caribbean/grenada/saint-george-s/sendall-tunnel.png",
+              "width": 19,
+              "height": 10
+            },
+            "st-george-s-market-square": {
+              "file": "landmarks/north-america/caribbean/grenada/saint-george-s/st-george-s-market-square.png",
+              "width": 23,
+              "height": 9
+            }
+          }
+        },
+        "haiti": {
+          "port-au-prince": {
+            "cathedrale-notre-dame-de-port-au-prince": {
+              "file": "landmarks/north-america/caribbean/haiti/port-au-prince/cathedrale-notre-dame-de-port-au-prince.png",
+              "width": 23,
+              "height": 22
+            },
+            "marche-en-fer": {
+              "file": "landmarks/north-america/caribbean/haiti/port-au-prince/marche-en-fer.png",
+              "width": 29,
+              "height": 11
+            },
+            "monument-aux-vertieres": {
+              "file": "landmarks/north-america/caribbean/haiti/port-au-prince/monument-aux-vertieres.png",
+              "width": 11,
+              "height": 17
+            },
+            "mupanah": {
+              "file": "landmarks/north-america/caribbean/haiti/port-au-prince/mupanah.png",
+              "width": 19,
+              "height": 16
+            },
+            "palais-national": {
+              "file": "landmarks/north-america/caribbean/haiti/port-au-prince/palais-national.png",
+              "width": 29,
+              "height": 14
+            }
+          }
+        },
+        "jamaica": {
+          "kingston": {
+            "bob-marley-museum": {
+              "file": "landmarks/north-america/caribbean/jamaica/kingston/bob-marley-museum.png",
+              "width": 19,
+              "height": 13
+            },
+            "devon-house": {
+              "file": "landmarks/north-america/caribbean/jamaica/kingston/devon-house.png",
+              "width": 25,
+              "height": 14
+            },
+            "holy-trinity-cathedral-kingston": {
+              "file": "landmarks/north-america/caribbean/jamaica/kingston/holy-trinity-cathedral-kingston.png",
+              "width": 23,
+              "height": 18
+            },
+            "national-heroes-park-monument": {
+              "file": "landmarks/north-america/caribbean/jamaica/kingston/national-heroes-park-monument.png",
+              "width": 13,
+              "height": 11
+            },
+            "ward-theatre": {
+              "file": "landmarks/north-america/caribbean/jamaica/kingston/ward-theatre.png",
+              "width": 21,
+              "height": 12
+            }
+          }
+        },
+        "saint-kitts-and-nevis": {
+          "basseterre": {
+            "berkeley-memorial": {
+              "file": "landmarks/north-america/caribbean/saint-kitts-and-nevis/basseterre/berkeley-memorial.png",
+              "width": 9,
+              "height": 18
+            },
+            "immaculate-conception-cathedral-basseterre": {
+              "file": "landmarks/north-america/caribbean/saint-kitts-and-nevis/basseterre/immaculate-conception-cathedral-basseterre.png",
+              "width": 23,
+              "height": 23
+            },
+            "independence-square-basseterre": {
+              "file": "landmarks/north-america/caribbean/saint-kitts-and-nevis/basseterre/independence-square-basseterre.png",
+              "width": 19,
+              "height": 10
+            },
+            "national-museum-basseterre": {
+              "file": "landmarks/north-america/caribbean/saint-kitts-and-nevis/basseterre/national-museum-basseterre.png",
+              "width": 19,
+              "height": 12
+            },
+            "st-george-s-anglican-church-basseterre": {
+              "file": "landmarks/north-america/caribbean/saint-kitts-and-nevis/basseterre/st-george-s-anglican-church-basseterre.png",
+              "width": 21,
+              "height": 19
+            }
+          }
+        },
+        "saint-lucia": {
+          "castries": {
+            "castries-market": {
+              "file": "landmarks/north-america/caribbean/saint-lucia/castries/castries-market.png",
+              "width": 29,
+              "height": 9
+            },
+            "cathedral-basilica-of-the-immaculate-conception-castries": {
+              "file": "landmarks/north-america/caribbean/saint-lucia/castries/cathedral-basilica-of-the-immaculate-conception-castries.png",
+              "width": 25,
+              "height": 18
+            },
+            "derek-walcott-square": {
+              "file": "landmarks/north-america/caribbean/saint-lucia/castries/derek-walcott-square.png",
+              "width": 23,
+              "height": 16
+            },
+            "government-house-saint-lucia": {
+              "file": "landmarks/north-america/caribbean/saint-lucia/castries/government-house-saint-lucia.png",
+              "width": 23,
+              "height": 13
+            },
+            "morne-fortune-battery": {
+              "file": "landmarks/north-america/caribbean/saint-lucia/castries/morne-fortune-battery.png",
+              "width": 23,
+              "height": 10
+            }
+          }
+        },
+        "saint-vincent-and-the-grenadines": {
+          "kingstown": {
+            "botanic-gardens-gatehouse-kingstown": {
+              "file": "landmarks/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown/botanic-gardens-gatehouse-kingstown.png",
+              "width": 21,
+              "height": 10
+            },
+            "cathedral-of-the-assumption-kingstown": {
+              "file": "landmarks/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown/cathedral-of-the-assumption-kingstown.png",
+              "width": 23,
+              "height": 17
+            },
+            "kingstown-market-building": {
+              "file": "landmarks/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown/kingstown-market-building.png",
+              "width": 23,
+              "height": 12
+            },
+            "kingstown-methodist-church": {
+              "file": "landmarks/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown/kingstown-methodist-church.png",
+              "width": 17,
+              "height": 17
+            },
+            "st-george-s-cathedral-kingstown": {
+              "file": "landmarks/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown/st-george-s-cathedral-kingstown.png",
+              "width": 21,
+              "height": 25
+            }
+          }
+        },
+        "trinidad-and-tobago": {
+          "port-of-spain": {
+            "cathedral-of-the-immaculate-conception-port-of-spain": {
+              "file": "landmarks/north-america/caribbean/trinidad-and-tobago/port-of-spain/cathedral-of-the-immaculate-conception-port-of-spain.png",
+              "width": 21,
+              "height": 20
+            },
+            "national-academy-for-the-performing-arts-trinidad": {
+              "file": "landmarks/north-america/caribbean/trinidad-and-tobago/port-of-spain/national-academy-for-the-performing-arts-trinidad.png",
+              "width": 24,
+              "height": 14
+            },
+            "queen-s-royal-college": {
+              "file": "landmarks/north-america/caribbean/trinidad-and-tobago/port-of-spain/queen-s-royal-college.png",
+              "width": 27,
+              "height": 22
+            },
+            "red-house-trinidad": {
+              "file": "landmarks/north-america/caribbean/trinidad-and-tobago/port-of-spain/red-house-trinidad.png",
+              "width": 29,
+              "height": 13
+            },
+            "whitehall": {
+              "file": "landmarks/north-america/caribbean/trinidad-and-tobago/port-of-spain/whitehall.png",
+              "width": 21,
+              "height": 20
+            }
+          }
         }
       },
       "central-america": {
+        "belize": {
+          "belmopan": {
+            "belmopan-civic-center": {
+              "file": "landmarks/north-america/central-america/belize/belmopan/belmopan-civic-center.png",
+              "width": 23,
+              "height": 8
+            },
+            "guanacaste-park-monument-tree": {
+              "file": "landmarks/north-america/central-america/belize/belmopan/guanacaste-park-monument-tree.png",
+              "width": 25,
+              "height": 13
+            },
+            "independence-plaza": {
+              "file": "landmarks/north-america/central-america/belize/belmopan/independence-plaza.png",
+              "width": 21,
+              "height": 10
+            },
+            "national-assembly-of-belize": {
+              "file": "landmarks/north-america/central-america/belize/belmopan/national-assembly-of-belize.png",
+              "width": 29,
+              "height": 10
+            },
+            "st-paul-s-anglican-cathedral-belmopan": {
+              "file": "landmarks/north-america/central-america/belize/belmopan/st-paul-s-anglican-cathedral-belmopan.png",
+              "width": 15,
+              "height": 16
+            }
+          }
+        },
+        "costa-rica": {
+          "san-jose": {
+            "catedral-metropolitana-de-san-jose": {
+              "file": "landmarks/north-america/central-america/costa-rica/san-jose/catedral-metropolitana-de-san-jose.png",
+              "width": 23,
+              "height": 20
+            },
+            "edificio-metalico": {
+              "file": "landmarks/north-america/central-america/costa-rica/san-jose/edificio-metalico.png",
+              "width": 19,
+              "height": 12
+            },
+            "estadio-nacional-de-costa-rica": {
+              "file": "landmarks/north-america/central-america/costa-rica/san-jose/estadio-nacional-de-costa-rica.png",
+              "width": 33,
+              "height": 7
+            },
+            "museo-nacional-de-costa-rica": {
+              "file": "landmarks/north-america/central-america/costa-rica/san-jose/museo-nacional-de-costa-rica.png",
+              "width": 27,
+              "height": 10
+            },
+            "teatro-nacional-de-costa-rica": {
+              "file": "landmarks/north-america/central-america/costa-rica/san-jose/teatro-nacional-de-costa-rica.png",
+              "width": 23,
+              "height": 12
+            }
+          }
+        },
+        "el-salvador": {
+          "san-salvador": {
+            "catedral-metropolitana-de-san-salvador": {
+              "file": "landmarks/north-america/central-america/el-salvador/san-salvador/catedral-metropolitana-de-san-salvador.png",
+              "width": 25,
+              "height": 17
+            },
+            "iglesia-el-rosario": {
+              "file": "landmarks/north-america/central-america/el-salvador/san-salvador/iglesia-el-rosario.png",
+              "width": 21,
+              "height": 14
+            },
+            "monumento-al-divino-salvador-del-mundo": {
+              "file": "landmarks/north-america/central-america/el-salvador/san-salvador/monumento-al-divino-salvador-del-mundo.png",
+              "width": 7,
+              "height": 27
+            },
+            "palacio-nacional-de-el-salvador": {
+              "file": "landmarks/north-america/central-america/el-salvador/san-salvador/palacio-nacional-de-el-salvador.png",
+              "width": 27,
+              "height": 15
+            },
+            "teatro-nacional-de-san-salvador": {
+              "file": "landmarks/north-america/central-america/el-salvador/san-salvador/teatro-nacional-de-san-salvador.png",
+              "width": 23,
+              "height": 13
+            }
+          }
+        },
+        "guatemala": {
+          "guatemala-city": {
+            "catedral-metropolitana-de-guatemala": {
+              "file": "landmarks/north-america/central-america/guatemala/guatemala-city/catedral-metropolitana-de-guatemala.png",
+              "width": 23,
+              "height": 20
+            },
+            "mapa-en-relieve": {
+              "file": "landmarks/north-america/central-america/guatemala/guatemala-city/mapa-en-relieve.png",
+              "width": 27,
+              "height": 15
+            },
+            "palacio-nacional-de-la-cultura": {
+              "file": "landmarks/north-america/central-america/guatemala/guatemala-city/palacio-nacional-de-la-cultura.png",
+              "width": 29,
+              "height": 15
+            },
+            "teatro-nacional-miguel-angel-asturias": {
+              "file": "landmarks/north-america/central-america/guatemala/guatemala-city/teatro-nacional-miguel-angel-asturias.png",
+              "width": 25,
+              "height": 13
+            },
+            "torre-del-reformador": {
+              "file": "landmarks/north-america/central-america/guatemala/guatemala-city/torre-del-reformador.png",
+              "width": 13,
+              "height": 26
+            }
+          }
+        },
+        "honduras": {
+          "san-pedro-sula": {
+            "estadio-general-francisco-morazan": {
+              "file": "landmarks/north-america/central-america/honduras/san-pedro-sula/estadio-general-francisco-morazan.png",
+              "width": 29,
+              "height": 16
+            },
+            "estadio-olimpico-metropolitano": {
+              "file": "landmarks/north-america/central-america/honduras/san-pedro-sula/estadio-olimpico-metropolitano.png",
+              "width": 29,
+              "height": 16
+            },
+            "st-peter-the-apostle-cathedral-san-pedro-sula": {
+              "file": "landmarks/north-america/central-america/honduras/san-pedro-sula/st-peter-the-apostle-cathedral-san-pedro-sula.png",
+              "width": 25,
+              "height": 34
+            },
+            "yankel-rosenthal-stadium": {
+              "file": "landmarks/north-america/central-america/honduras/san-pedro-sula/yankel-rosenthal-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "tegucigalpa": {
+            "basilica-de-suyapa": {
+              "file": "landmarks/north-america/central-america/honduras/tegucigalpa/basilica-de-suyapa.png",
+              "width": 23,
+              "height": 22
+            },
+            "catedral-de-san-miguel-arcangel": {
+              "file": "landmarks/north-america/central-america/honduras/tegucigalpa/catedral-de-san-miguel-arcangel.png",
+              "width": 21,
+              "height": 23
+            },
+            "cristo-de-el-picacho": {
+              "file": "landmarks/north-america/central-america/honduras/tegucigalpa/cristo-de-el-picacho.png",
+              "width": 9,
+              "height": 12
+            },
+            "palacio-legislativo-de-honduras": {
+              "file": "landmarks/north-america/central-america/honduras/tegucigalpa/palacio-legislativo-de-honduras.png",
+              "width": 21,
+              "height": 13
+            },
+            "teatro-nacional-manuel-bonilla": {
+              "file": "landmarks/north-america/central-america/honduras/tegucigalpa/teatro-nacional-manuel-bonilla.png",
+              "width": 19,
+              "height": 10
+            }
+          }
+        },
         "mexico": {
           "aguascalientes": {
             "aguascalientes-museum": {
@@ -12919,9 +16749,168 @@
               "height": 16
             }
           }
+        },
+        "nicaragua": {
+          "managua": {
+            "antigua-catedral-de-managua": {
+              "file": "landmarks/north-america/central-america/nicaragua/managua/antigua-catedral-de-managua.png",
+              "width": 23,
+              "height": 20
+            },
+            "catedral-metropolitana-de-managua": {
+              "file": "landmarks/north-america/central-america/nicaragua/managua/catedral-metropolitana-de-managua.png",
+              "width": 28,
+              "height": 17
+            },
+            "monumento-a-ruben-dario": {
+              "file": "landmarks/north-america/central-america/nicaragua/managua/monumento-a-ruben-dario.png",
+              "width": 13,
+              "height": 16
+            },
+            "palacio-de-la-cultura-managua": {
+              "file": "landmarks/north-america/central-america/nicaragua/managua/palacio-de-la-cultura-managua.png",
+              "width": 27,
+              "height": 13
+            },
+            "teatro-nacional-ruben-dario": {
+              "file": "landmarks/north-america/central-america/nicaragua/managua/teatro-nacional-ruben-dario.png",
+              "width": 26,
+              "height": 16
+            }
+          }
+        },
+        "panama": {
+          "panama-city": {
+            "biomuseo": {
+              "file": "landmarks/north-america/central-america/panama/panama-city/biomuseo.png",
+              "width": 24,
+              "height": 10
+            },
+            "catedral-basilica-santa-maria-la-antigua": {
+              "file": "landmarks/north-america/central-america/panama/panama-city/catedral-basilica-santa-maria-la-antigua.png",
+              "width": 21,
+              "height": 22
+            },
+            "f-f-tower": {
+              "file": "landmarks/north-america/central-america/panama/panama-city/f-f-tower.png",
+              "width": 11,
+              "height": 35
+            },
+            "panama-canal-administration-building": {
+              "file": "landmarks/north-america/central-america/panama/panama-city/panama-canal-administration-building.png",
+              "width": 27,
+              "height": 15
+            },
+            "torre-de-panama-viejo": {
+              "file": "landmarks/north-america/central-america/panama/panama-city/torre-de-panama-viejo.png",
+              "width": 8,
+              "height": 23
+            }
+          }
         }
       },
       "northern-america": {
+        "canada": {
+          "calgary": {
+            "beddington-pentecostal-church": {
+              "file": "landmarks/north-america/northern-america/canada/calgary/beddington-pentecostal-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "calgary-chinese-alliance-church": {
+              "file": "landmarks/north-america/northern-america/canada/calgary/calgary-chinese-alliance-church.png",
+              "width": 19,
+              "height": 40
+            },
+            "the-church-of-jesus-christ-of-latter-day-saints": {
+              "file": "landmarks/north-america/northern-america/canada/calgary/the-church-of-jesus-christ-of-latter-day-saints.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "edmonton": {
+            "clarke-stadium": {
+              "file": "landmarks/north-america/northern-america/canada/edmonton/clarke-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "commonwealth-stadium": {
+              "file": "landmarks/north-america/northern-america/canada/edmonton/commonwealth-stadium.png",
+              "width": 29,
+              "height": 16
+            },
+            "northlands-coliseum": {
+              "file": "landmarks/north-america/northern-america/canada/edmonton/northlands-coliseum.png",
+              "width": 35,
+              "height": 19
+            }
+          },
+          "montreal": {
+            "olympic-stadium": {
+              "file": "landmarks/north-america/northern-america/canada/montreal/olympic-stadium.png",
+              "width": 29,
+              "height": 16
+            }
+          },
+          "ottawa": {
+            "centrepointe-theatre": {
+              "file": "landmarks/north-america/northern-america/canada/ottawa/centrepointe-theatre.png",
+              "width": 27,
+              "height": 15
+            },
+            "parliament-hill": {
+              "file": "landmarks/north-america/northern-america/canada/ottawa/parliament-hill.png",
+              "width": 35,
+              "height": 28
+            },
+            "statue-de-maurice-richard": {
+              "file": "landmarks/north-america/northern-america/canada/ottawa/statue-de-maurice-richard.png",
+              "width": 14,
+              "height": 22
+            }
+          },
+          "quebec-city": {
+            "chateau-frontenac": {
+              "file": "landmarks/north-america/northern-america/canada/quebec-city/chateau-frontenac.png",
+              "width": 33,
+              "height": 26
+            }
+          },
+          "toronto": {
+            "casa-loma": {
+              "file": "landmarks/north-america/northern-america/canada/toronto/casa-loma.png",
+              "width": 26,
+              "height": 21
+            },
+            "cn-tower": {
+              "file": "landmarks/north-america/northern-america/canada/toronto/cn-tower.png",
+              "width": 13,
+              "height": 44
+            },
+            "rogers-centre": {
+              "file": "landmarks/north-america/northern-america/canada/toronto/rogers-centre.png",
+              "width": 29,
+              "height": 9
+            },
+            "royal-ontario-museum": {
+              "file": "landmarks/north-america/northern-america/canada/toronto/royal-ontario-museum.png",
+              "width": 25,
+              "height": 14
+            },
+            "toronto-city-hall": {
+              "file": "landmarks/north-america/northern-america/canada/toronto/toronto-city-hall.png",
+              "width": 23,
+              "height": 22
+            }
+          },
+          "vancouver": {
+            "memorial-park-obelisk": {
+              "file": "landmarks/north-america/northern-america/canada/vancouver/memorial-park-obelisk.png",
+              "width": 13,
+              "height": 35
+            }
+          }
+        },
         "united-states": {
           "anchorage": {
             "alaska-stadium-anchorage": {
@@ -16724,7 +20713,7 @@
   "counts": {
     "features": 77,
     "props": 36,
-    "landmarks": 2883,
-    "cities": 700
+    "landmarks": 3598,
+    "cities": 838
   }
 }

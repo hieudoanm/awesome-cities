@@ -5596,14 +5596,16 @@ def draw_cn_tower(c, x, base):
         half = max(1, 3 - i // 12)
         c.line(x - half, y, x + half, y, concrete)
         c.set(x + half, y, dark)
-    # main observation pod — wide multi-level bulge
-    c.fill_rect(x - 6, top + 5, x + 6, top + 7, concrete)
-    c.line(x - 6, top + 7, x + 6, top + 7, dark)
-    # glass band inside pod
-    c.fill_rect(x - 5, top + 4, x + 5, top + 4, GLASS_DARK)
+    # main observation pod — wide multi-level bulge, the signature feature
+    c.fill_rect(x - 8, top + 5, x + 8, top + 9, concrete)
+    c.line(x - 8, top + 9, x + 8, top + 9, dark)
+    c.line(x - 8, top + 5, x + 8, top + 5, dark)
+    # glass band wrapping the pod
+    c.fill_rect(x - 7, top + 6, x + 7, top + 7, GLASS_DARK)
     # skypod — smaller upper bulge
-    c.fill_rect(x - 4, top + 1, x + 4, top + 2, concrete)
-    c.line(x - 4, top + 2, x + 4, top + 2, dark)
+    c.fill_rect(x - 5, top + 1, x + 5, top + 3, concrete)
+    c.line(x - 5, top + 3, x + 5, top + 3, dark)
+    c.line(x - 4, top + 2, x + 4, top + 2, GLASS_DARK)
     # mast
     c.line(x, top, x, top - 3, INK)
 
@@ -6459,14 +6461,14 @@ def draw_edificio_metalico(c, x, base):
     rust = rgb(180, 120, 80)
     width = 18
     x0 = x - width // 2
-    # corrugated metal facade — vertical ridge lines
+    # corrugated metal facade — fine horizontal sheet lines over pale iron
     c.fill_rect(x0, base - 8, x0 + width, base, metal)
     c.fill_rect(x0 + width - 3, base - 8, x0 + width, base, dark)
-    for wx in range(x0 + 1, x0 + width, 2):
-        c.line(wx, base - 7, wx, base, dark)
-    # tall narrow windows
+    for wy in range(base - 7, base, 2):
+        c.line(x0, wy, x0 + width - 3, wy, dark)
+    # tall narrow windows breaking the corrugation
     for wx in range(x0 + 2, x0 + width - 2, 4):
-        c.fill_rect(wx, base - 6, wx + 1, base - 2, INK)
+        c.fill_rect(wx, base - 6, wx + 1, base - 2, rgb(58, 74, 92))
     # pedimented gable
     for i in range(3):
         span = width // 2 - i * 2
@@ -6654,16 +6656,16 @@ def draw_devon_house(c, x, base):
     # two-storey mass
     c.fill_rect(x0, base - 9, x0 + width, base, white)
     c.fill_rect(x0 + width - 3, base - 9, x0 + width, base, dark)
-    # deep veranda bands with green louvred shutters
-    c.line(x0 + 1, base - 3, x0 + width - 1, base - 3, dark)
-    c.line(x0 + 1, base - 6, x0 + width - 1, base - 6, dark)
-    for vx in range(x0 + 2, x0 + width - 1, 4):
-        c.line(vx, base - 2, vx, base, green)
-        c.line(vx, base - 5, vx, base - 3, green)
-    # veranda posts
-    for vx in range(x0 + 1, x0 + width, 5):
+    # deep full-width verandas on both storeys — shadowed recess behind posts
+    c.fill_rect(x0 + 1, base - 3, x0 + width - 1, base, dark)
+    c.fill_rect(x0 + 1, base - 6, x0 + width - 1, base - 4, dark)
+    # veranda posts in white — the colonnaded double gallery
+    for vx in range(x0 + 1, x0 + width, 4):
         c.line(vx, base - 3, vx, base, white)
         c.line(vx, base - 6, vx, base - 4, white)
+    # green louvred jalousies only in the upper wall — sparse accents
+    for vx in range(x0 + 3, x0 + width - 1, 6):
+        c.line(vx, base - 8, vx, base - 7, green)
     # hipped roof
     for i in range(4):
         span = width // 2 + 1 - i * 3
@@ -7157,8 +7159,8 @@ def draw_atlantis_towers(c, x, base):
     dark = rgb(184, 128, 116)
     glass = rgb(120, 150, 170)
     height = 18
-    # twin towers
-    for tx in (x - 7, x + 3):
+    # twin towers — separated by a clear gap so the bridge arch reads
+    for tx in (x - 8, x + 4):
         top = base - height
         c.fill_rect(tx, top, tx + 4, base, pink)
         c.line(tx + 3, top, tx + 3, base, dark)
@@ -7166,16 +7168,10 @@ def draw_atlantis_towers(c, x, base):
         for wy in range(top + 2, base, 3):
             c.line(tx, wy, tx + 3, wy, dark)
     # the bridge suite — high span joining the towers, arch beneath
-    c.fill_rect(x - 5, base - height + 3, x + 5, base - height + 5, pink)
-    c.line(x - 5, base - height + 5, x + 5, base - height + 5, dark)
-    # arch void under the bridge
-    c.fill_rect(x - 2, base - height + 6, x + 2, base - height + 8, rgb(0, 0, 0, 0))
-    for xx in range(x - 2, x + 3):
-        for yy in range(base - height + 6, base - height + 9):
-            i = (yy * W + xx) * 4
-            c.pixels[i : i + 4] = b"\x00\x00\x00\x00"
+    c.fill_rect(x - 6, base - height + 3, x + 6, base - height + 5, pink)
+    c.line(x - 6, base - height + 5, x + 6, base - height + 5, dark)
     # glazed band in the bridge
-    c.line(x - 4, base - height + 4, x + 4, base - height + 4, glass)
+    c.line(x - 5, base - height + 4, x + 5, base - height + 4, glass)
 
 
 # ---- Trinidad & Tobago / Port of Spain ------------------------------------
@@ -8361,7 +8357,11 @@ BESPOKE_LANDMARKS = {
         ("red-house-trinidad", draw_red_house_tt, 20),
         ("queen-s-royal-college", draw_queens_royal_college, 56),
         ("national-academy-for-the-performing-arts-trinidad", draw_napa_tt, 92),
-        ("cathedral-of-the-immaculate-conception-port-of-spain", draw_cathedral_conception_tt, 128),
+        (
+            "cathedral-of-the-immaculate-conception-port-of-spain",
+            draw_cathedral_conception_tt,
+            128,
+        ),
         ("whitehall", draw_magnificent_seven, 160),
     ],
     "bridgetown": [
@@ -8396,11 +8396,19 @@ BESPOKE_LANDMARKS = {
         ("berkeley-memorial", draw_berkeley_memorial, 20),
         ("independence-square-basseterre", draw_independence_square_kn, 56),
         ("st-george-s-anglican-church-basseterre", draw_st_georges_basseterre, 92),
-        ("immaculate-conception-cathedral-basseterre", draw_immaculate_conception_kn, 128),
+        (
+            "immaculate-conception-cathedral-basseterre",
+            draw_immaculate_conception_kn,
+            128,
+        ),
         ("national-museum-basseterre", draw_treasury_basseterre, 160),
     ],
     "castries": [
-        ("cathedral-basilica-of-the-immaculate-conception-castries", draw_castries_cathedral, 20),
+        (
+            "cathedral-basilica-of-the-immaculate-conception-castries",
+            draw_castries_cathedral,
+            20,
+        ),
         ("derek-walcott-square", draw_derek_walcott_square, 56),
         ("castries-market", draw_castries_market, 92),
         ("government-house-saint-lucia", draw_government_house_lc, 128),
@@ -8932,6 +8940,53 @@ LANDMARK_RULES = [
     ("market", "museum"),
     ("sky tower", "needle"),
     ("skytree", "needle"),
+    ("la pyramide", "pyramid"),
+    ("la pagode", "pagoda"),
+    ("kigali convention centre", "dome"),
+    ("house of wonders", "palace"),
+    ("heroes acre", "monument"),
+    ("rova", "palace"),
+    ("tintenpalast", "parliament"),
+    ("executive mansion", "government"),
+    ("towers", "towers"),
+    ("pillar", "monument"),
+    ("union buildings", "government"),
+    ("bibliotheca alexandrina", "museum"),
+    ("sphinx", "monument"),
+    ("cocoa house", "skyscraper"),
+    ("twin center", "twintowers"),
+    ("national christian centre", "church"),
+    ("national christian center", "church"),
+    ("mapo hall", "cityhall"),
+    ("cultural centre", "museum"),
+    ("cultural center", "museum"),
+    ("olumo rock", "monument"),
+    ("centenary hall", "cityhall"),
+    ("canal authority", "government"),
+    ("atiba hall", "cityhall"),
+    ("granary", "monument"),
+    ("medina wall", "fort"),
+    ("fountain", "monument"),
+    ("kasbah", "fort"),
+    ("bab ", "gate"),
+    ("medersa", "mosque"),
+    ("mellah", "monument"),
+    ("koutoubia", "minaret"),
+    ("hassan ii", "mosque"),
+    ("djamaa", "mosque"),
+    ("grande mosquée", "mosque"),
+    ("yamoussoukro basilica", "basilica"),
+    ("basilica of our lady of peace", "basilica"),
+    ("cairo tower", "needle"),
+    ("kicc", "skyscraper"),
+    ("carlton centre", "skyscraper"),
+    ("ponte city", "skyscraper"),
+    ("maidan", "monument"),
+    ("zuma rock", "monument"),
+    ("aso rock", "monument"),
+    ("third mainland bridge", "bridge"),
+    ("chor minor", "mosque"),
+    ("sheger", "monument"),
     ("madrasa", "mosque"),
     ("minarets", "minaret"),
     ("dzong", "fort"),
@@ -11906,6 +11961,874 @@ CURATED_TITLES = {
         "Turkmenbashi Mosque",
         "Wedding Palace Dome",
         "Ashgabat Stadium",
+    ],
+    "lagos": [
+        "National Theatre Lagos",
+        "Cathedral Church of Christ Lagos",
+        "National Stadium Lagos",
+        "Third Mainland Bridge",
+        "Tinubu Square Fountain",
+    ],
+    "abuja": [
+        "Nigerian National Mosque",
+        "National Christian Centre",
+        "Aso Rock",
+        "Zuma Rock",
+        "Moshood Abiola National Stadium",
+    ],
+    "ibadan": [
+        "Cocoa House",
+        "Mapo Hall",
+        "Tower of Hope Ibadan",
+        "Bower Memorial Tower",
+        "Ibadan National Museum",
+    ],
+    "kano": [
+        "Kano City Wall Gate",
+        "Emir Palace Kano",
+        "Kano Central Mosque",
+        "Gidan Makama Museum",
+        "Sani Abacha Stadium",
+    ],
+    "port-harcourt": [
+        "Port Harcourt City Hall",
+        "Corpus Christi Cathedral Port Harcourt",
+        "Liberation Stadium",
+        "Port Harcourt Pleasure Park Tower",
+        "Bonny Camp Fort",
+    ],
+    "benin-city": [
+        "Benin City National Museum",
+        "Emotan Statue",
+        "Oba Palace Benin",
+        "Samuel Ogbemudia Stadium",
+        "Holy Cross Cathedral Benin",
+    ],
+    "kaduna": [
+        "Kaduna Central Mosque",
+        "Kaduna City Hall",
+        "Ahmadu Bello Stadium",
+        "Lord Lugard Tower",
+        "Kajuru Castle",
+    ],
+    "enugu": [
+        "Enugu City Hall",
+        "Holy Ghost Cathedral Enugu",
+        "Nnamdi Azikiwe Stadium",
+        "Milliken Hill Monument",
+        "Enugu National Museum",
+    ],
+    "ilorin": [
+        "Ilorin Central Mosque",
+        "Emir Palace Ilorin",
+        "Kwara State Stadium",
+        "Ilorin City Hall",
+        "Okuta Ilorin Monument",
+    ],
+    "jos": [
+        "Jos Central Mosque",
+        "St Piran Cathedral Jos",
+        "Jos Wildlife Park Gate",
+        "Jos National Museum",
+        "Rwang Pam Stadium",
+    ],
+    "aba": [
+        "Aba City Hall",
+        "St Andrews Cathedral Aba",
+        "Aba Stadium",
+        "Sacred Heart Cathedral Aba",
+        "Ariaria Market Gate",
+    ],
+    "abeokuta": [
+        "Olumo Rock",
+        "Centenary Hall Abeokuta",
+        "Cathedral of St Peter Abeokuta",
+        "Moshood Abiola Stadium Abeokuta",
+        "Ake Palace",
+    ],
+    "akure": [
+        "Akure City Hall",
+        "St David Cathedral Akure",
+        "Ondo State Sports Complex",
+        "Deji Palace Akure",
+        "Akure Central Mosque",
+    ],
+    "bauchi": [
+        "Bauchi Central Mosque",
+        "Emir Palace Bauchi",
+        "Abubakar Tafawa Balewa Stadium",
+        "Yankari Gate Monument",
+        "Bauchi Museum",
+    ],
+    "maiduguri": [
+        "Maiduguri Central Mosque",
+        "Shehu Palace Maiduguri",
+        "Ramat Stadium",
+        "Maiduguri Monday Market Gate",
+        "Borno State Museum",
+    ],
+    "onitsha": [
+        "Onitsha Main Market Gate",
+        "Holy Trinity Cathedral Onitsha",
+        "Onitsha City Stadium",
+        "Niger Bridge Onitsha",
+        "Basilica of the Most Holy Trinity",
+    ],
+    "oyo": [
+        "Alaafin Palace Oyo",
+        "Oyo Central Mosque",
+        "Obafemi Awolowo Stadium Oyo",
+        "Oyo Town Hall",
+        "Atiba Hall",
+    ],
+    "sokoto": [
+        "Sokoto Central Mosque",
+        "Sultan Palace Sokoto",
+        "Giginya Memorial Stadium",
+        "Hubbare Museum",
+        "Sokoto City Wall Gate",
+    ],
+    "warri": [
+        "Warri City Hall",
+        "Sacred Heart Cathedral Warri",
+        "Warri Township Stadium",
+        "Palace of the Olu of Warri",
+        "Effurun Market Gate",
+    ],
+    "zaria": [
+        "Zaria City Wall Gate",
+        "Emir Palace Zaria",
+        "Zaria Central Mosque",
+        "Ahmadu Bello Stadium Zaria",
+        "Kufena Hill Monument",
+    ],
+    "casablanca": [
+        "Hassan II Mosque",
+        "Casablanca Cathedral",
+        "Old Medina Gate Casablanca",
+        "Stade Mohammed V",
+        "Twin Center Casablanca",
+    ],
+    "marrakech": [
+        "Koutoubia Mosque",
+        "Bahia Palace",
+        "Ben Youssef Madrasa",
+        "Bab Agnaou",
+        "Stade de Marrakech",
+    ],
+    "marrakesh": [
+        "Koutoubia Mosque",
+        "Bahia Palace",
+        "Ben Youssef Madrasa",
+        "Bab Agnaou",
+        "Stade de Marrakech",
+    ],
+    "rabat": [
+        "Hassan Tower",
+        "Kasbah of the Udayas",
+        "Mausoleum of Mohammed V",
+        "Chellah Gate",
+        "Prince Moulay Abdellah Stadium",
+    ],
+    "fes": [
+        "Al-Qarawiyyin Mosque",
+        "Bou Inania Madrasa",
+        "Bab Bou Jeloud",
+        "Al-Attarine Madrasa",
+        "Fes Stadium",
+    ],
+    "tangier": [
+        "Kasbah of Tangier",
+        "Grand Socco Gate",
+        "St Andrew Church Tangier",
+        "Ibn Battouta Stadium",
+        "Cape Spartel Lighthouse",
+    ],
+    "agadir": [
+        "Agadir Oufella Kasbah",
+        "Grand Mosque Agadir",
+        "Agadir Marina Tower",
+        "Adrar Stadium",
+        "Agadir Memory Museum",
+    ],
+    "meknes": [
+        "Bab Mansour",
+        "Moulay Ismail Mausoleum",
+        "Heri es-Souani Granary",
+        "Bou Inania Madrasa Meknes",
+        "Honneur Stadium Meknes",
+    ],
+    "sale": [
+        "Great Mosque of Sale",
+        "Bab el-Mrisa Gate",
+        "Sale Medina Wall",
+        "Borj Adoumoue Tower",
+        "Stade Boubker Ammar",
+    ],
+    "alexandria": [
+        "Bibliotheca Alexandrina",
+        "Citadel of Qaitbay",
+        "Pompey Pillar",
+        "Montaza Palace",
+        "Alexandria Stadium",
+    ],
+    "giza": [
+        "Great Pyramid of Giza",
+        "Sphinx of Giza",
+        "Pyramid of Khafre",
+        "Egyptian Museum Annex",
+        "30 June Stadium Cairo",
+    ],
+    "port-said": [
+        "Port Said Lighthouse",
+        "Port Said Military Museum",
+        "Suez Canal Authority Building",
+        "Port Said Stadium",
+        "De Lesseps Statue Base",
+    ],
+    "suez": [
+        "Suez Canal Monument",
+        "Suez National Museum",
+        "Ahmed Hamdi Tunnel Gate",
+        "Suez Stadium",
+        "Port Tawfiq Lighthouse",
+    ],
+    "shubra-al-khaymah": [
+        "Shubra Palace",
+        "St Mary Church Shubra",
+        "Shubra Stadium",
+        "El Khazindara Clock Tower",
+        "Mostorod Mosque",
+    ],
+    "cape-town": [
+        "Table Mountain Aerial Tower",
+        "Castle of Good Hope",
+        "Bo-Kaap Museum",
+        "Cape Town Stadium",
+        "City Hall Cape Town",
+    ],
+    "durban": [
+        "Moses Mabhida Stadium",
+        "Durban City Hall",
+        "Kwa Muhle Museum",
+        "Wilson Wharf Tower",
+        "Emmanuel Cathedral",
+    ],
+    "pretoria": [
+        "Union Buildings",
+        "Voortrekker Monument",
+        "Church Square Pretoria",
+        "Loftus Versfeld Stadium",
+        "Pretoria City Hall",
+    ],
+    "gqeberha": [
+        "Donkin Reserve Lighthouse",
+        "Nelson Mandela Bay Stadium",
+        "St Mary Cathedral Gqeberha",
+        "Campanile Gqeberha",
+        "Fort Frederick",
+    ],
+    "pietermaritzburg": [
+        "Pietermaritzburg City Hall",
+        "Church of the Vow",
+        "KwaZulu-Natal Museum",
+        "Harry Gwala Stadium",
+        "Old Prison Tower",
+    ],
+    "soweto": [
+        "Orlando Towers",
+        "Hector Pieterson Memorial",
+        "Regina Mundi Church",
+        "FNB Stadium",
+        "Vilakazi Street Museum",
+    ],
+    "evaton": [
+        "Evaton Community Hall",
+        "Evaton Stadium",
+        "St John Apostolic Church",
+        "Evaton Plaza Tower",
+        "Evaton Library Monument",
+    ],
+    "soshanguve": [
+        "Soshanguve Giant Stadium",
+        "Soshanguve Community Hall",
+        "St Charles Lwanga Church",
+        "Soshanguve Crossing Tower",
+        "Tshwane North College Hall",
+    ],
+    "algiers": [
+        "Maqam Echahid Monument",
+        "Notre-Dame d'Afrique Basilica",
+        "Ketchaoua Mosque",
+        "Casbah of Algiers Gate",
+        "Stade 5 Juillet",
+    ],
+    "oran": [
+        "Santa Cruz Fort Oran",
+        "Oran Cathedral",
+        "Pacha Mosque Oran",
+        "Oran City Hall",
+        "Stade Ahmed Zabana",
+    ],
+    "constantine": [
+        "Sidi M'Cid Bridge",
+        "Palace of Ahmed Bey",
+        "Emir Abdelkader Mosque",
+        "Constantine Monument of the Dead",
+        "Mohamed Hamlaoui Stadium",
+    ],
+    "luanda": [
+        "Fortress of Sao Miguel Luanda",
+        "Iron Palace Luanda",
+        "Luanda Cathedral",
+        "Estadio 11 de Novembro",
+        "Agostinho Neto Mausoleum",
+    ],
+    "maianga": [
+        "Fortress of Sao Miguel Luanda",
+        "Iron Palace Luanda",
+        "Luanda Cathedral",
+        "Estadio 11 de Novembro",
+        "Agostinho Neto Mausoleum",
+    ],
+    "viana": [
+        "Viana Cathedral",
+        "Viana Municipal Stadium",
+        "Viana Cultural Centre",
+        "Kikuxi Monument",
+        "Viana City Hall",
+    ],
+    "kikolo": [
+        "Kikolo Church",
+        "Kikolo Municipal Stadium",
+        "Luanda Railway Monument",
+        "Kikolo Market Gate",
+        "Cacuaco Cultural Hall",
+    ],
+    "mulenvos": [
+        "Mulenvos Church",
+        "Cazenga Municipal Stadium",
+        "Cazenga Market Monument",
+        "Mulenvos Cultural Hall",
+        "Hoji ya Henda Memorial",
+    ],
+    "abidjan": [
+        "St Paul's Cathedral Abidjan",
+        "Houphouët-Boigny Bridge",
+        "Grand Mosque of Abidjan",
+        "La Pyramide Abidjan",
+        "Felix Houphouet-Boigny Stadium",
+    ],
+    "yamoussoukro": [
+        "Basilica of Our Lady of Peace",
+        "Yamoussoukro Presidential Palace",
+        "Museum of Civilisations of Côte dIvoire",
+        "Stade de Yamoussoukro",
+        "Grand Mosque Yamoussoukro",
+    ],
+    "abobo": [
+        "Abobo Municipal Stadium",
+        "Abobo Central Mosque",
+        "St Jean Cathedral Abobo",
+        "Abobo Market Gate",
+        "Abobo Cultural Centre",
+    ],
+    "bouake": [
+        "Bouake Regional Museum",
+        "St Michael Cathedral Bouake",
+        "Bouake Central Mosque",
+        "Stade de Bouake",
+        "Bouake City Hall",
+    ],
+    "addis-ababa": [
+        "Holy Trinity Cathedral Addis Ababa",
+        "National Museum of Ethiopia",
+        "Menelik Palace",
+        "Meskel Square Monument",
+        "Addis Ababa Stadium",
+    ],
+    "dakar": [
+        "African Renaissance Monument",
+        "Grand Mosque of Dakar",
+        "Cathedral of Our Lady of Victories",
+        "Museum of Black Civilisations",
+        "Stade Leopold Senghor",
+    ],
+    "pikine": [
+        "Pikine Municipal Stadium",
+        "Pikine Central Mosque",
+        "St Charles Church Pikine",
+        "Pikine Market Gate",
+        "Pikine Cultural Centre",
+    ],
+    "touba": [
+        "Great Mosque of Touba",
+        "Touba Library Tower",
+        "Serigne Touba Mausoleum",
+        "Touba Stadium",
+        "Touba Market Gate",
+    ],
+    "tunis": [
+        "Zitouna Mosque",
+        "Cathedral of St Vincent de Paul",
+        "Bab el Bahr Gate",
+        "Bardo National Museum",
+        "Stade Olympique Rades",
+    ],
+    "tripoli": [
+        "Red Castle Museum",
+        "Gurgi Mosque",
+        "Marcus Aurelius Arch",
+        "Al Fateh Tower",
+        "Tripoli Grand Stadium",
+    ],
+    "benghazi": [
+        "Benghazi Cathedral",
+        "Omar al-Mukhtar Monument",
+        "Benghazi Lighthouse",
+        "28 March Stadium",
+        "Juliana Bridge Benghazi",
+    ],
+    "khartoum": [
+        "Republican Palace Khartoum",
+        "Khartoum Cathedral",
+        "Nilian Mosque",
+        "National Museum of Sudan",
+        "Khartoum Stadium",
+    ],
+    "omdurman": [
+        "Mahdi Tomb Omdurman",
+        "Omdurman Grand Market Gate",
+        "Al Nilin Mosque",
+        "Omdurman Stadium",
+        "Khalifa House Museum",
+    ],
+    "khartoum-north": [
+        "Bahri Grand Mosque",
+        "Bahri Railway Bridge",
+        "Bahri Stadium",
+        "Hamed el-Nil Mosque",
+        "Blue Nile Bridge Bahri",
+    ],
+    "lubumbashi": [
+        "Cathedral of Sts Peter and Paul Lubumbashi",
+        "Lubumbashi Zoo Gate",
+        "TP Mazembe Stadium",
+        "Lubumbashi National Museum",
+        "Grand Mosque Lubumbashi",
+    ],
+    "kananga": [
+        "Kananga Cathedral",
+        "Kananga Central Mosque",
+        "Kananga Stadium",
+        "Lulua River Bridge",
+        "Kananga Museum",
+    ],
+    "kisangani": [
+        "Kisangani Cathedral",
+        "Kisangani Central Mosque",
+        "Tshopo River Bridge",
+        "Kisangani Stadium",
+        "Wagenia Falls Monument",
+    ],
+    "mbuji-mayi": [
+        "Mbuji-Mayi Cathedral",
+        "Mbuji-Mayi Central Mosque",
+        "Mbuji-Mayi Stadium",
+        "Tshibwe Bridge Monument",
+        "Kasai Oriental Museum",
+    ],
+    "bukavu": [
+        "Bukavu Cathedral Notre-Dame",
+        "Bukavu Central Mosque",
+        "Lake Kivu Pier Tower",
+        "Bukavu Stadium",
+        "Kahuzi-Biega Gate Monument",
+    ],
+    "kolwezi": [
+        "Kolwezi Cathedral",
+        "Kolwezi Stadium",
+        "Lualaba River Bridge",
+        "Kolwezi Mining Monument",
+        "Kolwezi City Hall",
+    ],
+    "brazzaville": [
+        "Basilique Sainte-Anne Brazzaville",
+        "Nabemba Tower",
+        "Pierre Savorgnan de Brazza Memorial",
+        "Felix Eboue Stadium",
+        "Corniche Bridge",
+    ],
+    "pointe-noire": [
+        "Pointe-Noire Cathedral",
+        "Grand Mosque of Pointe-Noire",
+        "Pointe-Noire Lighthouse",
+        "Stade Municipal Pointe-Noire",
+        "Gare de Pointe-Noire Tower",
+    ],
+    "douala": [
+        "Cathedral of Sts Peter and Paul Douala",
+        "La Pagode Douala",
+        "Bonanjo Maritime Museum",
+        "Reunification Stadium",
+        "Wouri Bridge",
+    ],
+    "yaounde": [
+        "Cathedral of Our Lady of Victories Yaounde",
+        "Yaounde Central Mosque",
+        "Monument of Reunification",
+        "Ahmadou Ahidjo Stadium",
+        "Hilton Yaounde Tower",
+    ],
+    "kigali": [
+        "Kigali Genocide Memorial",
+        "Kigali Convention Centre",
+        "Sainte-Famille Cathedral",
+        "Amahoro Stadium",
+        "Kigali City Tower",
+    ],
+    "kampala": [
+        "Uganda National Mosque",
+        "Namirembe Cathedral",
+        "Kasubi Royal Tombs",
+        "Mandela National Stadium",
+        "Uganda Museum",
+    ],
+    "dar-es-salaam": [
+        "Askari Monument Dar es Salaam",
+        "St Joseph Cathedral Dar es Salaam",
+        "Azania Front Church",
+        "Benjamin Mkapa Stadium",
+        "PPF Tower",
+    ],
+    "zanzibar": [
+        "House of Wonders",
+        "Old Fort Zanzibar",
+        "Anglican Cathedral Zanzibar",
+        "Malindi Mosque Zanzibar",
+        "Amaan Stadium",
+    ],
+    "mwanza": [
+        "Bismarck Rock Monument",
+        "St Anthony Cathedral Mwanza",
+        "CCM Kirumba Stadium",
+        "Mwanza Central Mosque",
+        "Sukuma Museum",
+    ],
+    "dodoma": [
+        "Dodoma Cathedral",
+        "Gaddafi Mosque Dodoma",
+        "Bunge Parliament Tanzania",
+        "Jamhuri Stadium Dodoma",
+        "Dodoma Museum",
+    ],
+    "harare": [
+        "National Heroes Acre",
+        "Anglican Cathedral Harare",
+        "Kopje Monument",
+        "National Sports Stadium Zimbabwe",
+        "Harare Museum",
+    ],
+    "bulawayo": [
+        "Bulawayo City Hall",
+        "St Mary Cathedral Bulawayo",
+        "Natural History Museum Zimbabwe",
+        "Barbourfields Stadium",
+        "Bulawayo Railway Museum",
+    ],
+    "lusaka": [
+        "Freedom Statue Lusaka",
+        "Cathedral of the Holy Cross Lusaka",
+        "National Museum Lusaka",
+        "National Heroes Stadium",
+        "Nkwazi House Tower",
+    ],
+    "maputo": [
+        "Maputo Cathedral",
+        "Fortress of Maputo",
+        "Maputo Central Mosque",
+        "Natural History Museum Maputo",
+        "Estadio do Zimpeto",
+    ],
+    "matola": [
+        "Matola Cathedral",
+        "Matola Monument of the Great War",
+        "Matola Rio Stadium",
+        "Matola Cement Tower",
+        "Matola Central Mosque",
+    ],
+    "nampula": [
+        "Nampula Cathedral",
+        "Nampula Central Mosque",
+        "Museu Nacional de Etnologia",
+        "Estadio 25 de Junho",
+        "Nampula Railway Tower",
+    ],
+    "mombasa": [
+        "Fort Jesus",
+        "Mombasa Tusks Monument",
+        "Holy Ghost Cathedral Mombasa",
+        "Mombasa Municipal Stadium",
+        "Mombasa Lighthouse",
+    ],
+    "kakamega": [
+        "Kakamega Cathedral",
+        "Kakamega Central Mosque",
+        "Bukhungu Stadium",
+        "Crying Stone Monument",
+        "Kakamega Forest Gate",
+    ],
+    "mogadishu": [
+        "Arba'a Rukun Mosque",
+        "Cathedral of Mogadishu Ruins",
+        "Mogadishu Lighthouse",
+        "Mogadishu Stadium",
+        "Union Mosque Mogadishu",
+    ],
+    "juba": [
+        "Juba Cathedral",
+        "Juba Grand Mosque",
+        "Dr John Garang Mausoleum",
+        "Juba National Stadium",
+        "Juba Clock Tower",
+    ],
+    "antananarivo": [
+        "Rova of Antananarivo",
+        "Andafiavaratra Palace",
+        "Cathedral of the Immaculate Conception Antananarivo",
+        "Mahamasina Stadium",
+        "Lake Anosy Monument",
+    ],
+    "port-louis": [
+        "Port Louis Theatre",
+        "Jummah Mosque",
+        "St Louis Cathedral Port Louis",
+        "Fort Adelaide",
+        "Aapravasi Ghat Museum",
+    ],
+    "victoria": [
+        "Immaculate Conception Cathedral Victoria",
+        "Victoria Clocktower",
+        "National Museum Seychelles",
+        "Stad Linite",
+        "Arulmigu Navasakti Temple",
+    ],
+    "moroni": [
+        "Grande Mosquée du Vendredi",
+        "Moroni Cathedral",
+        "Moroni Lighthouse",
+        "Stade de Moroni",
+        "Ancienne Mosquée Monument",
+    ],
+    "praia": [
+        "Nossa Senhora da Graca Cathedral Praia",
+        "Fort Real de Sao Filipe",
+        "Presidential Palace Praia",
+        "Estadio da Varzea",
+        "Farol de Donga Maria",
+    ],
+    "sao-tome": [
+        "Sao Tome Cathedral",
+        "Fort Sao Sebastao",
+        "Presidential Palace Sao Tome",
+        "Estadio 12 de Julho",
+        "Independence Monument Sao Tome",
+    ],
+    "asmara": [
+        "Asmara Cathedral",
+        "Enda Mariam Orthodox Cathedral",
+        "Al Khulafa Al Rashiudin Mosque",
+        "Fiat Tagliero Tower",
+        "Cinema Impero Tower",
+    ],
+    "djibouti-city": [
+        "Hamoudi Mosque",
+        "Djibouti Cathedral",
+        "People's Palace Djibouti",
+        "Djibouti Port Lighthouse",
+        "Stade du Ville",
+    ],
+    "windhoek": [
+        "Christ Church Windhoek",
+        "Tintenpalast",
+        "Alte Feste Fort",
+        "Independence Memorial Museum",
+        "Independence Stadium Windhoek",
+    ],
+    "gaborone": [
+        "Three Dikgosi Monument",
+        "Christ the King Cathedral Gaborone",
+        "National Museum Botswana",
+        "Botswana National Stadium",
+        "Parliament of Botswana",
+    ],
+    "maseru": [
+        "Cathedral of Our Lady of Victories Maseru",
+        "Maseru Central Mosque",
+        "Basotho Hat Tower",
+        "Setsoto Stadium",
+        "Parliament of Lesotho",
+    ],
+    "mbabane": [
+        "Our Lady of the Assumption Cathedral Mbabane",
+        "Mbabane Mosque",
+        "Somhlolo National Stadium",
+        "King Sobhuza II Memorial",
+        "Parliament of Eswatini",
+    ],
+    "libreville": [
+        "St Michael Cathedral Libreville",
+        "Hassan II Mosque Libreville",
+        "National Museum Gabon",
+        "Stade Omar Bongo",
+        "Ministry of Mines Tower",
+    ],
+    "malabo": [
+        "Malabo Cathedral",
+        "Malabo Grand Mosque",
+        "Estadio de Malabo",
+        "La Paz Tower Malabo",
+        "Independence Monument Malabo",
+    ],
+    "lome": [
+        "Sacred Heart Cathedral Lome",
+        "Lome Grand Mosque",
+        "Independence Monument Lome",
+        "Stade de Kegue",
+        "Togo National Museum",
+    ],
+    "porto-novo": [
+        "Porto-Novo Cathedral",
+        "Grande Mosquée Porto-Novo",
+        "Royal Palace Museum",
+        "Palais des Congres",
+        "Stade Charles de Gaulle",
+    ],
+    "bamako": [
+        "Grand Mosque of Bamako",
+        "Bamako Cathedral",
+        "National Museum of Mali",
+        "Stade du 26 Mars",
+        "Monument de l'Independance Bamako",
+    ],
+    "ouagadougou": [
+        "Ouagadougou Cathedral",
+        "Grand Mosque of Ouagadougou",
+        "Monument of National Heroes",
+        "Stade du 4 Aout",
+        "Ouagadougou City Hall",
+    ],
+    "bobo-dioulasso": [
+        "Grand Mosque of Bobo-Dioulasso",
+        "Bobo-Dioulasso Cathedral",
+        "Museum of Music Bobo",
+        "Stade Municipal Bobo",
+        "Konsa House Tower",
+    ],
+    "niamey": [
+        "Grand Mosque of Niamey",
+        "Cathedral of Our Lady of Perpetual Help Niamey",
+        "National Museum of Niger",
+        "Stade General Seyni Kountche",
+        "Kennedy Bridge Niamey",
+    ],
+    "n-djamena": [
+        "Grand Mosque of N'Djamena",
+        "N'Djamena Cathedral",
+        "National Museum of Chad",
+        "Stade Idriss Deby",
+        "Monument de la Nation",
+    ],
+    "nouakchott": [
+        "Grand Mosque of Nouakchott",
+        "Cathedral of St Joseph Nouakchott",
+        "National Museum of Mauritania",
+        "Olympic Stadium Nouakchott",
+        "Port de l'Amitie Lighthouse",
+    ],
+    "bangui": [
+        "Bangui Cathedral",
+        "Central Mosque Bangui",
+        "Monument of Independence Bangui",
+        "Barthelemy Boganda Stadium",
+        "Notre Dame of Fatima Church",
+    ],
+    "bujumbura": [
+        "Bujumbura Cathedral",
+        "Monument de l'Unite",
+        "Prince Louis Rwagasore Stadium",
+        "Living Museum Bujumbura",
+        "Central Mosque Bujumbura",
+    ],
+    "gitega": [
+        "Gitega National Museum",
+        "Gitega Cathedral",
+        "Ingoma Stadium",
+        "Royal Palace of Gitega",
+        "Gitega Central Mosque",
+    ],
+    "conakry": [
+        "Grand Mosque of Conakry",
+        "Cathedral of St Mary Conakry",
+        "Monument du 22 Novembre",
+        "Stade du 28 Septembre",
+        "National Museum Guinea",
+    ],
+    "camayenne": [
+        "Camayenne Mosque",
+        "Camayenne Beach Lighthouse",
+        "Camayenne Cultural Centre",
+        "Hotel Camayenne Tower",
+        "Camayenne Stadium",
+    ],
+    "bissau": [
+        "Bissau Cathedral",
+        "Bissau Central Mosque",
+        "Fortaleza d'Amura",
+        "Estadio 24 de Setembro",
+        "Monumento dos Herois da Independencia",
+    ],
+    "freetown": [
+        "St George Cathedral Freetown",
+        "Freetown Central Mosque",
+        "Cotton Tree Monument",
+        "National Stadium Sierra Leone",
+        "Cape Sierra Leone Lighthouse",
+    ],
+    "monrovia": [
+        "Monrovia Cathedral",
+        "Providence Baptist Church",
+        "Monrovia Grand Mosque",
+        "Antoinette Tubman Stadium",
+        "Executive Mansion Liberia",
+    ],
+    "kumasi": [
+        "Kumasi Central Mosque",
+        "Manhyia Palace",
+        "Asafo Market Gate",
+        "Baba Yara Stadium",
+        "Kumasi Cathedral",
+    ],
+    "banjul": [
+        "Arch 22",
+        "King Fahad Mosque",
+        "St Joseph Cathedral Banjul",
+        "Independence Stadium Gambia",
+        "Albert Market Gate",
+    ],
+    "lilongwe": [
+        "Lilongwe Cathedral",
+        "Lilongwe Central Mosque",
+        "Bingu National Stadium",
+        "Parliament of Malawi",
+        "Kamuzu Mausoleum",
+    ],
+    "blantyre": [
+        "St Michael and All Angels Church",
+        "Blantyre Central Mosque",
+        "Kamuzu Stadium",
+        "Mandala House Museum",
+        "Chichiri Monument",
     ],
     "aarhus": [
         "Aarhus Cathedral",
