@@ -11170,28 +11170,28 @@
           "skopje": {
             "mustafa-pasha-mosque": {
               "file": "landmarks/europe/southern-europe/north-macedonia/skopje/mustafa-pasha-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 22,
+              "height": 23
             },
             "skopje-fortress": {
               "file": "landmarks/europe/southern-europe/north-macedonia/skopje/skopje-fortress.png",
-              "width": 39,
-              "height": 17
+              "width": 29,
+              "height": 16
             },
             "stone-bridge-skopje": {
               "file": "landmarks/europe/southern-europe/north-macedonia/skopje/stone-bridge-skopje.png",
-              "width": 41,
-              "height": 21
+              "width": 29,
+              "height": 8
             },
             "tose-proeski-arena": {
               "file": "landmarks/europe/southern-europe/north-macedonia/skopje/tose-proeski-arena.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "warrior-on-a-horse": {
               "file": "landmarks/europe/southern-europe/north-macedonia/skopje/warrior-on-a-horse.png",
-              "width": 14,
-              "height": 22
+              "width": 21,
+              "height": 25
             }
           }
         },
