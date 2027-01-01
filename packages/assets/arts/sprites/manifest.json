@@ -8192,30 +8192,30 @@
             }
           },
           "ludhiana": {
-            "gurdwara-dukhniwaran-sahib": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/gurdwara-dukhniwaran-sahib.png",
-              "width": 31,
-              "height": 27
+            "ludhiana-clock-tower": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/ludhiana-clock-tower.png",
+              "width": 17,
+              "height": 39
             },
-            "guru-nanak-stadium": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/guru-nanak-stadium.png",
-              "width": 29,
+            "punjab-agricultural-university-museum": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/punjab-agricultural-university-museum.png",
+              "width": 33,
               "height": 16
             },
             "jama-masjid-ludhiana": {
               "file": "landmarks/asia/southern-asia/india/ludhiana/jama-masjid-ludhiana.png",
-              "width": 37,
-              "height": 32
+              "width": 35,
+              "height": 33
             },
-            "ludhiana-clock-tower": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/ludhiana-clock-tower.png",
-              "width": 13,
-              "height": 44
+            "guru-nanak-stadium": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/guru-nanak-stadium.png",
+              "width": 31,
+              "height": 21
             },
-            "punjab-agricultural-university-museum": {
-              "file": "landmarks/asia/southern-asia/india/ludhiana/punjab-agricultural-university-museum.png",
-              "width": 27,
-              "height": 15
+            "gurdwara-dukhniwaran-sahib": {
+              "file": "landmarks/asia/southern-asia/india/ludhiana/gurdwara-dukhniwaran-sahib.png",
+              "width": 29,
+              "height": 28
             }
           },
           "madurai": {
