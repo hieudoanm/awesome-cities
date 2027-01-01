@@ -17,7 +17,11 @@
       "lat": 53.9002,
       "lon": 27.5665,
       "timezone": "Europe/Minsk",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -32,7 +36,11 @@
       "lat": 42.6975,
       "lon": 23.3241,
       "timezone": "Europe/Sofia",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -47,7 +55,10 @@
       "lat": 50.088,
       "lon": 14.4208,
       "timezone": "Europe/Prague",
-      "vehicles": ["tram", "car"],
+      "vehicles": [
+        "tram",
+        "car"
+      ],
       "water": true
     },
     {
@@ -62,7 +73,10 @@
       "lat": 47.4984,
       "lon": 19.0404,
       "timezone": "Europe/Budapest",
-      "vehicles": ["tram", "bus"],
+      "vehicles": [
+        "tram",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -77,7 +91,11 @@
       "lat": 47.009,
       "lon": 28.8594,
       "timezone": "Europe/Chisinau",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -92,7 +110,11 @@
       "lat": 52.2298,
       "lon": 21.0118,
       "timezone": "Europe/Warsaw",
-      "vehicles": ["tram", "car", "bus"],
+      "vehicles": [
+        "tram",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -107,7 +129,11 @@
       "lat": 44.4323,
       "lon": 26.1063,
       "timezone": "Europe/Bucharest",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -122,7 +148,11 @@
       "lat": 55.752,
       "lon": 37.6178,
       "timezone": "Europe/Moscow",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -137,7 +167,11 @@
       "lat": 55.0226,
       "lon": 82.9317,
       "timezone": "Asia/Novosibirsk",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -152,7 +186,11 @@
       "lat": 59.9386,
       "lon": 30.3141,
       "timezone": "Europe/Moscow",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -167,7 +205,11 @@
       "lat": 56.8573,
       "lon": 60.6153,
       "timezone": "Asia/Yekaterinburg",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -182,7 +224,11 @@
       "lat": 48.1482,
       "lon": 17.1067,
       "timezone": "Europe/Bratislava",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -197,7 +243,11 @@
       "lat": 50.4547,
       "lon": 30.5238,
       "timezone": "Europe/Kyiv",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -212,7 +262,11 @@
       "lat": 49.9818,
       "lon": 36.2548,
       "timezone": "Europe/Kyiv",
-      "vehicles": ["tram", "bus", "car"],
+      "vehicles": [
+        "tram",
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -227,7 +281,10 @@
       "lat": 55.6759,
       "lon": 12.5655,
       "timezone": "Europe/Copenhagen",
-      "vehicles": ["bicycle", "car"],
+      "vehicles": [
+        "bicycle",
+        "car"
+      ],
       "water": true
     },
     {
@@ -242,7 +299,11 @@
       "lat": 59.437,
       "lon": 24.7535,
       "timezone": "Europe/Tallinn",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -257,7 +318,11 @@
       "lat": 60.1695,
       "lon": 24.9354,
       "timezone": "Europe/Helsinki",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -272,7 +337,11 @@
       "lat": 64.1355,
       "lon": -21.8954,
       "timezone": "Atlantic/Reykjavik",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -287,7 +356,11 @@
       "lat": 53.3331,
       "lon": -6.2489,
       "timezone": "Europe/Dublin",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -302,7 +375,11 @@
       "lat": 56.946,
       "lon": 24.1059,
       "timezone": "Europe/Riga",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -317,7 +394,11 @@
       "lat": 54.6892,
       "lon": 25.2798,
       "timezone": "Europe/Vilnius",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -332,7 +413,11 @@
       "lat": 59.9127,
       "lon": 10.7461,
       "timezone": "Europe/Oslo",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -347,7 +432,11 @@
       "lat": 59.3294,
       "lon": 18.0687,
       "timezone": "Europe/Stockholm",
-      "vehicles": ["car", "bicycle", "bus"],
+      "vehicles": [
+        "car",
+        "bicycle",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -362,7 +451,11 @@
       "lat": 51.5085,
       "lon": -0.1257,
       "timezone": "Europe/London",
-      "vehicles": ["doubledecker", "taxi", "car"],
+      "vehicles": [
+        "doubledecker",
+        "taxi",
+        "car"
+      ],
       "water": true
     },
     {
@@ -377,7 +470,11 @@
       "lat": 41.3274,
       "lon": 19.8187,
       "timezone": "Europe/Tirane",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -392,7 +489,11 @@
       "lat": 42.5078,
       "lon": 1.5211,
       "timezone": "Europe/Andorra",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -407,7 +508,11 @@
       "lat": 43.8486,
       "lon": 18.3564,
       "timezone": "Europe/Sarajevo",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -422,7 +527,10 @@
       "lat": 45.8144,
       "lon": 15.978,
       "timezone": "Europe/Zagreb",
-      "vehicles": ["tram", "car"],
+      "vehicles": [
+        "tram",
+        "car"
+      ],
       "water": false
     },
     {
@@ -437,7 +545,10 @@
       "lat": 37.9838,
       "lon": 23.7278,
       "timezone": "Europe/Athens",
-      "vehicles": ["scooter", "car"],
+      "vehicles": [
+        "scooter",
+        "car"
+      ],
       "water": false
     },
     {
@@ -452,7 +563,11 @@
       "lat": 41.8919,
       "lon": 12.5113,
       "timezone": "Europe/Rome",
-      "vehicles": ["scooter", "motorcycle", "car"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "car"
+      ],
       "water": true
     },
     {
@@ -467,7 +582,11 @@
       "lat": 45.4643,
       "lon": 9.1895,
       "timezone": "Europe/Rome",
-      "vehicles": ["scooter", "motorcycle", "car"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "car"
+      ],
       "water": true
     },
     {
@@ -482,7 +601,11 @@
       "lat": 35.8997,
       "lon": 14.5148,
       "timezone": "Europe/Malta",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -497,7 +620,11 @@
       "lat": 42.4412,
       "lon": 19.2631,
       "timezone": "Europe/Podgorica",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -512,7 +639,11 @@
       "lat": 41.9965,
       "lon": 21.4314,
       "timezone": "Europe/Skopje",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -527,7 +658,10 @@
       "lat": 38.7251,
       "lon": -9.1498,
       "timezone": "Europe/Lisbon",
-      "vehicles": ["scooter", "tram"],
+      "vehicles": [
+        "scooter",
+        "tram"
+      ],
       "water": true
     },
     {
@@ -542,7 +676,11 @@
       "lat": 43.9367,
       "lon": 12.4464,
       "timezone": "Europe/San_Marino",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -557,7 +695,10 @@
       "lat": 44.804,
       "lon": 20.4651,
       "timezone": "Europe/Belgrade",
-      "vehicles": ["tram", "bus"],
+      "vehicles": [
+        "tram",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -572,7 +713,11 @@
       "lat": 46.0511,
       "lon": 14.5051,
       "timezone": "Europe/Ljubljana",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -587,7 +732,11 @@
       "lat": 40.4165,
       "lon": -3.7026,
       "timezone": "Europe/Madrid",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -602,7 +751,11 @@
       "lat": 41.3888,
       "lon": 2.159,
       "timezone": "Europe/Madrid",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -617,7 +770,11 @@
       "lat": 41.9027,
       "lon": 12.4541,
       "timezone": "Europe/Vatican",
-      "vehicles": ["scooter", "car", "bus"],
+      "vehicles": [
+        "scooter",
+        "car",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -632,7 +789,10 @@
       "lat": 48.2085,
       "lon": 16.3721,
       "timezone": "Europe/Vienna",
-      "vehicles": ["tram", "car"],
+      "vehicles": [
+        "tram",
+        "car"
+      ],
       "water": true
     },
     {
@@ -647,7 +807,10 @@
       "lat": 50.8505,
       "lon": 4.3488,
       "timezone": "Europe/Brussels",
-      "vehicles": ["tram", "bicycle"],
+      "vehicles": [
+        "tram",
+        "bicycle"
+      ],
       "water": false
     },
     {
@@ -662,7 +825,11 @@
       "lat": 48.8534,
       "lon": 2.3488,
       "timezone": "Europe/Paris",
-      "vehicles": ["car", "scooter", "bus"],
+      "vehicles": [
+        "car",
+        "scooter",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -677,7 +844,11 @@
       "lat": 52.5244,
       "lon": 13.4105,
       "timezone": "Europe/Berlin",
-      "vehicles": ["tram", "car", "bus"],
+      "vehicles": [
+        "tram",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -692,7 +863,11 @@
       "lat": 53.5507,
       "lon": 9.993,
       "timezone": "Europe/Berlin",
-      "vehicles": ["tram", "car", "bus"],
+      "vehicles": [
+        "tram",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -707,7 +882,11 @@
       "lat": 48.1374,
       "lon": 11.5755,
       "timezone": "Europe/Berlin",
-      "vehicles": ["tram", "car", "bus"],
+      "vehicles": [
+        "tram",
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -722,7 +901,11 @@
       "lat": 47.1415,
       "lon": 9.5215,
       "timezone": "Europe/Vaduz",
-      "vehicles": ["car", "tram", "bus"],
+      "vehicles": [
+        "car",
+        "tram",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -737,7 +920,11 @@
       "lat": 49.6098,
       "lon": 6.1327,
       "timezone": "Europe/Luxembourg",
-      "vehicles": ["car", "tram", "bus"],
+      "vehicles": [
+        "car",
+        "tram",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -752,7 +939,11 @@
       "lat": 43.7372,
       "lon": 7.4215,
       "timezone": "Europe/Monaco",
-      "vehicles": ["car", "tram", "bus"],
+      "vehicles": [
+        "car",
+        "tram",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -767,7 +958,11 @@
       "lat": 52.374,
       "lon": 4.8897,
       "timezone": "Europe/Amsterdam",
-      "vehicles": ["bicycle", "tram", "car"],
+      "vehicles": [
+        "bicycle",
+        "tram",
+        "car"
+      ],
       "water": true
     },
     {
@@ -782,7 +977,10 @@
       "lat": 46.9481,
       "lon": 7.4474,
       "timezone": "Europe/Zurich",
-      "vehicles": ["tram", "car"],
+      "vehicles": [
+        "tram",
+        "car"
+      ],
       "water": true
     },
     {
@@ -797,7 +995,10 @@
       "lat": 51.1801,
       "lon": 71.446,
       "timezone": "Asia/Almaty",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -812,7 +1013,10 @@
       "lat": 43.2525,
       "lon": 76.9115,
       "timezone": "Asia/Almaty",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -827,7 +1031,10 @@
       "lat": 42.87,
       "lon": 74.59,
       "timezone": "Asia/Bishkek",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -842,7 +1049,10 @@
       "lat": 38.5358,
       "lon": 68.779,
       "timezone": "Asia/Dushanbe",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -857,7 +1067,10 @@
       "lat": 37.95,
       "lon": 58.3833,
       "timezone": "Asia/Ashgabat",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -872,7 +1085,10 @@
       "lat": 41.2647,
       "lon": 69.2163,
       "timezone": "Asia/Tashkent",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -887,7 +1103,11 @@
       "lat": 39.9075,
       "lon": 116.3972,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -902,7 +1122,11 @@
       "lat": 41.1236,
       "lon": 122.99,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -917,7 +1141,11 @@
       "lat": 22.5521,
       "lon": 113.8829,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -932,7 +1160,11 @@
       "lat": 38.8729,
       "lon": 115.4625,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -947,7 +1179,11 @@
       "lat": 34.3678,
       "lon": 107.237,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -962,7 +1198,11 @@
       "lat": 31.4084,
       "lon": 121.4896,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -977,7 +1217,11 @@
       "lat": 40.6516,
       "lon": 109.8439,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -992,7 +1236,11 @@
       "lat": 40.7414,
       "lon": 107.386,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1007,7 +1255,11 @@
       "lat": 31.8694,
       "lon": 106.7443,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1022,7 +1274,11 @@
       "lat": 33.8772,
       "lon": 115.7703,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1037,7 +1293,11 @@
       "lat": 43.88,
       "lon": 125.3228,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1052,7 +1312,11 @@
       "lat": 29.0321,
       "lon": 111.6984,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1067,7 +1331,11 @@
       "lat": 28.1987,
       "lon": 112.9709,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1082,7 +1350,11 @@
       "lat": 31.6461,
       "lon": 120.7422,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1097,7 +1369,11 @@
       "lat": 31.7736,
       "lon": 119.954,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1112,7 +1388,11 @@
       "lat": 23.654,
       "lon": 116.6226,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1127,7 +1407,11 @@
       "lat": 30.6667,
       "lon": 104.0667,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1142,7 +1426,11 @@
       "lat": 35.0836,
       "lon": 117.1907,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1157,7 +1445,11 @@
       "lat": 29.5603,
       "lon": 106.5577,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1172,7 +1464,11 @@
       "lat": 30.1764,
       "lon": 121.2457,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1187,7 +1483,11 @@
       "lat": 38.9122,
       "lon": 121.6022,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1202,7 +1502,11 @@
       "lat": 46.5833,
       "lon": 125.0,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1217,7 +1521,11 @@
       "lat": 40.0936,
       "lon": 113.2914,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1232,7 +1540,11 @@
       "lat": 31.2106,
       "lon": 107.4631,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1247,7 +1559,11 @@
       "lat": 23.018,
       "lon": 113.7487,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1262,7 +1578,11 @@
       "lat": 23.0268,
       "lon": 113.1315,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1277,7 +1597,11 @@
       "lat": 41.8867,
       "lon": 123.9436,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1292,7 +1616,11 @@
       "lat": 32.9,
       "lon": 115.8167,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1307,7 +1635,11 @@
       "lat": 26.0614,
       "lon": 119.3061,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1322,7 +1654,11 @@
       "lat": 25.8466,
       "lon": 114.9326,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1337,7 +1673,11 @@
       "lat": 23.1167,
       "lon": 113.25,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1352,7 +1692,11 @@
       "lat": 28.1586,
       "lon": 113.6271,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1367,7 +1711,11 @@
       "lat": 25.2802,
       "lon": 110.2964,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1382,7 +1730,11 @@
       "lat": 26.5833,
       "lon": 106.7167,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1397,7 +1749,11 @@
       "lat": 20.0342,
       "lon": 110.3465,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1412,7 +1768,11 @@
       "lat": 36.61,
       "lon": 114.4876,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1427,7 +1787,11 @@
       "lat": 30.2936,
       "lon": 120.1614,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1442,7 +1806,11 @@
       "lat": 45.75,
       "lon": 126.65,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1457,7 +1825,11 @@
       "lat": 31.8639,
       "lon": 117.2808,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1472,7 +1844,11 @@
       "lat": 35.2393,
       "lon": 115.4736,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1487,7 +1863,11 @@
       "lat": 40.8106,
       "lon": 111.6522,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1502,7 +1882,11 @@
       "lat": 33.5886,
       "lon": 119.0192,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1517,7 +1901,11 @@
       "lat": 32.6264,
       "lon": 116.9969,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1532,7 +1920,11 @@
       "lat": 23.1115,
       "lon": 114.4152,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1547,7 +1939,11 @@
       "lat": 31.3858,
       "lon": 121.2446,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1562,7 +1958,11 @@
       "lat": 22.5833,
       "lon": 113.0833,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1577,7 +1977,11 @@
       "lat": 31.911,
       "lon": 120.263,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1592,7 +1996,11 @@
       "lat": 23.5418,
       "lon": 116.3658,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1607,7 +2015,11 @@
       "lat": 43.8465,
       "lon": 126.5608,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1622,7 +2034,11 @@
       "lat": 36.6683,
       "lon": 116.9972,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1637,7 +2053,11 @@
       "lat": 29.1068,
       "lon": 119.6442,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1652,7 +2072,11 @@
       "lat": 24.8198,
       "lon": 118.5742,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1667,7 +2091,11 @@
       "lat": 41.1078,
       "lon": 121.1417,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1682,7 +2110,11 @@
       "lat": 34.7986,
       "lon": 114.3074,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1697,7 +2129,11 @@
       "lat": 25.0389,
       "lon": 102.7183,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1712,7 +2148,11 @@
       "lat": 31.3776,
       "lon": 120.9543,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1727,7 +2167,11 @@
       "lat": 36.057,
       "lon": 103.8399,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1742,7 +2186,11 @@
       "lat": 21.6467,
       "lon": 110.2817,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1757,7 +2205,11 @@
       "lat": 34.5984,
       "lon": 119.2156,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1772,7 +2224,11 @@
       "lat": 35.0631,
       "lon": 118.3428,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1787,7 +2243,11 @@
       "lat": 26.5944,
       "lon": 104.8333,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1802,7 +2262,11 @@
       "lat": 24.324,
       "lon": 109.407,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1817,7 +2281,11 @@
       "lat": 34.6735,
       "lon": 112.4368,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1832,7 +2300,11 @@
       "lat": 31.7356,
       "lon": 116.5169,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1847,7 +2319,11 @@
       "lat": 37.5192,
       "lon": 111.1444,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1862,7 +2338,11 @@
       "lat": 31.4678,
       "lon": 104.6817,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1877,7 +2357,11 @@
       "lat": 31.1088,
       "lon": 121.3747,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1892,7 +2376,11 @@
       "lat": 28.684,
       "lon": 115.8531,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1907,7 +2395,11 @@
       "lat": 30.7951,
       "lon": 106.0847,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1922,7 +2414,11 @@
       "lat": 23.0219,
       "lon": 113.1428,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1937,7 +2433,11 @@
       "lat": 32.0617,
       "lon": 118.7778,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1952,7 +2452,11 @@
       "lat": 22.8167,
       "lon": 108.3167,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1967,7 +2471,11 @@
       "lat": 32.0303,
       "lon": 120.8747,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1982,7 +2490,11 @@
       "lat": 33.0052,
       "lon": 112.5466,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -1997,7 +2509,11 @@
       "lat": 29.8782,
       "lon": 121.5494,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2012,7 +2528,11 @@
       "lat": 39.6086,
       "lon": 109.7816,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2027,7 +2547,11 @@
       "lat": 31.24,
       "lon": 121.5009,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2042,7 +2566,11 @@
       "lat": 23.3107,
       "lon": 116.1687,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2057,7 +2585,11 @@
       "lat": 25.4394,
       "lon": 119.0103,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2072,7 +2604,11 @@
       "lat": 31.2441,
       "lon": 121.4659,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2087,7 +2623,11 @@
       "lat": 29.4568,
       "lon": 119.8887,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2102,7 +2642,11 @@
       "lat": 36.0649,
       "lon": 120.3804,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2117,7 +2661,11 @@
       "lat": 35.7098,
       "lon": 107.6445,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2132,7 +2680,11 @@
       "lat": 23.7,
       "lon": 113.0333,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2147,7 +2699,11 @@
       "lat": 24.9139,
       "lon": 118.5858,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2162,7 +2718,11 @@
       "lat": 25.4833,
       "lon": 103.7833,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2177,7 +2737,11 @@
       "lat": 31.2222,
       "lon": 121.4581,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2192,7 +2756,11 @@
       "lat": 34.4143,
       "lon": 115.6561,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2207,7 +2775,11 @@
       "lat": 23.3549,
       "lon": 116.6788,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2222,7 +2794,11 @@
       "lat": 30.0024,
       "lon": 120.5786,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2237,7 +2813,11 @@
       "lat": 41.7922,
       "lon": 123.4328,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2252,7 +2832,11 @@
       "lat": 22.5455,
       "lon": 114.0683,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2267,7 +2851,11 @@
       "lat": 38.0414,
       "lon": 114.4786,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2282,7 +2870,11 @@
       "lat": 32.6475,
       "lon": 110.7781,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2297,7 +2889,11 @@
       "lat": 31.0344,
       "lon": 121.2233,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2312,7 +2908,11 @@
       "lat": 33.9492,
       "lon": 118.2958,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2327,7 +2927,11 @@
       "lat": 31.3041,
       "lon": 120.5954,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2342,7 +2946,11 @@
       "lat": 37.8694,
       "lon": 112.5603,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2357,7 +2965,11 @@
       "lat": 32.4907,
       "lon": 119.9081,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2372,7 +2984,11 @@
       "lat": 36.1853,
       "lon": 117.12,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2387,7 +3003,11 @@
       "lat": 39.6438,
       "lon": 118.1832,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2402,7 +3022,11 @@
       "lat": 39.1422,
       "lon": 117.1767,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2417,7 +3041,11 @@
       "lat": 43.801,
       "lon": 87.6005,
       "timezone": "Asia/Urumqi",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2432,7 +3060,11 @@
       "lat": 30.7645,
       "lon": 108.3959,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2447,7 +3079,11 @@
       "lat": 36.71,
       "lon": 119.1019,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2462,7 +3098,11 @@
       "lat": 27.9994,
       "lon": 120.6668,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2477,7 +3117,11 @@
       "lat": 30.5833,
       "lon": 114.2667,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2492,7 +3136,11 @@
       "lat": 31.3526,
       "lon": 118.4295,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2507,7 +3155,11 @@
       "lat": 31.5689,
       "lon": 120.2886,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2522,7 +3174,11 @@
       "lat": 37.9867,
       "lon": 106.201,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2537,7 +3193,11 @@
       "lat": 34.2583,
       "lon": 108.9286,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2552,7 +3212,11 @@
       "lat": 24.4798,
       "lon": 118.0819,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2567,7 +3231,11 @@
       "lat": 36.6255,
       "lon": 101.7574,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2582,7 +3250,11 @@
       "lat": 32.1228,
       "lon": 114.0656,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2597,7 +3269,11 @@
       "lat": 34.2583,
       "lon": 108.9286,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2612,7 +3288,11 @@
       "lat": 33.3575,
       "lon": 120.1573,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2627,7 +3307,11 @@
       "lat": 32.3972,
       "lon": 119.4358,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2642,7 +3326,11 @@
       "lat": 37.4765,
       "lon": 121.4408,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2657,7 +3345,11 @@
       "lat": 30.7144,
       "lon": 111.2847,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2672,7 +3364,11 @@
       "lat": 38.4681,
       "lon": 106.2731,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2687,7 +3383,11 @@
       "lat": 29.3151,
       "lon": 120.0768,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2702,7 +3402,11 @@
       "lat": 22.9279,
       "lon": 112.0381,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2717,7 +3421,11 @@
       "lat": 34.8647,
       "lon": 117.5542,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2732,7 +3440,11 @@
       "lat": 31.865,
       "lon": 120.5389,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2747,7 +3459,11 @@
       "lat": 21.2339,
       "lon": 110.3875,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2762,7 +3478,11 @@
       "lat": 23.0489,
       "lon": 112.4609,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2777,7 +3497,11 @@
       "lat": 34.7578,
       "lon": 113.6486,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2792,7 +3516,11 @@
       "lat": 22.5231,
       "lon": 113.3791,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2807,7 +3535,11 @@
       "lat": 22.2769,
       "lon": 113.5678,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2822,7 +3554,11 @@
       "lat": 36.7906,
       "lon": 118.0633,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2837,7 +3573,11 @@
       "lat": 27.6867,
       "lon": 106.9072,
       "timezone": "Asia/Shanghai",
-      "vehicles": ["bus", "bicycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -2852,7 +3592,11 @@
       "lat": 35.6895,
       "lon": 139.6917,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2867,7 +3611,11 @@
       "lat": 33.6,
       "lon": 130.4167,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2882,7 +3630,11 @@
       "lat": 35.5206,
       "lon": 139.7172,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2897,7 +3649,11 @@
       "lat": 34.6913,
       "lon": 135.183,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2912,7 +3668,11 @@
       "lat": 35.0211,
       "lon": 135.7538,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2927,7 +3687,11 @@
       "lat": 35.1815,
       "lon": 136.9064,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2942,7 +3706,11 @@
       "lat": 34.6938,
       "lon": 135.5011,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2957,7 +3725,11 @@
       "lat": 35.9081,
       "lon": 139.6566,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2972,7 +3744,11 @@
       "lat": 43.0667,
       "lon": 141.35,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -2987,7 +3763,11 @@
       "lat": 35.4333,
       "lon": 139.65,
       "timezone": "Asia/Tokyo",
-      "vehicles": ["taxi", "bicycle", "car"],
+      "vehicles": [
+        "taxi",
+        "bicycle",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3002,7 +3782,11 @@
       "lat": 47.9077,
       "lon": 106.8832,
       "timezone": "Asia/Ulaanbaatar",
-      "vehicles": ["bus", "bicycle", "taxi"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -3017,7 +3801,11 @@
       "lat": 39.0339,
       "lon": 125.7543,
       "timezone": "Asia/Pyongyang",
-      "vehicles": ["bus", "bicycle", "taxi"],
+      "vehicles": [
+        "bus",
+        "bicycle",
+        "taxi"
+      ],
       "water": true
     },
     {
@@ -3032,7 +3820,11 @@
       "lat": 37.566,
       "lon": 126.9784,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3047,7 +3839,11 @@
       "lat": 35.1017,
       "lon": 129.03,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3062,7 +3858,11 @@
       "lat": 35.871,
       "lon": 128.6012,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3077,7 +3877,11 @@
       "lat": 36.3502,
       "lon": 127.3848,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3092,7 +3896,11 @@
       "lat": 35.1547,
       "lon": 126.9156,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3107,7 +3915,11 @@
       "lat": 37.4565,
       "lon": 126.7052,
       "timezone": "Asia/Seoul",
-      "vehicles": ["taxi", "bus", "car"],
+      "vehicles": [
+        "taxi",
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3122,7 +3934,12 @@
       "lat": 4.8903,
       "lon": 114.9401,
       "timezone": "Asia/Brunei",
-      "vehicles": ["scooter", "motorcycle", "tuktuk", "bus"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3137,7 +3954,10 @@
       "lat": 11.5625,
       "lon": 104.916,
       "timezone": "Asia/Phnom_Penh",
-      "vehicles": ["tuktuk", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3152,7 +3972,11 @@
       "lat": -6.2146,
       "lon": 106.8451,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3167,7 +3991,11 @@
       "lat": -6.9222,
       "lon": 107.6069,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3182,7 +4010,11 @@
       "lat": -6.2349,
       "lon": 106.9896,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3197,7 +4029,11 @@
       "lat": -6.4,
       "lon": 106.8186,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3212,7 +4048,11 @@
       "lat": -5.1486,
       "lon": 119.4319,
       "timezone": "Asia/Makassar",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3227,7 +4067,11 @@
       "lat": 3.5833,
       "lon": 98.6667,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3242,7 +4086,11 @@
       "lat": -2.9167,
       "lon": 104.7458,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3257,7 +4105,11 @@
       "lat": -6.9931,
       "lon": 110.4208,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3272,7 +4124,11 @@
       "lat": -6.2886,
       "lon": 106.7179,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3287,7 +4143,11 @@
       "lat": -7.2492,
       "lon": 112.7508,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3302,7 +4162,11 @@
       "lat": -6.1781,
       "lon": 106.63,
       "timezone": "Asia/Jakarta",
-      "vehicles": ["scooter", "motorcycle", "tuktuk"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk"
+      ],
       "water": false
     },
     {
@@ -3317,7 +4181,10 @@
       "lat": 17.9667,
       "lon": 102.6,
       "timezone": "Asia/Vientiane",
-      "vehicles": ["tuktuk", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3332,7 +4199,10 @@
       "lat": 3.1412,
       "lon": 101.6865,
       "timezone": "Asia/Kuala_Lumpur",
-      "vehicles": ["scooter", "car"],
+      "vehicles": [
+        "scooter",
+        "car"
+      ],
       "water": false
     },
     {
@@ -3347,7 +4217,12 @@
       "lat": 19.745,
       "lon": 96.1297,
       "timezone": "Asia/Yangon",
-      "vehicles": ["scooter", "motorcycle", "tuktuk", "bus"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3362,7 +4237,12 @@
       "lat": 16.8053,
       "lon": 96.1561,
       "timezone": "Asia/Yangon",
-      "vehicles": ["scooter", "motorcycle", "tuktuk", "bus"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3377,7 +4257,10 @@
       "lat": 14.6042,
       "lon": 120.9822,
       "timezone": "Asia/Manila",
-      "vehicles": ["jeepney", "scooter"],
+      "vehicles": [
+        "jeepney",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3392,7 +4275,10 @@
       "lat": 14.6495,
       "lon": 120.9679,
       "timezone": "Asia/Manila",
-      "vehicles": ["jeepney", "scooter"],
+      "vehicles": [
+        "jeepney",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3407,7 +4293,10 @@
       "lat": 7.0731,
       "lon": 125.6128,
       "timezone": "Asia/Manila",
-      "vehicles": ["jeepney", "scooter"],
+      "vehicles": [
+        "jeepney",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3422,7 +4311,10 @@
       "lat": 14.6488,
       "lon": 121.0509,
       "timezone": "Asia/Manila",
-      "vehicles": ["jeepney", "scooter"],
+      "vehicles": [
+        "jeepney",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3437,7 +4329,12 @@
       "lat": 1.2897,
       "lon": 103.8501,
       "timezone": "Asia/Singapore",
-      "vehicles": ["scooter", "motorcycle", "tuktuk", "bus"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3452,7 +4349,11 @@
       "lat": 13.754,
       "lon": 100.5014,
       "timezone": "Asia/Bangkok",
-      "vehicles": ["tuktuk", "motorcycle", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -3467,7 +4368,12 @@
       "lat": -8.5586,
       "lon": 125.5736,
       "timezone": "Asia/Dili",
-      "vehicles": ["scooter", "motorcycle", "tuktuk", "bus"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3482,7 +4388,11 @@
       "lat": 21.0245,
       "lon": 105.8412,
       "timezone": "Asia/Bangkok",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3497,7 +4407,11 @@
       "lat": 10.0371,
       "lon": 105.7883,
       "timezone": "Asia/Ho_Chi_Minh",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3512,7 +4426,11 @@
       "lat": 20.8648,
       "lon": 106.6834,
       "timezone": "Asia/Bangkok",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3527,7 +4445,11 @@
       "lat": 20.8648,
       "lon": 106.6834,
       "timezone": "Asia/Bangkok",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3542,7 +4464,11 @@
       "lat": 10.823,
       "lon": 106.6296,
       "timezone": "Asia/Ho_Chi_Minh",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3557,7 +4483,11 @@
       "lat": 16.4619,
       "lon": 107.5955,
       "timezone": "Asia/Ho_Chi_Minh",
-      "vehicles": ["scooter", "motorcycle", "bicycle"],
+      "vehicles": [
+        "scooter",
+        "motorcycle",
+        "bicycle"
+      ],
       "water": true
     },
     {
@@ -3572,7 +4502,11 @@
       "lat": 34.5281,
       "lon": 69.1723,
       "timezone": "Asia/Kabul",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -3587,7 +4521,10 @@
       "lat": 23.7104,
       "lon": 90.4074,
       "timezone": "Asia/Dhaka",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3602,7 +4539,10 @@
       "lat": 22.3384,
       "lon": 91.8317,
       "timezone": "Asia/Dhaka",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3617,7 +4557,10 @@
       "lat": 22.3384,
       "lon": 91.8317,
       "timezone": "Asia/Dhaka",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3632,7 +4575,10 @@
       "lat": 23.9984,
       "lon": 90.4223,
       "timezone": "Asia/Dhaka",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3647,7 +4593,10 @@
       "lat": 22.8098,
       "lon": 89.5644,
       "timezone": "Asia/Dhaka",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -3662,7 +4611,11 @@
       "lat": 27.4661,
       "lon": 89.6419,
       "timezone": "Asia/Thimphu",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -3677,7 +4630,12 @@
       "lat": 28.6214,
       "lon": 77.2148,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3692,7 +4650,12 @@
       "lat": 27.1833,
       "lon": 78.0167,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3707,7 +4670,12 @@
       "lat": 23.0258,
       "lon": 72.5873,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3722,7 +4690,12 @@
       "lat": 12.9719,
       "lon": 77.5937,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3737,7 +4710,12 @@
       "lat": 23.2547,
       "lon": 77.4029,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3752,7 +4730,12 @@
       "lat": 13.0878,
       "lon": 80.2785,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3767,7 +4750,12 @@
       "lat": 11.0055,
       "lon": 76.9661,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3782,7 +4770,12 @@
       "lat": 28.6519,
       "lon": 77.2315,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3797,7 +4790,12 @@
       "lat": 28.4112,
       "lon": 77.3132,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3812,7 +4810,12 @@
       "lat": 17.384,
       "lon": 78.4564,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3827,7 +4830,12 @@
       "lat": 22.7179,
       "lon": 75.8333,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3842,7 +4850,12 @@
       "lat": 26.9196,
       "lon": 75.7878,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3857,7 +4870,12 @@
       "lat": 22.8028,
       "lon": 86.1855,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3872,7 +4890,12 @@
       "lat": 11.7338,
       "lon": 78.9592,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3887,7 +4910,12 @@
       "lat": 26.4652,
       "lon": 80.3498,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3902,7 +4930,12 @@
       "lat": 22.5626,
       "lon": 88.363,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3917,7 +4950,12 @@
       "lat": 26.8393,
       "lon": 80.9231,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3932,7 +4970,12 @@
       "lat": 30.912,
       "lon": 75.8538,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3947,7 +4990,12 @@
       "lat": 9.919,
       "lon": 78.1195,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3962,7 +5010,12 @@
       "lat": 19.0728,
       "lon": 72.8826,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3977,7 +5030,12 @@
       "lat": 21.1463,
       "lon": 79.0849,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -3992,7 +5050,12 @@
       "lat": 28.6092,
       "lon": 76.9798,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4007,7 +5070,12 @@
       "lat": 19.9973,
       "lon": 73.791,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4022,7 +5090,12 @@
       "lat": 19.0368,
       "lon": 73.0158,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4037,7 +5110,12 @@
       "lat": 25.5941,
       "lon": 85.1356,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4052,7 +5130,12 @@
       "lat": 18.6187,
       "lon": 73.8037,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4067,7 +5150,12 @@
       "lat": 18.5196,
       "lon": 73.8554,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4082,7 +5170,12 @@
       "lat": 22.2916,
       "lon": 70.7932,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4097,7 +5190,12 @@
       "lat": 17.7331,
       "lon": 83.3162,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4112,7 +5210,12 @@
       "lat": 21.1959,
       "lon": 72.8302,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4127,7 +5230,12 @@
       "lat": 19.197,
       "lon": 72.9635,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4142,7 +5250,12 @@
       "lat": 8.7274,
       "lon": 77.6838,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4157,7 +5270,12 @@
       "lat": 22.2994,
       "lon": 73.2081,
       "timezone": "Asia/Kolkata",
-      "vehicles": ["tuktuk", "motorcycle", "scooter", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "motorcycle",
+        "scooter",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4172,7 +5290,11 @@
       "lat": 35.6944,
       "lon": 51.4215,
       "timezone": "Asia/Tehran",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4187,7 +5309,11 @@
       "lat": 32.6525,
       "lon": 51.6746,
       "timezone": "Asia/Tehran",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4202,7 +5328,11 @@
       "lat": 35.8327,
       "lon": 50.9915,
       "timezone": "Asia/Tehran",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4217,7 +5347,11 @@
       "lat": 36.2981,
       "lon": 59.6057,
       "timezone": "Asia/Tehran",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4232,7 +5366,11 @@
       "lat": 38.08,
       "lon": 46.2919,
       "timezone": "Asia/Tehran",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4247,7 +5385,11 @@
       "lat": 4.1752,
       "lon": 73.5092,
       "timezone": "Indian/Maldives",
-      "vehicles": ["tuktuk", "bus", "scooter"],
+      "vehicles": [
+        "tuktuk",
+        "bus",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -4262,7 +5404,10 @@
       "lat": 27.7017,
       "lon": 85.3206,
       "timezone": "Asia/Kathmandu",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4277,7 +5422,10 @@
       "lat": 33.7215,
       "lon": 73.0433,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4292,7 +5440,10 @@
       "lat": 32.9853,
       "lon": 70.604,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4307,7 +5458,10 @@
       "lat": 31.4155,
       "lon": 73.0897,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4322,7 +5476,10 @@
       "lat": 32.1557,
       "lon": 74.187,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4337,7 +5494,10 @@
       "lat": 24.8608,
       "lon": 67.0104,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4352,7 +5512,10 @@
       "lat": 31.558,
       "lon": 74.3507,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4367,7 +5530,10 @@
       "lat": 30.1968,
       "lon": 71.4782,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4382,7 +5548,10 @@
       "lat": 34.008,
       "lon": 71.5785,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4397,7 +5566,10 @@
       "lat": 30.1841,
       "lon": 67.0014,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4412,7 +5584,10 @@
       "lat": 33.5973,
       "lon": 73.0479,
       "timezone": "Asia/Karachi",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": false
     },
     {
@@ -4427,7 +5602,10 @@
       "lat": 6.883,
       "lon": 79.9071,
       "timezone": "Asia/Colombo",
-      "vehicles": ["tuktuk", "bus"],
+      "vehicles": [
+        "tuktuk",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -4442,7 +5620,10 @@
       "lat": 40.1776,
       "lon": 44.5126,
       "timezone": "Asia/Yerevan",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4457,7 +5638,10 @@
       "lat": 40.3777,
       "lon": 49.892,
       "timezone": "Asia/Baku",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4472,7 +5656,10 @@
       "lat": 26.2279,
       "lon": 50.5857,
       "timezone": "Asia/Bahrain",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4487,7 +5674,10 @@
       "lat": 35.1728,
       "lon": 33.354,
       "timezone": "Asia/Nicosia",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4502,7 +5692,10 @@
       "lat": 41.6914,
       "lon": 44.8341,
       "timezone": "Asia/Tbilisi",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4517,7 +5710,10 @@
       "lat": 33.3406,
       "lon": 44.4009,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4532,7 +5728,10 @@
       "lat": 36.3327,
       "lon": 43.1056,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4547,7 +5746,10 @@
       "lat": 30.5085,
       "lon": 47.7804,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4562,7 +5764,10 @@
       "lat": 30.5085,
       "lon": 47.7804,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4577,7 +5782,10 @@
       "lat": 36.1912,
       "lon": 44.0094,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4592,7 +5800,10 @@
       "lat": 36.335,
       "lon": 43.1189,
       "timezone": "Asia/Baghdad",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4607,7 +5818,10 @@
       "lat": 31.769,
       "lon": 35.2163,
       "timezone": "Asia/Jerusalem",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4622,7 +5836,10 @@
       "lat": 31.9552,
       "lon": 35.945,
       "timezone": "Asia/Amman",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4637,7 +5854,10 @@
       "lat": 29.367,
       "lon": 47.9743,
       "timezone": "Asia/Kuwait",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4652,7 +5872,10 @@
       "lat": 33.8933,
       "lon": 35.5016,
       "timezone": "Asia/Beirut",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4667,7 +5890,10 @@
       "lat": 23.5841,
       "lon": 58.4078,
       "timezone": "Asia/Muscat",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4682,7 +5908,10 @@
       "lat": 31.8996,
       "lon": 35.2042,
       "timezone": "Asia/Hebron",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4697,7 +5926,10 @@
       "lat": 25.2855,
       "lon": 51.531,
       "timezone": "Asia/Qatar",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4712,7 +5944,10 @@
       "lat": 24.6877,
       "lon": 46.7219,
       "timezone": "Asia/Riyadh",
-      "vehicles": ["pickup", "car"],
+      "vehicles": [
+        "pickup",
+        "car"
+      ],
       "water": false
     },
     {
@@ -4727,7 +5962,10 @@
       "lat": 21.4901,
       "lon": 39.1862,
       "timezone": "Asia/Riyadh",
-      "vehicles": ["pickup", "car"],
+      "vehicles": [
+        "pickup",
+        "car"
+      ],
       "water": false
     },
     {
@@ -4742,7 +5980,10 @@
       "lat": 21.4266,
       "lon": 39.8256,
       "timezone": "Asia/Riyadh",
-      "vehicles": ["pickup", "car"],
+      "vehicles": [
+        "pickup",
+        "car"
+      ],
       "water": false
     },
     {
@@ -4757,7 +5998,10 @@
       "lat": 33.5102,
       "lon": 36.2913,
       "timezone": "Asia/Damascus",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4772,7 +6016,10 @@
       "lat": 36.2012,
       "lon": 37.1612,
       "timezone": "Asia/Damascus",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4787,7 +6034,10 @@
       "lat": 39.9199,
       "lon": 32.8543,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4802,7 +6052,10 @@
       "lat": 36.9862,
       "lon": 35.3253,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4817,7 +6070,10 @@
       "lat": 36.9081,
       "lon": 30.6956,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4832,7 +6088,10 @@
       "lat": 40.1956,
       "lon": 29.0601,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4847,7 +6106,10 @@
       "lat": 37.9136,
       "lon": 40.2172,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4862,7 +6124,10 @@
       "lat": 37.0594,
       "lon": 37.3825,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4877,7 +6142,10 @@
       "lat": 41.0138,
       "lon": 28.9497,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4892,7 +6160,10 @@
       "lat": 38.4127,
       "lon": 27.1384,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4907,7 +6178,10 @@
       "lat": 38.7322,
       "lon": 35.4853,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4922,7 +6196,10 @@
       "lat": 37.8713,
       "lon": 32.4846,
       "timezone": "Europe/Istanbul",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4937,7 +6214,10 @@
       "lat": 24.4512,
       "lon": 54.397,
       "timezone": "Asia/Dubai",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4952,7 +6232,10 @@
       "lat": 25.0772,
       "lon": 55.3093,
       "timezone": "Asia/Dubai",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4967,7 +6250,10 @@
       "lat": 25.3342,
       "lon": 55.4122,
       "timezone": "Asia/Dubai",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -4982,7 +6268,10 @@
       "lat": 15.3545,
       "lon": 44.2065,
       "timezone": "Asia/Aden",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -4997,7 +6286,10 @@
       "lat": 15.3545,
       "lon": 44.2065,
       "timezone": "Asia/Aden",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5012,7 +6304,10 @@
       "lat": -3.4271,
       "lon": 29.9246,
       "timezone": "Africa/Bujumbura",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5027,7 +6322,10 @@
       "lat": -11.7022,
       "lon": 43.2551,
       "timezone": "Indian/Comoro",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5042,7 +6340,10 @@
       "lat": 11.5721,
       "lon": 43.1456,
       "timezone": "Africa/Djibouti",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5057,7 +6358,10 @@
       "lat": 15.3381,
       "lon": 38.9318,
       "timezone": "Africa/Asmara",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5072,7 +6376,10 @@
       "lat": 9.025,
       "lon": 38.7469,
       "timezone": "Africa/Addis_Ababa",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5087,7 +6394,10 @@
       "lat": -1.2833,
       "lon": 36.8167,
       "timezone": "Africa/Nairobi",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5102,7 +6412,10 @@
       "lat": 0.2842,
       "lon": 34.7523,
       "timezone": "Africa/Nairobi",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5117,7 +6430,10 @@
       "lat": -18.9137,
       "lon": 47.5361,
       "timezone": "Indian/Antananarivo",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5132,7 +6448,10 @@
       "lat": -13.9669,
       "lon": 33.7873,
       "timezone": "Africa/Blantyre",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5147,7 +6466,10 @@
       "lat": -20.1619,
       "lon": 57.4989,
       "timezone": "Indian/Mauritius",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5162,7 +6484,10 @@
       "lat": -25.9655,
       "lon": 32.5832,
       "timezone": "Africa/Maputo",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5177,7 +6502,10 @@
       "lat": -1.95,
       "lon": 30.0588,
       "timezone": "Africa/Kigali",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5192,7 +6520,10 @@
       "lat": -4.62,
       "lon": 55.455,
       "timezone": "Indian/Mahe",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5207,7 +6538,10 @@
       "lat": 2.0371,
       "lon": 45.3438,
       "timezone": "Africa/Mogadishu",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5222,7 +6556,10 @@
       "lat": 4.8517,
       "lon": 31.5825,
       "timezone": "Africa/Juba",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5237,7 +6574,10 @@
       "lat": -6.1722,
       "lon": 35.7395,
       "timezone": "Africa/Dar_es_Salaam",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5252,7 +6592,10 @@
       "lat": -6.8235,
       "lon": 39.2695,
       "timezone": "Africa/Dar_es_Salaam",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5267,7 +6610,10 @@
       "lat": 0.3163,
       "lon": 32.5822,
       "timezone": "Africa/Kampala",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5282,7 +6628,10 @@
       "lat": -15.4067,
       "lon": 28.2871,
       "timezone": "Africa/Lusaka",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5297,7 +6646,10 @@
       "lat": -17.8277,
       "lon": 31.0534,
       "timezone": "Africa/Harare",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5312,7 +6664,10 @@
       "lat": -8.8368,
       "lon": 13.2343,
       "timezone": "Africa/Luanda",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5327,7 +6682,10 @@
       "lat": 3.8667,
       "lon": 11.5167,
       "timezone": "Africa/Douala",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5342,7 +6700,10 @@
       "lat": 4.0483,
       "lon": 9.7043,
       "timezone": "Africa/Douala",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5357,7 +6718,10 @@
       "lat": 4.3612,
       "lon": 18.555,
       "timezone": "Africa/Bangui",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5372,7 +6736,10 @@
       "lat": 12.1067,
       "lon": 15.0444,
       "timezone": "Africa/Ndjamena",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5387,7 +6754,10 @@
       "lat": -4.2661,
       "lon": 15.2832,
       "timezone": "Africa/Brazzaville",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5402,7 +6772,10 @@
       "lat": -4.3276,
       "lon": 15.3136,
       "timezone": "Africa/Kinshasa",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5417,7 +6790,10 @@
       "lat": 0.5153,
       "lon": 25.191,
       "timezone": "Africa/Lubumbashi",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5432,7 +6808,10 @@
       "lat": -11.6609,
       "lon": 27.4794,
       "timezone": "Africa/Lubumbashi",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5447,7 +6826,10 @@
       "lat": -6.136,
       "lon": 23.5898,
       "timezone": "Africa/Lubumbashi",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5462,7 +6844,10 @@
       "lat": 3.7558,
       "lon": 8.7817,
       "timezone": "Africa/Malabo",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5477,7 +6862,10 @@
       "lat": 0.3924,
       "lon": 9.4536,
       "timezone": "Africa/Libreville",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5492,7 +6880,10 @@
       "lat": 0.3376,
       "lon": 6.7299,
       "timezone": "Africa/Sao_Tome",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5507,7 +6898,11 @@
       "lat": 36.7323,
       "lon": 3.0875,
       "timezone": "Africa/Algiers",
-      "vehicles": ["bus", "car", "pickup"],
+      "vehicles": [
+        "bus",
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5522,7 +6917,11 @@
       "lat": 30.0626,
       "lon": 31.2497,
       "timezone": "Africa/Cairo",
-      "vehicles": ["bus", "tuktuk", "car"],
+      "vehicles": [
+        "bus",
+        "tuktuk",
+        "car"
+      ],
       "water": true
     },
     {
@@ -5537,7 +6936,11 @@
       "lat": 31.2018,
       "lon": 29.9158,
       "timezone": "Africa/Cairo",
-      "vehicles": ["bus", "tuktuk", "car"],
+      "vehicles": [
+        "bus",
+        "tuktuk",
+        "car"
+      ],
       "water": true
     },
     {
@@ -5552,7 +6955,11 @@
       "lat": 30.0094,
       "lon": 31.2086,
       "timezone": "Africa/Cairo",
-      "vehicles": ["bus", "tuktuk", "car"],
+      "vehicles": [
+        "bus",
+        "tuktuk",
+        "car"
+      ],
       "water": true
     },
     {
@@ -5567,7 +6974,11 @@
       "lat": 32.8874,
       "lon": 13.1873,
       "timezone": "Africa/Tripoli",
-      "vehicles": ["bus", "car", "pickup"],
+      "vehicles": [
+        "bus",
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5582,7 +6993,11 @@
       "lat": 34.0132,
       "lon": -6.8326,
       "timezone": "Africa/Casablanca",
-      "vehicles": ["car", "bus", "scooter"],
+      "vehicles": [
+        "car",
+        "bus",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -5597,7 +7012,11 @@
       "lat": 33.5883,
       "lon": -7.6114,
       "timezone": "Africa/Casablanca",
-      "vehicles": ["car", "bus", "scooter"],
+      "vehicles": [
+        "car",
+        "bus",
+        "scooter"
+      ],
       "water": true
     },
     {
@@ -5612,7 +7031,11 @@
       "lat": 15.5518,
       "lon": 32.5324,
       "timezone": "Africa/Khartoum",
-      "vehicles": ["bus", "car", "pickup"],
+      "vehicles": [
+        "bus",
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5627,7 +7050,11 @@
       "lat": 15.6445,
       "lon": 32.4777,
       "timezone": "Africa/Khartoum",
-      "vehicles": ["bus", "car", "pickup"],
+      "vehicles": [
+        "bus",
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5642,7 +7069,11 @@
       "lat": 36.819,
       "lon": 10.1658,
       "timezone": "Africa/Tunis",
-      "vehicles": ["bus", "car", "pickup"],
+      "vehicles": [
+        "bus",
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5657,7 +7088,10 @@
       "lat": -24.6545,
       "lon": 25.9086,
       "timezone": "Africa/Gaborone",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5672,7 +7106,10 @@
       "lat": -26.3167,
       "lon": 31.1333,
       "timezone": "Africa/Mbabane",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5687,7 +7124,10 @@
       "lat": -29.3167,
       "lon": 27.4833,
       "timezone": "Africa/Maseru",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5702,7 +7142,10 @@
       "lat": -22.5594,
       "lon": 17.0832,
       "timezone": "Africa/Windhoek",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5717,7 +7160,10 @@
       "lat": -25.7449,
       "lon": 28.1878,
       "timezone": "Africa/Johannesburg",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5732,7 +7178,10 @@
       "lat": -33.9258,
       "lon": 18.4232,
       "timezone": "Africa/Johannesburg",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5747,7 +7196,10 @@
       "lat": -29.8579,
       "lon": 31.0292,
       "timezone": "Africa/Johannesburg",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5762,7 +7214,10 @@
       "lat": -26.2023,
       "lon": 28.0436,
       "timezone": "Africa/Johannesburg",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5777,7 +7232,10 @@
       "lat": -26.2678,
       "lon": 27.8585,
       "timezone": "Africa/Johannesburg",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -5792,7 +7250,10 @@
       "lat": 6.4965,
       "lon": 2.6036,
       "timezone": "Africa/Porto-Novo",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5807,7 +7268,10 @@
       "lat": 12.3657,
       "lon": -1.5339,
       "timezone": "Africa/Ouagadougou",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5822,7 +7286,10 @@
       "lat": 14.9315,
       "lon": -23.5125,
       "timezone": "Atlantic/Cape_Verde",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5837,7 +7304,10 @@
       "lat": 6.8205,
       "lon": -5.2767,
       "timezone": "Africa/Abidjan",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5852,7 +7322,10 @@
       "lat": 5.3544,
       "lon": -4.0017,
       "timezone": "Africa/Abidjan",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5867,7 +7340,10 @@
       "lat": 5.4161,
       "lon": -4.0159,
       "timezone": "Africa/Abidjan",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -5882,7 +7358,10 @@
       "lat": 13.4527,
       "lon": -16.578,
       "timezone": "Africa/Banjul",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5897,7 +7376,10 @@
       "lat": 5.556,
       "lon": -0.1969,
       "timezone": "Africa/Accra",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5912,7 +7394,10 @@
       "lat": 6.6885,
       "lon": -1.6244,
       "timezone": "Africa/Accra",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5927,7 +7412,10 @@
       "lat": 9.538,
       "lon": -13.6773,
       "timezone": "Africa/Conakry",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5942,7 +7430,10 @@
       "lat": 9.535,
       "lon": -13.6878,
       "timezone": "Africa/Conakry",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5957,7 +7448,10 @@
       "lat": 11.8636,
       "lon": -15.5977,
       "timezone": "Africa/Bissau",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5972,7 +7466,10 @@
       "lat": 6.3005,
       "lon": -10.7969,
       "timezone": "Africa/Monrovia",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -5987,7 +7484,10 @@
       "lat": 12.6091,
       "lon": -7.9752,
       "timezone": "Africa/Bamako",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6002,7 +7502,10 @@
       "lat": 18.0858,
       "lon": -15.9785,
       "timezone": "Africa/Nouakchott",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6017,7 +7520,10 @@
       "lat": 13.5137,
       "lon": 2.1098,
       "timezone": "Africa/Niamey",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6032,7 +7538,10 @@
       "lat": 9.0579,
       "lon": 7.4951,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6047,7 +7556,10 @@
       "lat": 6.3381,
       "lon": 5.6258,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6062,7 +7574,10 @@
       "lat": 7.3776,
       "lon": 3.9059,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6077,7 +7592,10 @@
       "lat": 10.5264,
       "lon": 7.4388,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6092,7 +7610,10 @@
       "lat": 12.0001,
       "lon": 8.5167,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6107,7 +7628,10 @@
       "lat": 6.4541,
       "lon": 3.3947,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6122,7 +7646,10 @@
       "lat": 6.1498,
       "lon": 6.7857,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6137,7 +7664,10 @@
       "lat": 4.7774,
       "lon": 7.0134,
       "timezone": "Africa/Lagos",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6152,7 +7682,10 @@
       "lat": 14.6937,
       "lon": -17.4441,
       "timezone": "Africa/Dakar",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6167,7 +7700,10 @@
       "lat": 8.4871,
       "lon": -13.2356,
       "timezone": "Africa/Freetown",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6182,7 +7718,10 @@
       "lat": 6.1287,
       "lon": 1.2215,
       "timezone": "Africa/Lome",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6197,7 +7736,10 @@
       "lat": 17.121,
       "lon": -61.8433,
       "timezone": "America/Antigua",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6212,7 +7754,10 @@
       "lat": 25.0582,
       "lon": -77.3431,
       "timezone": "America/Nassau",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6227,7 +7772,10 @@
       "lat": 13.1073,
       "lon": -59.6202,
       "timezone": "America/Barbados",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6242,7 +7790,10 @@
       "lat": 23.133,
       "lon": -82.383,
       "timezone": "America/Havana",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6257,7 +7808,10 @@
       "lat": 15.3017,
       "lon": -61.3881,
       "timezone": "America/Dominica",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6272,7 +7826,10 @@
       "lat": 18.4719,
       "lon": -69.8923,
       "timezone": "America/Santo_Domingo",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6287,7 +7844,10 @@
       "lat": 12.0529,
       "lon": -61.7523,
       "timezone": "America/Grenada",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6302,7 +7862,10 @@
       "lat": 18.5435,
       "lon": -72.3388,
       "timezone": "America/Port-au-Prince",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6317,7 +7880,10 @@
       "lat": 17.997,
       "lon": -76.7936,
       "timezone": "America/Jamaica",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6332,7 +7898,10 @@
       "lat": 17.2955,
       "lon": -62.725,
       "timezone": "America/St_Kitts",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6347,7 +7916,10 @@
       "lat": 13.9957,
       "lon": -61.0061,
       "timezone": "America/St_Lucia",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6362,7 +7934,10 @@
       "lat": 13.1553,
       "lon": -61.2274,
       "timezone": "America/St_Vincent",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6377,7 +7952,10 @@
       "lat": 10.6667,
       "lon": -61.5189,
       "timezone": "America/Port_of_Spain",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6392,7 +7970,10 @@
       "lat": 17.2538,
       "lon": -88.764,
       "timezone": "America/Belize",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6407,7 +7988,10 @@
       "lat": 9.9339,
       "lon": -84.0849,
       "timezone": "America/Costa_Rica",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6422,7 +8006,10 @@
       "lat": 13.6893,
       "lon": -89.1872,
       "timezone": "America/El_Salvador",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6437,7 +8024,10 @@
       "lat": 14.6407,
       "lon": -90.5133,
       "timezone": "America/Guatemala",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6452,7 +8042,10 @@
       "lat": 14.0818,
       "lon": -87.2068,
       "timezone": "America/Tegucigalpa",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6467,7 +8060,11 @@
       "lat": 19.4285,
       "lon": -99.1277,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6482,7 +8079,11 @@
       "lat": 31.7202,
       "lon": -106.4608,
       "timezone": "America/Ciudad_Juarez",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6497,7 +8098,11 @@
       "lat": 19.6001,
       "lon": -99.0486,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6512,7 +8117,11 @@
       "lat": 20.6774,
       "lon": -103.3475,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6527,7 +8136,11 @@
       "lat": 19.3553,
       "lon": -99.0622,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6542,7 +8155,11 @@
       "lat": 21.1218,
       "lon": -101.6825,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6557,7 +8174,11 @@
       "lat": 21.1218,
       "lon": -101.6825,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6572,7 +8193,11 @@
       "lat": 19.0478,
       "lon": -98.2072,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6587,7 +8212,11 @@
       "lat": 20.5881,
       "lon": -100.3881,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6602,7 +8231,11 @@
       "lat": 32.5027,
       "lon": -117.0037,
       "timezone": "America/Tijuana",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6617,7 +8250,11 @@
       "lat": 20.7211,
       "lon": -103.3874,
       "timezone": "America/Mexico_City",
-      "vehicles": ["bus", "pickup", "taxi"],
+      "vehicles": [
+        "bus",
+        "pickup",
+        "taxi"
+      ],
       "water": false
     },
     {
@@ -6632,7 +8269,10 @@
       "lat": 12.1328,
       "lon": -86.2504,
       "timezone": "America/Managua",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6647,7 +8287,10 @@
       "lat": 8.9936,
       "lon": -79.5197,
       "timezone": "America/Panama",
-      "vehicles": ["bus", "pickup"],
+      "vehicles": [
+        "bus",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6662,7 +8305,10 @@
       "lat": 45.4112,
       "lon": -75.6981,
       "timezone": "America/Toronto",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6677,7 +8323,10 @@
       "lat": 45.5088,
       "lon": -73.5878,
       "timezone": "America/Toronto",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6692,7 +8341,10 @@
       "lat": 43.6533,
       "lon": -79.3839,
       "timezone": "America/Toronto",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -6707,7 +8359,12 @@
       "lat": 38.9072,
       "lon": -77.0369,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6722,7 +8379,12 @@
       "lat": 40.6501,
       "lon": -73.9496,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6737,7 +8399,12 @@
       "lat": 41.85,
       "lon": -87.65,
       "timezone": "America/Chicago",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6752,7 +8419,12 @@
       "lat": 32.7831,
       "lon": -96.8067,
       "timezone": "America/Chicago",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6767,7 +8439,12 @@
       "lat": 29.7633,
       "lon": -95.3633,
       "timezone": "America/Chicago",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6782,7 +8459,12 @@
       "lat": 34.0522,
       "lon": -118.2437,
       "timezone": "America/Los_Angeles",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6797,7 +8479,12 @@
       "lat": 40.7834,
       "lon": -73.9663,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6812,7 +8499,12 @@
       "lat": 40.7143,
       "lon": -74.006,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6827,7 +8519,12 @@
       "lat": 39.9524,
       "lon": -75.1636,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6842,7 +8539,12 @@
       "lat": 33.4484,
       "lon": -112.074,
       "timezone": "America/Phoenix",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6857,7 +8559,12 @@
       "lat": 40.6815,
       "lon": -73.8365,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6872,7 +8579,12 @@
       "lat": 29.4241,
       "lon": -98.4936,
       "timezone": "America/Chicago",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6887,7 +8599,12 @@
       "lat": 32.7157,
       "lon": -117.1647,
       "timezone": "America/Los_Angeles",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6902,7 +8619,12 @@
       "lat": 40.8499,
       "lon": -73.8664,
       "timezone": "America/New_York",
-      "vehicles": ["taxi", "car", "motorcycle", "pickup"],
+      "vehicles": [
+        "taxi",
+        "car",
+        "motorcycle",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -6917,7 +8639,10 @@
       "lat": -34.6131,
       "lon": -58.3772,
       "timezone": "America/Argentina/Buenos_Aires",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6932,7 +8657,10 @@
       "lat": -31.4065,
       "lon": -64.1885,
       "timezone": "America/Argentina/Cordoba",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -6947,7 +8675,10 @@
       "lat": -19.0333,
       "lon": -65.2627,
       "timezone": "America/La_Paz",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6962,7 +8693,10 @@
       "lat": -16.5,
       "lon": -68.15,
       "timezone": "America/La_Paz",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6977,7 +8711,10 @@
       "lat": -17.7863,
       "lon": -63.1812,
       "timezone": "America/La_Paz",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -6992,7 +8729,12 @@
       "lat": -15.7797,
       "lon": -47.9297,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7007,7 +8749,12 @@
       "lat": -19.9208,
       "lon": -43.9378,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7022,7 +8769,12 @@
       "lat": -1.4558,
       "lon": -48.5044,
       "timezone": "America/Belem",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7037,7 +8789,12 @@
       "lat": -25.4278,
       "lon": -49.2731,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7052,7 +8809,12 @@
       "lat": -3.7172,
       "lon": -38.5431,
       "timezone": "America/Fortaleza",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7067,7 +8829,12 @@
       "lat": -16.6786,
       "lon": -49.2539,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7082,7 +8849,12 @@
       "lat": -23.4628,
       "lon": -46.5333,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7097,7 +8869,12 @@
       "lat": -3.1019,
       "lon": -60.025,
       "timezone": "America/Manaus",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7112,7 +8889,12 @@
       "lat": -30.0328,
       "lon": -51.2302,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7127,7 +8909,12 @@
       "lat": -8.0539,
       "lon": -34.8811,
       "timezone": "America/Recife",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7142,7 +8929,12 @@
       "lat": -22.9064,
       "lon": -43.1822,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7157,7 +8949,12 @@
       "lat": -12.9756,
       "lon": -38.491,
       "timezone": "America/Bahia",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7172,7 +8969,12 @@
       "lat": -23.5475,
       "lon": -46.6361,
       "timezone": "America/Sao_Paulo",
-      "vehicles": ["bus", "car", "motorcycle", "scooter"],
+      "vehicles": [
+        "bus",
+        "car",
+        "motorcycle",
+        "scooter"
+      ],
       "water": false
     },
     {
@@ -7187,7 +8989,10 @@
       "lat": -33.4569,
       "lon": -70.6483,
       "timezone": "America/Santiago",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7202,7 +9007,10 @@
       "lat": 4.6097,
       "lon": -74.0817,
       "timezone": "America/Bogota",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7217,7 +9025,10 @@
       "lat": 3.4305,
       "lon": -76.5199,
       "timezone": "America/Bogota",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7232,7 +9043,10 @@
       "lat": 6.245,
       "lon": -75.5715,
       "timezone": "America/Bogota",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7247,7 +9061,10 @@
       "lat": -0.2298,
       "lon": -78.525,
       "timezone": "America/Guayaquil",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7262,7 +9079,10 @@
       "lat": -2.1962,
       "lon": -79.8862,
       "timezone": "America/Guayaquil",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7277,7 +9097,10 @@
       "lat": 6.8045,
       "lon": -58.1553,
       "timezone": "America/Guyana",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -7292,7 +9115,10 @@
       "lat": -25.2865,
       "lon": -57.647,
       "timezone": "America/Asuncion",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -7307,7 +9133,10 @@
       "lat": -12.0432,
       "lon": -77.0282,
       "timezone": "America/Lima",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7322,7 +9151,10 @@
       "lat": 5.8664,
       "lon": -55.1668,
       "timezone": "America/Paramaribo",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -7337,7 +9169,10 @@
       "lat": -34.9033,
       "lon": -56.1882,
       "timezone": "America/Montevideo",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": true
     },
     {
@@ -7352,7 +9187,10 @@
       "lat": 10.488,
       "lon": -66.8792,
       "timezone": "America/Caracas",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7367,7 +9205,10 @@
       "lat": 10.6423,
       "lon": -71.6109,
       "timezone": "America/Caracas",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7382,7 +9223,10 @@
       "lat": 10.1615,
       "lon": -68.0004,
       "timezone": "America/Caracas",
-      "vehicles": ["bus", "car"],
+      "vehicles": [
+        "bus",
+        "car"
+      ],
       "water": false
     },
     {
@@ -7397,7 +9241,11 @@
       "lat": -35.2835,
       "lon": 149.1281,
       "timezone": "Australia/Sydney",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7412,7 +9260,11 @@
       "lat": -34.9287,
       "lon": 138.5986,
       "timezone": "Australia/Adelaide",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7427,7 +9279,11 @@
       "lat": -27.4679,
       "lon": 153.0281,
       "timezone": "Australia/Brisbane",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7442,7 +9298,11 @@
       "lat": -37.814,
       "lon": 144.9633,
       "timezone": "Australia/Melbourne",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7457,7 +9317,11 @@
       "lat": -31.9522,
       "lon": 115.8614,
       "timezone": "Australia/Perth",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7472,7 +9336,11 @@
       "lat": -33.8678,
       "lon": 151.2073,
       "timezone": "Australia/Sydney",
-      "vehicles": ["car", "pickup", "bus"],
+      "vehicles": [
+        "car",
+        "pickup",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7487,7 +9355,10 @@
       "lat": -41.2866,
       "lon": 174.7756,
       "timezone": "Pacific/Auckland",
-      "vehicles": ["car", "bus"],
+      "vehicles": [
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7502,7 +9373,10 @@
       "lat": -36.8485,
       "lon": 174.7635,
       "timezone": "Pacific/Auckland",
-      "vehicles": ["car", "bus"],
+      "vehicles": [
+        "car",
+        "bus"
+      ],
       "water": true
     },
     {
@@ -7517,7 +9391,10 @@
       "lat": -18.1368,
       "lon": 178.4253,
       "timezone": "Pacific/Fiji",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -7532,7 +9409,10 @@
       "lat": -9.4772,
       "lon": 147.1509,
       "timezone": "Pacific/Port_Moresby",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": true
     },
     {
@@ -7547,7 +9427,10 @@
       "lat": -9.4333,
       "lon": 159.95,
       "timezone": "Pacific/Guadalcanal",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -7562,7 +9445,10 @@
       "lat": -17.7365,
       "lon": 168.3137,
       "timezone": "Pacific/Efate",
-      "vehicles": ["car", "pickup"],
+      "vehicles": [
+        "car",
+        "pickup"
+      ],
       "water": false
     },
     {
@@ -7577,7 +9463,9 @@
       "lat": 1.3278,
       "lon": 172.977,
       "timezone": "Pacific/Tarawa",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7592,7 +9480,9 @@
       "lat": 7.0897,
       "lon": 171.3803,
       "timezone": "Pacific/Majuro",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7607,7 +9497,9 @@
       "lat": 6.9248,
       "lon": 158.1611,
       "timezone": "Pacific/Pohnpei",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7622,7 +9514,9 @@
       "lat": -0.5508,
       "lon": 166.9252,
       "timezone": "Pacific/Nauru",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7637,7 +9531,9 @@
       "lat": 7.5008,
       "lon": 134.6238,
       "timezone": "Pacific/Palau",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7652,7 +9548,9 @@
       "lat": -13.8333,
       "lon": -171.7667,
       "timezone": "Pacific/Apia",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7667,7 +9565,9 @@
       "lat": -21.1368,
       "lon": -175.2011,
       "timezone": "Pacific/Tongatapu",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     },
     {
@@ -7682,7 +9582,9 @@
       "lat": -8.5243,
       "lon": 179.1942,
       "timezone": "Pacific/Funafuti",
-      "vehicles": ["car"],
+      "vehicles": [
+        "car"
+      ],
       "water": false
     }
   ]
