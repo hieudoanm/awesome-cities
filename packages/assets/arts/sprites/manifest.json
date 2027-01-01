@@ -8329,28 +8329,28 @@
           "nashik": {
             "kalaram-temple": {
               "file": "landmarks/asia/southern-asia/india/nashik/kalaram-temple.png",
-              "width": 31,
-              "height": 27
-            },
-            "nashik-stadium": {
-              "file": "landmarks/asia/southern-asia/india/nashik/nashik-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 35
             },
             "pandavleni-caves": {
               "file": "landmarks/asia/southern-asia/india/nashik/pandavleni-caves.png",
-              "width": 11,
-              "height": 32
-            },
-            "sita-gumpha-temple": {
-              "file": "landmarks/asia/southern-asia/india/nashik/sita-gumpha-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 33,
+              "height": 20
             },
             "trimbakeshwar-temple": {
               "file": "landmarks/asia/southern-asia/india/nashik/trimbakeshwar-temple.png",
+              "width": 34,
+              "height": 35
+            },
+            "nashik-stadium": {
+              "file": "landmarks/asia/southern-asia/india/nashik/nashik-stadium.png",
               "width": 31,
-              "height": 27
+              "height": 20
+            },
+            "sita-gumpha-temple": {
+              "file": "landmarks/asia/southern-asia/india/nashik/sita-gumpha-temple.png",
+              "width": 27,
+              "height": 26
             }
           },
           "navi-mumbai": {
