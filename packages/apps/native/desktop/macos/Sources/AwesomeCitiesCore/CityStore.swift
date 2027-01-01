@@ -79,7 +79,8 @@ public final class CityStore {
                 lon: city.lon,
                 timezone: city.timezone,
                 vehicles: city.vehicles,
-                water: city.water
+                water: city.water,
+                isCapital: city.isCapital
             )
         }
     }

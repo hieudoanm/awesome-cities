@@ -13,6 +13,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
     public let timezone: String?
     public let vehicles: [String]
     public let water: Bool
+    public let isCapital: Bool
 
     public init(
         country: String,
@@ -26,7 +27,8 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         lon: Double? = nil,
         timezone: String? = nil,
         vehicles: [String] = [],
-        water: Bool = false
+        water: Bool = false,
+        isCapital: Bool = false
     ) {
         self.country = country
         self.capital = capital
@@ -40,6 +42,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         self.timezone = timezone
         self.vehicles = vehicles
         self.water = water
+        self.isCapital = isCapital
     }
 
     public var id: String { file }
@@ -65,6 +68,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         case timezone
         case vehicles
         case water
+        case isCapital = "is_capital"
     }
 
     public init(from decoder: Decoder) throws {
@@ -81,6 +85,7 @@ public struct City: Decodable, Equatable, Hashable, Identifiable, Sendable {
         timezone = try container.decodeIfPresent(String.self, forKey: .timezone)
         vehicles = try container.decodeIfPresent([String].self, forKey: .vehicles) ?? []
         water = try container.decodeIfPresent(Bool.self, forKey: .water) ?? false
+        isCapital = try container.decodeIfPresent(Bool.self, forKey: .isCapital) ?? false
     }
 }
 

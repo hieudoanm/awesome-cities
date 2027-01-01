@@ -152,6 +152,46 @@ final class CityPickerWindowControllerTests: XCTestCase {
         XCTAssertEqual(context.controller.testFilteredCount, 2)
     }
 
+    func testMultiCityCountriesCollapseIntoGroupRows() {
+        let context = makeGroupedContext()
+        // 5 cities but only 4 top-level rows: China collapses into one group.
+        XCTAssertEqual(context.controller.testFilteredCount, 5)
+        XCTAssertEqual(context.controller.testTopLevelCount, 4)
+        XCTAssertFalse(context.controller.testFlatMode)
+    }
+
+    func testSearchFlattensGroupsBackToCityRows() {
+        let context = makeGroupedContext()
+        context.controller.setTestQuery("shanghai")
+        XCTAssertTrue(context.controller.testFlatMode)
+        XCTAssertEqual(context.controller.testFilteredCount, 1)
+        XCTAssertEqual(context.controller.testTopLevelCount, 1)
+    }
+
+    func testCountryFilterFlattensGroups() {
+        let context = makeGroupedContext()
+        context.controller.setTestFilters(region: nil, country: "China")
+        XCTAssertTrue(context.controller.testFlatMode)
+        XCTAssertEqual(context.controller.testFilteredCount, 2)
+    }
+
+    private func makeGroupedContext() -> Context {
+        let cities = [
+            CityPickerFilterTests.londonFixture,
+            City(country: "China", capital: "Beijing", file: "beijing.png", environment: "urban", continent: "Asia", region: "Eastern Asia", code: "CN", isCapital: true),
+            City(country: "China", capital: "Shanghai", file: "shanghai.png", environment: "urban", continent: "Asia", region: "Eastern Asia", code: "CN"),
+            City(country: "Japan", capital: "Tokyo", file: "tokyo.png", environment: "urban", continent: "Asia", region: "Eastern Asia", code: "JP", isCapital: true),
+            City(country: "France", capital: "Paris", file: "paris.png", environment: "river", continent: "Europe", region: "Western Europe", code: "FR", isCapital: true),
+        ]
+        let store = CityStore(cities: cities)
+        let defaults = UserDefaults(suiteName: "AwesomeCitiesPickerTests.\(UUID().uuidString)")!
+        let selection = CitySelectionController(cities: cities, userDefaults: defaults)
+        return Context(
+            selection: selection,
+            controller: CityPickerWindowController(cityStore: store, selection: selection)
+        )
+    }
+
     private struct Context {
         let selection: CitySelectionController
         let controller: CityPickerWindowController
