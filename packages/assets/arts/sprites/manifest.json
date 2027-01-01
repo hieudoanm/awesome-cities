@@ -8084,30 +8084,30 @@
             }
           },
           "kallakurichi": {
-            "kallakurichi-mosque": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-mosque.png",
-              "width": 37,
-              "height": 32
-            },
-            "kallakurichi-museum": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-museum.png",
-              "width": 27,
-              "height": 15
+            "our-lady-of-rosary-church-kallakurichi": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/our-lady-of-rosary-church-kallakurichi.png",
+              "width": 25,
+              "height": 35
             },
             "kallakurichi-stadium": {
               "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 19
             },
             "kallakurichi-temple": {
               "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 23,
+              "height": 33
             },
-            "our-lady-of-rosary-church-kallakurichi": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/our-lady-of-rosary-church-kallakurichi.png",
-              "width": 19,
-              "height": 40
+            "kallakurichi-mosque": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-mosque.png",
+              "width": 33,
+              "height": 29
+            },
+            "kallakurichi-museum": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-museum.png",
+              "width": 29,
+              "height": 15
             }
           },
           "kanpur": {
