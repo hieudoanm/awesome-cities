@@ -6762,28 +6762,28 @@
           "phnom-penh": {
             "independence-monument-phnom-penh": {
               "file": "landmarks/asia/southeast-asia/cambodia/phnom-penh/independence-monument-phnom-penh.png",
-              "width": 11,
-              "height": 32
+              "height": 31,
+              "width": 19
             },
             "olympic-stadium-phnom-penh": {
               "file": "landmarks/asia/southeast-asia/cambodia/phnom-penh/olympic-stadium-phnom-penh.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "royal-palace-phnom-penh": {
               "file": "landmarks/asia/southeast-asia/cambodia/phnom-penh/royal-palace-phnom-penh.png",
-              "width": 41,
-              "height": 28
+              "height": 25,
+              "width": 27
             },
             "silver-pagoda": {
               "file": "landmarks/asia/southeast-asia/cambodia/phnom-penh/silver-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 28,
+              "width": 23
             },
             "wat-phnom": {
               "file": "landmarks/asia/southeast-asia/cambodia/phnom-penh/wat-phnom.png",
-              "width": 31,
-              "height": 27
+              "height": 29,
+              "width": 27
             }
           }
         },
