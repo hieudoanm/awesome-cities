@@ -456,24 +456,39 @@ def draw_grass(c, x, y):
 
 
 def draw_streetlamp(c, x, y):
-    c.line(x, y, x, y - 10, INK)
-    c.line(x, y - 10, x + 3, y - 10, INK)
-    c.set(x, y - 1, INK)
-    c.fill_rect(x + 2, y - 9, x + 4, y - 8, rgb(255, 214, 124))
-    c.set(x + 3, y - 7, rgb(255, 233, 164))
-    c.set(x + 3, y - 6, rgb(255, 233, 164))
-    c.set(x + 3, y - 10, INK)
+    pole = rgb(52, 58, 66)
+    lamp = rgb(255, 214, 124)
+    glow = rgb(255, 233, 164)
+    c.line(x, y, x, y - 10, pole)
+    c.line(x - 1, y, x + 1, y, rgb(36, 40, 48))
+    c.line(x, y - 10, x + 3, y - 10, pole)
+    # cobra head: dark housing over a bright lamp, glow pooling underneath
+    c.line(x + 2, y - 10, x + 4, y - 10, rgb(36, 40, 48))
+    c.fill_rect(x + 2, y - 9, x + 4, y - 9, lamp)
+    c.set(x + 3, y - 8, glow)
+    c.set(x + 2, y - 7, glow)
+    c.set(x + 3, y - 7, glow)
+    c.set(x + 4, y - 7, glow)
+    c.set(x + 3, y - 6, glow)
 
 
 def draw_bench(c, x, y):
     wood = rgb(146, 100, 58)
-    # seat slat, then a gap, then the backrest slat — air between them is
-    # what makes it read as a bench rather than a crate
-    c.fill_rect(x - 5, y - 3, x + 5, y - 3, wood)
-    c.fill_rect(x - 5, y - 6, x - 5, y - 5, wood)
-    c.fill_rect(x - 4, y - 6, x + 5, y - 6, wood)
-    c.fill_rect(x - 4, y - 2, x - 3, y, INK)
-    c.fill_rect(x + 3, y - 2, x + 4, y, INK)
+    wood_dark = rgb(110, 74, 42)
+    iron = rgb(44, 48, 56)
+    # backrest: two horizontal slats with air between them, held by the end frames
+    c.line(x - 5, y - 7, x + 5, y - 7, wood)
+    c.line(x - 5, y - 6, x + 5, y - 6, wood_dark)
+    c.line(x - 5, y - 5, x + 5, y - 5, wood)
+    # seat slats with a gap so it reads as slats, not a crate
+    c.line(x - 5, y - 3, x + 5, y - 3, wood)
+    c.line(x - 5, y - 2, x + 5, y - 2, wood_dark)
+    # cast-iron end frames: back legs rise into the backrest posts, front
+    # legs drop from the seat edge, feet touch the ground
+    for sx in (x - 5, x + 5):
+        c.line(sx, y - 7, sx, y, iron)
+        c.line(sx + (1 if sx < x else -1), y - 2, sx + (1 if sx < x else -1), y, iron)
+        c.set(sx, y - 8, iron)
 
 
 def draw_bin(c, x, y):
@@ -485,14 +500,23 @@ def draw_bin(c, x, y):
 
 
 def draw_signpost(c, x, y):
-    c.line(x, y, x, y - 9, INK)
+    post = rgb(96, 104, 112)
     board = rgb(42, 110, 170)
-    c.fill_rect(x - 4, y - 9, x + 2, y - 8, board)
-    c.fill_poly([(x + 2, y - 10), (x + 5, y - 8), (x + 2, y - 7)], board)
-    c.fill_rect(x - 2, y - 6, x + 4, y - 5, rgb(196, 55, 55))
-    c.fill_poly([(x - 2, y - 7), (x - 5, y - 5), (x - 2, y - 4)], rgb(196, 55, 55))
-    for bx in range(x - 3, x + 1):
-        c.set(bx, y - 8, WHITE)
+    board_dark = rgb(28, 78, 124)
+    c.line(x, y, x, y - 10, post)
+    c.line(x - 1, y, x + 1, y, rgb(70, 76, 84))
+    # top arrow pointing right — flat end at the post, arrowhead out
+    c.fill_rect(x - 1, y - 10, x + 4, y - 9, board)
+    c.fill_poly([(x + 4, y - 11), (x + 7, y - 9), (x + 4, y - 8)], board)
+    c.line(x - 1, y - 8, x + 4, y - 8, board_dark)
+    for bx in range(x, x + 3):
+        c.set(bx, y - 9, WHITE)
+    # lower arrow pointing left, well separated
+    c.fill_rect(x - 4, y - 6, x + 1, y - 5, rgb(196, 55, 55))
+    c.fill_poly([(x - 4, y - 7), (x - 7, y - 5), (x - 4, y - 4)], rgb(196, 55, 55))
+    c.line(x - 4, y - 4, x + 1, y - 4, rgb(140, 38, 38))
+    for bx in range(x - 3, x):
+        c.set(bx, y - 5, WHITE)
 
 
 def draw_flagpole(c, x, y):
@@ -507,17 +531,31 @@ def draw_flagpole(c, x, y):
 
 def draw_fountain(c, x, y):
     stone = rgb(178, 182, 188)
+    stone_dark = rgb(140, 144, 150)
     water = rgb(120, 190, 228)
-    c.fill_rect(x - 5, y - 2, x + 5, y, stone)
-    c.fill_rect(x - 4, y - 1, x + 4, y - 1, water)
-    c.line(x - 5, y - 2, x + 5, y - 2, rgb(140, 144, 150))
-    c.fill_rect(x - 1, y - 4, x + 1, y - 3, stone)
-    c.set(x, y - 5, water)
-    c.set(x, y - 6, water)
-    c.set(x - 1, y - 6, water)
-    c.set(x + 1, y - 7, water)
-    c.set(x - 2, y - 5, water)
-    c.set(x + 2, y - 5, water)
+    spray = rgb(208, 236, 250)
+    # octagonal basin: thick rim with shading, bright water surface inside
+    c.fill_rect(x - 6, y - 2, x + 6, y, stone)
+    c.set(x - 7, y - 1, stone)
+    c.set(x + 7, y - 1, stone)
+    c.line(x - 6, y - 2, x + 6, y - 2, stone_dark)
+    c.line(x - 6, y, x + 6, y, stone_dark)
+    c.fill_rect(x - 5, y - 1, x + 5, y - 1, water)
+    for sx in (-4, -1, 2, 4):
+        c.set(x + sx, y - 1, spray)
+    # central pedestal with a small upper tier
+    c.fill_rect(x - 1, y - 4, x + 1, y - 2, stone)
+    c.line(x - 2, y - 4, x + 2, y - 4, stone_dark)
+    c.fill_rect(x - 2, y - 5, x + 2, y - 5, stone)
+    # the jet: a bright column breaking into spray and fall arcs
+    c.line(x, y - 6, x, y - 9, spray)
+    c.set(x, y - 10, spray)
+    c.set(x - 1, y - 9, spray)
+    c.set(x + 1, y - 9, spray)
+    c.set(x - 2, y - 8, water)
+    c.set(x + 2, y - 8, water)
+    c.set(x - 3, y - 6, water)
+    c.set(x + 3, y - 6, water)
 
 
 def draw_car(c, x, y, color=None):
@@ -601,13 +639,23 @@ def draw_tuktuk(c, x, y, body=None):
 
 
 def draw_scooter(c, x, y):
-    c.set(x - 3, y, INK)
-    c.set(x + 3, y, INK)
-    c.line(x - 2, y - 1, x + 2, y - 1, INK)
-    c.line(x + 2, y - 1, x + 3, y - 4, INK)
-    c.fill_rect(x - 2, y - 4, x, y - 2, rgb(28, 62, 122))
-    c.fill_circle(x, y - 6, 1, rgb(222, 80, 62))
-    c.line(x + 1, y - 3, x + 3, y - 4, rgb(28, 62, 122))
+    teal = rgb(38, 130, 140)
+    # wheels first: chunky paired pixels front and back
+    c.fill_rect(x - 4, y - 1, x - 3, y, INK)
+    c.fill_rect(x + 3, y - 1, x + 4, y, INK)
+    # vespa silhouette: curved front leg shield rising to the handlebar,
+    # low floorboard, stepped seat over the rear wheel
+    c.line(x + 3, y - 1, x + 2, y - 4, teal)
+    c.set(x + 2, y - 5, INK)
+    c.line(x - 2, y - 1, x + 2, y - 1, teal)
+    c.fill_rect(x - 3, y - 3, x - 1, y - 2, teal)
+    c.line(x - 3, y - 3, x - 1, y - 3, INK)
+    # rider seated upright: dark jacket, small bright helmet flush on top,
+    # arm reaching forward to the handlebar
+    c.fill_rect(x - 2, y - 6, x - 1, y - 4, rgb(52, 76, 110))
+    c.fill_rect(x - 2, y - 8, x - 1, y - 7, rgb(238, 238, 240))
+    c.set(x - 1, y - 8, rgb(210, 214, 220))
+    c.line(x - 1, y - 5, x + 1, y - 4, rgb(52, 76, 110))
 
 
 def draw_bicycle(c, x, y):
@@ -647,12 +695,22 @@ def draw_tram(c, x, y, color=None):
 
 def draw_pickup(c, x, y, color=None):
     color = color or rgb(232, 236, 238)
-    c.fill_rect(x - 6, y - 3, x + 6, y - 1, color)
-    c.fill_rect(x + 1, y - 5, x + 5, y - 3, color)
-    c.fill_rect(x + 2, y - 5, x + 4, y - 4, GLASS_LIGHT)
-    c.line(x - 6, y - 3, x, y - 3, CONCRETE_DARK)
-    c.set(x - 4, y, INK)
-    c.set(x + 4, y, INK)
+    dark = shade(color, 0.72)
+    # nose right: hood, tall cab with glass, then the open bed with a dark
+    # interior and a visible rear wheel pair
+    c.fill_rect(x + 3, y - 3, x + 6, y - 1, color)
+    c.fill_rect(x, y - 5, x + 3, y - 1, color)
+    c.fill_rect(x + 1, y - 4, x + 2, y - 3, GLASS_LIGHT)
+    c.line(x + 3, y - 3, x + 6, y - 3, dark)
+    # bed walls with hollow dark interior
+    c.fill_rect(x - 6, y - 3, x - 1, y - 1, color)
+    c.fill_rect(x - 5, y - 4, x - 1, y - 3, dark)
+    c.line(x - 6, y - 4, x - 6, y - 3, color)
+    # wheel arches and chunky wheels
+    for wx in (x - 4, x + 4):
+        c.fill_rect(wx - 1, y - 1, wx + 1, y, INK)
+    c.set(x + 6, y - 2, rgb(255, 226, 128))
+    c.set(x - 6, y - 2, rgb(196, 42, 48))
 
 
 def draw_phonebox(c, x, y):
@@ -679,37 +737,88 @@ def draw_postbox(c, x, y, color=None):
 
 def draw_hydrant(c, x, y):
     red = rgb(210, 60, 48)
-    c.fill_rect(x - 1, y - 3, x + 1, y, red)
-    c.set(x, y - 4, red)
-    c.set(x - 2, y - 2, red)
-    c.set(x + 2, y - 2, red)
-    c.set(x, y - 5, rgb(240, 210, 90))
+    dark = rgb(156, 40, 34)
+    brass = rgb(240, 210, 90)
+    # flanged base, barrel body, side nozzle caps, domed bonnet with brass nut
+    c.line(x - 2, y, x + 2, y, dark)
+    c.fill_rect(x - 1, y - 4, x + 1, y - 1, red)
+    c.line(x - 1, y - 1, x + 1, y - 1, dark)
+    c.set(x - 2, y - 3, red)
+    c.set(x + 2, y - 3, red)
+    c.set(x - 2, y - 2, dark)
+    c.set(x + 2, y - 2, dark)
+    c.set(x - 1, y - 5, red)
+    c.set(x, y - 5, red)
+    c.set(x + 1, y - 5, red)
+    c.set(x, y - 6, brass)
+    c.set(x - 1, y - 4, rgb(238, 130, 110))
 
 
 def draw_vendingmachine(c, x, y):
-    body = rgb(228, 232, 238)
-    c.fill_rect(x - 2, y - 8, x + 2, y, body)
-    c.fill_rect(x - 1, y - 7, x + 1, y - 3, rgb(178, 224, 240))
-    for wy in (y - 6, y - 4):
-        c.line(x - 1, wy, x + 1, wy, rgb(240, 250, 252))
-    c.line(x - 2, y - 2, x + 2, y - 2, INK)
-    c.set(x + 2, y - 7, rgb(224, 60, 60))
+    body = rgb(214, 64, 56)
+    dark = rgb(150, 38, 36)
+    glass = rgb(158, 206, 228)
+    # red body with a darker plinth, lit glass front showing two rows of
+    # tiny colorful drinks, white brand band across the top
+    c.fill_rect(x - 2, y - 9, x + 2, y - 1, body)
+    c.line(x - 2, y, x + 2, y, rgb(40, 44, 52))
+    c.line(x - 2, y - 9, x + 2, y - 9, rgb(240, 244, 248))
+    c.line(x - 2, y - 1, x + 2, y - 1, dark)
+    c.fill_rect(x - 1, y - 7, x, y - 3, glass)
+    drinks = [
+        rgb(240, 180, 60), rgb(90, 190, 110), rgb(240, 240, 240), rgb(90, 140, 220)
+    ]
+    for i, wy in enumerate((y - 7, y - 5)):
+        for j, wx in enumerate((x - 1, x)):
+            c.set(wx, wy, drinks[(i * 2 + j) % len(drinks)])
+    c.line(x - 1, y - 4, x, y - 4, rgb(240, 250, 252))
+    # dispensing slot and coin panel
+    c.fill_rect(x - 1, y - 2, x + 1, y - 2, rgb(40, 44, 52))
+    c.set(x + 1, y - 6, rgb(30, 34, 40))
+    c.set(x + 1, y - 4, rgb(240, 210, 90))
 
 
 def draw_trafficlight(c, x, y):
-    c.line(x, y, x, y - 8, INK)
-    c.fill_rect(x - 1, y - 11, x + 1, y - 8, INK)
-    c.set(x, y - 10, rgb(232, 70, 56))
-    c.set(x, y - 9, rgb(245, 196, 66))
-    c.set(x, y - 8, rgb(90, 200, 110))
+    housing = rgb(34, 38, 46)
+    c.line(x, y, x, y - 8, rgb(90, 96, 104))
+    c.line(x - 1, y, x + 1, y, rgb(70, 76, 84))
+    # three-lamp head with visor shadows over each lamp; red lit bright,
+    # amber and green dark-but-present, the way a stopped light reads
+    c.fill_rect(x - 1, y - 12, x + 1, y - 8, housing)
+    c.line(x - 1, y - 12, x + 1, y - 12, rgb(18, 20, 26))
+    c.set(x, y - 11, rgb(255, 88, 70))
+    c.set(x, y - 10, rgb(120, 88, 30))
+    c.set(x, y - 9, rgb(40, 96, 52))
+    c.set(x - 1, y - 12, rgb(60, 66, 76))
+    c.set(x, y - 13, rgb(60, 66, 76))
 
 
 def draw_lantern(c, x, y):
-    c.line(x, y, x, y - 9, INK)
-    c.line(x, y - 9, x + 3, y - 9, INK)
-    c.line(x + 3, y - 9, x + 3, y - 8, INK)
-    c.fill_ellipse(x + 3, y - 6, 2, 2, rgb(224, 60, 52))
-    c.set(x + 3, y - 4, rgb(245, 196, 66))
+    red = rgb(224, 60, 52)
+    red_dark = rgb(168, 38, 36)
+    gold = rgb(245, 196, 66)
+    glow = rgb(255, 150, 110)
+    # bracket arm out from the post, lantern hanging from its end
+    c.line(x, y, x, y - 10, INK)
+    c.line(x, y - 10, x + 4, y - 10, INK)
+    c.line(x + 4, y - 10, x + 4, y - 9, INK)
+    # gold caps top and bottom, ribbed round body, warm-lit center
+    c.line(x + 3, y - 8, x + 5, y - 8, gold)
+    lx = x + 4
+    # hand-built roundness: rows widen toward the middle, rib lines at the
+    # edges, warm glow down the center column
+    c.line(lx - 1, y - 7, lx + 1, y - 7, red)
+    c.line(lx - 2, y - 6, lx + 2, y - 6, red)
+    c.line(lx - 2, y - 5, lx + 2, y - 5, red)
+    c.line(lx - 2, y - 4, lx + 2, y - 4, red)
+    c.line(lx - 1, y - 3, lx + 1, y - 3, red)
+    for ry in (y - 6, y - 5, y - 4):
+        c.set(lx - 2, ry, red_dark)
+        c.set(lx + 2, ry, red_dark)
+        c.set(lx, ry, glow)
+    c.line(x + 3, y - 2, x + 5, y - 2, gold)
+    # tassel
+    c.line(lx, y - 1, lx, y, red)
 
 
 def draw_airplane(c, x, y):
@@ -717,47 +826,57 @@ def draw_airplane(c, x, y):
     body = rgb(236, 240, 244)
     belly = rgb(178, 190, 200)
     fin = rgb(196, 55, 55)
-    c.fill_rect(x - 7, y - 1, x + 5, y, body)
-    c.line(x - 7, y, x + 5, y, belly)
-    c.set(x + 6, y - 1, body)
+    # fuselage three rows tall with a tapered nose cone and tail cone
+    c.fill_rect(x - 7, y - 1, x + 4, y + 1, body)
+    c.line(x - 7, y + 1, x + 4, y + 1, belly)
+    c.set(x + 5, y - 1, body)
+    c.set(x + 5, y, body)
     c.set(x + 6, y, body)
-    c.set(x + 7, y - 1, body)
+    c.set(x + 5, y + 1, belly)
     c.set(x - 8, y, body)
-    c.set(x + 5, y - 1, GLASS_DARK)
+    c.set(x - 8, y + 1, belly)
+    # cockpit glass and a row of passenger windows
     c.set(x + 4, y - 1, GLASS_DARK)
-    for wx in range(x - 4, x + 2, 2):
+    c.set(x + 3, y - 1, GLASS_DARK)
+    for wx in range(x - 5, x + 2, 2):
         c.set(wx, y - 1, GLASS_DARK)
-    # tail fin and horizontal stabilizer
-    c.line(x - 7, y - 2, x - 6, y - 4, fin)
-    c.line(x - 8, y - 2, x - 7, y - 3, fin)
-    c.line(x - 8, y - 1, x - 10, y - 2, body)
-    # main wing sweeping back under the fuselage, with an engine pod
-    c.line(x + 2, y + 1, x - 2, y + 4, body)
-    c.line(x + 1, y + 1, x - 3, y + 4, body)
-    c.set(x - 3, y + 3, belly)
-    c.set(x - 2, y + 3, belly)
+    # tail fin sweeping up at the rear, horizontal stabilizer below it
+    c.line(x - 7, y - 2, x - 5, y - 5, fin)
+    c.line(x - 8, y - 2, x - 7, y - 4, fin)
+    c.set(x - 5, y - 5, fin)
+    c.line(x - 8, y - 1, x - 11, y - 3, body)
+    # main wing sweeping down-back from the fuselage, engine pod on it
+    c.fill_poly(
+        [(x + 1, y + 1), (x - 1, y + 1), (x - 5, y + 5), (x - 3, y + 5)],
+        body,
+    )
+    c.fill_rect(x - 3, y + 3, x - 1, y + 4, belly)
+    c.set(x - 3, y + 4, rgb(120, 132, 144))
 
 
 def draw_helicopter(c, x, y):
     """Light helicopter, nose right; y is the skid line."""
     body = rgb(214, 84, 60)
     dark = rgb(31, 42, 55)
-    c.fill_rect(x - 4, y - 5, x + 2, y - 2, body)
-    c.fill_rect(x + 1, y - 5, x + 2, y - 3, GLASS_LIGHT)
+    # wide main rotor disc on its mast — the single most important read
+    c.line(x - 8, y - 9, x + 6, y - 9, dark)
+    c.line(x - 1, y - 8, x - 1, y - 6, dark)
+    # cabin: rounded body with a big bubble canopy glass at the nose
+    c.fill_rect(x - 3, y - 5, x + 1, y - 2, body)
+    c.fill_rect(x + 1, y - 5, x + 2, y - 2, GLASS_LIGHT)
     c.set(x + 3, y - 4, GLASS_LIGHT)
-    c.set(x - 5, y - 4, body)
-    c.set(x - 5, y - 3, body)
-    c.line(x - 5, y - 4, x - 10, y - 5, body)
-    c.line(x - 5, y - 3, x - 10, y - 4, body)
-    c.line(x - 10, y - 3, x - 10, y - 7, dark)
-    c.line(x - 11, y - 6, x - 9, y - 6, dark)
-    c.set(x - 10, y - 8, dark)
-    c.line(x - 1, y - 6, x - 1, y - 7, dark)
-    c.line(x - 7, y - 8, x + 5, y - 8, dark)
-    c.line(x - 3, y - 1, x - 3, y, dark)
+    c.set(x + 3, y - 3, GLASS_LIGHT)
+    c.line(x - 3, y - 5, x + 1, y - 5, shade(body, 1.15))
+    # tail boom tapering back, vertical fin, small tail rotor cross
+    c.line(x - 4, y - 4, x - 9, y - 5, body)
+    c.line(x - 4, y - 3, x - 9, y - 4, shade(body, 0.7))
+    c.line(x - 9, y - 6, x - 9, y - 3, body)
+    c.line(x - 10, y - 4, x - 8, y - 4, dark)
+    c.set(x - 9, y - 4, dark)
+    # skids on struts
+    c.line(x - 2, y - 1, x - 2, y, dark)
     c.line(x + 1, y - 1, x + 1, y, dark)
-    c.line(x - 5, y, x + 3, y, dark)
-    c.line(x - 4, y - 2, x + 2, y - 2, shade(body, 0.7))
+    c.line(x - 4, y, x + 3, y, dark)
 
 
 def draw_motorcycle(c, x, y):

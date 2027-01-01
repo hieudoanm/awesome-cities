@@ -56,7 +56,7 @@
       "bench": {
         "file": "props/street-furniture/bench.png",
         "width": 11,
-        "height": 7
+        "height": 9
       },
       "bin": {
         "file": "props/street-furniture/bin.png",
@@ -70,18 +70,18 @@
       },
       "fountain": {
         "file": "props/street-furniture/fountain.png",
-        "width": 11,
-        "height": 8
+        "width": 15,
+        "height": 11
       },
       "hydrant": {
         "file": "props/street-furniture/hydrant.png",
         "width": 5,
-        "height": 6
+        "height": 7
       },
       "lantern": {
         "file": "props/street-furniture/lantern.png",
-        "width": 6,
-        "height": 10
+        "width": 7,
+        "height": 11
       },
       "phonebox": {
         "file": "props/street-furniture/phonebox.png",
@@ -95,31 +95,26 @@
       },
       "signpost": {
         "file": "props/street-furniture/signpost.png",
-        "width": 11,
-        "height": 10
+        "width": 15,
+        "height": 11
       },
       "streetlamp": {
         "file": "props/street-furniture/streetlamp.png",
-        "width": 5,
+        "width": 6,
         "height": 11
       },
       "trafficlight": {
         "file": "props/street-furniture/trafficlight.png",
         "width": 3,
-        "height": 12
+        "height": 14
       },
       "vendingmachine": {
         "file": "props/street-furniture/vendingmachine.png",
         "width": 5,
-        "height": 9
+        "height": 10
       }
     },
     "structures": {
-      "aqueduct": {
-        "file": "props/structures/aqueduct.png",
-        "width": 34,
-        "height": 26
-      },
       "brasilia": {
         "file": "props/structures/brasilia.png",
         "width": 47,
@@ -140,6 +135,11 @@
         "width": 29,
         "height": 42
       },
+      "kremlin": {
+        "file": "props/structures/kremlin.png",
+        "width": 37,
+        "height": 32
+      },
       "lotus": {
         "file": "props/structures/lotus.png",
         "width": 15,
@@ -150,15 +150,40 @@
         "width": 21,
         "height": 39
       },
+      "one_wtc": {
+        "file": "props/structures/one_wtc.png",
+        "width": 13,
+        "height": 53
+      },
+      "q1": {
+        "file": "props/structures/q1.png",
+        "width": 13,
+        "height": 50
+      },
       "rock": {
         "file": "props/structures/rock.png",
         "width": 41,
         "height": 24
       },
-      "towerhouses": {
-        "file": "props/structures/towerhouses.png",
-        "width": 30,
-        "height": 33
+      "shrine": {
+        "file": "props/structures/shrine.png",
+        "width": 31,
+        "height": 27
+      },
+      "spire": {
+        "file": "props/structures/spire.png",
+        "width": 11,
+        "height": 32
+      },
+      "transamerica": {
+        "file": "props/structures/transamerica.png",
+        "width": 15,
+        "height": 47
+      },
+      "tv_tower": {
+        "file": "props/structures/tv_tower.png",
+        "width": 13,
+        "height": 45
       },
       "windmill": {
         "file": "props/structures/windmill.png",
@@ -170,7 +195,7 @@
       "airplane": {
         "file": "props/vehicles/airplane.png",
         "width": 18,
-        "height": 5
+        "height": 6
       },
       "bicycle": {
         "file": "props/vehicles/bicycle.png",
@@ -200,7 +225,7 @@
       "helicopter": {
         "file": "props/vehicles/helicopter.png",
         "width": 17,
-        "height": 9
+        "height": 10
       },
       "jeepney": {
         "file": "props/vehicles/jeepney.png",
@@ -219,8 +244,8 @@
       },
       "scooter": {
         "file": "props/vehicles/scooter.png",
-        "width": 7,
-        "height": 8
+        "width": 9,
+        "height": 9
       },
       "taxi": {
         "file": "props/vehicles/taxi.png",
@@ -14519,13 +14544,13 @@
     },
     "props-street-furniture": {
       "file": "props/street-furniture.png",
-      "width": 318,
+      "width": 414,
       "height": 130
     },
     "props-structures": {
       "file": "props/structures.png",
       "width": 1383,
-      "height": 286
+      "height": 352
     },
     "props-vehicles": {
       "file": "props/vehicles.png",
@@ -14534,7 +14559,7 @@
     }
   },
   "counts": {
-    "props": 46,
+    "props": 51,
     "landmarks": 2560,
     "cities": 512
   }

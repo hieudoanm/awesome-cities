@@ -253,18 +253,30 @@ def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(32, 34, 40, 255)):
     write_png(sheet, width, height, path)
 
 
-def landmark_hashes():
-    """md5 of every byte of every landmark sprite — the dedupe oracle. An
-    archetype whose plain render already exists as a city landmark is a
-    duplicate file and is not written again."""
-    import hashlib
+def instantiated_archetypes():
+    """Archetype names instantiated by at least one city in the landmark
+    catalog. Byte-level dedupe against the landmark tree is meaningless
+    since per-city material variation made every landmark sprite unique —
+    but a structure whose archetype already represents real landmarks is
+    still conceptually a duplicate, so the dedupe oracle is name-based."""
+    import landmark_sprites as lm
 
-    hashes = set()
-    root = OUT / "landmarks"
-    if root.exists():
-        for png in root.rglob("*.png"):
-            hashes.add(hashlib.md5(png.read_bytes()).hexdigest())
-    return hashes
+    used = set()
+    landmarks = gen.load_landmarks()
+    for entry in gen.build_corpus():
+        if entry["code"] not in lm.target_countries():
+            continue
+        city_id = entry["id"]
+        bespoke_slugs = {slug for slug, _d, _x in gen.BESPOKE_LANDMARKS.get(city_id, [])}
+        titles = list(lm.CURATED_TITLES.get(city_id, []))
+        titles += [t for _r, t in landmarks.get(city_id, [])]
+        for title in titles:
+            if lm.slugify_title(title) in bespoke_slugs:
+                continue
+            feature = gen.classify_landmark(title)
+            if feature in gen.FEATURES:
+                used.add(feature)
+    return used
 
 
 def main():
@@ -272,21 +284,22 @@ def main():
     for category in PROP_CATEGORIES:
         (OUT / "props" / category).mkdir(parents=True, exist_ok=True)
 
-    existing = landmark_hashes()
+    existing = instantiated_archetypes()
+    # wipe so archetypes that became instantiated since the last run do not
+    # linger as stale duplicates
+    for stale in (OUT / "props" / "structures").glob("*.png"):
+        stale.unlink()
     count = 0
     skipped_dupes = 0
     for name in sorted(gen.FEATURES):
+        if name in existing:
+            skipped_dupes += 1
+            continue
         result = render_one(gen.FEATURES[name], f"sprite:{name}")
         if result is None:
             print(f"  WARNING empty sprite: {name}")
             continue
         pixels, width, height = result
-        import hashlib
-
-        encoded = encode_png(pixels, width, height)
-        if hashlib.md5(encoded).hexdigest() in existing:
-            skipped_dupes += 1
-            continue
         write_png(pixels, width, height, OUT / "props" / "structures" / f"{name}.png")
         count += 1
 
