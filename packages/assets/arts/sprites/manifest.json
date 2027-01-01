@@ -8435,30 +8435,30 @@
             }
           },
           "pimpri-chinchwad": {
-            "dilawar-khan-s-tomb-and-mosque": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/dilawar-khan-s-tomb-and-mosque.png",
-              "width": 11,
-              "height": 32
-            },
             "pimpri-chinchwad-science-park": {
               "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-science-park.png",
-              "width": 27,
-              "height": 15
-            },
-            "pimpri-chinchwad-stadium": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "pimpri-chinchwad-temple": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 30,
+              "height": 17
             },
             "saint-patrick-s-churchyard": {
               "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/saint-patrick-s-churchyard.png",
-              "width": 11,
-              "height": 32
+              "width": 31,
+              "height": 30
+            },
+            "dilawar-khan-s-tomb-and-mosque": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/dilawar-khan-s-tomb-and-mosque.png",
+              "width": 27,
+              "height": 25
+            },
+            "pimpri-chinchwad-stadium": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-stadium.png",
+              "width": 31,
+              "height": 19
+            },
+            "pimpri-chinchwad-temple": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-temple.png",
+              "width": 23,
+              "height": 30
             }
           },
           "pune": {
