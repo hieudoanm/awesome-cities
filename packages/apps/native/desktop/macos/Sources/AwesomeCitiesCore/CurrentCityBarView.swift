@@ -1,11 +1,12 @@
 import AppKit
 
-/// Content for the persistent transparent bottom bar: three city slots in a
-/// centered horizontal row, ordered west-to-east by timezone — a small world
-/// clock sitting on the Dock. Every slot is always visible: filled slots show
-/// the skyline at 1.5× size (270×90) bottom-aligned so it touches the Dock,
-/// empty slots show a dashed "+" placeholder that opens the city picker when
-/// clicked. Filled slots carry a pill badge directly
+/// Content for the persistent transparent bottom bar: the pinned city slots in
+/// a centered horizontal row, ordered west-to-east by timezone — a small world
+/// clock sitting on the Dock. Only filled slots are visible: one pinned city
+/// shows one skyline, two show two — no empty placeholder slots padding the
+/// row. Each skyline renders at 1.5× size (270×90) bottom-aligned so it
+/// touches the Dock. When nothing is pinned at all, a single dashed "+"
+/// placeholder keeps the picker discoverable. Filled slots carry a pill badge directly
 /// above — overlapping the artwork's transparent sky slightly so it never
 /// clips the window edge — carrying the city name, the temperature, and the
 /// city's local time
@@ -50,17 +51,26 @@ public final class CurrentCityBarView: NSView {
     }
 
     /// Entries arrive already ordered (west-to-east by the pinned ordering).
-    /// All slots stay visible: trailing empty ones become clickable "+"
-    /// placeholders so the three-slot world clock is discoverable.
+    /// Only the filled slots stay visible — one or two pins render one or two
+    /// skylines with no placeholder padding. The sole exception is the
+    /// completely empty bar, which keeps a single "+" slot so the picker
+    /// remains discoverable. Hidden slots collapse out of the stack row, so
+    /// the strip and its traffic lane shrink to the pinned count.
     public func render(entries: [Entry]) {
         for (index, slot) in slots.enumerated() {
             if entries.indices.contains(index) {
                 let entry = entries[index]
                 slot.render(city: entry.city, image: entry.image, weather: entry.weather)
-            } else {
+                slot.isHidden = false
+            } else if entries.isEmpty, index == 0 {
                 slot.render(city: nil, image: nil, weather: nil)
+                slot.isHidden = false
+            } else {
+                // clear before hiding so a later shrink doesn't leave stale
+                // state in the collapsed slot
+                slot.render(city: nil, image: nil, weather: nil)
+                slot.isHidden = true
             }
-            slot.isHidden = false
         }
         // vehicles travel the whole strip, so the vocabulary is the union of
         // whatever cities are pinned — boats join when any of them is a
@@ -74,7 +84,7 @@ public final class CurrentCityBarView: NSView {
         traffic.configure(
             vehicles: vehicles,
             water: entries.contains { $0.city.water },
-            length: TrafficLaneView.segmentWidth * Double(PinnedCities.maxCount)
+            length: TrafficLaneView.segmentWidth * Double(max(entries.count, 1))
         )
     }
 

@@ -277,21 +277,29 @@ final class CurrentCityBarViewTests: XCTestCase {
         XCTAssertTrue(view.testSlotText(0).hasPrefix("New York · "))
         XCTAssertTrue(view.testSlotText(1).hasPrefix("London · "))
         XCTAssertTrue(view.testSlotText(2).hasPrefix("Hanoi · "))
-        // shrinking back to one entry keeps all slots visible but fills only one
+        // shrinking back to one entry collapses the other slots — only the
+        // pinned city shows, no placeholder padding
         view.render(entries: [CurrentCityBarView.Entry(city: cities[0], image: image, weather: nil)])
         XCTAssertEqual(view.testFilledSlotCount, 1)
-        XCTAssertEqual(view.testVisibleSlotCount, 3)
+        XCTAssertEqual(view.testVisibleSlotCount, 1)
     }
 
-    func testEmptySlotsShowClickablePlaceholder() {
+    func testPinnedCityShowsNoPlaceholders() {
         let view = CurrentCityBarView()
         let image = NSImage(size: NSSize(width: 1, height: 1))
         view.render(entries: [
             CurrentCityBarView.Entry(city: CityPickerFilterTests.londonFixture, image: image, weather: nil),
         ])
-        // slot 0 filled: no placeholder; slots 1-2 empty: placeholder shown
-        // and every slot stays visible for the three-slot world clock.
-        XCTAssertEqual(view.testVisibleSlotCount, 3)
+        // one pinned city: exactly one visible slot, no "+" placeholders
+        XCTAssertEqual(view.testVisibleSlotCount, 1)
+    }
+
+    func testEmptyBarKeepsSinglePlaceholder() {
+        let view = CurrentCityBarView()
+        view.render(entries: [])
+        // nothing pinned at all: a single "+" slot keeps the picker
+        // discoverable instead of rendering a void bar
+        XCTAssertEqual(view.testVisibleSlotCount, 1)
     }
 
     func testAddCityCallbackFires() {
@@ -299,7 +307,7 @@ final class CurrentCityBarViewTests: XCTestCase {
         var fired = 0
         view.onAddCity = { fired += 1 }
         view.render(entries: [])
-        view.testClickSlotPlaceholder(1)
+        view.testClickSlotPlaceholder(0)
         XCTAssertEqual(fired, 1)
     }
 

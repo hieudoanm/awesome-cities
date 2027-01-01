@@ -157,7 +157,7 @@ final class TrafficLaneViewTests: XCTestCase {
         ])
         let lane = bar.testTrafficLane
         XCTAssertGreaterThanOrEqual(lane.testGroundCount, 1)
-        // the strip lane spans all three slots end-to-end
-        XCTAssertEqual(lane.testLength, TrafficLaneView.segmentWidth * 3, accuracy: 0.1)
+        // one pinned city: the lane spans exactly that one slot
+        XCTAssertEqual(lane.testLength, TrafficLaneView.segmentWidth * 1, accuracy: 0.1)
     }
 }

@@ -3,7 +3,9 @@ import AppKit
 /// The Touch Bar city strip: the bottom bar in miniature. Up to three city
 /// skylines sit contiguously so the shared traffic lane can drive vehicles
 /// from one skyline straight into the next, each slot carrying a small name
-/// badge at its top edge. A 15fps timer steps the traffic exactly like the
+/// badge at its top edge. Only pinned slots are visible — one or two cities
+/// render a one- or two-slot strip centered in the touch bar, with no empty
+/// placeholder padding. A 15fps timer steps the traffic exactly like the
 /// Dock bar — the touch bar view hierarchy redraws through the ordinary
 /// AppKit invalidation path.
 @MainActor
@@ -21,6 +23,7 @@ public final class TouchBarStripView: NSView {
     }
 
     private let row = NSStackView()
+    private var slotContainers: [NSView] = []
     private var slotImageViews: [NSImageView] = []
     private var slotBadges: [NSTextField] = []
     private let traffic = TrafficLaneView()
@@ -39,8 +42,9 @@ public final class TouchBarStripView: NSView {
         traffic.translatesAutoresizingMaskIntoConstraints = false
         addSubview(traffic)
         NSLayoutConstraint.activate([
-            row.leadingAnchor.constraint(equalTo: leadingAnchor),
-            row.trailingAnchor.constraint(equalTo: trailingAnchor),
+            // centered rather than edge-pinned: the row hugs the visible
+            // slots, and hiding trailing slots shrinks the strip symmetrically
+            row.centerXAnchor.constraint(equalTo: centerXAnchor),
             row.topAnchor.constraint(equalTo: topAnchor),
             row.bottomAnchor.constraint(equalTo: bottomAnchor),
             traffic.leadingAnchor.constraint(equalTo: row.leadingAnchor),
@@ -85,6 +89,7 @@ public final class TouchBarStripView: NSView {
         ])
         slotImageViews.append(imageView)
         slotBadges.append(badge)
+        slotContainers.append(container)
         return container
     }
 
@@ -96,6 +101,7 @@ public final class TouchBarStripView: NSView {
             guard entries.indices.contains(index) else {
                 slotImageViews[index].image = nil
                 slotBadges[index].stringValue = ""
+                slotContainers[index].isHidden = true
                 continue
             }
             let entry = entries[index]
@@ -108,7 +114,12 @@ public final class TouchBarStripView: NSView {
                 slotImageViews[index].image = nil
             }
             slotBadges[index].stringValue = entry.city.capital
+            slotContainers[index].isHidden = false
         }
+        // the strip itself shrinks to the pinned count so the touch bar does
+        // not reserve blank space for unfilled slots
+        let visibleCount = max(entries.count, 1)
+        frame.size.width = Self.slotSize.width * CGFloat(visibleCount)
         var vehicles: [String] = []
         for entry in entries {
             for name in entry.city.vehicles where !vehicles.contains(name) {
@@ -118,7 +129,7 @@ public final class TouchBarStripView: NSView {
         traffic.configure(
             vehicles: vehicles,
             water: false,
-            length: TrafficLaneView.segmentWidth * Double(PinnedCities.maxCount)
+            length: TrafficLaneView.segmentWidth * Double(max(entries.count, 1))
         )
     }
 
@@ -130,5 +141,6 @@ public final class TouchBarStripView: NSView {
     }
 
     var testTraffic: TrafficLaneView { traffic }
+    var testVisibleSlotCount: Int { slotContainers.filter { !$0.isHidden }.count }
     var testPopulatedSlots: Int { slotImageViews.filter { $0.image != nil }.count }
 }
