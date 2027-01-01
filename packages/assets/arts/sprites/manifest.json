@@ -2941,28 +2941,28 @@
           "bozhou": {
             "bozhou-museum": {
               "file": "landmarks/asia/east-asia/china/bozhou/bozhou-museum.png",
-              "height": 15,
-              "width": 35
-            },
-            "cao-cao-underground-troop-passage": {
-              "file": "landmarks/asia/east-asia/china/bozhou/cao-cao-underground-troop-passage.png",
-              "height": 12,
-              "width": 33
+              "width": 27,
+              "height": 15
             },
             "huaxilou-flower-theatre": {
               "file": "landmarks/asia/east-asia/china/bozhou/huaxilou-flower-theatre.png",
-              "height": 29,
-              "width": 29
+              "width": 27,
+              "height": 15
             },
             "huazu-temple": {
               "file": "landmarks/asia/east-asia/china/bozhou/huazu-temple.png",
-              "height": 17,
-              "width": 31
+              "width": 31,
+              "height": 27
             },
-            "nanjing-lane-money-house": {
-              "file": "landmarks/asia/east-asia/china/bozhou/nanjing-lane-money-house.png",
-              "height": 8,
-              "width": 33
+            "site-of-gujing-gongjiu-liquor-brewery": {
+              "file": "landmarks/asia/east-asia/china/bozhou/site-of-gujing-gongjiu-liquor-brewery.png",
+              "width": 11,
+              "height": 32
+            },
+            "site-of-taiqing-palace-luyi": {
+              "file": "landmarks/asia/east-asia/china/bozhou/site-of-taiqing-palace-luyi.png",
+              "width": 11,
+              "height": 32
             }
           },
           "changchun": {
@@ -3535,28 +3535,28 @@
           "guankou": {
             "china-fireworks-culture-museum": {
               "file": "landmarks/asia/east-asia/china/guankou/china-fireworks-culture-museum.png",
-              "height": 29,
-              "width": 33
+              "width": 27,
+              "height": 15
             },
             "former-residence-of-tan-sitong": {
               "file": "landmarks/asia/east-asia/china/guankou/former-residence-of-tan-sitong.png",
-              "height": 17,
-              "width": 33
+              "width": 27,
+              "height": 15
             },
             "liuyang-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-confucian-temple.png",
-              "height": 21,
-              "width": 31
+              "width": 31,
+              "height": 27
             },
             "liuyang-museum": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-museum.png",
-              "height": 10,
-              "width": 29
+              "width": 27,
+              "height": 15
             },
             "liuyang-sky-theatre": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-sky-theatre.png",
-              "height": 15,
-              "width": 29
+              "width": 27,
+              "height": 15
             }
           },
           "guilin": {
@@ -3832,28 +3832,28 @@
           "huainan": {
             "anhui-chu-culture-museum": {
               "file": "landmarks/asia/east-asia/china/huainan/anhui-chu-culture-museum.png",
-              "height": 15,
-              "width": 32
+              "width": 27,
+              "height": 15
             },
             "bao-en-temple-shouxian": {
               "file": "landmarks/asia/east-asia/china/huainan/bao-en-temple-shouxian.png",
-              "height": 24,
-              "width": 35
+              "width": 31,
+              "height": 27
             },
             "huainan-olympic-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/huainan/huainan-olympic-sports-center-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 16
             },
             "shouxian-ancient-city-wall": {
               "file": "landmarks/asia/east-asia/china/huainan/shouxian-ancient-city-wall.png",
-              "height": 31,
-              "width": 31
+              "width": 39,
+              "height": 17
             },
             "shouzhou-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/huainan/shouzhou-confucian-temple.png",
-              "height": 21,
-              "width": 34
+              "width": 31,
+              "height": 27
             }
           },
           "huizhou": {
@@ -3886,28 +3886,28 @@
           "jiading": {
             "fahua-pagoda": {
               "file": "landmarks/asia/east-asia/china/jiading/fahua-pagoda.png",
-              "height": 53,
-              "width": 19
-            },
-            "guyi-garden": {
-              "file": "landmarks/asia/east-asia/china/jiading/guyi-garden.png",
-              "height": 17,
-              "width": 29
+              "width": 27,
+              "height": 37
             },
             "jiading-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/jiading/jiading-confucius-temple.png",
-              "height": 21,
-              "width": 31
+              "width": 31,
+              "height": 27
             },
             "jiading-museum": {
               "file": "landmarks/asia/east-asia/china/jiading/jiading-museum.png",
-              "height": 10,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
-            "qiuxiapu-garden": {
-              "file": "landmarks/asia/east-asia/china/jiading/qiuxiapu-garden.png",
-              "height": 17,
-              "width": 29
+            "qiuxia-garden": {
+              "file": "landmarks/asia/east-asia/china/jiading/qiuxia-garden.png",
+              "width": 27,
+              "height": 37
+            },
+            "shanghai-international-circuit": {
+              "file": "landmarks/asia/east-asia/china/jiading/shanghai-international-circuit.png",
+              "width": 29,
+              "height": 16
             }
           },
           "jiangmen": {
@@ -3940,55 +3940,55 @@
           "jiangyin": {
             "huaxi-golden-tower": {
               "file": "landmarks/asia/east-asia/china/jiangyin/huaxi-golden-tower.png",
-              "height": 41,
-              "width": 15
+              "width": 15,
+              "height": 35
             },
             "jiangyin-fortress-museum": {
               "file": "landmarks/asia/east-asia/china/jiangyin/jiangyin-fortress-museum.png",
-              "height": 11,
-              "width": 30
+              "width": 39,
+              "height": 17
             },
             "jiangyin-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/jiangyin/jiangyin-yangtze-river-bridge.png",
-              "height": 23,
-              "width": 33
+              "width": 41,
+              "height": 21
             },
             "xingguo-pagoda": {
               "file": "landmarks/asia/east-asia/china/jiangyin/xingguo-pagoda.png",
-              "height": 46,
-              "width": 19
+              "width": 27,
+              "height": 37
             },
             "xu-xiake-former-residence": {
               "file": "landmarks/asia/east-asia/china/jiangyin/xu-xiake-former-residence.png",
-              "height": 17,
-              "width": 33
+              "width": 27,
+              "height": 15
             }
           },
           "jieyang": {
             "former-residence-of-ding-richang": {
               "file": "landmarks/asia/east-asia/china/jieyang/former-residence-of-ding-richang.png",
-              "height": 17,
-              "width": 33
+              "width": 27,
+              "height": 15
             },
             "jieyang-city-god-temple": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-city-god-temple.png",
-              "height": 16,
-              "width": 31
+              "width": 31,
+              "height": 27
             },
             "jieyang-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-confucian-temple.png",
-              "height": 21,
-              "width": 33
+              "width": 31,
+              "height": 27
             },
             "jieyang-tower": {
               "file": "landmarks/asia/east-asia/china/jieyang/jieyang-tower.png",
-              "height": 35,
-              "width": 25
+              "width": 15,
+              "height": 35
             },
             "jinxian-gate": {
               "file": "landmarks/asia/east-asia/china/jieyang/jinxian-gate.png",
-              "height": 26,
-              "width": 25
+              "width": 31,
+              "height": 21
             }
           },
           "jilin": {
@@ -4291,55 +4291,55 @@
           "linyi": {
             "linyi-museum": {
               "file": "landmarks/asia/east-asia/china/linyi/linyi-museum.png",
-              "height": 11,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
             "linyi-radio-and-television-tower": {
               "file": "landmarks/asia/east-asia/china/linyi/linyi-radio-and-television-tower.png",
-              "height": 39,
-              "width": 13
+              "width": 13,
+              "height": 45
             },
             "menglianggu-battle-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/linyi/menglianggu-battle-memorial-hall.png",
-              "height": 26,
-              "width": 25
+              "width": 11,
+              "height": 32
             },
             "wang-xizhi-former-residence": {
               "file": "landmarks/asia/east-asia/china/linyi/wang-xizhi-former-residence.png",
-              "height": 17,
-              "width": 33
+              "width": 27,
+              "height": 15
             },
             "yinqueshan-han-tombs-bamboo-slips-museum": {
               "file": "landmarks/asia/east-asia/china/linyi/yinqueshan-han-tombs-bamboo-slips-museum.png",
-              "height": 12,
-              "width": 29
+              "width": 11,
+              "height": 32
             }
           },
           "liupanshui": {
             "duge-bridge": {
               "file": "landmarks/asia/east-asia/china/liupanshui/duge-bridge.png",
-              "height": 24,
-              "width": 33
+              "width": 41,
+              "height": 21
             },
             "guizhou-third-front-construction-museum": {
               "file": "landmarks/asia/east-asia/china/liupanshui/guizhou-third-front-construction-museum.png",
-              "height": 12,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
             "minghu-rainbow-bridge": {
               "file": "landmarks/asia/east-asia/china/liupanshui/minghu-rainbow-bridge.png",
-              "height": 17,
-              "width": 31
+              "width": 41,
+              "height": 21
             },
-            "wumeng-grassland": {
-              "file": "landmarks/asia/east-asia/china/liupanshui/wumeng-grassland.png",
-              "height": 30,
-              "width": 31
+            "zangkejiang-bridge": {
+              "file": "landmarks/asia/east-asia/china/liupanshui/zangkejiang-bridge.png",
+              "width": 41,
+              "height": 21
             },
-            "yushe-national-forest-park": {
-              "file": "landmarks/asia/east-asia/china/liupanshui/yushe-national-forest-park.png",
-              "height": 19,
-              "width": 29
+            "zongqihe-bridge": {
+              "file": "landmarks/asia/east-asia/china/liupanshui/zongqihe-bridge.png",
+              "width": 41,
+              "height": 21
             }
           },
           "liuzhou": {
@@ -4372,28 +4372,28 @@
           "luan": {
             "dabieshan-revolutionary-history-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/luan/dabieshan-revolutionary-history-memorial-hall.png",
-              "height": 22,
-              "width": 30
+              "width": 11,
+              "height": 32
             },
             "duobao-an-pagoda": {
               "file": "landmarks/asia/east-asia/china/luan/duobao-an-pagoda.png",
-              "height": 53,
-              "width": 19
+              "width": 27,
+              "height": 37
             },
             "guanyin-temple-pagoda-lu-an": {
               "file": "landmarks/asia/east-asia/china/luan/guanyin-temple-pagoda-lu-an.png",
-              "height": 46,
-              "width": 17
+              "width": 27,
+              "height": 37
             },
             "wanxi-museum": {
               "file": "landmarks/asia/east-asia/china/luan/wanxi-museum.png",
-              "height": 12,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
             "yunlu-bridge": {
               "file": "landmarks/asia/east-asia/china/luan/yunlu-bridge.png",
-              "height": 17,
-              "width": 31
+              "width": 41,
+              "height": 21
             }
           },
           "luliang": {
@@ -4912,28 +4912,28 @@
           "qingyang": {
             "nanliang-revolutionary-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/qingyang/nanliang-revolutionary-memorial-hall.png",
-              "height": 23,
-              "width": 29
+              "width": 11,
+              "height": 32
             },
             "ningshou-temple-pagoda": {
               "file": "landmarks/asia/east-asia/china/qingyang/ningshou-temple-pagoda.png",
-              "height": 46,
-              "width": 19
+              "width": 27,
+              "height": 37
             },
             "north-grotto-temple": {
               "file": "landmarks/asia/east-asia/china/qingyang/north-grotto-temple.png",
-              "height": 27,
-              "width": 29
+              "width": 31,
+              "height": 27
             },
             "qingyang-museum": {
               "file": "landmarks/asia/east-asia/china/qingyang/qingyang-museum.png",
-              "height": 13,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
             "zhouzu-mausoleum": {
               "file": "landmarks/asia/east-asia/china/qingyang/zhouzu-mausoleum.png",
-              "height": 28,
-              "width": 29
+              "width": 29,
+              "height": 26
             }
           },
           "qingyuan": {
@@ -5371,28 +5371,28 @@
           "taizhou": {
             "guangxiao-temple-taizhou": {
               "file": "landmarks/asia/east-asia/china/taizhou/guangxiao-temple-taizhou.png",
-              "height": 21,
-              "width": 36
+              "width": 31,
+              "height": 27
             },
             "mei-lanfang-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/taizhou/mei-lanfang-memorial-hall.png",
-              "height": 17,
-              "width": 29
+              "width": 11,
+              "height": 32
             },
             "memorial-hall-of-the-birthplace-of-the-pla-navy": {
               "file": "landmarks/asia/east-asia/china/taizhou/memorial-hall-of-the-birthplace-of-the-pla-navy.png",
-              "height": 22,
-              "width": 26
+              "width": 11,
+              "height": 32
             },
             "taizhou-museum": {
               "file": "landmarks/asia/east-asia/china/taizhou/taizhou-museum.png",
-              "height": 13,
-              "width": 27
+              "width": 27,
+              "height": 15
             },
             "wanghai-tower": {
               "file": "landmarks/asia/east-asia/china/taizhou/wanghai-tower.png",
-              "height": 29,
-              "width": 27
+              "width": 15,
+              "height": 35
             }
           },
           "tangshan": {
@@ -5479,28 +5479,28 @@
           "wanzhou": {
             "chongqing-three-gorges-immigration-memorial": {
               "file": "landmarks/asia/east-asia/china/wanzhou/chongqing-three-gorges-immigration-memorial.png",
-              "height": 14,
-              "width": 29
+              "width": 11,
+              "height": 32
             },
             "ciyun-temple-wanzhou": {
               "file": "landmarks/asia/east-asia/china/wanzhou/ciyun-temple-wanzhou.png",
-              "height": 20,
-              "width": 33
+              "width": 31,
+              "height": 27
             },
             "second-wanzhou-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/wanzhou/second-wanzhou-yangtze-river-bridge.png",
-              "height": 24,
-              "width": 33
+              "width": 41,
+              "height": 21
             },
             "tianshengcheng-fortress-ruins": {
               "file": "landmarks/asia/east-asia/china/wanzhou/tianshengcheng-fortress-ruins.png",
-              "height": 15,
-              "width": 29
+              "width": 11,
+              "height": 32
             },
             "xishan-clock-tower": {
               "file": "landmarks/asia/east-asia/china/wanzhou/xishan-clock-tower.png",
-              "height": 34,
-              "width": 11
+              "width": 13,
+              "height": 44
             }
           },
           "weifang": {
@@ -5587,28 +5587,28 @@
           "wuhu": {
             "guangji-temple-wuhu": {
               "file": "landmarks/asia/east-asia/china/wuhu/guangji-temple-wuhu.png",
-              "height": 20,
-              "width": 36
+              "width": 31,
+              "height": 27
             },
             "wuhu-catholic-church": {
               "file": "landmarks/asia/east-asia/china/wuhu/wuhu-catholic-church.png",
-              "height": 27,
-              "width": 25
+              "width": 19,
+              "height": 40
             },
             "wuhu-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/wuhu/wuhu-yangtze-river-bridge.png",
-              "height": 24,
-              "width": 33
+              "width": 41,
+              "height": 21
             },
             "zhe-pagoda": {
               "file": "landmarks/asia/east-asia/china/wuhu/zhe-pagoda.png",
-              "height": 53,
-              "width": 27
+              "width": 27,
+              "height": 37
             },
             "zhongjiang-pagoda": {
               "file": "landmarks/asia/east-asia/china/wuhu/zhongjiang-pagoda.png",
-              "height": 39,
-              "width": 21
+              "width": 27,
+              "height": 37
             }
           },
           "wuxi": {
@@ -6019,28 +6019,28 @@
           "zhangjiagang": {
             "dongdu-yuan-jianzhen-monument": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/dongdu-yuan-jianzhen-monument.png",
-              "height": 20,
-              "width": 14
+              "width": 11,
+              "height": 32
             },
             "lingfeng-tower-xiangshan": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/lingfeng-tower-xiangshan.png",
-              "height": 53,
-              "width": 27
+              "width": 15,
+              "height": 35
             },
             "shanghai-suzhou-nantong-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/shanghai-suzhou-nantong-yangtze-river-bridge.png",
-              "height": 24,
-              "width": 35
+              "width": 41,
+              "height": 21
             },
             "xiangshan-temple-zhangjiagang": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/xiangshan-temple-zhangjiagang.png",
-              "height": 21,
-              "width": 33
+              "width": 31,
+              "height": 27
             },
             "zhangjiagang-museum": {
               "file": "landmarks/asia/east-asia/china/zhangjiagang/zhangjiagang-museum.png",
-              "height": 11,
-              "width": 27
+              "width": 27,
+              "height": 15
             }
           },
           "zhanjiang": {
@@ -7787,57 +7787,57 @@
             }
           },
           "ahmedabad": {
-            "sidi-saiyyed-mosque": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-saiyyed-mosque.png",
-              "width": 29,
-              "height": 22
-            },
-            "sabarmati-ashram-memorial": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/sabarmati-ashram-memorial.png",
-              "width": 31,
-              "height": 16
-            },
-            "adalaj-stepwell-steps": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/adalaj-stepwell-steps.png",
-              "width": 35,
-              "height": 23
+            "jama-masjid-ahmedabad": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/jama-masjid-ahmedabad.png",
+              "width": 37,
+              "height": 32
             },
             "narendra-modi-stadium": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/narendra-modi-stadium.png",
-              "width": 35,
-              "height": 14
+              "width": 29,
+              "height": 16
             },
-            "jama-masjid-ahmedabad": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/jama-masjid-ahmedabad.png",
-              "width": 35,
+            "sabarmati-ashram-memorial": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/sabarmati-ashram-memorial.png",
+              "width": 11,
+              "height": 32
+            },
+            "sidi-bashir-mosque": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-bashir-mosque.png",
+              "width": 37,
+              "height": 32
+            },
+            "sidi-saiyyed-mosque": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-saiyyed-mosque.png",
+              "width": 37,
               "height": 32
             }
           },
           "bengaluru": {
+            "bangalore-fort": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-fort.png",
+              "width": 39,
+              "height": 17
+            },
             "bangalore-palace": {
               "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-palace.png",
-              "width": 35,
+              "width": 41,
               "height": 28
+            },
+            "bull-temple-bangalore": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/bull-temple-bangalore.png",
+              "width": 31,
+              "height": 27
+            },
+            "kanteerava-stadium": {
+              "file": "landmarks/asia/southern-asia/india/bengaluru/kanteerava-stadium.png",
+              "width": 29,
+              "height": 16
             },
             "vidhana-soudha": {
               "file": "landmarks/asia/southern-asia/india/bengaluru/vidhana-soudha.png",
               "width": 31,
-              "height": 34
-            },
-            "bull-temple-bangalore": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/bull-temple-bangalore.png",
-              "width": 27,
-              "height": 32
-            },
-            "bangalore-fort": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/bangalore-fort.png",
-              "width": 39,
               "height": 16
-            },
-            "kanteerava-stadium": {
-              "file": "landmarks/asia/southern-asia/india/bengaluru/kanteerava-stadium.png",
-              "width": 31,
-              "height": 19
             }
           },
           "bhopal": {
@@ -7868,30 +7868,30 @@
             }
           },
           "chennai": {
-            "kapaleeshwarar-temple": {
-              "file": "landmarks/asia/southern-asia/india/chennai/kapaleeshwarar-temple.png",
+            "chepauk-stadium": {
+              "file": "landmarks/asia/southern-asia/india/chennai/chepauk-stadium.png",
               "width": 29,
-              "height": 38
+              "height": 16
             },
             "fort-st-george-india": {
               "file": "landmarks/asia/southern-asia/india/chennai/fort-st-george-india.png",
-              "width": 37,
-              "height": 25
+              "width": 39,
+              "height": 17
             },
-            "santhome-basilica": {
-              "file": "landmarks/asia/southern-asia/india/chennai/santhome-basilica.png",
-              "width": 27,
-              "height": 42
+            "kapaleeshwarar-temple": {
+              "file": "landmarks/asia/southern-asia/india/chennai/kapaleeshwarar-temple.png",
+              "width": 31,
+              "height": 27
             },
             "marina-lighthouse": {
               "file": "landmarks/asia/southern-asia/india/chennai/marina-lighthouse.png",
-              "width": 27,
-              "height": 42
+              "width": 11,
+              "height": 30
             },
-            "chepauk-stadium": {
-              "file": "landmarks/asia/southern-asia/india/chennai/chepauk-stadium.png",
-              "width": 31,
-              "height": 20
+            "santhome-basilica": {
+              "file": "landmarks/asia/southern-asia/india/chennai/santhome-basilica.png",
+              "width": 37,
+              "height": 34
             }
           },
           "coimbatore": {
@@ -7978,28 +7978,28 @@
           "hyderabad": {
             "charminar": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/charminar.png",
-              "width": 27,
-              "height": 42
+              "width": 37,
+              "height": 32
+            },
+            "falaknuma-palace": {
+              "file": "landmarks/asia/southern-asia/india/hyderabad/falaknuma-palace.png",
+              "width": 41,
+              "height": 28
             },
             "golconda-fort": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/golconda-fort.png",
-              "width": 33,
-              "height": 30
+              "width": 39,
+              "height": 17
             },
             "mecca-masjid": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/mecca-masjid.png",
               "width": 37,
-              "height": 35
-            },
-            "falaknuma-palace": {
-              "file": "landmarks/asia/southern-asia/india/hyderabad/falaknuma-palace.png",
-              "width": 33,
-              "height": 31
+              "height": 32
             },
             "rajiv-gandhi-stadium-hyderabad": {
               "file": "landmarks/asia/southern-asia/india/hyderabad/rajiv-gandhi-stadium-hyderabad.png",
-              "width": 35,
-              "height": 23
+              "width": 29,
+              "height": 16
             }
           },
           "indore": {
@@ -8141,27 +8141,27 @@
             "dakshineswar-kali-temple": {
               "file": "landmarks/asia/southern-asia/india/kolkata/dakshineswar-kali-temple.png",
               "width": 31,
-              "height": 33
+              "height": 27
             },
             "eden-gardens": {
               "file": "landmarks/asia/southern-asia/india/kolkata/eden-gardens.png",
-              "width": 31,
-              "height": 21
+              "width": 29,
+              "height": 16
             },
             "howrah-bridge": {
               "file": "landmarks/asia/southern-asia/india/kolkata/howrah-bridge.png",
-              "width": 39,
-              "height": 33
+              "width": 41,
+              "height": 21
             },
             "st-paul-s-cathedral-kolkata": {
               "file": "landmarks/asia/southern-asia/india/kolkata/st-paul-s-cathedral-kolkata.png",
-              "width": 27,
-              "height": 39
+              "width": 25,
+              "height": 34
             },
             "victoria-memorial-kolkata": {
               "file": "landmarks/asia/southern-asia/india/kolkata/victoria-memorial-kolkata.png",
-              "width": 31,
-              "height": 34
+              "width": 11,
+              "height": 32
             }
           },
           "lucknow": {
@@ -8246,29 +8246,29 @@
             }
           },
           "mumbai": {
-            "gateway-of-india": {
-              "file": "landmarks/asia/southern-asia/india/mumbai/gateway-of-india.png",
-              "width": 35,
-              "height": 33
-            },
             "chhatrapati-shivaji-terminus": {
               "file": "landmarks/asia/southern-asia/india/mumbai/chhatrapati-shivaji-terminus.png",
               "width": 33,
               "height": 37
             },
-            "siddhivinayak-temple": {
-              "file": "landmarks/asia/southern-asia/india/mumbai/siddhivinayak-temple.png",
-              "width": 27,
-              "height": 35
+            "gateway-of-india": {
+              "file": "landmarks/asia/southern-asia/india/mumbai/gateway-of-india.png",
+              "width": 35,
+              "height": 33
             },
             "haji-ali-dargah-mosque": {
               "file": "landmarks/asia/southern-asia/india/mumbai/haji-ali-dargah-mosque.png",
               "width": 35,
               "height": 29
             },
+            "siddhivinayak-temple": {
+              "file": "landmarks/asia/southern-asia/india/mumbai/siddhivinayak-temple.png",
+              "width": 27,
+              "height": 35
+            },
             "wankhede-stadium": {
               "file": "landmarks/asia/southern-asia/india/mumbai/wankhede-stadium.png",
-              "width": 35,
+              "width": 39,
               "height": 24
             }
           },
