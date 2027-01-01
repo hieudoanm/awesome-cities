@@ -7949,15 +7949,10 @@
             }
           },
           "faridabad": {
-            "surajkund": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/surajkund.png",
-              "width": 31,
-              "height": 21
-            },
-            "raja-nahar-singh-palace": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/raja-nahar-singh-palace.png",
+            "anangpur-dam": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/anangpur-dam.png",
               "width": 35,
-              "height": 27
+              "height": 11
             },
             "baba-farid-tomb": {
               "file": "landmarks/asia/southern-asia/india/faridabad/baba-farid-tomb.png",
@@ -7969,10 +7964,15 @@
               "width": 31,
               "height": 18
             },
-            "anangpur-dam": {
-              "file": "landmarks/asia/southern-asia/india/faridabad/anangpur-dam.png",
+            "raja-nahar-singh-palace": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/raja-nahar-singh-palace.png",
               "width": 35,
-              "height": 11
+              "height": 27
+            },
+            "surajkund": {
+              "file": "landmarks/asia/southern-asia/india/faridabad/surajkund.png",
+              "width": 31,
+              "height": 21
             }
           },
           "hyderabad": {
@@ -8057,33 +8057,48 @@
             }
           },
           "jamshedpur": {
-            "chandil-dam": {
-              "file": "landmarks/asia/southern-asia/india/jamshedpur/chandil-dam.png",
+            "bhuvaneshwari-temple": {
+              "file": "landmarks/asia/southern-asia/india/jamshedpur/bhuvaneshwari-temple.png",
               "width": 11,
-              "height": 32
+              "height": 14
             },
-            "haripada-sahitya-mandir": {
-              "file": "landmarks/asia/southern-asia/india/jamshedpur/haripada-sahitya-mandir.png",
-              "width": 31,
-              "height": 27
+            "dimna-lake-dam": {
+              "file": "landmarks/asia/southern-asia/india/jamshedpur/dimna-lake-dam.png",
+              "width": 23,
+              "height": 7
             },
-            "mukutmanipur-dam": {
-              "file": "landmarks/asia/southern-asia/india/jamshedpur/mukutmanipur-dam.png",
-              "width": 11,
-              "height": 32
+            "jubilee-park-musical-fountain": {
+              "file": "landmarks/asia/southern-asia/india/jamshedpur/jubilee-park-musical-fountain.png",
+              "width": 13,
+              "height": 11
             },
-            "murguma-dam": {
-              "file": "landmarks/asia/southern-asia/india/jamshedpur/murguma-dam.png",
-              "width": 11,
-              "height": 32
+            "keenan-stadium": {
+              "file": "landmarks/asia/southern-asia/india/jamshedpur/keenan-stadium.png",
+              "width": 25,
+              "height": 11
             },
-            "pakbirra-museum": {
-              "file": "landmarks/asia/southern-asia/india/jamshedpur/pakbirra-museum.png",
-              "width": 27,
-              "height": 15
+            "russi-mody-centre": {
+              "file": "landmarks/asia/southern-asia/india/jamshedpur/russi-mody-centre.png",
+              "width": 13,
+              "height": 11
             }
           },
           "kallakurichi": {
+            "adhi-thiruvarangam-temple": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/adhi-thiruvarangam-temple.png",
+              "width": 33,
+              "height": 33
+            },
+            "gomukhi-dam": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/gomukhi-dam.png",
+              "width": 33,
+              "height": 13
+            },
+            "melnariyappanoor-church": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/melnariyappanoor-church.png",
+              "width": 25,
+              "height": 35
+            },
             "ulagalanda-perumal-temple": {
               "file": "landmarks/asia/southern-asia/india/kallakurichi/ulagalanda-perumal-temple.png",
               "width": 25,
@@ -8092,21 +8107,6 @@
             "veeratteswarar-temple-thirukkoilur": {
               "file": "landmarks/asia/southern-asia/india/kallakurichi/veeratteswarar-temple-thirukkoilur.png",
               "width": 25,
-              "height": 33
-            },
-            "melnariyappanoor-church": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/melnariyappanoor-church.png",
-              "width": 25,
-              "height": 35
-            },
-            "gomukhi-dam": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/gomukhi-dam.png",
-              "width": 33,
-              "height": 13
-            },
-            "adhi-thiruvarangam-temple": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/adhi-thiruvarangam-temple.png",
-              "width": 33,
               "height": 33
             }
           },
@@ -8300,30 +8300,30 @@
             }
           },
           "najafgarh": {
+            "bijwasan-mosque": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/bijwasan-mosque.png",
+              "width": 33,
+              "height": 30
+            },
             "najafgarh-fort": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-fort.png",
               "width": 35,
               "height": 20
-            },
-            "pavapuri-jain-temple": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/pavapuri-jain-temple.png",
-              "width": 25,
-              "height": 32
             },
             "najafgarh-jheel": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-jheel.png",
               "width": 33,
               "height": 13
             },
-            "bijwasan-mosque": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/bijwasan-mosque.png",
-              "width": 33,
-              "height": 30
-            },
             "najafgarh-stadium": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-stadium.png",
               "width": 31,
               "height": 13
+            },
+            "pavapuri-jain-temple": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/pavapuri-jain-temple.png",
+              "width": 25,
+              "height": 32
             }
           },
           "nashik": {
@@ -8435,16 +8435,6 @@
             }
           },
           "pimpri-chinchwad": {
-            "pimpri-chinchwad-science-park": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-science-park.png",
-              "width": 30,
-              "height": 17
-            },
-            "morya-gosavi-ganpati-mandir": {
-              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/morya-gosavi-ganpati-mandir.png",
-              "width": 23,
-              "height": 30
-            },
             "bhakti-shakti-flag-mast": {
               "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/bhakti-shakti-flag-mast.png",
               "width": 25,
@@ -8459,6 +8449,16 @@
               "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/durga-tekdi-temple.png",
               "width": 33,
               "height": 31
+            },
+            "morya-gosavi-ganpati-mandir": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/morya-gosavi-ganpati-mandir.png",
+              "width": 23,
+              "height": 30
+            },
+            "pimpri-chinchwad-science-park": {
+              "file": "landmarks/asia/southern-asia/india/pimpri-chinchwad/pimpri-chinchwad-science-park.png",
+              "width": 30,
+              "height": 17
             }
           },
           "pune": {
@@ -8516,30 +8516,30 @@
             }
           },
           "rasapudipalem": {
-            "bavikonda": {
-              "file": "landmarks/asia/southern-asia/india/rasapudipalem/bavikonda.png",
-              "width": 11,
-              "height": 32
+            "ins-kursura-submarine-museum": {
+              "file": "landmarks/asia/southern-asia/india/rasapudipalem/ins-kursura-submarine-museum.png",
+              "width": 25,
+              "height": 11
             },
-            "ins-kursura": {
-              "file": "landmarks/asia/southern-asia/india/rasapudipalem/ins-kursura.png",
-              "width": 27,
-              "height": 15
+            "kailasagiri-hill-park": {
+              "file": "landmarks/asia/southern-asia/india/rasapudipalem/kailasagiri-hill-park.png",
+              "width": 17,
+              "height": 12
+            },
+            "ramakrishna-beach-lighthouse": {
+              "file": "landmarks/asia/southern-asia/india/rasapudipalem/ramakrishna-beach-lighthouse.png",
+              "width": 13,
+              "height": 18
             },
             "simhachalam-temple": {
               "file": "landmarks/asia/southern-asia/india/rasapudipalem/simhachalam-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 18,
+              "height": 14
             },
             "tu-142-aircraft-museum": {
               "file": "landmarks/asia/southern-asia/india/rasapudipalem/tu-142-aircraft-museum.png",
-              "width": 27,
-              "height": 15
-            },
-            "visakha-museum": {
-              "file": "landmarks/asia/southern-asia/india/rasapudipalem/visakha-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 20,
+              "height": 6
             }
           },
           "surat": {
