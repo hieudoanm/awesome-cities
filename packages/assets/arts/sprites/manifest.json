@@ -7258,28 +7258,28 @@
           "manila": {
             "fort-santiago": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/fort-santiago.png",
-              "width": 39,
-              "height": 17
+              "height": 17,
+              "width": 29
             },
             "manila-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/manila-cathedral.png",
-              "width": 25,
-              "height": 34
+              "height": 25,
+              "width": 24
             },
             "rizal-memorial-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/rizal-memorial-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "rizal-monument": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/rizal-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 25,
+              "width": 12
             },
             "san-agustin-church": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/san-agustin-church.png",
-              "width": 19,
-              "height": 40
+              "height": 26,
+              "width": 23
             }
           },
           "quezon-city": {
