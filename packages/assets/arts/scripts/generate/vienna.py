@@ -2,7 +2,7 @@
 
 import math
 
-from generate.landmark_kit import GLASS, GOLD, INK, paint_dome, rgb
+from generate.landmark_kit import GOLD, INK, paint_dome, rgb
 
 
 def draw_stephansdom(c, x, base):
