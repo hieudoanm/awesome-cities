@@ -8543,30 +8543,35 @@
             }
           },
           "surat": {
-            "chintamani-jain-temple": {
-              "file": "landmarks/asia/southern-asia/india/surat/chintamani-jain-temple.png",
-              "width": 31,
-              "height": 27
+            "surat-castle": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
+              "width": 39,
+              "height": 21
+            },
+            "swaminarayan-temple-surat": {
+              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
+              "width": 27,
+              "height": 33
             },
             "dutch-garden-mausoleum": {
               "file": "landmarks/asia/southern-asia/india/surat/dutch-garden-mausoleum.png",
-              "width": 29,
-              "height": 26
+              "width": 23,
+              "height": 27
+            },
+            "surat-diamond-bourse": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-diamond-bourse.png",
+              "width": 33,
+              "height": 25
             },
             "sardar-vallabhbhai-patel-museum": {
               "file": "landmarks/asia/southern-asia/india/surat/sardar-vallabhbhai-patel-museum.png",
               "width": 27,
-              "height": 15
-            },
-            "surat-castle": {
-              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
-              "width": 33,
-              "height": 26
-            },
-            "swaminarayan-temple-surat": {
-              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
-              "width": 31,
               "height": 27
+            },
+            "chintamani-jain-temple": {
+              "file": "landmarks/asia/southern-asia/india/surat/chintamani-jain-temple.png",
+              "width": 25,
+              "height": 32
             }
           },
           "thane": {
@@ -14560,7 +14565,7 @@
   },
   "counts": {
     "props": 51,
-    "landmarks": 2560,
+    "landmarks": 2561,
     "cities": 512
   }
 }
