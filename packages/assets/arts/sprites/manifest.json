@@ -10999,27 +10999,27 @@
             "church-of-st-mark-zagreb": {
               "file": "landmarks/europe/southern-europe/croatia/zagreb/church-of-st-mark-zagreb.png",
               "width": 19,
-              "height": 40
+              "height": 16
             },
             "croatian-national-theatre-zagreb": {
               "file": "landmarks/europe/southern-europe/croatia/zagreb/croatian-national-theatre-zagreb.png",
               "width": 27,
-              "height": 15
+              "height": 17
             },
             "lotrscak-tower": {
               "file": "landmarks/europe/southern-europe/croatia/zagreb/lotrscak-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 26
             },
             "stadion-maksimir": {
               "file": "landmarks/europe/southern-europe/croatia/zagreb/stadion-maksimir.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "zagreb-cathedral": {
               "file": "landmarks/europe/southern-europe/croatia/zagreb/zagreb-cathedral.png",
               "width": 25,
-              "height": 34
+              "height": 32
             }
           }
         },
