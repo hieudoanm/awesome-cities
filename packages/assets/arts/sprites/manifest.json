@@ -10476,28 +10476,28 @@
           "saint-petersburg": {
             "church-of-the-savior-on-blood": {
               "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/church-of-the-savior-on-blood.png",
-              "width": 19,
-              "height": 40
+              "width": 20,
+              "height": 22
             },
             "gazprom-arena": {
               "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/gazprom-arena.png",
               "width": 29,
-              "height": 16
+              "height": 13
             },
             "peter-and-paul-fortress": {
               "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/peter-and-paul-fortress.png",
-              "width": 39,
-              "height": 17
+              "width": 23,
+              "height": 36
             },
             "saint-isaac-s-cathedral": {
               "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/saint-isaac-s-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 27
             },
             "winter-palace": {
               "file": "landmarks/europe/eastern-europe/russia/saint-petersburg/winter-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 10
             }
           },
           "yekaterinburg": {
