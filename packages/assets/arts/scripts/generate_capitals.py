@@ -10118,164 +10118,6 @@ def draw_botanic_gatehouse_vc(c, x, base):
 
 
 
-# ---- Argentina / Buenos Aires (South America) --------------------------------
-
-
-def draw_obelisco(c, x, base):
-    """Obelisco de Buenos Aires: the plain white concrete needle on Avenida
-    9 de Julio — a tall tapering shaft on a slight base, tiny window slots
-    near the top, flat pyramidal cap."""
-    stone = rgb(232, 230, 222)
-    dark = rgb(190, 187, 176)
-    height = 38
-    top = base - height
-    # slight two-step base
-    c.fill_rect(x - 3, base - 1, x + 3, base, dark)
-    c.fill_rect(x - 2, base - 3, x + 2, base - 2, stone)
-    # tapering shaft: three pixels wide at the bottom narrowing to two
-    for i in range(4, height - 3):
-        y = base - i
-        half = 2 if i < 18 else 1
-        c.line(x - half, y, x + half, y, stone)
-        c.set(x - half, y, dark)
-    # the few small window slots high on the shaft
-    for wy in range(base - 24, base - 29, -3):
-        c.set(x, wy, INK)
-    # pyramidal cap
-    c.fill_poly([(x - 1, top + 3), (x, top), (x + 1, top + 3)], stone)
-    c.set(x, top, dark)
-
-
-def draw_casa_rosada(c, x, base):
-    """Casa Rosada: the pink government palace — wide symmetrical facade,
-    the tall central arched loggia, white window trim, balustraded roofline
-    with mansard corner pavilions."""
-    pink = rgb(226, 150, 152)
-    dark = rgb(188, 110, 114)
-    cream = rgb(240, 230, 214)
-    # main block, nine bays each side of the center
-    c.fill_rect(x - 14, base - 9, x + 14, base, pink)
-    c.line(x - 14, base - 9, x + 14, base - 9, dark)
-    c.line(x - 14, base, x + 14, base, dark)
-    # mansard corner pavilions with their slate caps
-    for px_ in (x - 13, x + 11):
-        c.fill_rect(px_, base - 11, px_ + 3, base - 10, pink)
-        c.fill_poly(
-            [(px_ - 1, base - 11), (px_ + 1, base - 14), (px_ + 4, base - 11)],
-            rgb(104, 108, 120),
-        )
-    # central tower-like section rising over the entrance
-    c.fill_rect(x - 3, base - 12, x + 3, base - 9, pink)
-    c.fill_poly(
-        [(x - 4, base - 12), (x, base - 15), (x + 4, base - 12)],
-        rgb(104, 108, 120),
-    )
-    # the tall central arch — the loggia the whole facade is built around
-    c.fill_rect(x - 1, base - 5, x + 1, base, rgb(96, 52, 56))
-    c.set(x - 1, base - 6, rgb(96, 52, 56))
-    c.set(x + 1, base - 6, rgb(96, 52, 56))
-    c.set(x, base - 7, rgb(96, 52, 56))
-    # white-trimmed window rows, two floors, skipping the arch
-    for wy in (base - 4, base - 7):
-        for wx in range(x - 12, x + 13, 3):
-            if abs(wx - x) < 2 and wy > base - 6:
-                continue
-            c.fill_rect(wx, wy - 1, wx + 1, wy, cream)
-    # roofline balustrade studs
-    for wx in range(x - 13, x + 14, 2):
-        c.set(wx, base - 10, cream)
-
-
-def draw_teatro_colon(c, x, base):
-    """Teatro Colon: the Beaux-Arts opera house — rusticated stone base,
-    tall columned portico with arched windows, the great hipped roof mass
-    and crown of the stage house above."""
-    stone = rgb(222, 208, 178)
-    dark = rgb(178, 162, 132)
-    slate = rgb(120, 112, 100)
-    # rusticated ground floor
-    c.fill_rect(x - 13, base - 3, x + 13, base, dark)
-    for wx in range(x - 12, x + 13, 3):
-        c.set(wx, base - 2, rgb(96, 84, 66))
-    # piano nobile: tall arched windows between pilasters
-    c.fill_rect(x - 13, base - 9, x + 13, base - 4, stone)
-    for wx in range(x - 11, x + 12, 4):
-        c.fill_rect(wx, base - 8, wx + 1, base - 5, rgb(72, 64, 54))
-        c.set(wx, base - 8, rgb(150, 170, 190))
-    # entablature band
-    c.line(x - 13, base - 10, x + 13, base - 10, dark)
-    # the great hipped roof mass of the auditorium + taller stage house
-    c.fill_poly(
-        [(x - 12, base - 10), (x - 9, base - 13),
-         (x + 9, base - 13), (x + 12, base - 10)],
-        slate,
-    )
-    c.fill_rect(x + 4, base - 16, x + 11, base - 13, rgb(100, 94, 84))
-    c.line(x + 4, base - 16, x + 11, base - 16, slate)
-    # central pediment crown over the portico
-    c.fill_poly([(x - 4, base - 10), (x, base - 13), (x + 4, base - 10)], stone)
-    c.set(x, base - 11, dark)
-
-
-def draw_la_bombonera(c, x, base):
-    """La Bombonera: Boca Juniors' steep concrete bowl — the towering flat
-    grandstand wall stacked with box rows on one side, the lower curved
-    stands falling away on the other, all in blue and yellow."""
-    blue = rgb(36, 58, 132)
-    yellow = rgb(244, 196, 48)
-    concrete = rgb(168, 168, 160)
-    # the famous vertical stand: a sheer wall of stacked boxes
-    c.fill_rect(x - 12, base - 18, x - 4, base, blue)
-    for wy in range(base - 16, base - 1, -4):
-        c.line(x - 12, wy, x - 4, wy, yellow)
-    c.line(x - 12, base - 18, x - 4, base - 18, yellow)
-    # floodlight pylon on the rim
-    c.line(x - 8, base - 18, x - 8, base - 23, concrete)
-    c.fill_rect(x - 10, base - 24, x - 6, base - 23, rgb(240, 240, 236)
-    )
-    # lower curved stands stepping down to the right
-    for i in range(4):
-        step_x = x - 2 + i * 4
-        step_h = 13 - i * 3
-        shade_i = blue if i % 2 == 0 else rgb(48, 74, 156)
-        c.fill_rect(step_x, base - step_h, step_x + 3, base, shade_i)
-        c.line(step_x, base - step_h, step_x + 3, base - step_h, yellow)
-
-
-def draw_puente_mujer(c, x, base):
-    """Puente de la Mujer: Calatrava's white harp — a single inclined steel
-    mast with cables fanning down to the pivoting pedestrian deck."""
-    white = rgb(238, 240, 242)
-    steel = rgb(160, 166, 174)
-    water = rgb(72, 120, 160)
-    # water under the span
-    c.line(x - 13, base, x + 13, base, water)
-    # the inclined mast: a solid two-pixel white needle leaning right,
-    # clearly heavier than the cables so the harp reads
-    for i in range(24):
-        t = i / 23
-        mx = x - 6 + round(t * 8)
-        my = base - i
-        c.set(mx, my, white)
-        c.set(mx + 1, my, white)
-    mast_top_x = x + 2
-    mast_top_y = base - 23
-    # deck: a low horizontal pedestrian span on small piers
-    c.line(x - 12, base - 2, x + 10, base - 2, steel)
-    c.set(x - 8, base - 1, steel)
-    c.set(x + 6, base - 1, steel)
-    # sparse cables fanning from the mast tip to the deck — air between
-    # them is what makes the harp read as cables, not a sail
-    for deck_x in range(x - 10, x + 9, 5):
-        c.line(mast_top_x, mast_top_y, deck_x, base - 3, steel)
-    # mast base hinge
-    c.set(x - 6, base, steel)
-    c.set(x - 5, base - 1, steel)
-
-
-# ---- Saudi Arabia / Riyadh (Western Asia) ------------------------------------
-
-
 def draw_kingdom_centre_riyadh(c, x, base):
     """Kingdom Centre: the megatall bottle-opener — a tapering blue glass
     shaft whose upper third splits into two curved wings around a tall
@@ -10451,159 +10293,7 @@ def draw_al_faisaliah_tower(c, x, base):
     c.line(x, base - 33, x, base - 42, dark)
     c.set(x, base - 43, GOLD)
 
-
-
-# ---- Brazil / Sao Paulo (South America) ---------------------------------------
-
-
-def draw_sao_paulo_cathedral(c, x, base):
-    """Sao Paulo Cathedral: neo-gothic twin spires flanking the facade —
-    and the signature large green copper dome rising behind the crossing,
-    which no other gothic cathedral wears."""
-    stone = rgb(206, 196, 172)
-    dark = rgb(166, 156, 134)
-    copper = rgb(88, 148, 122)
-    copper_dark = rgb(64, 116, 96)
-    # nave mass
-    c.fill_rect(x - 9, base - 7, x + 9, base, stone)
-    c.line(x - 9, base - 7, x + 9, base - 7, dark)
-    # twin spired towers
-    for tx in (x - 8, x + 5):
-        c.fill_rect(tx, base - 16, tx + 3, base, stone)
-        c.line(tx, base - 16, tx, base, dark)
-        c.line(tx + 3, base - 16, tx + 3, base, dark)
-        c.fill_rect(tx, base - 12, tx + 1, base - 10, INK)
-        c.fill_poly(
-            [(tx - 1, base - 16), (tx + 1, base - 23), (tx + 4, base - 16)],
-            stone,
-        )
-        c.line(tx + 1, base - 23, tx + 1, base - 25, dark)
-    # great arched portal and rose window between the towers
-    c.fill_rect(x - 1, base - 4, x + 1, base, INK)
-    c.fill_circle(x, base - 8, 2, INK)
-    c.set(x, base - 8, rgb(150, 170, 196))
-    # the green copper dome on its drum — the signature
-    c.fill_rect(x - 3, base - 13, x + 3, base - 8, stone)
-    c.fill_circle(x, base - 15, 4, copper)
-    c.fill_rect(x - 4, base - 14, x + 4, base - 13, copper_dark)
-    c.line(x, base - 19, x, base - 21, copper_dark)
-    c.set(x, base - 22, GOLD)
-
-
-def draw_obelisk_sao_paulo(c, x, base):
-    """Obelisk of Sao Paulo in Ibirapuera: the tallest plain obelisk in
-    Brazil — a severe tapering travertine shaft with a small stepped
-    pedestal and an austere flat cap."""
-    stone = rgb(216, 204, 184)
-    dark = rgb(176, 162, 140)
-    height = 34
-    top = base - height
-    # stepped pedestal
-    c.fill_rect(x - 3, base - 1, x + 3, base, dark)
-    c.fill_rect(x - 2, base - 3, x + 2, base - 2, stone)
-    # tall plain shaft, barely tapering — the monument is austere
-    for i in range(4, height - 2):
-        y = base - i
-        half = 2 if i < 22 else 1
-        c.line(x - half, y, x + half, y, stone)
-        c.set(x - half, y, dark)
-        c.set(x + half, y, dark)
-    # flat cap with the slightest pyramidion
-    c.fill_poly([(x - 1, top + 2), (x, top), (x + 1, top + 2)], stone)
-
-
-def draw_morumbi(c, x, base):
-    """Estadio do Morumbi: the great concrete oval — sweeping roof ring
-    floating over continuous tier bands, red-painted end caps, tall
-    floodlight masts at the corners."""
-    concrete = rgb(196, 192, 182)
-    dark = rgb(150, 146, 136)
-    red = rgb(196, 50, 44)
-    # continuous tier bands
-    c.fill_rect(x - 15, base - 8, x + 15, base, concrete)
-    c.line(x - 15, base - 3, x + 15, base - 3, dark)
-    c.line(x - 15, base - 5, x + 15, base - 5, dark)
-    # the sweeping oval roof ring cantilevering over the tiers
-    c.fill_poly(
-        [(x - 16, base - 12), (x - 13, base - 8), (x + 13, base - 8),
-         (x + 16, base - 12), (x + 14, base - 13), (x - 14, base - 13)],
-        rgb(226, 224, 216),
-    )
-    c.line(x - 14, base - 13, x + 14, base - 13, dark)
-    # red end caps — Sao Paulo FC colours
-    c.fill_rect(x - 16, base - 8, x - 14, base, red)
-    c.fill_rect(x + 14, base - 8, x + 16, base, red)
-    # corner floodlight masts
-    for fx in (x - 18, x + 18):
-        c.line(fx, base, fx, base - 17, dark)
-        c.fill_rect(fx - 1, base - 19, fx + 1, base - 17, rgb(240, 240, 236))
-
-
-def draw_masp(c, x, base):
-    """MASP: Lina Bo Bardi's icon — a glass-and-concrete body suspended in
-    mid-air inside a monumental red portal frame, the entire ground floor
-    left open as the famous clear span over the avenue."""
-    red = rgb(202, 48, 44)
-    red_dark = rgb(156, 34, 34)
-    glass = rgb(168, 196, 210)
-    concrete = rgb(196, 196, 190)
-    # the four red legs: two massive transverse beams on two rows of pillars
-    for px_ in (x - 11, x + 9):
-        c.fill_rect(px_, base - 12, px_ + 2, base, red)
-    # suspended body floating clear of the ground — the void is the point
-    body_top = base - 17
-    # upper and lower red longitudinal beams clamping the body
-    c.fill_rect(x - 13, body_top, x + 13, body_top + 1, red)
-    c.fill_rect(x - 13, base - 13, x + 13, base - 12, red_dark)
-    # glass body between the beams with its concrete side panels
-    c.fill_rect(x - 12, base - 15, x + 12, base - 14, glass)
-    c.fill_rect(x - 13, base - 15, x - 12, base - 13, concrete)
-    c.fill_rect(x + 12, base - 15, x + 13, base - 13, concrete)
-    # glazing bar rhythm
-    for wx in range(x - 10, x + 11, 3):
-        c.set(wx, base - 15, rgb(220, 232, 238))
-
-
-def draw_mosteiro_sao_bento(c, x, base):
-    """Mosteiro de Sao Bento: the mannerist abbey church — twin squat
-    ornate towers with rounded cupolas flanking a tall central gable,
-    cream plaster over stone trim."""
-    cream = rgb(228, 216, 190)
-    dark = rgb(184, 170, 144)
-    slate = rgb(120, 108, 96)
-    # main facade block
-    c.fill_rect(x - 10, base - 10, x + 10, base, cream)
-    c.line(x - 10, base, x + 10, base, dark)
-    # twin towers with arched belfry openings and cupola caps
-    for tx in (x - 9, x + 6):
-        c.fill_rect(tx, base - 14, tx + 3, base, cream)
-        c.line(tx, base - 14, tx, base, dark)
-        c.fill_rect(tx, base - 13, tx + 1, base - 11, INK)
-        c.fill_circle(tx + 1, base - 16, 2, slate)
-        c.set(tx + 1, base - 18, dark)
-    # tall central gable with its curved mannerist silhouette
-    c.fill_poly(
-        [(x - 4, base - 10), (x - 3, base - 13), (x, base - 15),
-         (x + 3, base - 13), (x + 4, base - 10)],
-        cream,
-    )
-    c.line(x, base - 15, x, base - 17, dark)
-    c.set(x, base - 18, GOLD)
-    # great round-arched portal and the choir window above
-    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
-    c.set(x, base - 4, INK)
-    c.fill_circle(x, base - 8, 1, INK)
-    c.set(x, base - 8, rgb(150, 170, 196))
-
-
 BESPOKE_LANDMARKS = {
-    "sao-paulo": [
-        ("sao-paulo-cathedral", draw_sao_paulo_cathedral, 20),
-        ("obelisk-of-sao-paulo", draw_obelisk_sao_paulo, 56),
-        ("estadio-do-morumbi", draw_morumbi, 94),
-        ("sao-paulo-museum-of-art", draw_masp, 130),
-        ("mosteiro-de-sao-bento", draw_mosteiro_sao_bento, 162),
-    ],
     "amsterdam": [
         ("rijksmuseum", draw_rijksmuseum, 20),
         ("westerkerk", draw_westerkerk, 56),
@@ -10624,13 +10314,6 @@ BESPOKE_LANDMARKS = {
         ("santiago-bernabeu-stadium", draw_bernabeu, 94),
         ("almudena-cathedral", draw_almudena, 130),
         ("puerta-de-alcala", draw_puerta_de_alcala, 162),
-    ],
-    "buenos-aires": [
-        ("obelisco-de-buenos-aires", draw_obelisco, 20),
-        ("casa-rosada", draw_casa_rosada, 56),
-        ("teatro-colon", draw_teatro_colon, 94),
-        ("la-bombonera", draw_la_bombonera, 130),
-        ("puente-de-la-mujer", draw_puente_mujer, 162),
     ],
     "bangkok": [
         ("grand-palace-bangkok", draw_grand_palace_bangkok, 20),
@@ -10967,6 +10650,37 @@ BESPOKE_LANDMARKS = {
         ("landmark-81", draw_landmark81, 166),
     ],
 }
+
+# Per-city bespoke modules live in scripts/generate/<city>.py so authors work
+# in separate files instead of contending over this one. Each module exposes
+# BESPOKE = {city_id: [(slug, draw_fn, x), ...]} and imports the drawing
+# primitives from this module. Loading happens here — after every primitive
+# and the dict itself are defined — so the circular import resolves through
+# sys.modules.
+def _load_bespoke_modules():
+    import importlib.util
+
+    folder = Path(__file__).resolve().parent / "generate"
+    if not folder.is_dir():
+        return
+    for module_path in sorted(folder.glob("*.py")):
+        if module_path.stem.startswith("_"):
+            continue
+        spec = importlib.util.spec_from_file_location(
+            f"generate_{module_path.stem}", module_path
+        )
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        for city_id, entries in getattr(module, "BESPOKE", {}).items():
+            if city_id in BESPOKE_LANDMARKS:
+                raise ValueError(
+                    f"{module_path.name}: {city_id} already registered in "
+                    "generate_capitals.py — move the entry into the module"
+                )
+            BESPOKE_LANDMARKS[city_id] = list(entries)
+
+
+_load_bespoke_modules()
 
 
 def load_bespoke_modules():
