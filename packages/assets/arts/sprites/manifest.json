@@ -8543,35 +8543,30 @@
             }
           },
           "surat": {
-            "surat-castle": {
-              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
-              "width": 39,
-              "height": 21
-            },
-            "swaminarayan-temple-surat": {
-              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
-              "width": 27,
-              "height": 33
-            },
             "dutch-garden-mausoleum": {
               "file": "landmarks/asia/southern-asia/india/surat/dutch-garden-mausoleum.png",
               "width": 23,
               "height": 27
-            },
-            "surat-diamond-bourse": {
-              "file": "landmarks/asia/southern-asia/india/surat/surat-diamond-bourse.png",
-              "width": 33,
-              "height": 25
             },
             "sardar-vallabhbhai-patel-museum": {
               "file": "landmarks/asia/southern-asia/india/surat/sardar-vallabhbhai-patel-museum.png",
               "width": 27,
               "height": 27
             },
-            "chintamani-jain-temple": {
-              "file": "landmarks/asia/southern-asia/india/surat/chintamani-jain-temple.png",
-              "width": 25,
-              "height": 32
+            "surat-castle": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
+              "width": 39,
+              "height": 21
+            },
+            "surat-diamond-bourse": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-diamond-bourse.png",
+              "width": 33,
+              "height": 25
+            },
+            "swaminarayan-temple-surat": {
+              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
+              "width": 27,
+              "height": 33
             }
           },
           "thane": {
@@ -8602,6 +8597,16 @@
             }
           },
           "tirunelveli": {
+            "krishnapuram-temple": {
+              "file": "landmarks/asia/southern-asia/india/tirunelveli/krishnapuram-temple.png",
+              "width": 23,
+              "height": 34
+            },
+            "manimuttam-church": {
+              "file": "landmarks/asia/southern-asia/india/tirunelveli/manimuttam-church.png",
+              "width": 23,
+              "height": 32
+            },
             "nellaiappar-temple": {
               "file": "landmarks/asia/southern-asia/india/tirunelveli/nellaiappar-temple.png",
               "width": 33,
@@ -8612,20 +8617,10 @@
               "width": 27,
               "height": 40
             },
-            "manimuttam-church": {
-              "file": "landmarks/asia/southern-asia/india/tirunelveli/manimuttam-church.png",
-              "width": 23,
-              "height": 32
-            },
             "voc-stadium-tirunelveli": {
               "file": "landmarks/asia/southern-asia/india/tirunelveli/voc-stadium-tirunelveli.png",
               "width": 31,
               "height": 18
-            },
-            "krishnapuram-temple": {
-              "file": "landmarks/asia/southern-asia/india/tirunelveli/krishnapuram-temple.png",
-              "width": 23,
-              "height": 34
             }
           },
           "vadodara": {
@@ -8855,28 +8850,28 @@
           "bannu": {
             "bannu-church": {
               "file": "landmarks/asia/southern-asia/pakistan/bannu/bannu-church.png",
-              "width": 19,
-              "height": 40
+              "width": 9,
+              "height": 13
             },
             "bannu-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/bannu/bannu-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 16,
+              "height": 10
             },
             "bannu-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/bannu/bannu-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 8
             },
             "bannu-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/bannu/bannu-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "thal-gumbad-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/bannu/thal-gumbad-mosque.png",
-              "width": 29,
-              "height": 26
+              "width": 19,
+              "height": 13
             }
           },
           "faisalabad": {
@@ -8909,28 +8904,28 @@
           "gujranwala": {
             "gujranwala-central-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/gujranwala-central-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 15
             },
             "gujranwala-clock-tower": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/gujranwala-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 15
             },
             "gujranwala-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/gujranwala-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "haveli-of-maharaja-ranjit-singh": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/haveli-of-maharaja-ranjit-singh.png",
-              "width": 41,
-              "height": 28
+              "width": 15,
+              "height": 11
             },
             "st-mary-s-catholic-church-gujranwala": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/st-mary-s-catholic-church-gujranwala.png",
-              "width": 19,
-              "height": 40
+              "width": 12,
+              "height": 16
             }
           },
           "islamabad": {
@@ -9044,55 +9039,55 @@
           "peshawar": {
             "arbab-niaz-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/arbab-niaz-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "bala-hissar-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/bala-hissar-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 20,
+              "height": 12
             },
-            "cunningham-clock-tower-peshawar": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/cunningham-clock-tower-peshawar.png",
-              "width": 13,
-              "height": 44
+            "islamia-college-peshawar": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
+              "width": 19,
+              "height": 13
             },
             "mahabat-khan-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/mahabat-khan-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 20
             },
             "peshawar-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/peshawar-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 9
             }
           },
           "quetta": {
             "bugti-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/quetta/bugti-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "jinnah-road-clock-tower": {
               "file": "landmarks/asia/southern-asia/pakistan/quetta/jinnah-road-clock-tower.png",
-              "width": 13,
-              "height": 44
+              "width": 5,
+              "height": 17
             },
             "quetta-cantonment-church": {
               "file": "landmarks/asia/southern-asia/pakistan/quetta/quetta-cantonment-church.png",
-              "width": 19,
-              "height": 40
+              "width": 12,
+              "height": 14
             },
             "quetta-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/quetta/quetta-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 20,
+              "height": 11
             },
             "quetta-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/quetta/quetta-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 19,
+              "height": 8
             }
           },
           "rawalpindi": {
@@ -14565,7 +14560,7 @@
   },
   "counts": {
     "props": 51,
-    "landmarks": 2561,
+    "landmarks": 2560,
     "cities": 512
   }
 }
