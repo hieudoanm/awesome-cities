@@ -9966,28 +9966,28 @@
           "istanbul": {
             "blue-mosque": {
               "file": "landmarks/asia/western-asia/turkey/istanbul/blue-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 33,
+              "height": 22
             },
             "galata-tower": {
               "file": "landmarks/asia/western-asia/turkey/istanbul/galata-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 11,
+              "height": 43
             },
             "hagia-sophia": {
               "file": "landmarks/asia/western-asia/turkey/istanbul/hagia-sophia.png",
-              "width": 37,
-              "height": 32
+              "width": 31,
+              "height": 26
             },
             "maiden-s-tower": {
               "file": "landmarks/asia/western-asia/turkey/istanbul/maiden-s-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 21,
+              "height": 25
             },
             "topkapi-palace": {
               "file": "landmarks/asia/western-asia/turkey/istanbul/topkapi-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 26,
+              "height": 32
             }
           },
           "izmir": {
