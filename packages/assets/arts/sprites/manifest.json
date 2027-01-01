@@ -6872,28 +6872,28 @@
           "jakarta": {
             "fatahillah-museum": {
               "file": "landmarks/asia/southeast-asia/indonesia/jakarta/fatahillah-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 37,
+              "height": 31
             },
             "gelora-bung-karno-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/jakarta/gelora-bung-karno-stadium.png",
-              "width": 29,
+              "width": 35,
               "height": 16
             },
             "istiqlal-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/jakarta/istiqlal-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 30,
+              "height": 45
             },
             "jakarta-cathedral": {
               "file": "landmarks/asia/southeast-asia/indonesia/jakarta/jakarta-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 40
             },
             "national-monument-indonesia": {
               "file": "landmarks/asia/southeast-asia/indonesia/jakarta/national-monument-indonesia.png",
-              "width": 11,
-              "height": 32
+              "width": 21,
+              "height": 52
             }
           },
           "makassar": {
