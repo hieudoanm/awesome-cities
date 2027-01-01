@@ -12687,28 +12687,28 @@
           "brooklyn": {
             "brooklyn-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/brooklyn-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 20
             },
             "brooklyn-museum": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/brooklyn-museum.png",
-              "width": 27,
+              "width": 29,
               "height": 15
             },
             "greenpoint-church": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/greenpoint-church.png",
-              "width": 19,
-              "height": 40
+              "width": 21,
+              "height": 32
             },
             "manhattan-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/manhattan-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 16
             },
             "williamsburg-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/brooklyn/williamsburg-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 31,
+              "height": 14
             }
           },
           "chicago": {
