@@ -73,7 +73,7 @@ export const CityGallery = () => (
   <section className="px-5 py-16" id="cities">
     <div className="mx-auto w-full max-w-6xl">
       <div className="mb-10 text-center">
-        <span className="badge border-primary/40 bg-primary/10 text-primary mb-4 px-4 py-3 font-mono text-xs tracking-widest">
+        <span className="badge bg-primary/10 text-primary mb-4 border-0 px-4 py-3 font-mono text-xs tracking-widest">
           the corpus, live
         </span>
         <h2 className="m-0 text-3xl font-bold tracking-tight md:text-4xl">

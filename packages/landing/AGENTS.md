@@ -35,10 +35,10 @@ pnpm e2e:screenshots     # capture screenshots/ from the built out/ export
 
 - Keep `output: "export"` in `next.config.ts` — static HTML in `out/`, no server
   features.
-- **Palette discipline**: black/white neutrals only; color is reserved for
-  highlight — blue `#2563EB`-family primary in the light theme, red
-  `#EF4444`-family primary in the dark theme. No purple anywhere. The trackpad
-  visual's zones use the theme accent, not hardcoded blue/red.
+- **Palette discipline**: black/white neutrals only — buttons are black pills in
+  the light theme and white pills in the dark theme. Color is reserved for
+  status semantics only (`info` blue, `success` green, `warning` amber, `error`
+  red). No purple anywhere.
 - **Flat design**: `--depth: 0` in both themes — no shadows, no gradients.
   Buttons and fields are fully rounded (`--radius-field: 100rem`). Never use
   `btn-outline` — `btn-primary` for the main action, `btn-neutral` or

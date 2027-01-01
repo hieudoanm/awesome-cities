@@ -12,13 +12,13 @@ export const Navbar = () => (
         Awesome Cities
       </a>
       <div className="ml-6 hidden items-center gap-1 md:flex">
-        <a href="#features" className="btn btn-ghost btn-sm">
+        <a href="#features" className="btn btn-soft btn-sm">
           Features
         </a>
-        <a href="#how-it-works" className="btn btn-ghost btn-sm">
+        <a href="#how-it-works" className="btn btn-soft btn-sm">
           How it works
         </a>
-        <a href="#download" className="btn btn-ghost btn-sm">
+        <a href="#download" className="btn btn-soft btn-sm">
           Download
         </a>
       </div>
@@ -27,7 +27,7 @@ export const Navbar = () => (
           href={GITHUB}
           target="_blank"
           rel="noreferrer"
-          className="btn btn-ghost btn-circle"
+          className="btn btn-soft btn-circle"
           aria-label="GitHub repository">
           <PiGithubLogo className="h-5 w-5" />
         </a>

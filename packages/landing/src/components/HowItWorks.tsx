@@ -22,7 +22,7 @@ export const HowItWorks = () => (
     <section id="how-it-works" className="py-16">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-2 lg:items-center">
         <div>
-          <div className="badge border-primary/40 bg-primary/10 text-primary mb-4">
+          <div className="badge bg-primary/10 text-primary mb-4 border-0">
             How it works
           </div>
           <h2 className="m-0 text-3xl font-bold tracking-tight md:text-4xl">

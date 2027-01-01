@@ -18,7 +18,7 @@ export const ThemeToggle = () => {
     <button
       type="button"
       onClick={toggle}
-      className="btn btn-ghost btn-circle"
+      className="btn btn-soft btn-circle"
       aria-label="Toggle theme">
       <PiSun className="theme-icon-sun h-5 w-5" />
       <PiMoon className="theme-icon-moon h-5 w-5" />
