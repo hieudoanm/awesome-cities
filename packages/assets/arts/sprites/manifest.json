@@ -12246,27 +12246,27 @@
             "cathedral-of-ciudad-juarez": {
               "file": "landmarks/north-america/central-america/mexico/ciudad-juarez/cathedral-of-ciudad-juarez.png",
               "width": 25,
-              "height": 34
+              "height": 23
             },
             "estadio-olimpico-benito-juarez": {
               "file": "landmarks/north-america/central-america/mexico/ciudad-juarez/estadio-olimpico-benito-juarez.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "mision-de-guadalupe": {
               "file": "landmarks/north-america/central-america/mexico/ciudad-juarez/mision-de-guadalupe.png",
               "width": 19,
-              "height": 40
+              "height": 15
             },
             "monumento-a-la-mexicanidad": {
               "file": "landmarks/north-america/central-america/mexico/ciudad-juarez/monumento-a-la-mexicanidad.png",
-              "width": 11,
-              "height": 32
+              "width": 23,
+              "height": 19
             },
             "museo-de-la-revolucion-en-la-frontera": {
               "file": "landmarks/north-america/central-america/mexico/ciudad-juarez/museo-de-la-revolucion-en-la-frontera.png",
-              "width": 27,
-              "height": 15
+              "width": 29,
+              "height": 12
             }
           },
           "ecatepec-de-morelos": {
