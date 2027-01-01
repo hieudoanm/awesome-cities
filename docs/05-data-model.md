@@ -12,14 +12,21 @@ The single content type. Invariants enforced by the generator:
 | Coordinates | integer-only drawing; no anti-aliasing               |
 | Palette     | flat RGBA constants declared in the generator source |
 
-File naming: lowercase ASCII city slug, hyphen-separated — `abu-dhabi.png`,
-`andorra-la-vella.png`. The slug is derived from the city name with diacritics
-folded (`unicodedata` normalization in the generator).
+File layout: scenes group as `<continent>/<region>/<country>/<city>.png` — four
+lowercase ASCII slug levels, hyphen-separated, diacritics folded (`unicodedata`
+normalization in the generator). Example:
+`europe/northern-europe/united-kingdom/london.png`. The city slug is the `id`
+column of `packages/data/cities.csv`; continent, region, and country slugs
+derive from `packages/data/countries.csv`. One scene exists per cities.csv row —
+capitals hand-authored in the generator's `CAPITALS` table, non-capitals
+composed procedurally from region feature palettes.
 
 ## Scene catalog (runtime)
 
-Derived, not stored: the app enumerates the bundle's scene resources at launch.
-A catalog entry is:
+The bundle carries `cities/manifest.json` — one entry per city with `country`,
+`capital` (the city display name), `file` (nested relative path), `environment`,
+`continent`, `code`, `region`, and `is_capital`. The app joins entries against
+`countries.csv` at launch. A catalog entry is:
 
 ```
 slug:        String   // file stem, e.g. "abu-dhabi"

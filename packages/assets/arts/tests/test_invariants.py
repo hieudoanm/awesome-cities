@@ -74,7 +74,7 @@ def read_png(path):
 
 
 def png_files():
-    return sorted(CITIES.glob("*.png"))
+    return sorted(CITIES.glob("*/*/*/*.png"))
 
 
 def test_dimensions_and_alpha():
@@ -90,6 +90,46 @@ def test_dimensions_and_alpha():
 def test_slug_naming():
     for f in png_files():
         assert SLUG_RE.match(f.name), f"{f.name}: not a lowercase slug"
+
+
+def test_nested_layout():
+    """Art groups as <continent>/<region>/<country>/<city>.png — exactly 4 levels."""
+    import json
+
+    files = png_files()
+    assert files, "no city PNGs found"
+    for f in files:
+        rel = f.relative_to(CITIES)
+        assert len(rel.parts) == 4, f"{rel}: expected continent/region/country/city.png"
+        for part in rel.parts[:-1]:
+            assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", part), f"{rel}: non-slug directory {part}"
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("gen", GENERATOR)
+    gen = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gen)
+
+    manifest = json.loads((CITIES / "manifest.json").read_text())
+    expected = set()
+    for entry in manifest["capitals"]:
+        path = (
+            Path(gen.slugify(entry["continent"]))
+            / gen.slugify(entry["region"])
+            / gen.slugify(entry["country"])
+            / Path(entry["file"]).name
+        )
+        expected.add(str(path))
+    actual = {str(f.relative_to(CITIES)) for f in files}
+    assert expected == actual, "layout does not match manifest continent/region/country"
+
+
+def test_corpus_size_matches_cities_csv():
+    """One scene per row in packages/data/cities.csv."""
+    csv_path = ARTS.parent.parent / "data" / "cities.csv"
+    rows = csv_path.read_text().strip().splitlines()
+    expected = len(rows) - 1  # header
+    files = png_files()
+    assert len(files) == expected, f"{len(files)} scenes, expected {expected} from cities.csv"
 
 
 def test_deterministic_regeneration(tmp_path):
@@ -118,7 +158,7 @@ def test_manifest_consistency():
     assert manifest["width"] == 180
     assert manifest["height"] == 60
     files_in_manifest = {c["file"] for c in manifest["capitals"]}
-    files_on_disk = {f.name for f in png_files()}
+    files_on_disk = {str(f.relative_to(CITIES)) for f in png_files()}
     missing = files_in_manifest - files_on_disk
     extra = files_on_disk - files_in_manifest
     assert not missing, f"manifest entries without files: {sorted(missing)[:5]}"

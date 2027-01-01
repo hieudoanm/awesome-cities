@@ -109,8 +109,9 @@ pixel-art skylines and a native macOS explorer app.
 Awesome Cities combines three complementary artifacts. **The corpus** in
 `packages/data/` is structured CSV data: {n_countries} countries with UN-style
 regions and {n_cities} cities keyed to them. **The art collection** in
-`packages/assets/arts/` holds pixel-art skylines generated deterministically
-in code — never drawn in an editor — at exactly 180×60 opaque pixels. **The
+`packages/assets/arts/` holds a pixel-art skyline for every city in the
+corpus, generated deterministically in code — never drawn in an editor —
+at exactly 180×60 opaque pixels, grouped by continent, region, and country. **The
 app** in `packages/apps/` is a native macOS explorer: a Touch Bar strip of
 skylines, pickers, and a detail pane, fully offline.
 
@@ -122,7 +123,7 @@ art collection keys off the same slugs.
 
 |                  |                    |                     |                          |
 | ---------------- | ------------------ | ------------------- | ------------------------ |
-| **{n_cities}** cities | **{n_countries}** countries | **{region_count}** regions | **195** capital skylines |
+| **{n_cities}** cities | **{n_countries}** countries | **{region_count}** regions | **{n_cities}** city skylines |
 
 ## Download the app
 
@@ -166,6 +167,10 @@ A city belongs in the corpus when it:
 
 - `packages/data/countries.csv` — country, capital, continent, region
 - `packages/data/cities.csv` — the city corpus; slugs are stable identifiers
+- `packages/data/provinces_states.csv` — first-level administrative divisions;
+  incorporates data from the [Countries States Cities Database](https://github.com/dr5hn/countries-states-cities-database),
+  used under the [ODC Open Database License (ODbL-1.0)](https://github.com/dr5hn/countries-states-cities-database/blob/master/LICENSE)
+  at upstream commit `67ca9cb2f4fbf6d78f632bc3f2a11e3847d3133c`
 - City population ranking beyond the curated capitals and majors uses the
   [GeoNames](https://www.geonames.org/) geographical database, licensed
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

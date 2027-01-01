@@ -15,6 +15,10 @@ contracts that the shell, assets, and pipeline must honor.
    opaque, integer coords).
 4. **Idempotence** — re-running the generator over an up-to-date `cities/` tree
    is a no-op diff.
+5. **Corpus-driven** — the render plan derives from `packages/data/cities.csv`
+   joined to `countries.csv`; adding a city to the CSV is sufficient to produce
+   its scene. Non-capital landmark selection must come from the region feature
+   palettes, seeded per city, never from wall-clock randomness.
 
 ## Shell ↔ asset catalog contract
 

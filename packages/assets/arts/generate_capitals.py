@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate 180x60 colored pixel-art scenes for world capital cities.
+"""Generate 180x60 colored pixel-art scenes for the awesome-cities corpus.
 
 The renderer uses only integer coordinates and nearest-neighbor pixels. Each output is
 an opaque RGBA PNG with no anti-aliasing or scaling artifacts.
@@ -963,6 +963,85 @@ ALIASES = {
     'hills': 'rock',
 }
 
+CONTINENT_ORDER = [
+    'Europe',
+    'Asia',
+    'Africa',
+    'North America',
+    'South America',
+    'Oceania',
+]
+
+CONTINENT_COUNTRIES = {
+    'Europe': {
+        'Albania', 'Andorra', 'Austria', 'Belarus', 'Belgium',
+        'Bosnia and Herzegovina', 'Bulgaria', 'Croatia', 'Czechia', 'Denmark',
+        'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Hungary',
+        'Iceland', 'Ireland', 'Italy', 'Latvia', 'Liechtenstein', 'Lithuania',
+        'Luxembourg', 'Malta', 'Moldova', 'Monaco', 'Montenegro', 'Netherlands',
+        'North Macedonia', 'Norway', 'Poland', 'Portugal', 'Romania', 'Russia',
+        'San Marino', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'Sweden',
+        'Switzerland', 'Ukraine', 'United Kingdom', 'Vatican City',
+    },
+    'Asia': {
+        'Afghanistan', 'Armenia', 'Azerbaijan', 'Bahrain', 'Bangladesh',
+        'Bhutan', 'Brunei', 'Cambodia', 'China', 'Cyprus', 'Georgia', 'India',
+        'Indonesia', 'Iran', 'Iraq', 'Israel', 'Japan', 'Jordan', 'Kazakhstan',
+        'Kuwait', 'Kyrgyzstan', 'Laos', 'Lebanon', 'Malaysia', 'Maldives',
+        'Mongolia', 'Myanmar', 'Nepal', 'North Korea', 'Oman', 'Pakistan',
+        'Palestine', 'Philippines', 'Qatar', 'Saudi Arabia', 'Singapore',
+        'South Korea', 'Sri Lanka', 'Syria', 'Tajikistan', 'Thailand',
+        'Timor-Leste', 'Turkey', 'Turkmenistan', 'United Arab Emirates',
+        'Uzbekistan', 'Vietnam', 'Yemen',
+    },
+    'Africa': {
+        'Algeria', 'Angola', 'Benin', 'Botswana', 'Burkina Faso', 'Burundi',
+        'Cabo Verde', 'Cameroon', 'Central African Republic', 'Chad', 'Comoros',
+        'Congo', 'Democratic Republic of the Congo', 'Côte d\'Ivoire', 'Djibouti',
+        'Egypt', 'Equatorial Guinea', 'Eritrea', 'Eswatini', 'Ethiopia', 'Gabon',
+        'Gambia', 'Ghana', 'Guinea', 'Guinea-Bissau', 'Kenya', 'Lesotho',
+        'Liberia', 'Libya', 'Madagascar', 'Malawi', 'Mali', 'Mauritania',
+        'Mauritius', 'Morocco', 'Mozambique', 'Namibia', 'Niger', 'Nigeria',
+        'Rwanda', 'Sao Tome and Principe', 'Senegal', 'Seychelles',
+        'Sierra Leone', 'Somalia', 'South Africa', 'South Sudan', 'Sudan',
+        'Tanzania', 'Togo', 'Tunisia', 'Uganda', 'Zambia', 'Zimbabwe',
+    },
+    'North America': {
+        'Antigua and Barbuda', 'Bahamas', 'Barbados', 'Belize', 'Canada',
+        'Costa Rica', 'Cuba', 'Dominica', 'Dominican Republic', 'El Salvador',
+        'Grenada', 'Guatemala', 'Haiti', 'Honduras', 'Jamaica', 'Mexico',
+        'Nicaragua', 'Panama', 'Saint Kitts and Nevis', 'Saint Lucia',
+        'Saint Vincent and the Grenadines', 'Trinidad and Tobago', 'United States',
+    },
+    'South America': {
+        'Argentina', 'Bolivia', 'Brazil', 'Chile', 'Colombia', 'Ecuador',
+        'Guyana', 'Paraguay', 'Peru', 'Suriname', 'Uruguay', 'Venezuela',
+    },
+    'Oceania': {
+        'Australia', 'Fiji', 'Kiribati', 'Marshall Islands', 'Micronesia',
+        'Nauru', 'New Zealand', 'Palau', 'Papua New Guinea', 'Samoa',
+        'Solomon Islands', 'Tonga', 'Tuvalu', 'Vanuatu',
+    },
+}
+
+COUNTRY_TO_CONTINENT = {
+    country: continent
+    for continent, countries in CONTINENT_COUNTRIES.items()
+    for country in countries
+}
+
+
+def continent_for_country(country):
+    return COUNTRY_TO_CONTINENT[country]
+
+
+def ordered_capitals():
+    order = {continent: index for index, continent in enumerate(CONTINENT_ORDER)}
+    return sorted(
+        CAPITALS,
+        key=lambda row: (order[continent_for_country(row[0])], row[0]),
+    )
+
 
 def canonical_feature(name):
     return ALIASES.get(name, name)
@@ -1018,6 +1097,12 @@ def validate_capitals():
         errors.append('duplicate countries in CAPITALS')
     if len(capitals) != len(set(capitals)):
         errors.append('duplicate capitals in CAPITALS')
+    expected_countries = set(countries)
+    mapped_countries = set(COUNTRY_TO_CONTINENT)
+    if expected_countries != mapped_countries:
+        missing = sorted(expected_countries - mapped_countries)
+        unexpected = sorted(mapped_countries - expected_countries)
+        errors.append(f'continent mapping mismatch missing={missing} unexpected={unexpected}')
     for country, capital, env, feature_names in CAPITALS:
         for feature in feature_names:
             canonical = canonical_feature(feature)
@@ -1027,13 +1112,125 @@ def validate_capitals():
         raise SystemExit('\n'.join(errors))
 
 
+
+DATA_DIR = (ROOT / '..' / '..' / 'data').resolve()
+
+# Feature palettes for procedurally composed non-capital scenes. The first pick is
+# the region's cultural flavour; modern towers join often because every corpus city
+# is a major urban agglomeration. Only canonical FEATURES keys may appear here.
+REGION_FEATURES = {
+    'Western Europe': ['cathedral', 'castle', 'clocktower', 'palace', 'bridge'],
+    'Northern Europe': ['church', 'castle', 'clocktower', 'bridge', 'windmill'],
+    'Southern Europe': ['cathedral', 'basilica', 'castle', 'dome', 'fort'],
+    'Eastern Europe': ['onion', 'church', 'castle', 'cathedral', 'monument'],
+    'Western Asia': ['mosque', 'minaret', 'fort', 'dome', 'skyscraper'],
+    'Central Asia': ['mosque', 'minaret', 'dome', 'monument'],
+    'Southern Asia': ['temple', 'mosque', 'dome', 'minaret', 'monument'],
+    'East Asia': ['pagoda', 'gate', 'temple', 'skyscraper', 'towers'],
+    'Southeast Asia': ['pagoda', 'temple', 'towers', 'monument'],
+    'Northern Africa': ['mosque', 'minaret', 'fort', 'dome'],
+    'Western Africa': ['mosque', 'minaret', 'monument', 'towers'],
+    'Eastern Africa': ['mosque', 'church', 'monument', 'towers'],
+    'Middle Africa': ['church', 'monument', 'towers'],
+    'Southern Africa': ['church', 'monument', 'towers', 'skyscraper'],
+    'Caribbean': ['church', 'fort', 'monument'],
+    'Central America': ['cathedral', 'church', 'monument', 'pyramid'],
+    'South America': ['cathedral', 'church', 'monument', 'skyscraper'],
+    'Northern America': ['skyscraper', 'towers', 'twintowers', 'church'],
+    'Australia and New Zealand': ['towers', 'skyscraper', 'bridge', 'church'],
+    'Melanesia': ['church', 'towers', 'monument'],
+    'Micronesia': ['church', 'towers'],
+    'Polynesia': ['church', 'towers'],
+}
+
+
+def load_countries():
+    """countries.csv rows keyed by ISO code: name/code/capital/continent/region."""
+    import csv
+    rows = {}
+    with open(DATA_DIR / 'countries.csv', newline='', encoding='utf-8') as fh:
+        for row in csv.DictReader(fh):
+            rows[row['code']] = row
+    return rows
+
+
+def load_cities():
+    """cities.csv rows in file order: id/name/province_state/country_code."""
+    import csv
+    with open(DATA_DIR / 'cities.csv', newline='', encoding='utf-8') as fh:
+        return list(csv.DictReader(fh))
+
+
+def authored_by_country():
+    """Hand-authored CAPITALS rows keyed by country name."""
+    return {row[0]: row for row in CAPITALS}
+
+
+def procedural_features(region, rng):
+    palette = REGION_FEATURES.get(region, ['towers', 'monument', 'church'])
+    picks = rng.sample(palette, k=min(len(palette), rng.randint(1, 2)))
+    if rng.random() < 0.65:
+        picks.append(rng.choice(['towers', 'skyscraper']))
+    return picks
+
+
+def build_corpus():
+    """Join cities.csv + countries.csv + the hand-authored CAPITALS table into a
+    render plan: one row per city with env, features, and nested output path."""
+    countries = load_countries()
+    cities = load_cities()
+    authored = authored_by_country()
+    order = {continent: index for index, continent in enumerate(CONTINENT_ORDER)}
+
+    errors = []
+    for code, row in countries.items():
+        if row['name'] not in authored:
+            errors.append(f"countries.csv row has no authored capital: {row['name']} ({code})")
+    for country in authored:
+        if country not in {row['name'] for row in countries.values()}:
+            errors.append(f'authored capital country missing from countries.csv: {country}')
+    if errors:
+        raise SystemExit('\n'.join(sorted(errors)))
+
+    plan = []
+    for city in cities:
+        country = countries.get(city['country_code'])
+        if country is None:
+            raise SystemExit(f"city {city['id']} references unknown country code {city['country_code']}")
+        authored_row = authored[country['name']]
+        is_capital = city['name'] == country['capital']
+        rng = random.Random(f"{country['name']}:{city['name']}")
+        if is_capital:
+            env = authored_row[2]
+            feature_names = authored_row[3]
+        else:
+            # National-climate heuristic: non-capital scenes inherit the capital's
+            # environment; landmarks come from the region palette, seeded per city.
+            env = authored_row[2]
+            feature_names = procedural_features(country['region'], rng)
+        path = Path(slugify(country['continent'])) / slugify(country['region']) / slugify(country['name']) / f"{city['id']}.png"
+        plan.append({
+            'country': country['name'],
+            'city': city['name'],
+            'code': country['code'],
+            'continent': country['continent'],
+            'region': country['region'],
+            'is_capital': is_capital,
+            'env': env,
+            'features': feature_names,
+            'path': path,
+            'sort': (order[country['continent']], country['region'], country['name'], not is_capital, city['name'].lower()),
+        })
+    plan.sort(key=lambda row: row['sort'])
+    return plan
+
 def write_manifest(rows):
     manifest = {
         'width': W,
         'height': H,
         'pixel_size': 1,
         'count': len(rows),
-        'note': 'Colored nearest-neighbor pixel-art capital scenes. Uses the common 195-country count: 193 UN member states plus the Holy See/Vatican City and Palestine.',
+        'note': 'Colored nearest-neighbor pixel-art city scenes. Capitals are hand-authored in the CAPITALS table; non-capital scenes are composed procedurally from region feature palettes. Entries are keyed for the Swift shell: capital carries the city display name, is_capital marks true national capitals.',
         'capitals': rows,
     }
     (OUT_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
@@ -1042,48 +1239,47 @@ def write_manifest(rows):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--force', action='store_true', help='overwrite existing PNG files')
-    parser.add_argument('--only', help='render one capital by exact capital name or slug')
+    parser.add_argument('--only', help='render one city by exact city name or slug')
     args = parser.parse_args()
 
     validate_capitals()
+    plan = build_corpus()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     rows = []
     rendered = 0
     skipped = 0
-    missing = []
     selected = slugify(args.only) if args.only else None
 
-    for country, capital, env, features in CAPITALS:
-        slug = slugify(capital)
-        filename = f'{slug}.png'
-        path = OUT_DIR / filename
+    for entry in plan:
+        rel = entry['path']
+        path = OUT_DIR / rel
         rows.append({
-            'country': country,
-            'capital': capital,
-            'file': filename,
-            'environment': env,
+            'country': entry['country'],
+            'capital': entry['city'],
+            'file': str(rel),
+            'environment': entry['env'],
+            'continent': entry['continent'],
+            'code': entry['code'],
+            'region': entry['region'],
+            'is_capital': entry['is_capital'],
         })
-        if selected and slug != selected:
-            if not path.exists():
-                missing.append(filename)
+        if selected and slugify(entry['city']) != selected:
             continue
         if path.exists() and not args.force:
             skipped += 1
             continue
-        canvas = render_capital(country, capital, env, features)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        canvas = render_capital(entry['country'], entry['city'], entry['env'], entry['features'])
         canvas.write_png(path)
         rendered += 1
 
     write_manifest(rows)
 
+    expected = len(rows) if not selected else 1
+    existing = sum(1 for row in rows if (OUT_DIR / row['file']).exists())
     if selected:
-        expected = 1
         existing = sum(1 for row in rows if slugify(row['capital']) == selected and (OUT_DIR / row['file']).exists())
-    else:
-        expected = len(rows)
-        existing = sum(1 for row in rows if (OUT_DIR / row['file']).exists())
-
     print(f'rendered={rendered} skipped={skipped} assets={existing}/{expected} out={OUT_DIR}')
     if not selected and existing != expected:
         missing = [row['file'] for row in rows if not (OUT_DIR / row['file']).exists()]

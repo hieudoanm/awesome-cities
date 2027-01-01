@@ -1,6 +1,9 @@
 # Awesome Cities [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![cities](https://img.shields.io/badge/cities-1024-2dd4bf) ![countries](https://img.shields.io/badge/countries-195-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-cities)](https://github.com/hieudoanm/awesome-cities/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-cities?style=flat)](https://github.com/hieudoanm/awesome-cities)
+![cities](https://img.shields.io/badge/cities-1024-2dd4bf)
+![countries](https://img.shields.io/badge/countries-195-7c6cf0)
+[![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-cities)](https://github.com/hieudoanm/awesome-cities/graphs/contributors)
+[![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-cities?style=flat)](https://github.com/hieudoanm/awesome-cities)
 
 ![Awesome Cities — pixel-art skylines and a machine-readable city corpus](assets/branding/svg/og.svg)
 
@@ -28,29 +31,30 @@ pixel-art skylines and a native macOS explorer app.
 ## Overview
 
 Awesome Cities combines three complementary artifacts. **The corpus** in
-`packages/data/` is structured CSV data: 195 countries with UN-style
-regions and 1024 cities keyed to them. **The art collection** in
-`packages/assets/arts/` holds pixel-art skylines generated deterministically
-in code — never drawn in an editor — at exactly 180×60 opaque pixels. **The
-app** in `packages/apps/` is a native macOS explorer: a Touch Bar strip of
-skylines, pickers, and a detail pane, fully offline.
+`packages/data/` is structured CSV data: 195 countries with UN-style regions and
+1024 cities keyed to them. **The art collection** in `packages/assets/arts/`
+holds a pixel-art skyline for every city in the corpus, generated
+deterministically in code — never drawn in an editor — at exactly 180×60 opaque
+pixels, grouped by continent, region, and country. **The app** in
+`packages/apps/` is a native macOS explorer: a Touch Bar strip of skylines,
+pickers, and a detail pane, fully offline.
 
 The corpus is reusable as a dataset, not only readable as a list: slugs are
-stable identifiers, every city joins to its country by ISO code, and the
-art collection keys off the same slugs.
+stable identifiers, every city joins to its country by ISO code, and the art
+collection keys off the same slugs.
 
 ## At a glance
 
-|                  |                    |                     |                          |
-| ---------------- | ------------------ | ------------------- | ------------------------ |
-| **1024** cities | **195** countries | **22** regions | **195** capital skylines |
+|                 |                   |                |                        |
+| --------------- | ----------------- | -------------- | ---------------------- |
+| **1024** cities | **195** countries | **22** regions | **1024** city skylines |
 
 ## Download the app
 
 The macOS explorer is distributed as a zipped `.app` on
-[GitHub Releases](https://github.com/hieudoanm/awesome-cities/releases) —
-early builds are unsigned, so right-click → Open on first launch. The landing
-site at [hieudoanm.github.io/awesome-cities](https://hieudoanm.github.io/awesome-cities/)
+[GitHub Releases](https://github.com/hieudoanm/awesome-cities/releases) — early
+builds are unsigned, so right-click → Open on first launch. The landing site at
+[hieudoanm.github.io/awesome-cities](https://hieudoanm.github.io/awesome-cities/)
 is the download page.
 
 ```sh
@@ -59,14 +63,14 @@ curl -fsSL https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/scr
 
 ## Explore regions
 
-| Continent | Regions | Cities |
-| --------- | ------: | -----: |
-| Africa | 5 | 129 |
-| Asia | 5 | 561 |
-| Europe | 4 | 135 |
-| North America | 3 | 113 |
-| Oceania | 4 | 22 |
-| South America | 1 | 64 |
+| Continent     | Regions | Cities |
+| ------------- | ------: | -----: |
+| Africa        |       5 |    129 |
+| Asia          |       5 |    561 |
+| Europe        |       4 |    135 |
+| North America |       3 |    113 |
+| Oceania       |       4 |     22 |
+| South America |       1 |     64 |
 
 ## City directory
 
@@ -79,13 +83,15 @@ The full directory below is generated from `packages/data/cities.csv` and
 ### Eastern Africa
 
 - [Addis Ababa](https://en.wikipedia.org/wiki/Addis_Ababa) — Ethiopia, capital.
-- [Antananarivo](https://en.wikipedia.org/wiki/Antananarivo) — Madagascar, capital.
+- [Antananarivo](https://en.wikipedia.org/wiki/Antananarivo) — Madagascar,
+  capital.
 - [Asmara](https://en.wikipedia.org/wiki/Asmara) — Eritrea, capital.
 - [Blantyre](https://en.wikipedia.org/wiki/Blantyre) — Malawi.
 - [Bujumbura](https://en.wikipedia.org/wiki/Bujumbura) — Burundi.
 - [Bulawayo](https://en.wikipedia.org/wiki/Bulawayo) — Zimbabwe.
 - [Dar es Salaam](https://en.wikipedia.org/wiki/Dar_es_Salaam) — Tanzania.
-- [Djibouti City](https://en.wikipedia.org/wiki/Djibouti_City) — Djibouti, capital.
+- [Djibouti City](https://en.wikipedia.org/wiki/Djibouti_City) — Djibouti,
+  capital.
 - [Dodoma](https://en.wikipedia.org/wiki/Dodoma) — Tanzania, capital.
 - [Gitega](https://en.wikipedia.org/wiki/Gitega) — Burundi, capital.
 - [Harare](https://en.wikipedia.org/wiki/Harare) — Zimbabwe, capital.
@@ -109,25 +115,34 @@ The full directory below is generated from `packages/data/cities.csv` and
 
 ### Middle Africa
 
-- [Bangui](https://en.wikipedia.org/wiki/Bangui) — Central African Republic, capital.
+- [Bangui](https://en.wikipedia.org/wiki/Bangui) — Central African Republic,
+  capital.
 - [Brazzaville](https://en.wikipedia.org/wiki/Brazzaville) — Congo, capital.
-- [Bukavu](https://en.wikipedia.org/wiki/Bukavu) — Democratic Republic of the Congo.
+- [Bukavu](https://en.wikipedia.org/wiki/Bukavu) — Democratic Republic of the
+  Congo.
 - [Douala](https://en.wikipedia.org/wiki/Douala) — Littoral, Cameroon.
-- [Kananga](https://en.wikipedia.org/wiki/Kananga) — Democratic Republic of the Congo.
+- [Kananga](https://en.wikipedia.org/wiki/Kananga) — Democratic Republic of the
+  Congo.
 - [Kikolo](https://en.wikipedia.org/wiki/Kikolo) — Angola.
-- [Kinshasa](https://en.wikipedia.org/wiki/Kinshasa) — Democratic Republic of the Congo, capital.
-- [Kisangani](https://en.wikipedia.org/wiki/Kisangani) — Democratic Republic of the Congo.
-- [Kolwezi](https://en.wikipedia.org/wiki/Kolwezi) — Democratic Republic of the Congo.
+- [Kinshasa](https://en.wikipedia.org/wiki/Kinshasa) — Democratic Republic of
+  the Congo, capital.
+- [Kisangani](https://en.wikipedia.org/wiki/Kisangani) — Democratic Republic of
+  the Congo.
+- [Kolwezi](https://en.wikipedia.org/wiki/Kolwezi) — Democratic Republic of the
+  Congo.
 - [Libreville](https://en.wikipedia.org/wiki/Libreville) — Gabon, capital.
 - [Luanda](https://en.wikipedia.org/wiki/Luanda) — Angola, capital.
-- [Lubumbashi](https://en.wikipedia.org/wiki/Lubumbashi) — Democratic Republic of the Congo.
+- [Lubumbashi](https://en.wikipedia.org/wiki/Lubumbashi) — Democratic Republic
+  of the Congo.
 - [Maianga](https://en.wikipedia.org/wiki/Maianga) — Angola.
 - [Malabo](https://en.wikipedia.org/wiki/Malabo) — Equatorial Guinea, capital.
-- [Mbuji-Mayi](https://en.wikipedia.org/wiki/Mbuji-Mayi) — Democratic Republic of the Congo.
+- [Mbuji-Mayi](https://en.wikipedia.org/wiki/Mbuji-Mayi) — Democratic Republic
+  of the Congo.
 - [Mulenvos](https://en.wikipedia.org/wiki/Mulenvos) — Angola.
 - [N'Djamena](https://en.wikipedia.org/wiki/N'Djamena) — Chad, capital.
 - [Pointe-Noire](https://en.wikipedia.org/wiki/Pointe-Noire) — Congo.
-- [São Tomé](https://en.wikipedia.org/wiki/São_Tomé) — Sao Tome and Principe, capital.
+- [São Tomé](https://en.wikipedia.org/wiki/São_Tomé) — Sao Tome and Principe,
+  capital.
 - [Viana](https://en.wikipedia.org/wiki/Viana) — Angola.
 - [Yaoundé](https://en.wikipedia.org/wiki/Yaoundé) — Cameroon, capital.
 
@@ -160,15 +175,18 @@ The full directory below is generated from `packages/data/cities.csv` and
 
 ### Southern Africa
 
-- [Cape Town](https://en.wikipedia.org/wiki/Cape_Town) — Western Cape, South Africa.
+- [Cape Town](https://en.wikipedia.org/wiki/Cape_Town) — Western Cape, South
+  Africa.
 - [Durban](https://en.wikipedia.org/wiki/Durban) — KwaZulu-Natal, South Africa.
 - [Evaton](https://en.wikipedia.org/wiki/Evaton) — South Africa.
 - [Gaborone](https://en.wikipedia.org/wiki/Gaborone) — Botswana, capital.
 - [Gqeberha](https://en.wikipedia.org/wiki/Gqeberha) — South Africa.
-- [Johannesburg](https://en.wikipedia.org/wiki/Johannesburg) — Gauteng, South Africa.
+- [Johannesburg](https://en.wikipedia.org/wiki/Johannesburg) — Gauteng, South
+  Africa.
 - [Maseru](https://en.wikipedia.org/wiki/Maseru) — Lesotho, capital.
 - [Mbabane](https://en.wikipedia.org/wiki/Mbabane) — Eswatini, capital.
-- [Pietermaritzburg](https://en.wikipedia.org/wiki/Pietermaritzburg) — South Africa.
+- [Pietermaritzburg](https://en.wikipedia.org/wiki/Pietermaritzburg) — South
+  Africa.
 - [Pretoria](https://en.wikipedia.org/wiki/Pretoria) — South Africa, capital.
 - [Soshanguve](https://en.wikipedia.org/wiki/Soshanguve) — South Africa.
 - [Soweto](https://en.wikipedia.org/wiki/Soweto) — South Africa.
@@ -208,7 +226,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Niamey](https://en.wikipedia.org/wiki/Niamey) — Niger, capital.
 - [Nouakchott](https://en.wikipedia.org/wiki/Nouakchott) — Mauritania, capital.
 - [Onitsha](https://en.wikipedia.org/wiki/Onitsha) — Nigeria.
-- [Ouagadougou](https://en.wikipedia.org/wiki/Ouagadougou) — Burkina Faso, capital.
+- [Ouagadougou](https://en.wikipedia.org/wiki/Ouagadougou) — Burkina Faso,
+  capital.
 - [Oyo](https://en.wikipedia.org/wiki/Oyo) — Nigeria.
 - [Pikine](https://en.wikipedia.org/wiki/Pikine) — Senegal.
 - [Port Harcourt](https://en.wikipedia.org/wiki/Port_Harcourt) — Nigeria.
@@ -217,8 +236,10 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Sokoto](https://en.wikipedia.org/wiki/Sokoto) — Nigeria.
 - [Touba](https://en.wikipedia.org/wiki/Touba) — Senegal.
 - [Warri](https://en.wikipedia.org/wiki/Warri) — Nigeria.
-- [Yamoussoukro](https://en.wikipedia.org/wiki/Yamoussoukro) — Côte d'Ivoire, capital.
+- [Yamoussoukro](https://en.wikipedia.org/wiki/Yamoussoukro) — Côte d'Ivoire,
+  capital.
 - [Zaria](https://en.wikipedia.org/wiki/Zaria) — Nigeria.
+
 ## Asia
 
 ### Central Asia
@@ -537,7 +558,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Antipolo](https://en.wikipedia.org/wiki/Antipolo) — Philippines.
 - [Balikpapan](https://en.wikipedia.org/wiki/Balikpapan) — Indonesia.
 - [Bandar Lampung](https://en.wikipedia.org/wiki/Bandar_Lampung) — Indonesia.
-- [Bandar Seri Begawan](https://en.wikipedia.org/wiki/Bandar_Seri_Begawan) — Brunei, capital.
+- [Bandar Seri Begawan](https://en.wikipedia.org/wiki/Bandar_Seri_Begawan) —
+  Brunei, capital.
 - [Bandung](https://en.wikipedia.org/wiki/Bandung) — Indonesia.
 - [Bangkok](https://en.wikipedia.org/wiki/Bangkok) — Thailand, capital.
 - [Batam](https://en.wikipedia.org/wiki/Batam) — Indonesia.
@@ -566,9 +588,11 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Jakarta](https://en.wikipedia.org/wiki/Jakarta) — Indonesia, capital.
 - [Jepara](https://en.wikipedia.org/wiki/Jepara) — Indonesia.
 - [Johor Bahru](https://en.wikipedia.org/wiki/Johor_Bahru) — Malaysia.
-- [Kampung Baru Subang](https://en.wikipedia.org/wiki/Kampung_Baru_Subang) — Malaysia.
+- [Kampung Baru Subang](https://en.wikipedia.org/wiki/Kampung_Baru_Subang) —
+  Malaysia.
 - [Khon Kaen](https://en.wikipedia.org/wiki/Khon_Kaen) — Thailand.
-- [Kuala Lumpur](https://en.wikipedia.org/wiki/Kuala_Lumpur) — Malaysia, capital.
+- [Kuala Lumpur](https://en.wikipedia.org/wiki/Kuala_Lumpur) — Malaysia,
+  capital.
 - [Luang Prabang](https://en.wikipedia.org/wiki/Luang_Prabang) — Laos.
 - [Makassar](https://en.wikipedia.org/wiki/Makassar) — Indonesia.
 - [Malang](https://en.wikipedia.org/wiki/Malang) — Indonesia.
@@ -576,7 +600,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Mandalay](https://en.wikipedia.org/wiki/Mandalay) — Myanmar.
 - [Manila](https://en.wikipedia.org/wiki/Manila) — Philippines, capital.
 - [Medan](https://en.wikipedia.org/wiki/Medan) — Indonesia.
-- [Nakhon Ratchasima](https://en.wikipedia.org/wiki/Nakhon_Ratchasima) — Thailand.
+- [Nakhon Ratchasima](https://en.wikipedia.org/wiki/Nakhon_Ratchasima) —
+  Thailand.
 - [Nay Pyi Taw](https://en.wikipedia.org/wiki/Nay_Pyi_Taw) — Myanmar.
 - [Naypyidaw](https://en.wikipedia.org/wiki/Naypyidaw) — Myanmar, capital.
 - [Padang](https://en.wikipedia.org/wiki/Padang) — Indonesia.
@@ -711,13 +736,15 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Shivaji Nagar](https://en.wikipedia.org/wiki/Shivaji_Nagar) — India.
 - [Sholapur](https://en.wikipedia.org/wiki/Sholapur) — India.
 - [Sialkot](https://en.wikipedia.org/wiki/Sialkot) — Pakistan.
-- [Sri Jayawardenepura Kotte](https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte) — Sri Lanka, capital.
+- [Sri Jayawardenepura Kotte](https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte)
+  — Sri Lanka, capital.
 - [Srinagar](https://en.wikipedia.org/wiki/Srinagar) — India.
 - [Surat](https://en.wikipedia.org/wiki/Surat) — Gujarat, India.
 - [Tabriz](https://en.wikipedia.org/wiki/Tabriz) — Iran.
 - [Tehran](https://en.wikipedia.org/wiki/Tehran) — Iran, capital.
 - [Thimphu](https://en.wikipedia.org/wiki/Thimphu) — Bhutan, capital.
-- [Thiruvananthapuram](https://en.wikipedia.org/wiki/Thiruvananthapuram) — India.
+- [Thiruvananthapuram](https://en.wikipedia.org/wiki/Thiruvananthapuram) —
+  India.
 - [Thāne](https://en.wikipedia.org/wiki/Thāne) — India.
 - [Tiruchirappalli](https://en.wikipedia.org/wiki/Tiruchirappalli) — India.
 - [Tirunelveli](https://en.wikipedia.org/wiki/Tirunelveli) — India.
@@ -726,17 +753,21 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Varanasi](https://en.wikipedia.org/wiki/Varanasi) — Uttar Pradesh, India.
 - [Vijayawada](https://en.wikipedia.org/wiki/Vijayawada) — India.
 - [Virār](https://en.wikipedia.org/wiki/Virār) — India.
-- [Visakhapatnam](https://en.wikipedia.org/wiki/Visakhapatnam) — Andhra Pradesh, India.
+- [Visakhapatnam](https://en.wikipedia.org/wiki/Visakhapatnam) — Andhra Pradesh,
+  India.
 - [Warangal](https://en.wikipedia.org/wiki/Warangal) — India.
 
 ### Western Asia
 
-- [Abu Dhabi](https://en.wikipedia.org/wiki/Abu_Dhabi) — United Arab Emirates, capital.
+- [Abu Dhabi](https://en.wikipedia.org/wiki/Abu_Dhabi) — United Arab Emirates,
+  capital.
 - [Abū Ghurayb](https://en.wikipedia.org/wiki/Abū_Ghurayb) — Iraq.
 - [Adana](https://en.wikipedia.org/wiki/Adana) — Turkey.
 - [Aden](https://en.wikipedia.org/wiki/Aden) — Yemen.
-- [Al Ain City](https://en.wikipedia.org/wiki/Al_Ain_City) — United Arab Emirates.
-- [Al Mawşil al Jadīdah](https://en.wikipedia.org/wiki/Al_Mawşil_al_Jadīdah) — Iraq.
+- [Al Ain City](https://en.wikipedia.org/wiki/Al_Ain_City) — United Arab
+  Emirates.
+- [Al Mawşil al Jadīdah](https://en.wikipedia.org/wiki/Al_Mawşil_al_Jadīdah) —
+  Iraq.
 - [Al Ḩudaydah](https://en.wikipedia.org/wiki/Al_Ḩudaydah) — Yemen.
 - [Aleppo](https://en.wikipedia.org/wiki/Aleppo) — Syria.
 - [Amman](https://en.wikipedia.org/wiki/Amman) — Jordan, capital.
@@ -796,6 +827,7 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Yerevan](https://en.wikipedia.org/wiki/Yerevan) — Armenia, capital.
 - [Zarqa](https://en.wikipedia.org/wiki/Zarqa) — Jordan.
 - [Çankaya](https://en.wikipedia.org/wiki/Çankaya) — Turkey.
+
 ## Europe
 
 ### Eastern Europe
@@ -847,28 +879,37 @@ The full directory below is generated from `packages/data/cities.csv` and
 ### Northern Europe
 
 - [Aarhus](https://en.wikipedia.org/wiki/Aarhus) — Denmark.
-- [Belfast](https://en.wikipedia.org/wiki/Belfast) — Northern Ireland, United Kingdom.
+- [Belfast](https://en.wikipedia.org/wiki/Belfast) — Northern Ireland, United
+  Kingdom.
 - [Bergen](https://en.wikipedia.org/wiki/Bergen) — Norway.
-- [Birmingham](https://en.wikipedia.org/wiki/Birmingham) — England, United Kingdom.
+- [Birmingham](https://en.wikipedia.org/wiki/Birmingham) — England, United
+  Kingdom.
 - [Bristol](https://en.wikipedia.org/wiki/Bristol) — England, United Kingdom.
 - [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) — Denmark, capital.
 - [Cork](https://en.wikipedia.org/wiki/Cork) — Ireland.
 - [Dublin](https://en.wikipedia.org/wiki/Dublin) — Ireland, capital.
-- [Edinburgh](https://en.wikipedia.org/wiki/Edinburgh) — Scotland, United Kingdom.
+- [Edinburgh](https://en.wikipedia.org/wiki/Edinburgh) — Scotland, United
+  Kingdom.
 - [Glasgow](https://en.wikipedia.org/wiki/Glasgow) — Scotland, United Kingdom.
 - [Gothenburg](https://en.wikipedia.org/wiki/Gothenburg) — Sweden.
 - [Helsinki](https://en.wikipedia.org/wiki/Helsinki) — Finland, capital.
 - [Leeds](https://en.wikipedia.org/wiki/Leeds) — England, United Kingdom.
-- [Liverpool](https://en.wikipedia.org/wiki/Liverpool) — England, United Kingdom.
+- [Liverpool](https://en.wikipedia.org/wiki/Liverpool) — England, United
+  Kingdom.
 - [London](https://en.wikipedia.org/wiki/London) — United Kingdom, capital.
-- [Manchester](https://en.wikipedia.org/wiki/Manchester) — England, United Kingdom.
-- [Newcastle upon Tyne](https://en.wikipedia.org/wiki/Newcastle_upon_Tyne) — England, United Kingdom.
-- [Nottingham](https://en.wikipedia.org/wiki/Nottingham) — England, United Kingdom.
+- [Manchester](https://en.wikipedia.org/wiki/Manchester) — England, United
+  Kingdom.
+- [Newcastle upon Tyne](https://en.wikipedia.org/wiki/Newcastle_upon_Tyne) —
+  England, United Kingdom.
+- [Nottingham](https://en.wikipedia.org/wiki/Nottingham) — England, United
+  Kingdom.
 - [Oslo](https://en.wikipedia.org/wiki/Oslo) — Norway, capital.
 - [Reykjavik](https://en.wikipedia.org/wiki/Reykjavik) — Iceland, capital.
 - [Riga](https://en.wikipedia.org/wiki/Riga) — Latvia, capital.
-- [Sheffield](https://en.wikipedia.org/wiki/Sheffield) — England, United Kingdom.
-- [Southampton](https://en.wikipedia.org/wiki/Southampton) — England, United Kingdom.
+- [Sheffield](https://en.wikipedia.org/wiki/Sheffield) — England, United
+  Kingdom.
+- [Southampton](https://en.wikipedia.org/wiki/Southampton) — England, United
+  Kingdom.
 - [Stockholm](https://en.wikipedia.org/wiki/Stockholm) — Sweden, capital.
 - [Tallinn](https://en.wikipedia.org/wiki/Tallinn) — Estonia, capital.
 - [Tampere](https://en.wikipedia.org/wiki/Tampere) — Finland.
@@ -876,7 +917,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 
 ### Southern Europe
 
-- [Andorra la Vella](https://en.wikipedia.org/wiki/Andorra_la_Vella) — Andorra, capital.
+- [Andorra la Vella](https://en.wikipedia.org/wiki/Andorra_la_Vella) — Andorra,
+  capital.
 - [Athens](https://en.wikipedia.org/wiki/Athens) — Greece, capital.
 - [Barcelona](https://en.wikipedia.org/wiki/Barcelona) — Catalonia, Spain.
 - [Belgrade](https://en.wikipedia.org/wiki/Belgrade) — Serbia, capital.
@@ -894,16 +936,19 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Porto](https://en.wikipedia.org/wiki/Porto) — Portugal.
 - [Rome](https://en.wikipedia.org/wiki/Rome) — Italy, capital.
 - [San Marino](https://en.wikipedia.org/wiki/San_Marino) — San Marino, capital.
-- [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo) — Bosnia and Herzegovina, capital.
+- [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo) — Bosnia and Herzegovina,
+  capital.
 - [Seville](https://en.wikipedia.org/wiki/Seville) — Andalusia, Spain.
 - [Skopje](https://en.wikipedia.org/wiki/Skopje) — North Macedonia, capital.
 - [Split](https://en.wikipedia.org/wiki/Split) — Croatia.
 - [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki) — Greece.
 - [Tirana](https://en.wikipedia.org/wiki/Tirana) — Albania, capital.
 - [Turin](https://en.wikipedia.org/wiki/Turin) — Piedmont, Italy.
-- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Valencian Community, Spain.
+- [Valencia](https://en.wikipedia.org/wiki/Valencia) — Valencian Community,
+  Spain.
 - [Valletta](https://en.wikipedia.org/wiki/Valletta) — Malta, capital.
-- [Vatican City](https://en.wikipedia.org/wiki/Vatican_City) — Vatican City, capital.
+- [Vatican City](https://en.wikipedia.org/wiki/Vatican_City) — Vatican City,
+  capital.
 - [Venice](https://en.wikipedia.org/wiki/Venice) — Veneto, Italy.
 - [Zagreb](https://en.wikipedia.org/wiki/Zagreb) — Croatia, capital.
 
@@ -944,27 +989,38 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Vaduz](https://en.wikipedia.org/wiki/Vaduz) — Liechtenstein, capital.
 - [Vienna](https://en.wikipedia.org/wiki/Vienna) — Austria, capital.
 - [Zurich](https://en.wikipedia.org/wiki/Zurich) — Switzerland.
+
 ## North America
 
 ### Caribbean
 
-- [Basseterre](https://en.wikipedia.org/wiki/Basseterre) — Saint Kitts and Nevis, capital.
+- [Basseterre](https://en.wikipedia.org/wiki/Basseterre) — Saint Kitts and
+  Nevis, capital.
 - [Bridgetown](https://en.wikipedia.org/wiki/Bridgetown) — Barbados, capital.
 - [Castries](https://en.wikipedia.org/wiki/Castries) — Saint Lucia, capital.
 - [Havana](https://en.wikipedia.org/wiki/Havana) — Cuba, capital.
 - [Kingston](https://en.wikipedia.org/wiki/Kingston) — Jamaica, capital.
-- [Kingstown](https://en.wikipedia.org/wiki/Kingstown) — Saint Vincent and the Grenadines, capital.
+- [Kingstown](https://en.wikipedia.org/wiki/Kingstown) — Saint Vincent and the
+  Grenadines, capital.
 - [Nassau](https://en.wikipedia.org/wiki/Nassau) — Bahamas, capital.
-- [Port of Spain](https://en.wikipedia.org/wiki/Port_of_Spain) — Trinidad and Tobago, capital.
-- [Port-au-Prince](https://en.wikipedia.org/wiki/Port-au-Prince) — Haiti, capital.
+- [Port of Spain](https://en.wikipedia.org/wiki/Port_of_Spain) — Trinidad and
+  Tobago, capital.
+- [Port-au-Prince](https://en.wikipedia.org/wiki/Port-au-Prince) — Haiti,
+  capital.
 - [Roseau](https://en.wikipedia.org/wiki/Roseau) — Dominica, capital.
-- [Saint George's](https://en.wikipedia.org/wiki/Saint_George's) — Grenada, capital.
-- [Saint John's](https://en.wikipedia.org/wiki/Saint_John's) — Antigua and Barbuda, capital.
+- [Saint George's](https://en.wikipedia.org/wiki/Saint_George's) — Grenada,
+  capital.
+- [Saint John's](https://en.wikipedia.org/wiki/Saint_John's) — Antigua and
+  Barbuda, capital.
 - [Santiago de Cuba](https://en.wikipedia.org/wiki/Santiago_de_Cuba) — Cuba.
-- [Santiago de los Caballeros](https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros) — Dominican Republic.
-- [Santo Domingo](https://en.wikipedia.org/wiki/Santo_Domingo) — Dominican Republic, capital.
-- [Santo Domingo Este](https://en.wikipedia.org/wiki/Santo_Domingo_Este) — Dominican Republic.
-- [Santo Domingo Oeste](https://en.wikipedia.org/wiki/Santo_Domingo_Oeste) — Dominican Republic.
+- [Santiago de los Caballeros](https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros)
+  — Dominican Republic.
+- [Santo Domingo](https://en.wikipedia.org/wiki/Santo_Domingo) — Dominican
+  Republic, capital.
+- [Santo Domingo Este](https://en.wikipedia.org/wiki/Santo_Domingo_Este) —
+  Dominican Republic.
+- [Santo Domingo Oeste](https://en.wikipedia.org/wiki/Santo_Domingo_Oeste) —
+  Dominican Republic.
 
 ### Central America
 
@@ -973,31 +1029,39 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Cancún](https://en.wikipedia.org/wiki/Cancún) — Quintana Roo, Mexico.
 - [Chihuahua](https://en.wikipedia.org/wiki/Chihuahua) — Mexico.
 - [Ciudad Juárez](https://en.wikipedia.org/wiki/Ciudad_Juárez) — Mexico.
-- [Ciudad Nezahualcoyotl](https://en.wikipedia.org/wiki/Ciudad_Nezahualcoyotl) — Mexico.
+- [Ciudad Nezahualcoyotl](https://en.wikipedia.org/wiki/Ciudad_Nezahualcoyotl) —
+  Mexico.
 - [Culiacán](https://en.wikipedia.org/wiki/Culiacán) — Mexico.
-- [Ecatepec de Morelos](https://en.wikipedia.org/wiki/Ecatepec_de_Morelos) — Mexico.
+- [Ecatepec de Morelos](https://en.wikipedia.org/wiki/Ecatepec_de_Morelos) —
+  Mexico.
 - [Guadalajara](https://en.wikipedia.org/wiki/Guadalajara) — Jalisco, Mexico.
-- [Guatemala City](https://en.wikipedia.org/wiki/Guatemala_City) — Guatemala, capital.
-- [Gustavo Adolfo Madero](https://en.wikipedia.org/wiki/Gustavo_Adolfo_Madero) — Mexico.
+- [Guatemala City](https://en.wikipedia.org/wiki/Guatemala_City) — Guatemala,
+  capital.
+- [Gustavo Adolfo Madero](https://en.wikipedia.org/wiki/Gustavo_Adolfo_Madero) —
+  Mexico.
 - [Hermosillo](https://en.wikipedia.org/wiki/Hermosillo) — Mexico.
 - [Iztapalapa](https://en.wikipedia.org/wiki/Iztapalapa) — Mexico.
 - [León](https://en.wikipedia.org/wiki/León) — Guanajuato, Mexico.
-- [León de los Aldama](https://en.wikipedia.org/wiki/León_de_los_Aldama) — Mexico.
+- [León de los Aldama](https://en.wikipedia.org/wiki/León_de_los_Aldama) —
+  Mexico.
 - [Managua](https://en.wikipedia.org/wiki/Managua) — Nicaragua, capital.
 - [Mexicali](https://en.wikipedia.org/wiki/Mexicali) — Mexico.
 - [Mexico City](https://en.wikipedia.org/wiki/Mexico_City) — Mexico, capital.
 - [Monterrey](https://en.wikipedia.org/wiki/Monterrey) — Nuevo León, Mexico.
 - [Morelia](https://en.wikipedia.org/wiki/Morelia) — Mexico.
 - [Mérida](https://en.wikipedia.org/wiki/Mérida) — Mexico.
-- [Naucalpan de Juárez](https://en.wikipedia.org/wiki/Naucalpan_de_Juárez) — Mexico.
+- [Naucalpan de Juárez](https://en.wikipedia.org/wiki/Naucalpan_de_Juárez) —
+  Mexico.
 - [Panama City](https://en.wikipedia.org/wiki/Panama_City) — Panama, capital.
 - [Puebla](https://en.wikipedia.org/wiki/Puebla) — Puebla, Mexico.
 - [Saltillo](https://en.wikipedia.org/wiki/Saltillo) — Mexico.
 - [San José](https://en.wikipedia.org/wiki/San_José) — Costa Rica, capital.
 - [San Luis Potosí](https://en.wikipedia.org/wiki/San_Luis_Potosí) — Mexico.
 - [San Pedro Sula](https://en.wikipedia.org/wiki/San_Pedro_Sula) — Honduras.
-- [San Salvador](https://en.wikipedia.org/wiki/San_Salvador) — El Salvador, capital.
-- [Santiago de Querétaro](https://en.wikipedia.org/wiki/Santiago_de_Querétaro) — Mexico.
+- [San Salvador](https://en.wikipedia.org/wiki/San_Salvador) — El Salvador,
+  capital.
+- [Santiago de Querétaro](https://en.wikipedia.org/wiki/Santiago_de_Querétaro) —
+  Mexico.
 - [Tegucigalpa](https://en.wikipedia.org/wiki/Tegucigalpa) — Honduras, capital.
 - [Tijuana](https://en.wikipedia.org/wiki/Tijuana) — Baja California, Mexico.
 - [Torreón](https://en.wikipedia.org/wiki/Torreón) — Mexico.
@@ -1009,12 +1073,14 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Anchorage](https://en.wikipedia.org/wiki/Anchorage) — Alaska, United States.
 - [Atlanta](https://en.wikipedia.org/wiki/Atlanta) — Georgia, United States.
 - [Austin](https://en.wikipedia.org/wiki/Austin) — Texas, United States.
-- [Baltimore](https://en.wikipedia.org/wiki/Baltimore) — Maryland, United States.
+- [Baltimore](https://en.wikipedia.org/wiki/Baltimore) — Maryland, United
+  States.
 - [Boston](https://en.wikipedia.org/wiki/Boston) — Massachusetts, United States.
 - [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn) — New York, United States.
 - [Buffalo](https://en.wikipedia.org/wiki/Buffalo) — New York, United States.
 - [Calgary](https://en.wikipedia.org/wiki/Calgary) — Alberta, Canada.
-- [Charlotte](https://en.wikipedia.org/wiki/Charlotte) — North Carolina, United States.
+- [Charlotte](https://en.wikipedia.org/wiki/Charlotte) — North Carolina, United
+  States.
 - [Chicago](https://en.wikipedia.org/wiki/Chicago) — Illinois, United States.
 - [Cincinnati](https://en.wikipedia.org/wiki/Cincinnati) — Ohio, United States.
 - [Cleveland](https://en.wikipedia.org/wiki/Cleveland) — Ohio, United States.
@@ -1026,57 +1092,84 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Fort Worth](https://en.wikipedia.org/wiki/Fort_Worth) — Texas, United States.
 - [Honolulu](https://en.wikipedia.org/wiki/Honolulu) — Hawaii, United States.
 - [Houston](https://en.wikipedia.org/wiki/Houston) — Texas, United States.
-- [Indianapolis](https://en.wikipedia.org/wiki/Indianapolis) — Indiana, United States.
-- [Jacksonville](https://en.wikipedia.org/wiki/Jacksonville) — Florida, United States.
-- [Kansas City](https://en.wikipedia.org/wiki/Kansas_City) — Missouri, United States.
+- [Indianapolis](https://en.wikipedia.org/wiki/Indianapolis) — Indiana, United
+  States.
+- [Jacksonville](https://en.wikipedia.org/wiki/Jacksonville) — Florida, United
+  States.
+- [Kansas City](https://en.wikipedia.org/wiki/Kansas_City) — Missouri, United
+  States.
 - [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) — Nevada, United States.
-- [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) — California, United States.
-- [Louisville](https://en.wikipedia.org/wiki/Louisville) — Kentucky, United States.
-- [Manhattan](https://en.wikipedia.org/wiki/Manhattan) — New York, United States.
+- [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) — California, United
+  States.
+- [Louisville](https://en.wikipedia.org/wiki/Louisville) — Kentucky, United
+  States.
+- [Manhattan](https://en.wikipedia.org/wiki/Manhattan) — New York, United
+  States.
 - [Memphis](https://en.wikipedia.org/wiki/Memphis) — Tennessee, United States.
 - [Miami](https://en.wikipedia.org/wiki/Miami) — Florida, United States.
-- [Milwaukee](https://en.wikipedia.org/wiki/Milwaukee) — Wisconsin, United States.
-- [Minneapolis](https://en.wikipedia.org/wiki/Minneapolis) — Minnesota, United States.
+- [Milwaukee](https://en.wikipedia.org/wiki/Milwaukee) — Wisconsin, United
+  States.
+- [Minneapolis](https://en.wikipedia.org/wiki/Minneapolis) — Minnesota, United
+  States.
 - [Mississauga](https://en.wikipedia.org/wiki/Mississauga) — Canada.
 - [Montreal](https://en.wikipedia.org/wiki/Montreal) — Quebec, Canada.
-- [Nashville](https://en.wikipedia.org/wiki/Nashville) — Tennessee, United States.
-- [New Orleans](https://en.wikipedia.org/wiki/New_Orleans) — Louisiana, United States.
-- [New York City](https://en.wikipedia.org/wiki/New_York_City) — New York, United States.
+- [Nashville](https://en.wikipedia.org/wiki/Nashville) — Tennessee, United
+  States.
+- [New Orleans](https://en.wikipedia.org/wiki/New_Orleans) — Louisiana, United
+  States.
+- [New York City](https://en.wikipedia.org/wiki/New_York_City) — New York,
+  United States.
 - [Orlando](https://en.wikipedia.org/wiki/Orlando) — Florida, United States.
 - [Ottawa](https://en.wikipedia.org/wiki/Ottawa) — Canada, capital.
-- [Philadelphia](https://en.wikipedia.org/wiki/Philadelphia) — Pennsylvania, United States.
+- [Philadelphia](https://en.wikipedia.org/wiki/Philadelphia) — Pennsylvania,
+  United States.
 - [Phoenix](https://en.wikipedia.org/wiki/Phoenix) — Arizona, United States.
-- [Pittsburgh](https://en.wikipedia.org/wiki/Pittsburgh) — Pennsylvania, United States.
+- [Pittsburgh](https://en.wikipedia.org/wiki/Pittsburgh) — Pennsylvania, United
+  States.
 - [Portland](https://en.wikipedia.org/wiki/Portland) — Oregon, United States.
 - [Quebec City](https://en.wikipedia.org/wiki/Quebec_City) — Quebec, Canada.
 - [Queens](https://en.wikipedia.org/wiki/Queens) — New York, United States.
-- [Raleigh](https://en.wikipedia.org/wiki/Raleigh) — North Carolina, United States.
-- [Sacramento](https://en.wikipedia.org/wiki/Sacramento) — California, United States.
-- [Salt Lake City](https://en.wikipedia.org/wiki/Salt_Lake_City) — Utah, United States.
-- [San Antonio](https://en.wikipedia.org/wiki/San_Antonio) — Texas, United States.
-- [San Diego](https://en.wikipedia.org/wiki/San_Diego) — California, United States.
-- [San Francisco](https://en.wikipedia.org/wiki/San_Francisco) — California, United States.
-- [San Jose](https://en.wikipedia.org/wiki/San_Jose) — California, United States.
+- [Raleigh](https://en.wikipedia.org/wiki/Raleigh) — North Carolina, United
+  States.
+- [Sacramento](https://en.wikipedia.org/wiki/Sacramento) — California, United
+  States.
+- [Salt Lake City](https://en.wikipedia.org/wiki/Salt_Lake_City) — Utah, United
+  States.
+- [San Antonio](https://en.wikipedia.org/wiki/San_Antonio) — Texas, United
+  States.
+- [San Diego](https://en.wikipedia.org/wiki/San_Diego) — California, United
+  States.
+- [San Francisco](https://en.wikipedia.org/wiki/San_Francisco) — California,
+  United States.
+- [San Jose](https://en.wikipedia.org/wiki/San_Jose) — California, United
+  States.
 - [Seattle](https://en.wikipedia.org/wiki/Seattle) — Washington, United States.
-- [St. Louis](https://en.wikipedia.org/wiki/St._Louis) — Missouri, United States.
+- [St. Louis](https://en.wikipedia.org/wiki/St._Louis) — Missouri, United
+  States.
 - [Tampa](https://en.wikipedia.org/wiki/Tampa) — Florida, United States.
-- [The Bronx](https://en.wikipedia.org/wiki/The_Bronx) — New York, United States.
+- [The Bronx](https://en.wikipedia.org/wiki/The_Bronx) — New York, United
+  States.
 - [Toronto](https://en.wikipedia.org/wiki/Toronto) — Ontario, Canada.
 - [Tucson](https://en.wikipedia.org/wiki/Tucson) — Arizona, United States.
-- [Vancouver](https://en.wikipedia.org/wiki/Vancouver) — British Columbia, Canada.
+- [Vancouver](https://en.wikipedia.org/wiki/Vancouver) — British Columbia,
+  Canada.
 - [Washington](https://en.wikipedia.org/wiki/Washington) — United States.
-- [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.) — United States, capital.
+- [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.) — United
+  States, capital.
 - [Winnipeg](https://en.wikipedia.org/wiki/Winnipeg) — Manitoba, Canada.
+
 ## Oceania
 
 ### Australia and New Zealand
 
-- [Adelaide](https://en.wikipedia.org/wiki/Adelaide) — South Australia, Australia.
+- [Adelaide](https://en.wikipedia.org/wiki/Adelaide) — South Australia,
+  Australia.
 - [Auckland](https://en.wikipedia.org/wiki/Auckland) — New Zealand.
 - [Brisbane](https://en.wikipedia.org/wiki/Brisbane) — Queensland, Australia.
 - [Canberra](https://en.wikipedia.org/wiki/Canberra) — Australia, capital.
 - [Christchurch](https://en.wikipedia.org/wiki/Christchurch) — New Zealand.
-- [Gold Coast](https://en.wikipedia.org/wiki/Gold_Coast) — Queensland, Australia.
+- [Gold Coast](https://en.wikipedia.org/wiki/Gold_Coast) — Queensland,
+  Australia.
 - [Melbourne](https://en.wikipedia.org/wiki/Melbourne) — Victoria, Australia.
 - [Perth](https://en.wikipedia.org/wiki/Perth) — Western Australia, Australia.
 - [Sydney](https://en.wikipedia.org/wiki/Sydney) — New South Wales, Australia.
@@ -1085,7 +1178,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 ### Melanesia
 
 - [Honiara](https://en.wikipedia.org/wiki/Honiara) — Solomon Islands, capital.
-- [Port Moresby](https://en.wikipedia.org/wiki/Port_Moresby) — Papua New Guinea, capital.
+- [Port Moresby](https://en.wikipedia.org/wiki/Port_Moresby) — Papua New Guinea,
+  capital.
 - [Port Vila](https://en.wikipedia.org/wiki/Port_Vila) — Vanuatu, capital.
 - [Suva](https://en.wikipedia.org/wiki/Suva) — Fiji, capital.
 
@@ -1094,7 +1188,8 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Majuro](https://en.wikipedia.org/wiki/Majuro) — Marshall Islands, capital.
 - [Ngerulmud](https://en.wikipedia.org/wiki/Ngerulmud) — Palau, capital.
 - [Palikir](https://en.wikipedia.org/wiki/Palikir) — Micronesia, capital.
-- [South Tarawa](https://en.wikipedia.org/wiki/South_Tarawa) — Kiribati, capital.
+- [South Tarawa](https://en.wikipedia.org/wiki/South_Tarawa) — Kiribati,
+  capital.
 - [Yaren](https://en.wikipedia.org/wiki/Yaren) — Nauru, capital.
 
 ### Polynesia
@@ -1102,6 +1197,7 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Apia](https://en.wikipedia.org/wiki/Apia) — Samoa, capital.
 - [Funafuti](https://en.wikipedia.org/wiki/Funafuti) — Tuvalu, capital.
 - [Nukuʻalofa](https://en.wikipedia.org/wiki/Nukuʻalofa) — Tonga, capital.
+
 ## South America
 
 ### South America
@@ -1109,12 +1205,15 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Arequipa](https://en.wikipedia.org/wiki/Arequipa) — Arequipa, Peru.
 - [Asunción](https://en.wikipedia.org/wiki/Asunción) — Paraguay, capital.
 - [Barquisimeto](https://en.wikipedia.org/wiki/Barquisimeto) — Venezuela.
-- [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla) — Atlántico, Colombia.
-- [Belo Horizonte](https://en.wikipedia.org/wiki/Belo_Horizonte) — Minas Gerais, Brazil.
+- [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla) — Atlántico,
+  Colombia.
+- [Belo Horizonte](https://en.wikipedia.org/wiki/Belo_Horizonte) — Minas Gerais,
+  Brazil.
 - [Belém](https://en.wikipedia.org/wiki/Belém) — Brazil.
 - [Bogotá](https://en.wikipedia.org/wiki/Bogotá) — Colombia, capital.
 - [Brasília](https://en.wikipedia.org/wiki/Brasília) — Brazil, capital.
-- [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires) — Argentina, capital.
+- [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires) — Argentina,
+  capital.
 - [Cali](https://en.wikipedia.org/wiki/Cali) — Valle del Cauca, Colombia.
 - [Callao](https://en.wikipedia.org/wiki/Callao) — Peru.
 - [Campinas](https://en.wikipedia.org/wiki/Campinas) — Brazil.
@@ -1150,43 +1249,55 @@ The full directory below is generated from `packages/data/cities.csv` and
 - [Nova Iguaçu](https://en.wikipedia.org/wiki/Nova_Iguaçu) — Brazil.
 - [Osasco](https://en.wikipedia.org/wiki/Osasco) — Brazil.
 - [Paramaribo](https://en.wikipedia.org/wiki/Paramaribo) — Suriname, capital.
-- [Porto Alegre](https://en.wikipedia.org/wiki/Porto_Alegre) — Rio Grande do Sul, Brazil.
+- [Porto Alegre](https://en.wikipedia.org/wiki/Porto_Alegre) — Rio Grande do
+  Sul, Brazil.
 - [Quito](https://en.wikipedia.org/wiki/Quito) — Ecuador, capital.
 - [Recife](https://en.wikipedia.org/wiki/Recife) — Pernambuco, Brazil.
 - [Ribeirão Preto](https://en.wikipedia.org/wiki/Ribeirão_Preto) — Brazil.
-- [Rio de Janeiro](https://en.wikipedia.org/wiki/Rio_de_Janeiro) — Rio de Janeiro, Brazil.
+- [Rio de Janeiro](https://en.wikipedia.org/wiki/Rio_de_Janeiro) — Rio de
+  Janeiro, Brazil.
 - [Rosario](https://en.wikipedia.org/wiki/Rosario) — Santa Fe, Argentina.
 - [Salvador](https://en.wikipedia.org/wiki/Salvador) — Bahia, Brazil.
-- [Santa Cruz de la Sierra](https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra) — Santa Cruz, Bolivia.
+- [Santa Cruz de la Sierra](https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra)
+  — Santa Cruz, Bolivia.
 - [Santiago](https://en.wikipedia.org/wiki/Santiago) — Chile, capital.
 - [Sorocaba](https://en.wikipedia.org/wiki/Sorocaba) — Brazil.
 - [Sucre](https://en.wikipedia.org/wiki/Sucre) — Bolivia, capital.
-- [São Bernardo do Campo](https://en.wikipedia.org/wiki/São_Bernardo_do_Campo) — Brazil.
-- [São José dos Campos](https://en.wikipedia.org/wiki/São_José_dos_Campos) — Brazil.
+- [São Bernardo do Campo](https://en.wikipedia.org/wiki/São_Bernardo_do_Campo) —
+  Brazil.
+- [São José dos Campos](https://en.wikipedia.org/wiki/São_José_dos_Campos) —
+  Brazil.
 - [São Luís](https://en.wikipedia.org/wiki/São_Luís) — Brazil.
 - [São Paulo](https://en.wikipedia.org/wiki/São_Paulo) — São Paulo, Brazil.
 - [Teresina](https://en.wikipedia.org/wiki/Teresina) — Brazil.
 - [Trujillo](https://en.wikipedia.org/wiki/Trujillo) — La Libertad, Peru.
 - [Uberlândia](https://en.wikipedia.org/wiki/Uberlândia) — Brazil.
 - [Valencia](https://en.wikipedia.org/wiki/Valencia) — Carabobo, Venezuela.
-- [Viña del Mar](https://en.wikipedia.org/wiki/Viña_del_Mar) — Valparaíso, Chile.
+- [Viña del Mar](https://en.wikipedia.org/wiki/Viña_del_Mar) — Valparaíso,
+  Chile.
 
 ## Inclusion criteria
 
 A city belongs in the corpus when it:
 
-- Is a national capital of one of the 195 countries (193 UN member states
-  plus the Holy See and Palestine), or
+- Is a national capital of one of the 195 countries (193 UN member states plus
+  the Holy See and Palestine), or
 - Is a globally significant non-capital — typically a metropolitan area of
   roughly 700,000 people or more, or a city of outsized economic or cultural
   weight (Hong Kong, Geneva, Zurich, …), and
-- Has a unique lowercase-hyphen slug and a valid ISO country code joining it
-  to `countries.csv`.
+- Has a unique lowercase-hyphen slug and a valid ISO country code joining it to
+  `countries.csv`.
 
 ## Data & attribution
 
 - `packages/data/countries.csv` — country, capital, continent, region
 - `packages/data/cities.csv` — the city corpus; slugs are stable identifiers
+- `packages/data/provinces_states.csv` — first-level administrative divisions;
+  incorporates data from the
+  [Countries States Cities Database](https://github.com/dr5hn/countries-states-cities-database),
+  used under the
+  [ODC Open Database License (ODbL-1.0)](https://github.com/dr5hn/countries-states-cities-database/blob/master/LICENSE)
+  at upstream commit `67ca9cb2f4fbf6d78f632bc3f2a11e3847d3133c`
 - City population ranking beyond the curated capitals and majors uses the
   [GeoNames](https://www.geonames.org/) geographical database, licensed
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -1195,6 +1306,6 @@ A city belongs in the corpus when it:
 
 ## About
 
-Awesome Cities is maintained by [@hieudoanm](https://github.com/hieudoanm).
-The README is a generated artifact — edit the CSVs or
+Awesome Cities is maintained by [@hieudoanm](https://github.com/hieudoanm). The
+README is a generated artifact — edit the CSVs or
 `packages/data/export_readme.py` and regenerate. MIT licensed.
