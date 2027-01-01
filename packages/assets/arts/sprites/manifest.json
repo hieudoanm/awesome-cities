@@ -11489,28 +11489,28 @@
           "berlin": {
             "berlin-television-tower": {
               "file": "landmarks/europe/western-europe/germany/berlin/berlin-television-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 48
             },
             "berliner-dom": {
               "file": "landmarks/europe/western-europe/germany/berlin/berliner-dom.png",
-              "width": 25,
-              "height": 34
+              "width": 21,
+              "height": 25
             },
             "brandenburg-gate": {
               "file": "landmarks/europe/western-europe/germany/berlin/brandenburg-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 29,
+              "height": 17
             },
             "kaiser-wilhelm-memorial-church": {
               "file": "landmarks/europe/western-europe/germany/berlin/kaiser-wilhelm-memorial-church.png",
-              "width": 19,
-              "height": 40
+              "width": 20,
+              "height": 26
             },
             "reichstag": {
               "file": "landmarks/europe/western-europe/germany/berlin/reichstag.png",
-              "width": 35,
-              "height": 28
+              "width": 31,
+              "height": 19
             }
           },
           "hamburg": {
