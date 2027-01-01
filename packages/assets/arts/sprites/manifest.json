@@ -11572,28 +11572,28 @@
           "vaduz": {
             "cathedral-of-st-florin": {
               "file": "landmarks/europe/western-europe/liechtenstein/vaduz/cathedral-of-st-florin.png",
-              "width": 25,
-              "height": 34
+              "width": 23,
+              "height": 25
             },
             "kunstmuseum-liechtenstein": {
               "file": "landmarks/europe/western-europe/liechtenstein/vaduz/kunstmuseum-liechtenstein.png",
-              "width": 27,
-              "height": 15
+              "width": 21,
+              "height": 14
             },
             "landtag-of-liechtenstein": {
               "file": "landmarks/europe/western-europe/liechtenstein/vaduz/landtag-of-liechtenstein.png",
-              "width": 35,
-              "height": 28
+              "width": 27,
+              "height": 13
             },
             "rheinpark-stadion": {
               "file": "landmarks/europe/western-europe/liechtenstein/vaduz/rheinpark-stadion.png",
               "width": 29,
-              "height": 16
+              "height": 12
             },
             "vaduz-castle": {
               "file": "landmarks/europe/western-europe/liechtenstein/vaduz/vaduz-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 28,
+              "height": 22
             }
           }
         },
