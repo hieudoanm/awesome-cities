@@ -53,7 +53,30 @@ def slugify_title(title):
 
 def target_countries():
     """country code set — the curated-landmark scope."""
-    return {"VN", "US", "GB", "AU"}
+    return {
+        "AE",
+        "AU",
+        "BR",
+        "CD",
+        "CU",
+        "EG",
+        "FR",
+        "GB",
+        "GH",
+        "IN",
+        "IT",
+        "JP",
+        "KE",
+        "KZ",
+        "MX",
+        "PG",
+        "PW",
+        "RU",
+        "US",
+        "VN",
+        "WS",
+        "ZA",
+    }
 
 
 def main():
@@ -91,6 +114,8 @@ def main():
             rows.append((100 + rank, title))
         city_written = 0
         for _rank, title in rows:
+            if city_written >= 5 and title not in CURATED_TITLES.get(city_id, []):
+                break
             slug = slugify_title(title)
             if not slug or slug in emitted:
                 continue
@@ -122,8 +147,6 @@ def main():
             emitted.add(slug)
             written += 1
             city_written += 1
-            if city_written >= 5 and title not in CURATED_TITLES.get(city_id, []):
-                break
 
         # curated bespoke sprites always export, csv coverage or not
         for slug, draw in bespoke.items():

@@ -1752,6 +1752,76 @@ def feature_golden_gate(c, x, base, rng):
         c.line(x + dx, min(cable_y, base - 10), x + dx, base - 9, orange_dark)
 
 
+def feature_redeemer(c, x, base, rng):
+    """Christ the Redeemer, Rio: robed figure, arms outstretched horizontally."""
+    stone = rgb(214, 218, 210)
+    stone_dark = rgb(172, 178, 168)
+    # pedestal on the corcovado peak
+    c.fill_rect(x - 4, base - 6, x + 4, base, CONCRETE_DARK)
+    c.fill_rect(x - 3, base - 8, x + 3, base - 6, stone_dark)
+    # robe: a flared column wider at the hem
+    c.fill_poly(
+        [
+            (x - 1, base - 22),
+            (x - 3, base - 8),
+            (x + 3, base - 8),
+            (x + 1, base - 22),
+        ],
+        stone,
+    )
+    c.line(x, base - 20, x, base - 9, stone_dark)  # robe fold
+    # outstretched arms — the single most recognizable silhouette on earth
+    c.line(x - 1, base - 20, x - 8, base - 21, stone)
+    c.line(x + 1, base - 20, x + 8, base - 21, stone)
+    c.line(x - 1, base - 19, x - 8, base - 20, stone_dark)
+    c.line(x + 1, base - 19, x + 8, base - 20, stone_dark)
+    # head
+    c.fill_rect(x - 1, base - 25, x + 1, base - 22, stone)
+
+
+def feature_brasilia_cathedral(c, x, base, rng):
+    """Cathedral of Brasilia: crown of curved concrete ribs, glass between."""
+    concrete = rgb(226, 224, 214)
+    glass = rgb(96, 150, 184)
+    # glass drum at ground level
+    c.fill_rect(x - 12, base - 7, x + 12, base, glass)
+    c.line(x - 12, base - 7, x + 12, base - 7, concrete)
+    for mx in range(x - 9, x + 10, 4):
+        c.line(mx, base - 6, mx, base - 1, rgb(70, 116, 148))
+    # sixteen hyperboloid ribs curving inward then out — the crown of thorns
+    for dx in (-11, -8, -5, -2, 1, 4, 7, 10):
+        sign = 1 if dx > 0 else -1
+        peak_x = x + dx + sign * 3
+        # lower sweep: bows outward, upper sweep: converges to the ring
+        c.line(x + dx, base - 7, peak_x, base - 16, concrete)
+        c.line(peak_x, base - 16, x + sign * 2, base - 26, concrete)
+    # the small ring crown at the apex
+    c.fill_rect(x - 3, base - 26, x + 3, base - 25, concrete)
+
+
+def feature_congress(c, x, base, rng):
+    """National Congress, Brasilia: twin slab towers flanked by dome and bowl."""
+    concrete = rgb(232, 232, 224)
+    concrete_dark = rgb(188, 190, 182)
+    sky = rgb(96, 150, 184)
+    # the great dome (senate) left, upturned bowl (chamber) right
+    for row, half in ((2, 6), (4, 5)):
+        c.fill_rect(x - 16 - half, base - row, x - 16 + half, base - row + 1, concrete)
+    c.fill_rect(x - 23, base - 1, x - 9, base, concrete_dark)
+    c.fill_poly(
+        [(x + 10, base - 4), (x + 22, base - 4), (x + 20, base), (x + 12, base)],
+        concrete,
+    )
+    c.line(x + 10, base - 4, x + 22, base - 4, concrete_dark)
+    c.fill_rect(x + 9, base - 1, x + 23, base, concrete_dark)
+    # twin slab towers — parallel verticals with slit glazing
+    for tx in (x - 4, x + 2):
+        c.fill_rect(tx, base - 30, tx + 2, base, concrete)
+        for yy in range(base - 27, base - 2, 5):
+            c.line(tx, yy, tx + 2, yy, sky)
+    c.line(x - 1, base - 30, x - 1, base, concrete_dark)
+
+
 def feature_q1(c, x, base, rng):
     """Q1, Gold Coast: tall blue glass shaft, curved white crown, long spire."""
     glass = rgb(110, 170, 205)
@@ -2065,6 +2135,9 @@ FEATURES["golden_gate"] = feature_golden_gate
 FEATURES["tower_bridge"] = feature_tower_bridge
 FEATURES["arch_bridge"] = feature_arch_bridge
 FEATURES["q1"] = feature_q1
+FEATURES["redeemer"] = feature_redeemer
+FEATURES["brasilia_cathedral"] = feature_brasilia_cathedral
+FEATURES["congress"] = feature_congress
 FEATURES["empire_state"] = feature_empire_state
 FEATURES["chrysler"] = feature_chrysler
 FEATURES["capitol"] = feature_capitol
@@ -3467,10 +3540,2102 @@ def draw_mandela_bridge(c, x, base):
     c.line(x - 7, base - 10, x + 7, base - 10, dark)
 
 
+# ---------------------------------------------------------------------------
+# Country landmark portraits: Asia and Europe.
+# ---------------------------------------------------------------------------
+
+# ---- UAE / Dubai (Western Asia) -------------------------------------------
+
+
+def draw_burj_khalifa(c, x, base):
+    """Burj Khalifa: needle of stepped telescoping tiers, the signature
+    setbacks climbing to the world's tallest spire."""
+    glass = rgb(150, 188, 208)
+    dark = rgb(108, 148, 172)
+    light = rgb(196, 222, 234)
+    height = 48
+    # stepped telescoping tiers — narrower with height
+    tiers = [(0, 10, 6), (10, 20, 5), (20, 29, 4), (29, 37, 3), (37, 43, 2)]
+    for y0d, y1d, half in tiers:
+        for y in range(base - y1d, base - y0d + 1):
+            c.line(x - half, y, x + half, y, glass)
+            c.line(x + half - 1, y, x + half, y, dark)
+            c.line(x - half, y, x - half + 1, y, light)
+    # central spine continuing as the spire
+    c.line(x, base - 43, x, base - height, dark)
+    c.line(x, base - height, x, base - height - 3, INK)
+    # floor banding
+    for fy in range(base - 40, base, 5):
+        c.line(x - 5, fy, x + 5, fy, dark)
+    # triple-lobed footprint wings at the base
+    c.fill_rect(x - 9, base - 4, x + 9, base, glass)
+    c.fill_rect(x + 6, base - 4, x + 9, base, dark)
+    c.fill_rect(x - 8, base - 2, x + 8, base - 1, GLASS_DARK)
+
+
+def draw_burj_al_arab(c, x, base):
+    """Burj Al Arab: the sail — curved white membrane swelling between two
+    arms of the V-frame, mast rising off the peak."""
+    white = rgb(240, 240, 234)
+    dark = rgb(198, 200, 198)
+    glass = rgb(90, 130, 160)
+    height = 30
+    top = base - height
+    # the V-frame arms sweeping up and inward
+    for i in range(height - 6):
+        y = base - i
+        lx = x - 9 + int(i * 0.22)
+        rx = x + 9 - int(i * 0.1)
+        c.set(lx, y, dark)
+        c.set(rx, y, white)
+        if i % 3 == 0:
+            c.set(lx + 1, y, dark)
+    # curved sail belly filling between the arms
+    for i in range(height - 8):
+        y = base - 2 - i
+        inner = int(8 - i * 0.18)
+        c.line(x - inner + 2, y, x + inner, y, white)
+        c.line(x - inner + 2, y, x - inner + 3, y, glass)
+    # horizontal floor stripes across the sail
+    for fy in range(base - 6, base - height + 8, 4):
+        c.line(x - 4, fy, x + 6, fy, dark)
+    # mast + helipad disc jutting right near the top
+    c.line(x + 3, top + 2, x + 3, top - 3, INK)
+    c.fill_rect(x + 5, top + 8, x + 10, top + 9, white)
+    c.line(x + 5, top + 9, x + 10, top + 9, dark)
+    # island plinth
+    c.fill_rect(x - 11, base - 1, x + 11, base, rgb(210, 214, 218))
+
+
+def draw_dubai_frame(c, x, base):
+    """Dubai Frame: the giant golden picture frame — two parallel towers
+    joined by a bridge at the crown, gold lattice cladding."""
+    gold = rgb(212, 172, 84)
+    dark = rgb(166, 130, 56)
+    width = 22
+    x0 = x - width // 2
+    height = 24
+    top = base - height
+    # twin towers
+    for tx in (x0, x0 + width - 4):
+        c.fill_rect(tx, top, tx + 4, base, gold)
+        c.line(tx + 3, top, tx + 3, base, dark)
+        # lattice texture
+        for wy in range(top + 2, base, 4):
+            c.line(tx, wy, tx + 3, wy, dark)
+    # top bridge joining them — the frame's crossbar
+    c.fill_rect(x0, top - 1, x0 + width, top + 3, gold)
+    c.line(x0, top + 3, x0 + width, top + 3, dark)
+    c.line(x0 + 2, top, x0 + width - 2, top, dark)
+    # glass floor strip in the bridge
+    c.fill_rect(x - 3, top + 1, x + 3, top + 2, GLASS_DARK)
+    # open void of the frame — guaranteed empty middle
+    # (nothing drawn between towers below the bridge)
+
+
+def draw_cayan_tower(c, x, base):
+    """Cayan Tower: the twisted tower — floor plates rotating as they climb,
+    drawn as a glass shaft whose highlights spiral."""
+    glass = rgb(140, 178, 200)
+    dark = rgb(102, 142, 166)
+    height = 30
+    top = base - height
+    width = 9
+    x0 = x - width // 2
+    c.fill_rect(x0, top, x0 + width, base, glass)
+    c.fill_rect(x0 + width - 2, top, x0 + width, base, dark)
+    # spiralling highlight — shifts sideways as it rises
+    for i in range(height - 2):
+        y = base - 1 - i
+        off = int(3 * (i % 10) / 10) - 1
+        c.set(x + off, y, rgb(200, 226, 238))
+        c.set(x - off - 1, y, dark)
+    # floor slabs twisting — staggered horizontal ticks
+    for fy in range(top + 2, base, 3):
+        shift = (fy // 3) % 2
+        c.line(x0 + shift, fy, x0 + width - 2, fy, dark)
+    c.line(x, top, x, top - 2, INK)
+
+
+def draw_emirates_towers(c, x, base):
+    """Emirates Towers: twin triangular glass blades rising side by side,
+    equilateral silhouettes narrowing to the tips."""
+    glass = rgb(130, 172, 196)
+    dark = rgb(94, 136, 162)
+    for cx0, height in ((x - 5, 26), (x + 5, 22)):
+        top = base - height
+        for i in range(height):
+            y = base - i
+            span = max(0, 4 - int(i * 4 / height))
+            c.line(cx0 - span, y, cx0 + span, y, glass)
+            if span:
+                c.set(cx0 + span, y, dark)
+        # glazed verticals
+        c.line(cx0, base, cx0, top + 2, dark)
+        c.line(cx0, top, cx0, top - 1, INK)
+    # shared podium
+    c.fill_rect(x - 9, base - 2, x + 9, base, rgb(200, 204, 210))
+
+
+# ---- Kazakhstan / Astana (Central Asia) -----------------------------------
+
+
+def draw_bayterek(c, x, base):
+    """Bayterek Tower: the white branching 'tree of life' opening into a cup
+    that cradles the golden egg — Astana's emblem."""
+    white = rgb(240, 238, 230)
+    dark = rgb(200, 198, 190)
+    gold = rgb(232, 190, 80)
+    gold_dk = rgb(196, 154, 52)
+    height = 24
+    top = base - height
+    # tapering shaft
+    for i in range(height - 8):
+        y = base - i
+        half = max(1, 2 - i // 8)
+        c.line(x - half, y, x + half, y, white)
+        c.set(x + half, y, dark)
+    # branch ribs splaying open
+    for dx in (-3, -2, 2, 3):
+        c.line(x + dx // 2, top + 6, x + dx * 2, top + 1, white)
+    # cup ring
+    c.line(x - 5, top + 2, x + 5, top + 2, white)
+    c.line(x - 5, top + 3, x + 5, top + 3, dark)
+    # golden egg sphere cradled in the cup
+    paint_dome(c, x, top + 1, 4, gold, gold_dk)
+    c.line(x - 3, top + 1, x + 3, top + 1, gold)
+    c.fill_rect(x - 4, top - 1, x + 4, top + 1, gold)
+    c.fill_rect(x + 2, top - 1, x + 4, top + 1, gold_dk)
+    # base spread
+    c.fill_rect(x - 4, base - 1, x + 4, base, white)
+
+
+def draw_khan_shatyr(c, x, base):
+    """Khan Shatyr: the giant leaning transparent tent — a sweeping cone of
+    cable-net fabric pulled to an off-centre mast ring."""
+    fabric = rgb(226, 232, 236)
+    dark = rgb(180, 188, 196)
+    width = 30
+    x0 = x - width // 2
+    height = 18
+    # leaning cone — apex off-centre left
+    apex_x = x - 3
+    for i in range(height):
+        y = base - i
+        span = int((width // 2) * (1 - i / height))
+        c.line(x - span, y, x + span, y, fabric)
+        c.line(x + span - 1, y, x + span, y, dark)
+    # cable net lines converging to the offset apex
+    for bx in range(x0 + 3, x0 + width, 5):
+        c.line(bx, base, apex_x, base - height + 1, dark)
+    # apex mast ring poking out
+    c.line(apex_x, base - height, apex_x + 2, base - height - 3, CONCRETE_DARK)
+
+
+def draw_palace_of_peace(c, x, base):
+    """Palace of Peace and Reconciliation: the great glass pyramid — crisp
+    four-sided pyramid with visible grid facets and the apex lantern."""
+    glass = rgb(128, 172, 198)
+    dark = rgb(92, 136, 164)
+    light = rgb(178, 208, 226)
+    height = 18
+    half = 15
+    for i in range(height):
+        y = base - i
+        span = half - int(i * half / height)
+        c.line(x - span, y, x, y, light)
+        c.line(x + 1, y, x + span, y, glass)
+        c.line(x + span - 1, y, x + span, y, dark)
+    # facet grid lines
+    for i in range(3, height, 4):
+        y = base - i
+        span = half - int(i * half / height)
+        c.line(x - span, y, x + span, y, dark)
+    # apex lantern + doves hint
+    top = base - height
+    c.fill_rect(x - 1, top - 2, x + 1, top, rgb(200, 220, 232))
+    c.line(x, top - 3, x, top - 4, INK)
+
+
+def draw_hazrat_sultan(c, x, base):
+    """Hazrat Sultan Mosque: vast white mosque — great central dome on a high
+    drum, four small corner domes, four slender minarets."""
+    white = rgb(244, 242, 236)
+    dark = rgb(204, 202, 194)
+    gold = rgb(222, 180, 84)
+    width = 24
+    x0 = x - width // 2
+    c.fill_rect(x0, base - 8, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 8, x0 + width, base, dark)
+    # arched portal
+    c.fill_rect(x - 2, base - 5, x + 2, base, INK)
+    c.set(x, base - 5, white)
+    # corner domelets
+    for dx in (-8, 8):
+        paint_dome(c, x + dx, base - 8, 2, rgb(150, 170, 190), CONCRETE_DARK)
+    # high drum + great azure dome
+    c.fill_rect(x - 4, base - 12, x + 4, base - 8, white)
+    paint_dome(c, x, base - 12, 4, rgb(96, 152, 196), rgb(64, 112, 156))
+    c.line(x, base - 16, x, base - 18, gold)
+    # four slender minarets — only the front two visible in profile
+    for mx in (x0 - 2, x0 + width + 2):
+        paint_minaret(c, mx, base, 20, white, dark)
+
+
+def draw_akorda(c, x, base):
+    """Ak Orda Palace: the presidential palace — long white colonnaded block,
+    blue-gold central dome over the ceremonial entrance."""
+    white = rgb(242, 240, 232)
+    dark = rgb(202, 200, 192)
+    width = 28
+    x0 = x - width // 2
+    c.fill_rect(x0, base - 7, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 7, x0 + width, base, dark)
+    # colonnade
+    for cxn in range(x0 + 2, x0 + width - 2, 3):
+        c.line(cxn, base - 5, cxn, base - 1, dark)
+    # central dome block
+    c.fill_rect(x - 4, base - 11, x + 4, base - 7, white)
+    paint_dome(c, x, base - 11, 4, rgb(92, 148, 192), rgb(60, 110, 156))
+    c.line(x, base - 15, x, base - 17, GOLD)
+    # flag
+    c.line(x + 8, base - 7, x + 8, base - 12, INK)
+    c.line(x + 8, base - 12, x + 11, base - 11, rgb(60, 160, 200))
+
+
+# ---- India / Delhi (Southern Asia) ----------------------------------------
+
+
+def draw_india_gate(c, x, base):
+    """India Gate: the great sandstone triumphal arch — massive tapering
+    piers, tall arched void, chhatri canopy resting on top."""
+    sand = rgb(216, 172, 116)
+    dark = rgb(172, 130, 80)
+    width = 18
+    x0 = x - width // 2
+    height = 20
+    top = base - height
+    # massive piers with the tall arch void between
+    c.fill_rect(x0, top + 5, x0 + 5, base, sand)
+    c.fill_rect(x0 + width - 5, top + 5, x0 + width, base, sand)
+    c.line(x0 + 4, top + 5, x0 + 4, base, dark)
+    c.line(x0 + width - 1, top + 5, x0 + width - 1, base, dark)
+    # entablature over the arch
+    c.fill_rect(x0 - 1, top + 2, x0 + width + 1, top + 5, sand)
+    c.line(x0 - 1, top + 5, x0 + width + 1, top + 5, dark)
+    # arch curve biting the corners of the void
+    c.set(x0 + 5, top + 6, sand)
+    c.set(x0 + 5, top + 7, sand)
+    c.set(x0 + width - 5, top + 6, sand)
+    c.set(x0 + width - 5, top + 7, sand)
+    c.set(x0 + 6, top + 6, sand)
+    c.set(x0 + width - 6, top + 6, sand)
+    # attic band + cornice
+    c.fill_rect(x0 - 1, top, x0 + width + 1, top + 1, dark)
+    # chhatri canopy on top — little domed kiosk
+    c.fill_rect(x - 2, top - 3, x + 2, top - 1, sand)
+    c.line(x - 2, top - 3, x - 2, top - 1, dark)
+    paint_dome(c, x, top - 3, 2, sand, dark)
+
+
+def draw_lotus_temple(c, x, base):
+    """Lotus Temple: white marble petals in two ranks — tall inner petals
+    cupped by the outer opening leaves."""
+    white = rgb(244, 244, 240)
+    grey = rgb(206, 208, 206)
+    # outer rank of petals — wide, leaning outward
+    for dx in (-7, -4, 4, 7):
+        lean = -1 if dx < 0 else 1
+        h = 8 - abs(dx) // 3
+        for i in range(h):
+            y = base - i
+            c.set(x + dx + lean * i // 4, y, white)
+            c.set(x + dx + lean * i // 4 + lean, y, white)
+    # inner rank — tall petals converging
+    for dx in (-3, 0, 3):
+        h = 14 - abs(dx)
+        for i in range(h):
+            y = base - i
+            spread = max(0, 2 - i // 5)
+            lx = x + dx - (spread if dx <= 0 else 0)
+            rx = x + dx + (spread if dx >= 0 else 0)
+            c.line(lx, y, rx, y, white)
+    # petal-edge shading
+    for i in range(2, 12, 3):
+        c.set(x - 2 + i // 5, base - i, grey)
+    # pool-step base
+    c.fill_rect(x - 10, base - 1, x + 10, base, rgb(150, 190, 210))
+
+
+def draw_humayuns_tomb(c, x, base):
+    """Humayun's Tomb: red sandstone with white marble inlay — grand arched
+    pishtaq portal, white bulbous double dome, chhatri kiosks at corners."""
+    red = rgb(168, 84, 60)
+    dark = rgb(128, 60, 44)
+    white = rgb(238, 234, 224)
+    width = 24
+    x0 = x - width // 2
+    c.fill_rect(x0, base - 9, x0 + width, base, red)
+    c.fill_rect(x0 + width - 3, base - 9, x0 + width, base, dark)
+    # grand central pishtaq — tall recessed arch
+    c.fill_rect(x - 3, base - 9, x + 3, base, white)
+    c.fill_rect(x - 2, base - 8, x + 2, base, INK)
+    c.set(x - 2, base - 5, red)
+    c.set(x + 2, base - 5, red)
+    # smaller flanking arches
+    for ax in (x0 + 2, x0 + width - 5):
+        c.fill_rect(ax, base - 5, ax + 2, base, INK)
+        c.set(ax + 1, base - 5, red)
+    # white inlay band
+    c.line(x0, base - 9, x0 + width, base - 9, white)
+    # bulbous white double dome on drum
+    c.fill_rect(x - 3, base - 12, x + 3, base - 9, red)
+    paint_onion(c, x, base - 12, 3, white)
+    # corner chhatris
+    for dx in (-9, 9):
+        c.fill_rect(x + dx - 1, base - 11, x + dx + 1, base - 9, red)
+        paint_dome(c, x + dx, base - 11, 1, white)
+
+
+def draw_qutub_minar(c, x, base):
+    """Qutub Minar: the tapering fluted sandstone tower — five storeys with
+    projecting balconies, alternating angular and rounded flutes."""
+    sand = rgb(204, 148, 96)
+    dark = rgb(160, 108, 66)
+    height = 30
+    top = base - height
+    # tapering storeys with balcony rings
+    storeys = [(0, 8, 3), (8, 15, 2), (15, 21, 2), (21, 26, 1), (26, 29, 1)]
+    for y0d, y1d, half in storeys:
+        for y in range(base - y1d, base - y0d + 1):
+            c.line(x - half, y, x + half, y, sand)
+            c.set(x + half, y, dark)
+    # balcony rings at the storey joints
+    for by in (base - 8, base - 15, base - 21, base - 26):
+        c.line(x - 4, by, x + 4, by, dark)
+        c.line(x - 4, by - 1, x + 4, by - 1, sand)
+    # vertical flute shading on the lowest storey
+    for dx in (-2, 0):
+        c.line(x + dx, base, x + dx, base - 7, dark)
+    # cap balcony + domelet hint
+    c.line(x, top, x, top - 1, sand)
+
+
+def draw_red_fort(c, x, base):
+    """Red Fort: the mighty red curtain wall — crenellated ramparts, octagonal
+    corner towers with domed chhatris, the Lahore gate in the middle."""
+    red = rgb(172, 78, 56)
+    dark = rgb(130, 54, 40)
+    width = 30
+    x0 = x - width // 2
+    # curtain wall
+    c.fill_rect(x0, base - 7, x0 + width, base, red)
+    c.fill_rect(x0 + width - 3, base - 7, x0 + width, base, dark)
+    # crenellations
+    for bx in range(x0, x0 + width + 1, 3):
+        c.line(bx, base - 7, bx, base - 9, red)
+    # octagonal corner towers rising proud, chhatri crowns
+    for tx in (x0, x0 + width - 4):
+        c.fill_rect(tx, base - 12, tx + 4, base, red)
+        c.line(tx + 3, base - 12, tx + 3, base, dark)
+        # marble chhatri canopy
+        c.fill_rect(tx - 1, base - 14, tx + 5, base - 12, rgb(232, 226, 214))
+        paint_dome(c, tx + 2, base - 14, 2, rgb(232, 226, 214), CONCRETE_DARK)
+    # lahore gate — recessed portal centre
+    c.fill_rect(x - 2, base - 6, x + 2, base, dark)
+    c.fill_rect(x - 1, base - 5, x + 1, base, INK)
+
+
+# ---- Japan / Tokyo (East Asia) --------------------------------------------
+
+
+def draw_tokyo_tower(c, x, base):
+    """Tokyo Tower: orange-and-white lattice Eiffel derivative — splayed legs,
+    cross-braced lattice, two observatory decks."""
+    orange = rgb(226, 88, 40)
+    white = rgb(240, 240, 232)
+    dark = rgb(180, 62, 26)
+    height = 32
+    top = base - height
+    # splayed lattice legs
+    for i in range(10):
+        y = base - i
+        spread = 8 - int(i * 0.6)
+        c.set(x - spread, y, orange)
+        c.set(x + spread, y, orange)
+    # leg cross-bracing
+    c.line(x - 7, base - 2, x + 7, base - 8, dark)
+    c.line(x + 7, base - 2, x - 7, base - 8, dark)
+    # main observatory deck — the wide band
+    c.fill_rect(x - 6, base - 12, x + 6, base - 10, orange)
+    c.line(x - 6, base - 12, x + 6, base - 12, white)
+    # tapering lattice shaft in alternating bands
+    band = True
+    for i in range(13, height - 4):
+        y = base - i
+        half = max(1, 4 - (i - 13) // 5)
+        col = orange if band else white
+        c.line(x - half, y, x + half, y, col)
+        band = not band if i % 2 == 0 else band
+    # upper deck + antenna
+    c.fill_rect(x - 3, base - height + 4, x + 3, base - height + 5, white)
+    c.line(x, base - height + 3, x, top - 2, orange)
+    c.line(x, top - 2, x, top - 3, INK)
+
+
+def draw_tokyo_skytree(c, x, base):
+    """Tokyo Skytree: the slender lattice needle — tripod base flowing into
+    a silvery tapering lattice with two ring observatories."""
+    steel = rgb(200, 212, 222)
+    dark = rgb(152, 166, 180)
+    height = 44
+    top = base - height
+    # tripod splay at the base
+    for i in range(8):
+        y = base - i
+        spread = 6 - int(i * 0.7)
+        c.set(x - spread, y, dark)
+        c.set(x + spread, y, dark)
+    # lattice shaft — verticals + cross ties, gently tapering
+    for i in range(8, height - 10):
+        y = base - i
+        half = max(1, 2 - (i - 8) // 14)
+        c.line(x - half, y, x + half, y, steel)
+        if i % 3 == 0:
+            c.line(x - half, y, x + half, y - 2, dark)
+            c.line(x + half, y, x - half, y - 2, dark)
+    # lower observatory ring — the wide band
+    c.fill_rect(x - 4, base - height + 8, x + 4, base - height + 10, steel)
+    c.line(x - 4, base - height + 10, x + 4, base - height + 10, dark)
+    # upper observatory ring
+    c.fill_rect(x - 2, base - height + 4, x + 2, base - height + 5, steel)
+    c.line(x - 2, base - height + 5, x + 2, base - height + 5, dark)
+    # gain antenna mast
+    c.line(x, base - height + 3, x, top - 2, dark)
+
+
+def draw_sensoji_pagoda(c, x, base):
+    """Senso-ji five-storey pagoda: vermilion tiers, deep flaring eaves at
+    every level, the long spire of rings on top."""
+    vermilion = rgb(196, 68, 44)
+    dark = rgb(148, 46, 30)
+    eaves = rgb(64, 74, 78)
+    width = 16
+    x0 = x - width // 2
+    tier_h = 5
+    for tier in range(5):
+        y_base = base - tier * tier_h
+        inset = tier
+        # storey body
+        c.fill_rect(x0 + inset, y_base - 2, x0 + width - inset, y_base, vermilion)
+        c.line(x0 + width - inset, y_base - 2, x0 + width - inset, y_base, dark)
+        # deep flaring eaves overhanging widely
+        c.fill_rect(
+            x0 + inset - 2, y_base - 3, x0 + width - inset + 2, y_base - 2, eaves
+        )
+        c.line(x0 + inset - 2, y_base - 3, x0 + inset - 2, y_base - 4, eaves)
+        c.line(
+            x0 + width - inset + 2,
+            y_base - 3,
+            x0 + width - inset + 2,
+            y_base - 4,
+            eaves,
+        )
+    # spire of stacked rings — the sorin
+    sy = base - 5 * tier_h - 3
+    for i in range(5):
+        c.line(x - 1, sy - i, x + 1, sy - i, GOLD if i % 2 == 0 else dark)
+    c.line(x, sy - 5, x, sy - 7, INK)
+
+
+def draw_cocoon_tower(c, x, base):
+    """Mode Gakuen Cocoon Tower: curved cocoon shell wrapped in a diagonal
+    white criss-cross web over dark glass."""
+    glass = rgb(70, 96, 118)
+    web = rgb(224, 228, 232)
+    dark = rgb(50, 70, 88)
+    height = 30
+    top = base - height
+    # cocoon body — elliptical profile
+    for i in range(height):
+        y = base - i
+        t = i / height
+        half = int(5 * (0.6 + 0.4 * (1 - abs(2 * t - 1))))
+        half = max(2, min(5, half))
+        c.line(x - half, y, x + half, y, glass)
+        c.set(x + half, y, dark)
+    # diagonal criss-cross web
+    for yy in range(top, base, 4):
+        c.line(x - 5, yy, x + 5, yy - 3, web)
+        c.line(x + 5, yy, x - 5, yy - 3, web)
+    # crown ring
+    c.fill_rect(x - 2, top - 1, x + 2, top, dark)
+
+
+def draw_metropolitan_government(c, x, base):
+    """Tokyo Metropolitan Government: twin granite-clad slab towers joined at
+    the base, dense gridded facades, twin notched crowns."""
+    stone = rgb(160, 162, 168)
+    dark = rgb(118, 120, 128)
+    glass = rgb(64, 88, 110)
+    height = 24
+    top = base - height
+    # twin towers
+    for tx0 in (x - 9, x + 2):
+        c.fill_rect(tx0, top, tx0 + 7, base, stone)
+        c.line(tx0 + 6, top, tx0 + 6, base, dark)
+        # dense grid
+        for wy in range(top + 2, base, 3):
+            c.line(tx0, wy, tx0 + 6, wy, glass)
+        for wx in range(tx0 + 2, tx0 + 6, 2):
+            c.line(wx, top + 1, wx, base, dark)
+        # notched crown
+        c.fill_rect(tx0 + 1, top - 2, tx0 + 5, top, stone)
+        c.fill_rect(tx0 + 3, top - 2, tx0 + 5, top, dark)
+    # low joining podium with the assembly hall arch
+    c.fill_rect(x - 3, base - 3, x + 3, base, stone)
+    c.fill_rect(x - 1, base - 2, x + 1, base, INK)
+
+
+# ---- France / Paris (Western Europe) --------------------------------------
+
+
+def draw_eiffel_tower(c, x, base):
+    """Eiffel Tower: the iron lattice A — four splayed feet joining into the
+    curving shaft, two intermediate decks, needle summit."""
+    iron = rgb(96, 78, 66)
+    dark = rgb(66, 52, 44)
+    height = 36
+    top = base - height
+    # splayed feet arching inward
+    for i in range(9):
+        y = base - i
+        spread = 10 - i
+        c.set(x - spread, y, iron)
+        c.set(x - spread + 1, y, iron)
+        c.set(x + spread, y, iron)
+        c.set(x + spread - 1, y, iron)
+    # first deck
+    c.fill_rect(x - 5, base - 10, x + 5, base - 9, iron)
+    c.line(x - 5, base - 9, x + 5, base - 9, dark)
+    # mid shaft — converging lattice
+    for i in range(11, 22):
+        y = base - i
+        spread = max(1, 4 - (i - 11) // 4)
+        c.line(x - spread, y, x + spread, y, iron)
+        if i % 2 == 0:
+            c.set(x - spread + 1, y, dark)
+            c.set(x + spread - 1, y, dark)
+    # second deck
+    c.fill_rect(x - 3, base - 23, x + 3, base - 22, iron)
+    # summit needle
+    for i in range(24, height):
+        y = base - i
+        half = max(0, 1 - (i - 24) // 6)
+        c.line(x - half, y, x + half, y, iron)
+    c.line(x, top, x, top - 3, dark)
+    # arch between the feet — the negative space signature: nothing drawn
+
+
+def draw_arc_de_triomphe(c, x, base):
+    """Arc de Triomphe: broad triumphal arch — heavy attic over one grand
+    archway, sculpted pylons twice as wide as the opening."""
+    stone = rgb(228, 218, 198)
+    dark = rgb(186, 174, 152)
+    width = 24
+    x0 = x - width // 2
+    height = 15
+    top = base - height
+    # pylons
+    c.fill_rect(x0, top + 4, x0 + 8, base, stone)
+    c.fill_rect(x0 + width - 8, top + 4, x0 + width, base, stone)
+    c.line(x0 + 7, top + 4, x0 + 7, base, dark)
+    c.line(x0 + width - 1, top + 4, x0 + width - 1, base, dark)
+    # arch void carved between
+    # (open space — corners keyed by the curve)
+    c.set(x0 + 8, top + 5, stone)
+    c.set(x0 + width - 8, top + 5, stone)
+    c.set(x0 + 8, top + 6, stone)
+    c.set(x0 + width - 8, top + 6, stone)
+    # heavy attic
+    c.fill_rect(x0 - 1, top, x0 + width + 1, top + 4, stone)
+    c.line(x0 - 1, top, x0 + width + 1, top, dark)
+    c.line(x0 - 1, top + 4, x0 + width + 1, top + 4, dark)
+    # sculpted relief bands on the pylons
+    for py in (top + 7, base - 4):
+        c.line(x0 + 1, py, x0 + 6, py, dark)
+        c.line(x0 + width - 7, py, x0 + width - 2, py, dark)
+    # inner arch shading lip
+    c.line(x0 + 8, top + 7, x0 + 8, base, dark)
+    c.line(x0 + width - 8, top + 7, x0 + width - 8, base, stone)
+
+
+def draw_sacre_coeur(c, x, base):
+    """Sacré-Cœur: white travertine basilica — cascade of domes rising to the
+    great dome, flanked by lesser domes and the campanile behind."""
+    white = rgb(246, 244, 238)
+    dark = rgb(208, 206, 198)
+    width = 22
+    x0 = x - width // 2
+    # triple-arched portico base
+    c.fill_rect(x0, base - 6, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 6, x0 + width, base, dark)
+    for ax in range(x0 + 2, x0 + width - 3, 5):
+        c.fill_rect(ax, base - 4, ax + 2, base, INK)
+        c.set(ax + 1, base - 4, white)
+    # cascade of lesser domes
+    for dx in (-8, -4, 4, 8):
+        paint_dome(c, x + dx, base - 6, 2, white, dark)
+    # great central dome on tall drum
+    c.fill_rect(x - 3, base - 11, x + 3, base - 6, white)
+    paint_onion(c, x, base - 11, 4, white)
+    # equestrian statue shadow under the porch
+    c.fill_rect(x - 1, base - 2, x + 1, base, INK)
+    # campanile rising behind at right
+    bx = x0 + width + 2
+    c.fill_rect(bx - 1, base - 18, bx + 1, base - 4, white)
+    c.line(bx + 1, base - 18, bx + 1, base - 4, dark)
+    paint_dome(c, bx, base - 18, 2, white, dark)
+    c.line(bx, base - 20, bx, base - 22, INK)
+
+
+def draw_notre_dame_paris(c, x, base):
+    """Notre-Dame de Paris: twin square towers over the triple-portal west
+    front, rose window between, the new spire rising behind."""
+    stone = rgb(214, 200, 174)
+    dark = rgb(168, 152, 126)
+    width = 24
+    x0 = x - width // 2
+    # west front mass
+    c.fill_rect(x0, base - 10, x0 + width, base, stone)
+    c.fill_rect(x0 + width - 4, base - 10, x0 + width, base, dark)
+    # twin square towers rising above — the identity
+    for tx in (x0 + 1, x0 + width - 9):
+        c.fill_rect(tx, base - 20, tx + 8, base - 10, stone)
+        c.line(tx + 7, base - 20, tx + 7, base - 10, dark)
+        # double belfry arches
+        c.fill_rect(tx + 1, base - 18, tx + 3, base - 13, INK)
+        c.fill_rect(tx + 4, base - 18, tx + 6, base - 13, INK)
+        c.line(tx + 2, base - 18, tx + 2, base - 13, stone)
+        c.line(tx + 5, base - 18, tx + 5, base - 13, stone)
+        # flat crown
+        c.line(tx - 1, base - 20, tx + 8, base - 20, dark)
+    # rose window in the west front
+    c.fill_circle(x, base - 14, 2, INK)
+    c.set(x - 1, base - 14, rgb(150, 90, 110))
+    c.set(x + 1, base - 14, rgb(110, 120, 160))
+    # triple portals
+    for px in range(x0 + 3, x0 + width - 4, 6):
+        c.fill_rect(px, base - 4, px + 2, base, INK)
+        c.set(px + 1, base - 4, stone)
+    # spire behind the crossing
+    c.line(x, base - 20, x, base - 26, dark)
+    c.line(x, base - 26, x, base - 27, INK)
+
+
+def draw_grande_arche(c, x, base):
+    """Grande Arche de la Défense: a perfect hollow cube — the open square
+    void framed by the white marble-clad frame."""
+    marble = rgb(232, 230, 226)
+    dark = rgb(190, 188, 182)
+    size = 18
+    x0 = x - size // 2
+    top = base - size
+    thick = 4
+    # legs
+    c.fill_rect(x0, top, x0 + thick, base, marble)
+    c.fill_rect(x0 + size - thick, top, x0 + size, base, marble)
+    # roof slab completing the cube
+    c.fill_rect(x0, top, x0 + size, top + thick, marble)
+    # shading — right edges + underside of the roof
+    c.line(x0 + thick - 1, top, x0 + thick - 1, base, dark)
+    c.line(x0 + size - 1, top, x0 + size - 1, base, dark)
+    c.line(x0, top + thick - 1, x0 + size, top + thick - 1, dark)
+    c.line(x0, top, x0 + size, top, dark)
+    # glass membrane hint inside the void's top corner
+    c.line(
+        x0 + thick + 1,
+        top + thick,
+        x0 + size - thick - 1,
+        top + thick,
+        rgb(160, 180, 200),
+    )
+
+
+# ---- Italy / Rome (Southern Europe) ---------------------------------------
+
+
+def draw_colosseum(c, x, base):
+    """Colosseum: the great ruin — three tiers of open arches in travertine,
+    the broken upper ring ending in the jagged section."""
+    stone = rgb(216, 190, 150)
+    dark = rgb(170, 144, 106)
+    width = 36
+    x0 = x - width // 2
+    # three full tiers of arches
+    tier_h = 5
+    for tier in range(3):
+        y1 = base - tier * tier_h
+        y0 = y1 - tier_h + 1
+        # full-height ring only on the intact left portion
+        ring_right = x0 + width - (tier * 4 if tier else 0)
+        c.fill_rect(x0, y0 - 1, ring_right, y1, stone)
+        # arches punched open
+        ax_step = 5
+        for ax in range(x0 + 1, ring_right - 2, ax_step):
+            c.fill_rect(ax, y0 + 1, ax + 2, y1, rgb(0, 0, 0, 0))
+            c.line(ax, y0 + 1, ax, y1, rgb(0, 0, 0, 0))
+            # punch with transparency effect: erase pixels
+            for yy in range(y0 + 1, y1 + 1):
+                for xx in (ax, ax + 1, ax + 2):
+                    i = (yy * W + xx) * 4
+                    c.pixels[i : i + 4] = b"\x00\x00\x00\x00"
+            # dark shading inside arch top
+            c.set(ax + 1, y0 + 1, INK)
+        # ring cornice
+        c.line(x0, y0 - 1, ring_right, y0 - 1, dark)
+    # broken jagged upper section on the right — the ruin profile
+    for i, bx in enumerate(range(ring_right + 1, x0 + width)):
+        h = 4 - i // 3
+        if h > 0:
+            c.line(bx, base - 2 * tier_h + 1, bx, base - 2 * tier_h + h, stone)
+    # shadow face on right end
+    c.line(x0 + width - 1, base - 2 * tier_h + 1, x0 + width - 1, base, dark)
+
+
+def draw_st_peters(c, x, base):
+    """St Peter's Basilica: Michelangelo's great dome on the double drum,
+    the wide facade attic and the two lesser domes flanking it."""
+    stone = rgb(226, 214, 190)
+    dark = rgb(180, 166, 142)
+    width = 30
+    x0 = x - width // 2
+    # wide facade with attic
+    c.fill_rect(x0, base - 8, x0 + width, base, stone)
+    c.fill_rect(x0 + width - 3, base - 8, x0 + width, base, dark)
+    c.fill_rect(x0 - 1, base - 10, x0 + width + 1, base - 8, stone)
+    c.line(x0 - 1, base - 10, x0 + width + 1, base - 10, dark)
+    # giant order columns
+    for cxn in range(x0 + 2, x0 + width - 2, 4):
+        c.line(cxn, base - 8, cxn, base - 1, dark)
+    # lesser domes
+    for dx in (-10, 10):
+        paint_dome(c, x + dx, base - 10, 3, rgb(120, 158, 148), rgb(88, 122, 114))
+    # double drum + the great ribbed dome
+    c.fill_rect(x - 4, base - 15, x + 4, base - 10, stone)
+    c.fill_rect(x - 3, base - 17, x + 3, base - 15, stone)
+    c.line(x + 4, base - 15, x + 4, base - 10, dark)
+    paint_dome(c, x, base - 17, 5, rgb(120, 158, 148), rgb(88, 122, 114))
+    # ribs on the dome
+    for dx in (-3, 0, 3):
+        c.line(x + dx, base - 18, x + dx - 1, base - 21, rgb(88, 122, 114))
+    # lantern
+    c.fill_rect(x - 1, base - 23, x + 1, base - 22, stone)
+    c.line(x, base - 24, x, base - 26, GOLD)
+
+
+def draw_pantheon_rome(c, x, base):
+    """Pantheon: the columned pedimented porch in front of the great
+    cylindrical rotunda with its stepped shallow dome."""
+    stone = rgb(210, 192, 164)
+    dark = rgb(164, 146, 118)
+    width = 22
+    x0 = x - width // 2
+    # rotunda drum behind — plain cylinder with shallow dome
+    c.fill_rect(x0 + 2, base - 12, x0 + width - 2, base - 4, stone)
+    c.line(x0 + width - 2, base - 12, x0 + width - 2, base - 4, dark)
+    # stepped shallow dome
+    for i, span in enumerate((7, 6, 5, 3, 1)):
+        y = base - 13 - i
+        c.line(x - span, y, x + span, y, rgb(172, 152, 120))
+    # oculus ring hint at crown
+    c.set(x, base - 17, dark)
+    # columned porch in front
+    c.fill_rect(x - 6, base - 6, x + 6, base, stone)
+    for cxn in range(x - 5, x + 6, 2):
+        c.line(cxn, base - 5, cxn, base - 1, dark)
+    # pediment
+    for i in range(4):
+        span = 6 - i
+        c.line(x - span, base - 7 - i, x + span, base - 7 - i, stone)
+    c.line(x - 6, base - 7, x + 6, base - 7, dark)
+
+
+def draw_castel_santangelo(c, x, base):
+    """Castel Sant'Angelo: the massive cylindrical mausoleum — round drum of
+    weathered brick, crenellated crown, bronze angel on the top."""
+    brick = rgb(158, 106, 78)
+    dark = rgb(120, 76, 54)
+    width = 20
+    x0 = x - width // 2
+    # great drum
+    c.fill_rect(x0, base - 10, x0 + width, base, brick)
+    c.fill_rect(x0 + width - 4, base - 10, x0 + width, base, dark)
+    # crenellated crown
+    for bx in range(x0, x0 + width + 1, 3):
+        c.line(bx, base - 10, bx, base - 12, brick)
+    # square keep rising behind/above centre
+    c.fill_rect(x - 4, base - 15, x + 4, base - 10, brick)
+    c.line(x + 4, base - 15, x + 4, base - 10, dark)
+    c.line(x - 4, base - 15, x + 4, base - 15, dark)
+    # bronze angel statue — small winged figure
+    ay = base - 16
+    c.line(x, ay, x, ay - 3, rgb(96, 110, 96))
+    c.line(x - 1, ay - 2, x - 2, ay - 4, rgb(96, 110, 96))
+    c.line(x + 1, ay - 2, x + 2, ay - 4, rgb(96, 110, 96))
+    # slit windows on the drum
+    for wx in range(x0 + 2, x0 + width - 2, 5):
+        c.set(wx, base - 5, INK)
+
+
+def draw_vittoriano(c, x, base):
+    """Vittoriano (Altare della Patria): dazzling white marble — long
+    colonnaded upper tier, wide stair base, twin quadriga wings."""
+    white = rgb(246, 244, 240)
+    dark = rgb(204, 202, 196)
+    width = 34
+    x0 = x - width // 2
+    # broad stair base stepping out
+    c.fill_rect(x0 - 2, base - 2, x0 + width + 2, base, white)
+    c.fill_rect(x0, base - 4, x0 + width, base - 2, white)
+    c.line(x0 - 2, base - 2, x0 + width + 2, base - 2, dark)
+    # upper colonnade tier
+    c.fill_rect(x0 + 2, base - 10, x0 + width - 2, base - 4, white)
+    for cxn in range(x0 + 3, x0 + width - 3, 3):
+        c.line(cxn, base - 9, cxn, base - 5, dark)
+    # entablature + attic
+    c.fill_rect(x0 + 1, base - 12, x0 + width - 1, base - 10, white)
+    c.line(x0 + 1, base - 12, x0 + width - 1, base - 12, dark)
+    # central equestrian plinth hint
+    c.fill_rect(x - 2, base - 14, x + 2, base - 12, white)
+    # quadriga wings at both ends — small chariot silhouettes
+    for qx in (x0 + 1, x0 + width - 3):
+        c.line(qx, base - 13, qx + 2, base - 13, dark)
+        c.set(qx + 1, base - 14, dark)
+        c.set(qx, base - 12, INK)
+        c.set(qx + 2, base - 12, INK)
+
+
+# ---- Russia / Moscow (Eastern Europe) -------------------------------------
+
+
+def draw_st_basils(c, x, base):
+    """St Basil's Cathedral: the bouquet of nine candy-coloured onion domes —
+    striped, zigzagged and swirled, red brick towers beneath."""
+    brick = rgb(176, 72, 52)
+    dark = rgb(134, 50, 38)
+    width = 20
+    x0 = x - width // 2
+    # clustered red towers of different heights
+    towers = [(x0 + 1, 8), (x0 + 5, 12), (x0 + 9, 16), (x0 + 13, 11), (x0 + 17, 8)]
+    for tx, th in towers:
+        c.fill_rect(tx, base - th, tx + 3, base, brick)
+        c.line(tx + 3, base - th, tx + 3, base, dark)
+        # white arch hints
+        c.fill_rect(tx + 1, base - 4, tx + 2, base - 1, rgb(240, 232, 218))
+    # onion domes in different colourways — the signature
+    domes = [
+        (x0 + 2, 8, rgb(60, 148, 84)),
+        (x0 + 6, 12, rgb(226, 176, 54)),
+        (x0 + 10, 16, rgb(64, 132, 200)),
+        (x0 + 14, 11, rgb(60, 148, 84)),
+        (x0 + 18, 8, rgb(226, 176, 54)),
+    ]
+    for dx, th, col in domes:
+        paint_onion(c, dx, base - th, 2, col)
+    # central tall tent roof behind the domes
+    for i in range(6):
+        span = 2 - i // 3
+        c.line(x - span, base - 18 - i, x + span, base - 18 - i, rgb(150, 172, 96))
+
+
+def draw_spasskaya_tower(c, x, base):
+    """Spasskaya Tower: red-brick Kremlin clock tower — white stone trim,
+    great clock face, tiered white belfry and ruby star on the spire."""
+    brick = rgb(172, 62, 46)
+    dark = rgb(130, 42, 32)
+    white = rgb(238, 232, 220)
+    width = 8
+    x0 = x - width // 2
+    height = 22
+    top = base - height
+    # main brick shaft with white trim edges
+    c.fill_rect(x0, top + 8, x0 + width, base, brick)
+    c.line(x0, top + 8, x0, base, white)
+    c.line(x0 + width, top + 8, x0 + width, base, dark)
+    # clock face — big white disc
+    c.fill_rect(x0 + 2, top + 11, x0 + width - 2, top + 14, white)
+    c.set(x0 + width // 2, top + 12, INK)
+    # tiered white belfry tiers stepping in
+    c.fill_rect(x0 + 1, top + 5, x0 + width - 1, top + 7, brick)
+    c.fill_rect(x0 + 2, top + 2, x0 + width - 2, top + 4, white)
+    c.fill_rect(x0 + 3, top, x0 + width - 3, top + 1, brick)
+    # green spire + ruby star
+    for i in range(4):
+        span = max(0, 2 - i)
+        y = top - 1 - i
+        c.line(x - span, y, x + span, y, rgb(88, 128, 88))
+    c.set(x, top - 5, rgb(226, 40, 40))
+
+
+def draw_moscow_state_university(c, x, base):
+    """MSU Main Building: Stalinist wedding-cake — wide stepped wings flowing
+    into the central tower, tiered crown, gold spire with star."""
+    stone = rgb(212, 190, 156)
+    dark = rgb(164, 142, 110)
+    width = 32
+    x0 = x - width // 2
+    # stepped wings — outer low, inner higher
+    c.fill_rect(x0, base - 7, x0 + width, base, stone)
+    c.fill_rect(x0 + width - 4, base - 7, x0 + width, base, dark)
+    c.fill_rect(x0 + 6, base - 13, x0 + width - 6, base - 7, stone)
+    c.fill_rect(x0 + width - 10, base - 13, x0 + width - 6, base - 7, dark)
+    # window rhythm
+    for wy in range(base - 5, base, 3):
+        for wx in range(x0 + 2, x0 + width - 2, 4):
+            c.set(wx, wy, GLASS_DARK)
+    # central tower tiering up
+    c.fill_rect(x - 5, base - 20, x + 5, base - 13, stone)
+    c.line(x + 5, base - 20, x + 5, base - 13, dark)
+    c.fill_rect(x - 3, base - 26, x + 3, base - 20, stone)
+    c.line(x + 3, base - 26, x + 3, base - 20, dark)
+    # colonnade notch on the tower
+    for wx in range(x - 3, x + 4, 2):
+        c.line(wx, base - 18, wx, base - 15, dark)
+    # gold spire + star
+    c.line(x, base - 26, x, base - 34, rgb(212, 178, 96))
+    c.set(x, base - 35, GOLD)
+
+
+def draw_ostankino(c, x, base):
+    """Ostankino Tower: the concrete needle — long tapering shaft swelling
+    into the stacked observation rings near the top."""
+    concrete = rgb(192, 186, 176)
+    dark = rgb(146, 140, 130)
+    height = 38
+    top = base - height
+    # long tapering shaft
+    for i in range(height - 9):
+        y = base - i
+        half = max(1, 3 - i // 10)
+        c.line(x - half, y, x + half, y, concrete)
+        c.set(x + half, y, dark)
+    # observation bulge — three stacked rings
+    for ry, half in ((top + 5, 4), (top + 3, 5), (top + 1, 4)):
+        c.fill_rect(x - half, ry, x + half, ry + 1, concrete)
+        c.line(x - half, ry + 1, x + half, ry + 1, dark)
+    c.fill_rect(x - 3, top + 2, x + 3, top + 4, GLASS_DARK)
+    # needle mast
+    c.line(x, top, x, top - 4, INK)
+
+
+def draw_christ_savior(c, x, base):
+    """Cathedral of Christ the Savior: vast white cube, the colossal gilded
+    central dome, four smaller gilt domes at the corners."""
+    white = rgb(240, 238, 232)
+    dark = rgb(202, 200, 192)
+    gold = rgb(230, 186, 70)
+    gold_dk = rgb(192, 148, 46)
+    width = 22
+    x0 = x - width // 2
+    # massive white cube body
+    c.fill_rect(x0, base - 10, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 10, x0 + width, base, dark)
+    # arched windows and the great portal
+    for ax in range(x0 + 2, x0 + width - 4, 5):
+        c.fill_rect(ax, base - 6, ax + 2, base - 2, INK)
+        c.set(ax + 1, base - 6, white)
+    # four small gilt corner domes
+    for dx in (-8, -4, 4, 8):
+        if abs(dx) > 5:
+            paint_dome(c, x + dx, base - 10, 2, gold, gold_dk)
+    # drum + colossal central golden dome
+    c.fill_rect(x - 4, base - 14, x + 4, base - 10, white)
+    paint_dome(c, x, base - 14, 5, gold, gold_dk)
+    # gilded crown + cross
+    c.line(x, base - 19, x, base - 22, GOLD)
+    c.line(x - 1, base - 21, x + 1, base - 21, GOLD)
+
+
+# ---------------------------------------------------------------------------
+# Country landmark portraits: the Americas and Oceania.
+# ---------------------------------------------------------------------------
+
+# ---- Mexico / Mexico City (Central America) -------------------------------
+
+
+def draw_angel_independencia(c, x, base):
+    """Ángel de la Independencia: tall stone column on a stepped base, the
+    golden winged victory statue catching light at the summit."""
+    stone = rgb(216, 204, 180)
+    dark = rgb(170, 158, 134)
+    gold = rgb(232, 190, 84)
+    # stepped circular base
+    c.fill_rect(x - 6, base - 1, x + 6, base, dark)
+    c.fill_rect(x - 5, base - 3, x + 5, base - 1, stone)
+    c.fill_rect(x - 4, base - 5, x + 4, base - 3, stone)
+    c.line(x - 5, base - 3, x + 5, base - 3, dark)
+    # column shaft
+    c.fill_rect(x - 2, base - 20, x + 2, base - 5, stone)
+    c.line(x + 2, base - 20, x + 2, base - 5, dark)
+    # capital + small platform
+    c.fill_rect(x - 3, base - 21, x + 3, base - 20, stone)
+    # winged victory — tiny gold figure with spread wings
+    sy = base - 22
+    c.line(x, sy, x, sy - 3, gold)
+    c.line(x - 2, sy - 4, x + 2, sy - 4, gold)
+    c.line(x - 1, sy - 3, x - 3, sy - 5, gold)
+    c.line(x + 1, sy - 3, x + 3, sy - 5, gold)
+    c.set(x, sy - 4, gold)
+
+
+def draw_torre_latinoamericana(c, x, base):
+    """Torre Latinoamericana: the slender 50s skyscraper — pale shaft with
+    strong vertical lines tapering through setbacks to a lattice mast."""
+    concrete = rgb(210, 206, 194)
+    dark = rgb(164, 160, 148)
+    glass = rgb(84, 116, 142)
+    height = 34
+    top = base - height
+    # main shaft with setbacks
+    c.fill_rect(x - 4, top + 10, x + 4, base, concrete)
+    c.line(x + 4, top + 10, x + 4, base, dark)
+    c.fill_rect(x - 3, top + 4, x + 3, top + 10, concrete)
+    c.fill_rect(x - 2, top, x + 2, top + 4, concrete)
+    c.line(x + 3, top + 4, x + 3, top + 10, dark)
+    # strong vertical striping
+    for dx in (-2, 0, 2):
+        c.line(x + dx, top + 10, x + dx, base, glass)
+    c.line(x - 1, top + 4, x - 1, top + 9, glass)
+    c.line(x + 1, top + 4, x + 1, top + 9, glass)
+    # lattice antenna mast
+    c.line(x, top, x, top - 5, INK)
+    c.line(x - 1, top - 2, x + 1, top - 2, INK)
+    # wide podium
+    c.fill_rect(x - 7, base - 2, x + 7, base, concrete)
+    c.fill_rect(x - 6, base - 1, x + 6, base, glass)
+
+
+def draw_bellas_artes(c, x, base):
+    """Palacio de Bellas Artes: white Carrara marble — long art-nouveau mass,
+    the great orange-yellow tiled dome and lesser domes behind."""
+    white = rgb(240, 238, 230)
+    dark = rgb(202, 200, 190)
+    tile = rgb(222, 168, 64)
+    tile_dk = rgb(186, 134, 40)
+    width = 28
+    x0 = x - width // 2
+    # long marble palace block
+    c.fill_rect(x0, base - 8, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 8, x0 + width, base, dark)
+    # arched entry rhythm + sculpture band
+    for ax in range(x0 + 2, x0 + width - 3, 5):
+        c.fill_rect(ax, base - 5, ax + 2, base, INK)
+        c.set(ax + 1, base - 5, white)
+    c.line(x0, base - 8, x0 + width, base - 8, dark)
+    # corner cupolas
+    for dx in (-11, 11):
+        paint_dome(c, x + dx, base - 8, 2, tile, tile_dk)
+    # the great tiled dome on drum — orange-yellow scales
+    c.fill_rect(x - 4, base - 12, x + 4, base - 8, white)
+    paint_dome(c, x, base - 12, 4, tile, tile_dk)
+    # scale pattern
+    for dx in (-2, 1):
+        c.line(x + dx, base - 13, x + dx, base - 15, tile_dk)
+    # lantern
+    c.fill_rect(x - 1, base - 17, x + 1, base - 16, white)
+    paint_dome(c, x, base - 17, 1, tile)
+    c.line(x, base - 18, x, base - 19, GOLD)
+
+
+def draw_basilica_guadalupe(c, x, base):
+    """Basílica de Guadalupe: the sweeping hyperbolic tent-roof — a great
+    green copper cone curved like a sheltering mantle over the round nave."""
+    copper = rgb(96, 150, 118)
+    dark = rgb(66, 112, 86)
+    width = 26
+    x0 = x - width // 2
+    height = 12
+    # round nave base
+    c.fill_rect(x0 + 3, base - 3, x0 + width - 3, base, rgb(214, 208, 194))
+    # sweeping curved tent roof — wider at base, curving to the crown
+    # cone rows bottom-up with accelerating spread
+    spans = [2, 3, 4, 6, 8, 9, 11, 12, 13, 13, 12, 12]
+    for i, half in enumerate(spans):
+        y = base - height + i
+        c.line(x - half, y, x + half, y, copper)
+        c.line(x + half - 2, y, x + half, y, dark)
+    # crown cross rising off the apex
+    c.line(x, base - height, x, base - height - 3, GOLD)
+    c.line(x - 1, base - height - 2, x + 1, base - height - 2, GOLD)
+
+
+def draw_museo_soumaya(c, x, base):
+    """Museo Soumaya: the shimmering hourglass — asymmetric twisting silvery
+    mass sheathed in hexagonal aluminium scales."""
+    silver = rgb(198, 206, 214)
+    dark = rgb(156, 166, 176)
+    light = rgb(228, 234, 240)
+    height = 20
+    # hourglass profile — narrow waist, flaring top wider than base
+    profiles = [5, 4, 4, 3, 3, 2, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 6, 7, 7, 7]
+    for i in range(height):
+        y = base - i
+        half = profiles[i]
+        lean = i // 7  # the asymmetric twist
+        c.line(x - half + lean, y, x + half + lean, y, silver)
+        c.line(x + half + lean - 2, y, x + half + lean, y, dark)
+        if i % 3 == 0:
+            c.set(x - half + lean, y, light)
+    # hexagonal scale texture — dotted offset grid
+    for yy in range(base - height + 2, base, 3):
+        for xx in range(x - 4, x + 8, 3):
+            c.set(xx + (yy % 2), yy, dark)
+    # crown rim
+    c.line(x - 5 + height // 7, base - height, x + 7 + height // 7, base - height, dark)
+
+
+# ---- Cuba / Havana (Caribbean) --------------------------------------------
+
+
+def draw_capitolio_havana(c, x, base):
+    """El Capitolio: Havana's white capitol — long colonnaded facade, high
+    central drum and the great stone dome, statue-topped."""
+    white = rgb(238, 234, 224)
+    dark = rgb(196, 192, 182)
+    width = 28
+    x0 = x - width // 2
+    # long facade with colonnade
+    c.fill_rect(x0, base - 7, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 7, x0 + width, base, dark)
+    for cxn in range(x0 + 2, x0 + width - 2, 3):
+        c.line(cxn, base - 5, cxn, base - 1, dark)
+    # central pediment
+    for i in range(3):
+        span = 5 - i
+        c.line(x - span, base - 8 - i, x + span, base - 8 - i, white)
+    # high drum + great ribbed dome
+    c.fill_rect(x - 3, base - 13, x + 3, base - 8, white)
+    c.line(x + 3, base - 13, x + 3, base - 8, dark)
+    paint_dome(c, x, base - 13, 4, rgb(214, 208, 194), rgb(168, 160, 146))
+    # dome ribs
+    for dx in (-2, 0, 2):
+        c.line(x + dx, base - 14, x + dx - 1, base - 16, rgb(168, 160, 146))
+    # lantern + statue of the republic
+    c.fill_rect(x - 1, base - 18, x + 1, base - 17, white)
+    c.line(x, base - 19, x, base - 21, GOLD)
+
+
+def draw_morro_castle(c, x, base):
+    """El Morro: the harbour fortress — sloped ochre walls with battlements
+    and the tall striped lighthouse tower rising behind them."""
+    ochre = rgb(198, 158, 104)
+    dark = rgb(152, 116, 72)
+    width = 24
+    x0 = x - width // 2
+    # sloped fortress walls — battered profile
+    c.fill_rect(x0, base - 5, x0 + width, base, ochre)
+    c.fill_rect(x0 + 2, base - 7, x0 + width - 2, base - 5, ochre)
+    c.fill_rect(x0 + width - 4, base - 5, x0 + width, base, dark)
+    # battlements
+    for bx in range(x0 + 2, x0 + width - 2, 4):
+        c.line(bx, base - 7, bx, base - 9, ochre)
+    # gun ports
+    for gx in range(x0 + 2, x0 + width - 2, 5):
+        c.set(gx, base - 3, INK)
+    # lighthouse tower rising behind — banded, with lantern
+    lx = x + 3
+    c.fill_rect(lx - 2, base - 18, lx + 2, base - 7, rgb(232, 224, 208))
+    c.line(lx + 2, base - 18, lx + 2, base - 7, dark)
+    for by in range(base - 15, base - 8, 4):
+        c.line(lx - 2, by, lx + 2, by, dark)
+    # lantern room + cap
+    c.fill_rect(lx - 1, base - 21, lx + 1, base - 19, GLASS_DARK)
+    paint_dome(c, lx, base - 21, 1, rgb(120, 60, 48))
+    c.line(lx, base - 22, lx, base - 23, INK)
+
+
+def draw_jose_marti_memorial(c, x, base):
+    """José Martí Memorial: the five-pointed star tower of Revolution Square —
+    tapering marble star-plan shaft, lookout bulge near the summit."""
+    marble = rgb(226, 222, 212)
+    dark = rgb(180, 176, 166)
+    height = 26
+    top = base - height
+    # flared base block
+    c.fill_rect(x - 4, base - 3, x + 4, base, marble)
+    c.line(x - 4, base - 3, x + 4, base - 3, dark)
+    # tapering star shaft — wider low, with edge notch lines
+    for i in range(height - 8):
+        y = base - 3 - i
+        half = max(1, 3 - i // 6)
+        c.line(x - half, y, x + half, y, marble)
+        c.set(x + half, y, dark)
+        if i % 5 == 0:
+            c.set(x, y, dark)
+    # lookout bulge near the summit
+    c.fill_rect(x - 3, top + 3, x + 3, top + 5, marble)
+    c.line(x - 3, top + 5, x + 3, top + 5, dark)
+    c.fill_rect(x - 2, top + 4, x + 2, top + 4, GLASS_DARK)
+    # pointed crown
+    for i in range(3):
+        span = 1 - i // 2
+        c.line(x - span, top + 2 - i, x + span, top + 2 - i, marble)
+    c.line(x, top, x, top - 1, marble)
+
+
+def draw_gran_teatro(c, x, base):
+    """Gran Teatro de La Habana: ornate white wedding-cake facade — corner
+    turrets crowned with angel statue groups, arched galleries."""
+    white = rgb(240, 236, 228)
+    dark = rgb(198, 194, 186)
+    width = 20
+    x0 = x - width // 2
+    # main facade with two arched gallery tiers
+    c.fill_rect(x0, base - 10, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 10, x0 + width, base, dark)
+    for ax in range(x0 + 2, x0 + width - 3, 5):
+        # ground tier arches
+        c.fill_rect(ax, base - 4, ax + 2, base, INK)
+        # upper tier arches
+        c.fill_rect(ax, base - 8, ax + 2, base - 6, INK)
+        c.set(ax + 1, base - 4, white)
+        c.set(ax + 1, base - 8, white)
+    # corner turrets rising proud with statue crowns — the signature
+    for tx in (x0, x0 + width - 3):
+        c.fill_rect(tx, base - 14, tx + 3, base - 10, white)
+        c.line(tx + 2, base - 14, tx + 2, base - 10, dark)
+        # angel group silhouette — tiny winged figure cluster
+        ay = base - 15
+        c.set(tx + 1, ay, dark)
+        c.line(tx, ay - 1, tx + 2, ay - 1, dark)
+        c.set(tx, ay - 2, dark)
+        c.set(tx + 2, ay - 2, dark)
+    # central parapet sculpture hint
+    c.line(x - 1, base - 10, x + 1, base - 12, dark)
+
+
+def draw_hotel_nacional(c, x, base):
+    """Hotel Nacional de Cuba: twin-towered 1930s palatial hotel — long low
+    wings stepping up to the twin Spanish-revival towers."""
+    cream = rgb(232, 216, 186)
+    dark = rgb(188, 172, 142)
+    roof = rgb(148, 90, 60)
+    width = 30
+    x0 = x - width // 2
+    # long wings
+    c.fill_rect(x0, base - 5, x0 + width, base, cream)
+    c.fill_rect(x0 + width - 3, base - 5, x0 + width, base, dark)
+    c.line(x0, base - 6, x0 + width, base - 6, roof)
+    # window rhythm
+    for wx in range(x0 + 2, x0 + width - 2, 4):
+        c.set(wx, base - 2, GLASS_DARK)
+        c.set(wx, base - 4, GLASS_DARK)
+    # twin towers with tiled hip caps — the identity
+    for tx in (x - 7, x + 4):
+        c.fill_rect(tx, base - 12, tx + 3, base, cream)
+        c.line(tx + 3, base - 12, tx + 3, base, dark)
+        # windows up the tower
+        for wy in range(base - 10, base - 1, 3):
+            c.set(tx + 1, wy, GLASS_DARK)
+        # tiled pyramidal hip cap
+        for i in range(3):
+            c.line(tx - 1 + i, base - 13 - i, tx + 4 - i, base - 13 - i, roof)
+        c.line(tx + 1, base - 16, tx + 1, base - 17, INK)
+    # arched central entrance
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+
+
+# ---- Brazil / Rio de Janeiro (South America) ------------------------------
+
+
+def draw_christ_redeemer(c, x, base):
+    """Christ the Redeemer: the outstretched-arm statue on its pedestal —
+    a small but unmistakable T-shape in pale soapstone."""
+    stone = rgb(232, 232, 228)
+    dark = rgb(196, 198, 196)
+    # pedestal — tapering chapel base
+    c.fill_rect(x - 2, base - 4, x + 2, base, stone)
+    c.fill_rect(x - 1, base - 6, x + 1, base - 4, stone)
+    c.line(x + 2, base - 4, x + 2, base, dark)
+    # the figure — vertical robe body
+    c.fill_rect(x - 1, base - 12, x + 1, base - 6, stone)
+    c.line(x + 1, base - 12, x + 1, base - 6, dark)
+    # outstretched arms — the long horizontal crossbar
+    c.line(x - 6, base - 11, x + 6, base - 11, stone)
+    c.line(x - 6, base - 10, x - 5, base - 10, stone)
+    c.line(x + 5, base - 10, x + 6, base - 10, stone)
+    # head
+    c.set(x, base - 13, stone)
+    # robe flow lines
+    c.line(x - 1, base - 9, x - 2, base - 7, dark)
+    c.line(x + 1, base - 9, x + 2, base - 7, dark)
+
+
+def draw_sugarloaf(c, x, base):
+    """Sugarloaf Mountain: the smooth granite dome rising sheer from the
+    sea — rounded monolith with the cable-car line tracing down."""
+    granite = rgb(148, 138, 126)
+    dark = rgb(110, 100, 90)
+    veg = rgb(72, 118, 78)
+    height = 16
+    # rounded monolith profile
+    spans = [(0, 9), (3, 9), (6, 8), (9, 7), (11, 5), (13, 4), (15, 2)]
+    for yd, half in spans:
+        y = base - yd
+        c.line(x - half, y, x + half, y, granite)
+        c.line(x + half - 2, y, x + half, y, dark)
+    # vegetation fringe at the base
+    c.line(x - 8, base, x + 8, base, veg)
+    # cable-car line ascending to the summit
+    c.line(x + 10, base + 0, x - 1, base - height, INK)
+    c.set(x + 5, base - 7, rgb(200, 50, 40))
+
+
+def draw_rio_cathedral(c, x, base):
+    """Rio de Janeiro Cathedral: the great concrete cone — modernist tapering
+    cylinder with four soaring vertical stained-glass strips."""
+    concrete = rgb(188, 184, 174)
+    dark = rgb(146, 142, 132)
+    height = 18
+    # conical profile — wide at base narrowing upward
+    for i in range(height):
+        y = base - i
+        half = 8 - int(i * 5 / height)
+        c.line(x - half, y, x + half, y, concrete)
+        c.line(x + half - 1, y, x + half, y, dark)
+    # four vertical stained-glass strips running full height
+    for dx in (-4, -1, 2, 5):
+        for i in range(2, height - 2):
+            y = base - i
+            half = 8 - int(i * 5 / height)
+            if abs(dx) < half:
+                c.set(x + dx, y, rgb(64, 132, 152))
+    # flat crown ring
+    c.line(x - 2, base - height, x + 2, base - height, dark)
+
+
+def draw_maracana(c, x, base):
+    """Maracanã: the immense oval ring — low sweeping white bowl with the
+    roof ring cantilevering over the open dark mouth."""
+    white = rgb(232, 232, 226)
+    dark = rgb(190, 190, 182)
+    width = 34
+    x0 = x - width // 2
+    # low oval bowl — shallow profile
+    rows = [(0, 17), (1, 16), (2, 15), (3, 13), (4, 10)]
+    for yd, half in rows:
+        y = base - yd
+        c.line(x - half, y, x + half, y, white)
+        c.line(x + half - 2, y, x + half, y, dark)
+    # roof ring — thin line hovering over the rim
+    c.line(x0 - 1, base - 5, x0 + width + 1, base - 5, white)
+    c.line(x0 - 1, base - 6, x0 + width + 1, base - 6, dark)
+    # open dark mouth — the pitch void
+    c.fill_rect(x - 9, base - 3, x + 9, base - 2, INK)
+    c.fill_rect(x - 9, base - 1, x + 9, base, white)
+    # entry ramps hint
+    for rx in (x - 13, x + 12):
+        c.fill_rect(rx, base - 1, rx + 1, base, dark)
+
+
+def draw_museum_of_tomorrow(c, x, base):
+    """Museum of Tomorrow: the impossibly long cantilevered white spine with
+    the spiky solar-fin roof — Calatrava's skeletal ship-like museum."""
+    white = rgb(240, 240, 236)
+    dark = rgb(198, 198, 192)
+    width = 34
+    x0 = x - width // 2
+    # long low body — one sweeping horizontal gallery
+    c.fill_rect(x0, base - 3, x0 + width, base - 1, white)
+    c.line(x0, base - 3, x0 + width, base - 3, dark)
+    # continuous glazing band
+    c.line(x0 + 1, base - 1, x0 + width - 1, base - 1, GLASS_DARK)
+    # the spiky skeletal roof fins — a rhythm of leaning spikes
+    for fx in range(x0 + 2, x0 + width - 1, 3):
+        h = 4 + (fx % 2)
+        c.line(fx, base - 4, fx + 1, base - 4 - h, white)
+    # cantilever beak jutting left over the pier
+    c.fill_rect(x0 - 4, base - 3, x0, base - 2, white)
+    c.line(x0 - 4, base - 4, x0 - 4, base - 5, white)
+
+
+# ---- Australia / Sydney (Australia & New Zealand) -------------------------
+
+
+def draw_sydney_opera_house(c, x, base):
+    """Sydney Opera House: the cluster of white shell sails billowing over
+    the low podium — overlapping arcs from small to large."""
+    shell = rgb(244, 242, 236)
+    shade_shell = rgb(204, 200, 190)
+    # low dark podium
+    c.fill_rect(x - 15, base - 2, x + 15, base, rgb(120, 110, 100))
+    # interleaved shell groups — big cluster right, smaller cluster left
+    for ox, scale in ((-8, 0.7), (2, 1.0)):
+        # three nested sail arcs per cluster
+        for sail in range(3):
+            h = int((12 - sail * 3) * scale)
+            w = int((7 - sail * 2) * scale)
+            cx0 = ox + sail * int(3 * scale)
+            for i in range(h):
+                y = base - 3 - i
+                t = i / max(1, h)
+                half = max(1, int(w * (1 - t * t)))
+                lean = int(t * 4 * scale)
+                c.line(cx0 - half + lean, y, cx0 + lean, y, shell)
+            # sail edge shading on the outermost sail
+            if sail == 0:
+                for i in range(h):
+                    y = base - 3 - i
+                    t = i / max(1, h)
+                    half = max(1, int(w * (1 - t * t)))
+                    lean = int(t * 4 * scale)
+                    c.set(cx0 - half + lean, y, shade_shell)
+
+
+def draw_sydney_harbour_bridge(c, x, base):
+    """Sydney Harbour Bridge: the great steel coat-hanger — the single
+    parabolic arch springing from granite pylons, deck hanging beneath."""
+    steel = rgb(104, 110, 118)
+    dark = rgb(72, 78, 86)
+    width = 36
+    x0 = x - width // 2
+    height = 14
+    # deck
+    c.fill_rect(x0, base - 3, x0 + width, base - 1, steel)
+    c.line(x0, base - 3, x0 + width, base - 3, dark)
+    # pylons at both ends
+    for px in (x0, x0 + width - 4):
+        c.fill_rect(px, base - 8, px + 4, base, rgb(168, 158, 144))
+        c.line(px + 3, base - 8, px + 3, base, dark)
+    # the arch — parabola apex at centre
+    for dx in range(-width // 2 + 3, width // 2 - 2):
+        t = dx / (width // 2 - 3)
+        y = base - 4 - int(height * (1 - t * t))
+        c.set(x + dx, y, steel)
+        c.set(x + dx, y - 1, steel)
+        # hanger cables down to the deck in the middle span
+        if dx % 3 == 0 and abs(t) < 0.75:
+            c.line(x + dx, y, x + dx, base - 4, dark)
+
+
+def draw_sydney_tower(c, x, base):
+    """Sydney Tower: the golden-turreted spike — slender stem with the
+    stacked golden observation turret, needle antenna."""
+    stem = rgb(196, 192, 184)
+    dark = rgb(150, 146, 138)
+    gold = rgb(216, 176, 92)
+    gold_dk = rgb(172, 134, 60)
+    height = 30
+    top = base - height
+    # slender stem
+    c.fill_rect(x - 1, top + 8, x + 1, base, stem)
+    c.line(x + 1, top + 8, x + 1, base, dark)
+    # golden turret — stacked bulging rings
+    rings = [(top + 6, 3), (top + 4, 4), (top + 2, 4), (top, 3)]
+    for ry, half in rings:
+        c.fill_rect(x - half, ry, x + half, ry + 1, gold)
+        c.line(x - half, ry + 1, x + half, ry + 1, gold_dk)
+    # glazed band within the turret
+    c.fill_rect(x - 3, top + 3, x + 3, top + 4, rgb(120, 90, 60))
+    # needle antenna
+    c.line(x, top, x, top - 4, INK)
+
+
+def draw_st_marys_sydney(c, x, base):
+    """St Mary's Cathedral, Sydney: twin-spired sandstone gothic revival —
+    long nave, twin towers with spires, rose window in the gable."""
+    sand = rgb(206, 176, 130)
+    dark = rgb(160, 130, 88)
+    width = 24
+    x0 = x - width // 2
+    # nave body
+    c.fill_rect(x0 + 4, base - 8, x0 + width - 4, base, sand)
+    c.fill_rect(x0 + width - 7, base - 8, x0 + width - 4, base, dark)
+    # gable
+    for i in range(4):
+        span = 6 - i
+        c.line(x - span, base - 9 - i, x + span, base - 9 - i, sand)
+    # rose window
+    c.fill_circle(x, base - 10, 1, INK)
+    # twin towers + spires — the identity
+    for tx in (x0, x0 + width - 6):
+        c.fill_rect(tx, base - 16, tx + 6, base, sand)
+        c.line(tx + 5, base - 16, tx + 5, base, dark)
+        # paired lancet openings
+        c.fill_rect(tx + 1, base - 14, tx + 2, base - 10, INK)
+        c.fill_rect(tx + 3, base - 14, tx + 4, base - 10, INK)
+        # spire
+        for i in range(6):
+            span = max(0, 2 - i // 2)
+            y = base - 17 - i
+            c.line(tx + 3 - span, y, tx + 3 + span, y, sand)
+        c.line(tx + 3, base - 23, tx + 3, base - 25, INK)
+
+
+def draw_sydney_town_hall(c, x, base):
+    """Sydney Town Hall: victorian sandstone pile — long ornate facade,
+    mansard corner pavilions and the tall central clock tower."""
+    sand = rgb(214, 188, 146)
+    dark = rgb(168, 142, 102)
+    slate = rgb(110, 118, 128)
+    width = 26
+    x0 = x - width // 2
+    # long facade
+    c.fill_rect(x0, base - 7, x0 + width, base, sand)
+    c.fill_rect(x0 + width - 3, base - 7, x0 + width, base, dark)
+    # arcade rhythm
+    for ax in range(x0 + 2, x0 + width - 3, 4):
+        c.fill_rect(ax, base - 4, ax + 1, base, INK)
+    # corner mansard pavilions
+    for px in (x0, x0 + width - 4):
+        c.fill_rect(px, base - 10, px + 4, base - 7, sand)
+        for i in range(3):
+            span = 2 - i // 2
+            y = base - 11 - i
+            c.line(px + 2 - span, y, px + 2 + span, y, slate)
+    # central clock tower — the tall signature
+    c.fill_rect(x - 2, base - 17, x + 2, base - 7, sand)
+    c.line(x + 2, base - 17, x + 2, base - 7, dark)
+    c.fill_rect(x - 1, base - 15, x + 1, base - 13, WHITE)
+    c.set(x, base - 14, INK)
+    # tower cap
+    for i in range(4):
+        span = max(0, 1 - i // 2)
+        y = base - 18 - i
+        c.line(x - span, y, x + span, y, slate)
+    c.line(x, base - 22, x, base - 24, INK)
+
+
+# ---- Papua New Guinea / Port Moresby (Melanesia) --------------------------
+
+
+def draw_png_parliament(c, x, base):
+    """PNG Parliament House: the great haus tambaran — steeply pitched
+    highland longhouse roof sweeping low, carved facade panel beneath."""
+    timber = rgb(150, 104, 66)
+    dark = rgb(112, 74, 44)
+    ochre = rgb(196, 148, 92)
+    width = 26
+    height = 12
+    # steep sweeping roof — tall apex, eaves almost to the ground
+    for i in range(height):
+        y = base - height + i + 3
+        span = int((width // 2) * (i + 2) / (height + 2))
+        c.line(x - span, y, x + span, y, timber)
+        c.line(x + span - 2, y, x + span, y, dark)
+    # roof ridge cap and finial horns
+    c.line(x, base - height + 2, x, base - height - 1, dark)
+    c.line(x - 1, base - height, x - 3, base - height + 2, ochre)
+    c.line(x + 1, base - height, x + 3, base - height + 2, ochre)
+    # carved facade panel — zigzag pattern in ochre under the gable
+    c.fill_rect(x - 4, base - 6, x + 4, base, ochre)
+    for i in range(6):
+        c.set(x - 3 + i, base - 5 + (i % 2), dark)
+    # dark entry slit
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+
+
+def draw_national_museum_png(c, x, base):
+    """PNG National Museum: low pavilion complex — white walls under wide
+    hipped roofs with exposed timber gable screens."""
+    white = rgb(232, 228, 218)
+    dark = rgb(150, 104, 66)
+    roof = rgb(120, 84, 52)
+    width = 26
+    x0 = x - width // 2
+    # white wall band
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, white)
+    # wide hipped roof — low pyramid slices
+    for i in range(4):
+        span = width // 2 - i * 3
+        y = base - 5 - i
+        c.line(x - span, y, x + span, y, roof)
+    # exposed timber gable screen at centre
+    c.fill_rect(x - 2, base - 8, x + 2, base - 5, dark)
+    for dx in (-1, 0, 1):
+        c.line(x + dx, base - 8, x + dx, base - 5, rgb(200, 160, 110))
+    # entry + window slots
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    for wx in (x0 + 4, x0 + width - 5):
+        c.set(wx, base - 2, GLASS_DARK)
+
+
+def draw_port_moresby_tower(c, x, base):
+    """Steamships/Brian Bell Plaza tower: Port Moresby's modest high-rise —
+    concrete slab with tropical screen blockwork and rooftop plant."""
+    concrete = rgb(200, 194, 182)
+    dark = rgb(154, 148, 136)
+    height = 18
+    top = base - height
+    c.fill_rect(x - 5, top, x + 5, base, concrete)
+    c.fill_rect(x + 3, top, x + 5, base, dark)
+    # breeze-block screen texture
+    for wy in range(top + 2, base, 3):
+        for wx in range(x - 3, x + 3, 3):
+            c.set(wx, wy, dark)
+    # rooftop plant room + mast
+    c.fill_rect(x - 2, top - 2, x + 2, top, dark)
+    c.line(x, top - 2, x, top - 4, INK)
+    # ground awning
+    c.line(x - 6, base - 3, x + 6, base - 3, concrete)
+
+
+def draw_elo_beach_pec(c, x, base):
+    """Port Moresby aquatic centre / sports complex: sweeping white tensile
+    canopy roof on thin masts over the low pavilion."""
+    white = rgb(238, 240, 242)
+    dark = rgb(170, 176, 184)
+    width = 24
+    x0 = x - width // 2
+    # low pavilion base
+    c.fill_rect(x0 + 2, base - 2, x0 + width - 2, base, rgb(210, 204, 194))
+    c.fill_rect(x0 + 4, base - 3, x0 + width - 4, base - 2, GLASS_DARK)
+    # thin masts
+    for mx in (x0 + 4, x - 1, x0 + width - 4):
+        c.line(mx, base - 3, mx, base - 10, dark)
+    # sweeping tensile canopy — scalloped catenary curves between masts
+    pts = [(x0 + 4, 10), (x - 1, 10), (x0 + width - 4, 10)]
+    for i in range(len(pts) - 1):
+        x1, h1 = pts[i]
+        x2, h2 = pts[i + 1]
+        for xx in range(x1, x2):
+            t = (xx - x1) / max(1, x2 - x1)
+            sag = int(2.5 * 4 * t * (1 - t))
+            y = base - 10 + sag - abs(2 * t - 1).__int__()
+            y = base - 10 + int(3 * 4 * t * (1 - t)) // 2
+            c.line(xx, y, xx, y + 1, white)
+    # canopy edge cable
+    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, white)
+
+
+def draw_koki_stilt_village(c, x, base):
+    """Koki/Hanuabada stilt village: timber houses on thin piles over the
+    water — gabled huts in a row, legs of uneven length."""
+    timber = rgb(152, 108, 70)
+    dark = rgb(112, 76, 46)
+    rust = rgb(168, 96, 64)
+    width = 30
+    x0 = x - width // 2
+    # row of three gabled huts
+    for hx in (x0 + 1, x0 + 11, x0 + 21):
+        c.fill_rect(hx, base - 6, hx + 7, base - 3, timber)
+        c.line(hx + 6, base - 6, hx + 6, base - 3, dark)
+        # gable roof — rusted tin
+        for i in range(3):
+            span = 4 - i
+            y = base - 7 - i
+            c.line(hx + 3 - span + 1, y, hx + 3 + span, y, rust)
+        # doorway
+        c.fill_rect(hx + 3, base - 5, hx + 4, base - 3, INK)
+        # stilts — uneven thin legs reaching the waterline
+        for sx in (hx + 1, hx + 5):
+            c.line(sx, base - 3, sx, base, dark)
+
+
+# ---- Palau / Ngerulmud (Micronesia) ---------------------------------------
+
+
+def draw_palau_capitol(c, x, base):
+    """Capitol of Palau: the white neoclassical complex — central domed
+    block with columned portico, flanked by two open-breezeway wings."""
+    white = rgb(244, 244, 240)
+    dark = rgb(204, 204, 198)
+    width = 30
+    x0 = x - width // 2
+    # wings — low colonnaded ranges
+    c.fill_rect(x0, base - 5, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 5, x0 + width, base, dark)
+    for cxn in range(x0 + 2, x0 + width - 2, 4):
+        c.line(cxn, base - 4, cxn, base - 1, dark)
+    # central block rising with portico
+    c.fill_rect(x - 5, base - 9, x + 5, base - 5, white)
+    c.line(x + 5, base - 9, x + 5, base - 5, dark)
+    # pediment
+    for i in range(3):
+        span = 5 - i
+        c.line(x - span, base - 10 - i, x + span, base - 10 - i, white)
+    # the dome — pale green copper
+    c.fill_rect(x - 3, base - 13, x + 3, base - 10, white)
+    paint_dome(c, x, base - 13, 3, rgb(132, 172, 158), rgb(96, 134, 122))
+    # lantern
+    c.line(x, base - 16, x, base - 18, INK)
+
+
+def draw_palau_bai(c, x, base):
+    """Traditional Palauan bai: the great meeting house — steep gabled roof
+    with overhanging ends, painted storyboard gable panels."""
+    timber = rgb(150, 102, 62)
+    dark = rgb(112, 72, 42)
+    panel = rgb(200, 150, 92)
+    width = 18
+    x0 = x - width // 2
+    # steep roof — tall isosceles with flared eave ends
+    height = 11
+    for i in range(height):
+        y = base - height + i + 2
+        span = int(width // 2 * (i + 1) / height)
+        c.line(x - span, y, x + span, y, timber)
+        c.line(x + span - 1, y, x + span, y, dark)
+    # flared eave tips lifting up — the palau curve
+    c.line(x0 - 1, base - 1, x0 - 2, base - 3, dark)
+    c.line(x0 + width + 1, base - 1, x0 + width + 2, base - 3, dark)
+    # ridge finials
+    c.line(x, base - height + 1, x, base - height - 1, dark)
+    # painted gable panel — the storyboard triangle
+    for i in range(4):
+        span = 3 - i
+        y = base - 4 - i
+        c.line(x - span, y, x + span, y, panel)
+    c.set(x, base - 5, rgb(150, 60, 40))
+    # open dark interior under the roof
+    c.fill_rect(x - 5, base - 2, x + 5, base, INK)
+
+
+def draw_kb_bridge(c, x, base):
+    """Koror–Babeldaob (Japan–Palau Friendship) Bridge: slender concrete
+    box-girder on tall paired piers, gentle haunched profile over the channel."""
+    concrete = rgb(208, 204, 196)
+    dark = rgb(162, 158, 150)
+    width = 30
+    x0 = x - width // 2
+    # deck — slight arching haunch mid-span
+    for xx in range(x0, x0 + width + 1):
+        t = (xx - x) / (width / 2)
+        lift = int(2 * (1 - t * t))
+        c.line(xx, base - 6 - lift, xx, base - 5 - lift, concrete)
+    c.line(x0, base - 5, x0 + width, base - 5, dark)
+    # tall paired piers — the deep channel spans
+    for px in (x - 6, x + 6):
+        c.fill_rect(px - 1, base - 4, px + 1, base, concrete)
+        c.line(px + 1, base - 4, px + 1, base, dark)
+    # railing posts rhythm
+    for rx in range(x0, x0 + width + 1, 4):
+        t = (rx - x) / (width / 2)
+        lift = int(2 * (1 - t * t))
+        c.set(rx, base - 7 - lift, dark)
+
+
+def draw_belau_museum(c, x, base):
+    """Belau National Museum: low island vernacular hall — white walls, wide
+    hip roof with deep eaves, small bai-inspired gable entry."""
+    white = rgb(238, 236, 228)
+    roof = rgb(122, 88, 54)
+    dark = rgb(150, 108, 70)
+    width = 20
+    x0 = x - width // 2
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, white)
+    # wide hip roof with deep eaves
+    for i in range(4):
+        span = width // 2 + 1 - i * 2
+        y = base - 5 - i
+        c.line(x - span, y, x + span, y, roof)
+    # bai-style gable entry at centre
+    c.fill_rect(x - 2, base - 4, x + 2, base, dark)
+    for i in range(3):
+        span = 2 - i
+        y = base - 5 - i
+        c.line(x - span, y, x + span, y, rgb(200, 150, 92))
+    # windows
+    for wx in (x0 + 4, x0 + width - 5):
+        c.set(wx, base - 2, GLASS_DARK)
+
+
+def draw_japanese_memorial(c, x, base):
+    """Japanese WWII Memorial, Palau: simple white stone cenotaph — tapering
+    obelisk on stepped base with the dark memorial plaque face."""
+    white = rgb(232, 230, 224)
+    dark = rgb(186, 184, 178)
+    # stepped base
+    c.fill_rect(x - 5, base - 1, x + 5, base, dark)
+    c.fill_rect(x - 4, base - 2, x + 4, base - 1, white)
+    c.fill_rect(x - 3, base - 3, x + 3, base - 2, white)
+    # tapering obelisk
+    height = 12
+    for i in range(height):
+        y = base - 4 - i
+        half = max(0, 2 - i // 5)
+        c.line(x - half, y, x + half, y, white)
+        c.set(x + half, y, dark)
+    # dark plaque face
+    c.fill_rect(x - 1, base - 8, x + 1, base - 5, INK)
+    c.line(x - 1, base - 8, x + 1, base - 8, white)
+
+
+# ---- Samoa / Apia (Polynesia) ---------------------------------------------
+
+
+def draw_immaculate_conception(c, x, base):
+    """Immaculate Conception Cathedral, Apia: gleaming white samoan-gothic
+    cathedral — twin towers, blue trim accents, tall central spire."""
+    white = rgb(246, 246, 244)
+    dark = rgb(204, 204, 198)
+    blue = rgb(96, 140, 190)
+    width = 22
+    x0 = x - width // 2
+    # nave
+    c.fill_rect(x0 + 4, base - 8, x0 + width - 4, base, white)
+    c.fill_rect(x0 + width - 7, base - 8, x0 + width - 4, base, dark)
+    # gable with blue trim — samoan accent
+    for i in range(4):
+        span = 5 - i
+        y = base - 9 - i
+        c.line(x - span, y, x + span, y, white)
+    c.line(x - 5, base - 9, x + 5, base - 9, blue)
+    # rose window
+    c.fill_circle(x, base - 10, 1, blue)
+    # twin towers with small spires
+    for tx in (x0, x0 + width - 5):
+        c.fill_rect(tx, base - 14, tx + 5, base, white)
+        c.line(tx + 4, base - 14, tx + 4, base, dark)
+        c.fill_rect(tx + 1, base - 12, tx + 3, base - 9, INK)
+        # small spire
+        for i in range(4):
+            span = max(0, 1 - i // 2)
+            y = base - 15 - i
+            c.line(tx + 2 - span, y, tx + 2 + span, y, white)
+    # tall central spire — the tallest element
+    c.fill_rect(x - 1, base - 13, x + 1, base - 9, white)
+    for i in range(6):
+        span = max(0, 1 - i // 3)
+        y = base - 14 - i
+        c.line(x - span, y, x + span, y, white)
+    c.line(x, base - 20, x, base - 22, INK)
+
+
+def draw_samoa_parliament_fale(c, x, base):
+    """Samoa Parliament House: the great circular fale — ring of white
+    columns under the wide conical thatch-style dome roof."""
+    white = rgb(238, 236, 230)
+    roof = rgb(150, 108, 66)
+    dark = rgb(112, 76, 44)
+    width = 24
+    x0 = x - width // 2
+    # ring of columns — open colonnade
+    for cxn in range(x0, x0 + width + 1, 3):
+        c.line(cxn, base - 3, cxn, base, white)
+    # wide conical dome roof — the fale crown
+    for i in range(8):
+        y = base - 4 - i
+        span = width // 2 - int(i * width / 18)
+        c.line(x - span, y, x + span, y, roof)
+        c.line(x + span - 2, y, x + span, y, dark)
+    # crown finial
+    c.line(x, base - 12, x, base - 14, dark)
+    c.set(x, base - 15, GOLD)
+
+
+def draw_robert_louis_stevenson(c, x, base):
+    """Vailima (Robert Louis Stevenson Museum): the colonial plantation
+    villa — deep verandas on two levels, red hip roof, white railings."""
+    white = rgb(240, 238, 232)
+    dark = rgb(196, 194, 188)
+    roof = rgb(172, 72, 52)
+    width = 22
+    x0 = x - width // 2
+    # two-storey villa mass
+    c.fill_rect(x0, base - 9, x0 + width, base, white)
+    c.fill_rect(x0 + width - 3, base - 9, x0 + width, base, dark)
+    # deep veranda railings on both levels — horizontal banding
+    c.line(x0 + 1, base - 3, x0 + width - 1, base - 3, dark)
+    c.line(x0 + 1, base - 7, x0 + width - 1, base - 7, dark)
+    # veranda posts
+    for vx in range(x0 + 2, x0 + width - 1, 4):
+        c.line(vx, base - 3, vx, base, dark)
+        c.line(vx, base - 7, vx, base - 4, dark)
+    # red hip roof — wide and shallow
+    for i in range(4):
+        span = width // 2 + 1 - i * 3
+        y = base - 10 - i
+        c.line(x - span, y, x + span, y, roof)
+    c.line(x - 1, base - 13, x + 1, base - 13, roof)
+
+
+def draw_apia_clocktower(c, x, base):
+    """Apia Clock Tower (WWI memorial): white concrete cenotaph clocktower
+    on the waterfront — square shaft, clock face, pyramidal cap."""
+    white = rgb(238, 236, 230)
+    dark = rgb(196, 194, 188)
+    # stepped base
+    c.fill_rect(x - 4, base - 1, x + 4, base, dark)
+    c.fill_rect(x - 3, base - 2, x + 3, base - 1, white)
+    # square shaft
+    c.fill_rect(x - 2, base - 12, x + 2, base - 2, white)
+    c.line(x + 2, base - 12, x + 2, base - 2, dark)
+    # clock face near the top
+    c.fill_rect(x - 1, base - 11, x + 1, base - 9, rgb(240, 240, 210))
+    c.set(x, base - 10, INK)
+    # pyramidal cap
+    for i in range(3):
+        span = 2 - i
+        y = base - 13 - i
+        c.line(x - span, y, x + span, y, white)
+    c.line(x, base - 16, x, base - 17, INK)
+
+
+def draw_mulinuu_cenotaph(c, x, base):
+    """Mulinu'u ceremonial ground fale tele: the monumental round meeting
+    house — immense conical roof on a ring of heavy timber posts."""
+    timber = rgb(142, 100, 62)
+    dark = rgb(104, 70, 40)
+    width = 26
+    x0 = x - width // 2
+    # heavy timber posts ring — thick dark posts
+    for cxn in range(x0 + 1, x0 + width, 3):
+        c.line(cxn, base - 3, cxn, base, dark)
+    # immense conical roof — deep overhang almost touching the posts' heads
+    height = 10
+    for i in range(height):
+        y = base - 4 - i
+        span = width // 2 + 1 - int(i * (width // 2) / height)
+        c.line(x - span, y, x + span, y, timber)
+        c.line(x + span - 2, y, x + span, y, dark)
+    # finial post
+    c.line(x, base - 4 - height, x, base - 6 - height, dark)
+    c.set(x, base - 7 - height, rgb(220, 190, 120))
+
+
 # Bespoke per-city landmark sprites: hand-authored portraits of specific real
 # buildings with hand-tuned x positions, taking precedence over the generic
 # archetype layer. value: [(slug, draw_fn, x), ...] left-to-right paint order.
 BESPOKE_LANDMARKS = {
+    "mexico-city": [
+        ("torre-latinoamericana", draw_torre_latinoamericana, 22),
+        ("palacio-de-bellas-artes", draw_bellas_artes, 58),
+        ("basilica-of-our-lady-of-guadalupe", draw_basilica_guadalupe, 95),
+        ("angel-de-la-independencia", draw_angel_independencia, 130),
+        ("museo-soumaya", draw_museo_soumaya, 162),
+    ],
+    "havana": [
+        ("el-capitolio", draw_capitolio_havana, 22),
+        ("morro-castle-havana", draw_morro_castle, 58),
+        ("gran-teatro-de-la-habana", draw_gran_teatro, 95),
+        ("hotel-nacional-de-cuba", draw_hotel_nacional, 130),
+        ("jose-marti-memorial", draw_jose_marti_memorial, 162),
+    ],
+    "rio-de-janeiro": [
+        ("christ-the-redeemer", draw_christ_redeemer, 22),
+        ("sugarloaf-mountain", draw_sugarloaf, 58),
+        ("rio-de-janeiro-cathedral", draw_rio_cathedral, 95),
+        ("maracana-stadium", draw_maracana, 130),
+        ("museum-of-tomorrow", draw_museum_of_tomorrow, 162),
+    ],
+    "sydney": [
+        ("sydney-opera-house", draw_sydney_opera_house, 22),
+        ("sydney-harbour-bridge", draw_sydney_harbour_bridge, 58),
+        ("sydney-tower", draw_sydney_tower, 95),
+        ("st-mary-s-cathedral-sydney", draw_st_marys_sydney, 130),
+        ("sydney-town-hall", draw_sydney_town_hall, 162),
+    ],
+    "port-moresby": [
+        ("national-parliament-house-papua-new-guinea", draw_png_parliament, 22),
+        (
+            "national-museum-and-art-gallery-papua-new-guinea",
+            draw_national_museum_png,
+            58,
+        ),
+        ("brian-bell-plaza", draw_port_moresby_tower, 95),
+        ("bisini-parade-sports-complex", draw_elo_beach_pec, 130),
+        ("koki-fish-market", draw_koki_stilt_village, 162),
+    ],
+    "ngerulmud": [
+        ("capitol-of-palau", draw_palau_capitol, 22),
+        ("bai-ra-rengarairrai", draw_palau_bai, 58),
+        ("koror-babeldaob-bridge", draw_kb_bridge, 95),
+        ("belau-national-museum", draw_belau_museum, 130),
+        ("japanese-memorial-palau", draw_japanese_memorial, 162),
+    ],
+    "apia": [
+        ("immaculate-conception-cathedral-apia", draw_immaculate_conception, 22),
+        ("samoa-parliament-house", draw_samoa_parliament_fale, 58),
+        ("vailima-robert-louis-stevenson-museum", draw_robert_louis_stevenson, 95),
+        ("apia-clock-tower", draw_apia_clocktower, 130),
+        ("mulinuu-fale-tele", draw_mulinuu_cenotaph, 162),
+    ],
+    "dubai": [
+        ("burj-khalifa", draw_burj_khalifa, 22),
+        ("burj-al-arab", draw_burj_al_arab, 58),
+        ("dubai-frame", draw_dubai_frame, 95),
+        ("cayan-tower", draw_cayan_tower, 130),
+        ("emirates-towers", draw_emirates_towers, 162),
+    ],
+    "astana": [
+        ("bayterek-tower", draw_bayterek, 22),
+        ("khan-shatyr", draw_khan_shatyr, 58),
+        ("palace-of-peace-and-reconciliation", draw_palace_of_peace, 95),
+        ("hazrat-sultan-mosque", draw_hazrat_sultan, 130),
+        ("ak-orda-presidential-palace", draw_akorda, 162),
+    ],
+    "delhi": [
+        ("india-gate", draw_india_gate, 22),
+        ("lotus-temple", draw_lotus_temple, 58),
+        ("humayun-s-tomb", draw_humayuns_tomb, 95),
+        ("qutub-minar", draw_qutub_minar, 130),
+        ("red-fort", draw_red_fort, 162),
+    ],
+    "tokyo": [
+        ("tokyo-tower", draw_tokyo_tower, 22),
+        ("tokyo-skytree", draw_tokyo_skytree, 58),
+        ("senso-ji-pagoda", draw_sensoji_pagoda, 95),
+        ("mode-gakuen-cocoon-tower", draw_cocoon_tower, 130),
+        ("tokyo-metropolitan-government-building", draw_metropolitan_government, 162),
+    ],
+    "paris": [
+        ("eiffel-tower", draw_eiffel_tower, 22),
+        ("arc-de-triomphe", draw_arc_de_triomphe, 58),
+        ("sacre-coeur-basilica", draw_sacre_coeur, 95),
+        ("notre-dame-de-paris", draw_notre_dame_paris, 130),
+        ("grande-arche", draw_grande_arche, 162),
+    ],
+    "rome": [
+        ("colosseum", draw_colosseum, 22),
+        ("st-peter-s-basilica", draw_st_peters, 58),
+        ("pantheon-rome", draw_pantheon_rome, 95),
+        ("castel-sant-angelo", draw_castel_santangelo, 130),
+        ("altare-della-patria", draw_vittoriano, 162),
+    ],
+    "moscow": [
+        ("saint-basil-s-cathedral", draw_st_basils, 22),
+        ("spasskaya-tower", draw_spasskaya_tower, 58),
+        ("moscow-state-university-main-building", draw_moscow_state_university, 95),
+        ("ostankino-tower", draw_ostankino, 130),
+        ("cathedral-of-christ-the-savior", draw_christ_savior, 162),
+    ],
+    "cairo": [
+        ("great-pyramid-of-giza", draw_great_pyramid, 24),
+        ("great-sphinx-of-giza", draw_great_sphinx, 52),
+        ("sultan-hassan-mosque", draw_sultan_hassan, 95),
+        ("mosque-of-muhammad-ali", draw_muhammad_ali_mosque, 130),
+        ("cairo-tower", draw_cairo_tower, 162),
+    ],
+    "accra": [
+        ("independence-arch", draw_independence_arch, 22),
+        ("national-theatre-of-ghana", draw_national_theatre_ghana, 58),
+        ("osu-castle", draw_osu_castle, 92),
+        ("jamestown-lighthouse", draw_jamestown_lighthouse, 124),
+        ("kwame-nkrumah-mausoleum", draw_nkrumah_mausoleum, 158),
+    ],
+    "nairobi": [
+        ("times-tower", draw_times_tower, 24),
+        ("jamia-mosque", draw_jamia_mosque, 62),
+        ("parliament-buildings", draw_parliament_nairobi, 100),
+        ("uhuru-gardens-monument", draw_uhuru_monument, 136),
+        ("kenyatta-international-convention-centre", draw_kicc, 164),
+    ],
+    "kinshasa": [
+        ("palais-de-la-nation", draw_palais_nation, 24),
+        ("basilique-sainte-anne-du-congo", draw_sainte_anne, 60),
+        ("stade-des-martyrs", draw_stade_martyrs, 100),
+        ("kinshasa-democratic-republic-of-the-congo-temple", draw_kinshasa_temple, 134),
+        ("tour-de-l-echangeur", draw_echangeur_tower, 166),
+    ],
+    "johannesburg": [
+        ("nelson-mandela-bridge", draw_mandela_bridge, 24),
+        ("soccer-city", draw_soccer_city, 60),
+        ("ponte-city", draw_ponte_city, 96),
+        ("carlton-centre", draw_carlton_centre, 128),
+        ("hillbrow-tower", draw_hillbrow_tower, 162),
+    ],
     "ho-chi-minh-city": [
         ("notre-dame-cathedral-basilica", draw_notre_dame_saigon, 20),
         ("independence-palace", draw_independence_palace, 54),
@@ -3733,7 +5898,7 @@ CITY_LANDMARKS = {
     "vancouver": ["towers", "skyscraper"],
     "las-vegas": ["wheel", "towers"],
     # latin america
-    "rio-de-janeiro": ["statue", "towers"],
+    "rio-de-janeiro": ["redeemer", "rock"],
     "sao-paulo": ["skyscraper", "towers"],
     "cartagena": ["fort", "church"],
     "cusco": ["cathedral", "temple"],
@@ -3842,6 +6007,37 @@ LANDMARK_RULES = [
     ("sydney tower", "needle"),
     ("telstra tower", "needle"),
     ("shrine of remembrance", "monument"),
+    ("christ the redeemer", "redeemer"),
+    ("cristo redentor", "redeemer"),
+    ("cathedral of bras\u00edlia", "brasilia_cathedral"),
+    ("cathedral of brasilia", "brasilia_cathedral"),
+    ("catedral de bras\u00edlia", "brasilia_cathedral"),
+    ("national congress", "congress"),
+    ("congresso nacional", "congress"),
+    ("sugarloaf", "rock"),
+    ("p\u00e3o de a\u00e7\u00facar", "rock"),
+    ("maracan\u00e3", "football_stadium"),
+    ("maracana", "football_stadium"),
+    ("man\u00e9 garrincha", "football_stadium"),
+    ("mane garrincha", "football_stadium"),
+    ("mineir\u00e3o", "football_stadium"),
+    ("mineirao", "football_stadium"),
+    ("beira-rio", "football_stadium"),
+    ("teatro amazonas", "dome"),
+    ("est\u00e1dio", "stadium"),
+    ("bas\u00edlica", "basilica"),
+    ("theatro", "museum"),
+    ("elevador lacerda", "tower"),
+    ("gas\u00f4metro", "tower"),
+    ("gasometro", "tower"),
+    ("convento", "church"),
+    ("igreja", "church"),
+    ("mosteiro", "church"),
+    ("obelisco", "obelisk"),
+    ("farol", "lighthouse"),
+    ("forte", "fort"),
+    ("selar\u00f3n", "steps"),
+    ("selaron", "steps"),
     ("harbour bridge", "arch_bridge"),
     ("harbor bridge", "arch_bridge"),
     ("story bridge", "arch_bridge"),
@@ -3886,7 +6082,6 @@ LANDMARK_RULES = [
     ("taj mahal", "mosque"),
     ("eiffel", "eiffel"),
     ("statue of liberty", "statue"),
-    ("christ the redeemer", "statue"),
     ("colosseum", "colosseum"),
     ("coliseum", "colosseum"),
     ("atomium", "atomium"),
@@ -4120,12 +6315,328 @@ def procedural_features(region, rng):
 
 
 CURATED_TITLES = {
+    "mexico-city": [
+        "Torre Latinoamericana",
+        "Palacio de Bellas Artes",
+        "Basilica of Our Lady of Guadalupe",
+        "Angel de la Independencia",
+        "Museo Soumaya",
+    ],
+    "havana": [
+        "El Capitolio",
+        "Morro Castle Havana",
+        "Gran Teatro de La Habana",
+        "Hotel Nacional de Cuba",
+        "Jose Marti Memorial",
+    ],
+    "rio-de-janeiro": [
+        "Christ the Redeemer",
+        "Sugarloaf Mountain",
+        "Rio de Janeiro Cathedral",
+        "Maracana Stadium",
+        "Museum of Tomorrow",
+    ],
     "sydney": [
         "Sydney Opera House",
         "Sydney Harbour Bridge",
         "Sydney Tower",
         "St Mary's Cathedral, Sydney",
         "Sydney Town Hall",
+    ],
+    "port-moresby": [
+        "National Parliament House Papua New Guinea",
+        "National Museum and Art Gallery Papua New Guinea",
+        "Brian Bell Plaza",
+        "Bisini Parade Sports Complex",
+        "Koki Fish Market",
+    ],
+    "ngerulmud": [
+        "Capitol of Palau",
+        "Bai ra Rengarairrai",
+        "Koror-Babeldaob Bridge",
+        "Belau National Museum",
+        "Japanese Memorial Palau",
+    ],
+    "apia": [
+        "Immaculate Conception Cathedral, Apia",
+        "Samoa Parliament House",
+        "Vailima Robert Louis Stevenson Museum",
+        "Apia Clock Tower",
+        "Mulinuu Fale Tele",
+    ],
+    "dubai": [
+        "Burj Khalifa",
+        "Burj Al Arab",
+        "Dubai Frame",
+        "Cayan Tower",
+        "Emirates Towers",
+    ],
+    "astana": [
+        "Bayterek Tower",
+        "Khan Shatyr",
+        "Palace of Peace and Reconciliation",
+        "Hazrat Sultan Mosque",
+        "Ak Orda Presidential Palace",
+    ],
+    "delhi": [
+        "India Gate",
+        "Lotus Temple",
+        "Humayun's Tomb",
+        "Qutub Minar",
+        "Red Fort",
+    ],
+    "tokyo": [
+        "Tokyo Tower",
+        "Tokyo Skytree",
+        "Senso-ji Pagoda",
+        "Mode Gakuen Cocoon Tower",
+        "Tokyo Metropolitan Government Building",
+    ],
+    "paris": [
+        "Eiffel Tower",
+        "Arc de Triomphe",
+        "Sacre-Coeur Basilica",
+        "Notre-Dame de Paris",
+        "Grande Arche",
+    ],
+    "rome": [
+        "Colosseum",
+        "St Peter's Basilica",
+        "Pantheon Rome",
+        "Castel Sant'Angelo",
+        "Altare della Patria",
+    ],
+    "moscow": [
+        "Saint Basil's Cathedral",
+        "Spasskaya Tower",
+        "Moscow State University Main Building",
+        "Ostankino Tower",
+        "Cathedral of Christ the Savior",
+    ],
+    "sao-paulo": [
+        "S\u00e3o Paulo Cathedral",
+        "Obelisk of S\u00e3o Paulo",
+        "Est\u00e1dio do Morumbi",
+        "S\u00e3o Paulo Museum of Art",
+        "Mosteiro de S\u00e3o Bento",
+    ],
+    "brasilia": [
+        "Cathedral of Bras\u00edlia",
+        "National Congress of Brazil",
+        "Pal\u00e1cio da Alvorada",
+        "Bras\u00edlia TV Tower",
+        "Est\u00e1dio Nacional Man\u00e9 Garrincha",
+    ],
+    "salvador": [
+        "Farol da Barra",
+        "Elevador Lacerda",
+        "Igreja do Bonfim",
+        "Arena Fonte Nova",
+        "Rio Branco Palace",
+    ],
+    "manaus": [
+        "Teatro Amazonas",
+        "Rio Negro Bridge",
+        "Catedral Metropolitana de Manaus",
+        "Est\u00e1dio Vivald\u00e3o",
+        "Pal\u00e1cio Rio Negro",
+    ],
+    "recife": [
+        "Torre Malakoff",
+        "Teatro Santa Isabel",
+        "Catedral de S\u00e3o Pedro dos Cl\u00e9rigos",
+        "Ponte Maur\u00edcio de Nassau",
+        "Est\u00e1dio do Arruda",
+    ],
+    "fortaleza": [
+        "Catedral Metropolitana de Fortaleza",
+        "Theatro Jos\u00e9 de Alencar",
+        "Est\u00e1dio Castel\u00e3o",
+        "Ponte dos Ingleses",
+        "Farol do Mucuripe",
+    ],
+    "belo-horizonte": [
+        "S\u00e3o Francisco de Assis Church",
+        "Est\u00e1dio Mineir\u00e3o",
+        "Pal\u00e1cio da Liberdade",
+        "Catedral Metropolitana de Belo Horizonte",
+        "Museu de Arte da Pampulha",
+    ],
+    "curitiba": [
+        "Arena da Baixada",
+        "Cathedral Basilica Minor of Our Lady of Light",
+        "Gua\u00edra Theatre",
+        "Oscar Niemeyer Museum",
+        "Panoramic Tower",
+    ],
+    "porto-alegre": [
+        "Porto Alegre Cathedral",
+        "Est\u00e1dio Beira-Rio",
+        "Pal\u00e1cio Piratini",
+        "Teatro S\u00e3o Pedro",
+        "Usina do Gas\u00f4metro",
+    ],
+    "belem": [
+        "Bas\u00edlica de Nazar\u00e9",
+        "Teatro da Paz",
+        "Forte do Pres\u00e9pio",
+        "Bel\u00e9m Cathedral",
+        "Est\u00e1dio Mangueir\u00e3o",
+    ],
+    "natal": [
+        "Forte dos Reis Magos",
+        "Newton Navarro Bridge",
+        "Arena das Dunas",
+        "Natal Cathedral",
+        "Teatro Alberto Maranh\u00e3o",
+    ],
+    "sao-luis": [
+        "Pal\u00e1cio dos Le\u00f5es",
+        "Teatro Arthur Azevedo",
+        "S\u00e3o Lu\u00eds Cathedral",
+        "Museu Hist\u00f3rico e Art\u00edstico do Maranh\u00e3o",
+        "Convento das Merc\u00eas",
+    ],
+    "joao-pessoa": [
+        "Igreja de S\u00e3o Francisco",
+        "Forte de Santa Catarina",
+        "Catedral Bas\u00edlica de Nossa Senhora das Neves",
+        "Est\u00e1dio Almeid\u00e3o",
+        "Teatro Santa Roza",
+    ],
+    "maceio": [
+        "Catedral Metropolitana de Macei\u00f3",
+        "Est\u00e1dio Rei Pel\u00e9",
+        "Teatro Deodoro",
+        "Pal\u00e1cio Marechal Floriano Peixoto",
+        "Farol da Ponta Verde",
+    ],
+    "campinas": [
+        "Catedral Metropolitana de Campinas",
+        "Teatro Castro Mendes",
+        "Est\u00e1dio Brinco de Ouro",
+        "Torre do Castelo",
+        "Museu da Imagem e do Som",
+    ],
+    "goiania": [
+        "Catedral Metropolitana de Goi\u00e2nia",
+        "Teatro Rio Vermelho",
+        "Est\u00e1dio Serra Dourada",
+        "Pal\u00e1cio das Esmeraldas",
+        "Museu de Arte de Goi\u00e2nia",
+    ],
+    "teresina": [
+        "Teresina Cathedral",
+        "Teatro 4 de Setembro",
+        "Est\u00e1dio Albert\u00e3o",
+        "Pal\u00e1cio de Karnak",
+        "Ponte Estaiada",
+    ],
+    "campo-grande": [
+        "Catedral de Santo Ant\u00f4nio",
+        "Est\u00e1dio Moren\u00e3o",
+        "Pal\u00e1cio Popular da Cultura",
+        "Museu das Culturas Dom Bosco",
+        "Memorial da Cultura Ind\u00edgena",
+    ],
+    "ribeirao-preto": [
+        "Teatro Pedro II",
+        "Catedral de S\u00e3o Sebasti\u00e3o",
+        "Est\u00e1dio Santa Cruz",
+        "Pal\u00e1cio Rio Branco",
+        "Museu do Caf\u00e9",
+    ],
+    "sorocaba": [
+        "Sorocaba Cathedral",
+        "Est\u00e1dio Walter Ribeiro",
+        "Teatro Paulo Moura",
+        "Pal\u00e1cio dos Tropeiros",
+        "Parque das \u00c1guas",
+    ],
+    "uberlandia": [
+        "Catedral Sagrado Cora\u00e7\u00e3o de Jesus",
+        "Est\u00e1dio Parque do Sabi\u00e1",
+        "Teatro Municipal de Uberl\u00e2ndia",
+        "Pal\u00e1cio dos Cristais",
+        "Museu de Arte Sacra",
+    ],
+    "sao-jose-dos-campos": [
+        "Catedral de S\u00e3o Jos\u00e9",
+        "Est\u00e1dio Martins Pereira",
+        "Teatro do Sesi",
+        "Parque Vicentina Aranha",
+        "Museu de Arte Sacra",
+    ],
+    "guarulhos": [
+        "Catedral S\u00e3o Miguel Arcanjo",
+        "Est\u00e1dio Ant\u00f4nio Soares de Oliveira",
+        "Teatro Guarulhos",
+        "Ponte Presidente Dutra",
+        "Parque Maia",
+    ],
+    "osasco": [
+        "Catedral de Santo Ant\u00f4nio",
+        "Est\u00e1dio Jos\u00e9 Liberatti",
+        "Teatro Osasco",
+        "Pal\u00e1cio das Flores",
+        "Ponte Metr\u00f4",
+    ],
+    "duque-de-caxias": [
+        "Igreja Nossa Senhora do Pilar",
+        "Est\u00e1dio Maracan\u00e3 de Caxias",
+        "Teatro Municipal",
+        "Pal\u00e1cio de Caxias",
+        "Parque Municipal",
+    ],
+    "nova-iguacu": [
+        "Catedral de Santo Ant\u00f4nio de Jacutinga",
+        "Est\u00e1dio Laranj\u00e3o",
+        "Teatro Nova Igua\u00e7u",
+        "Ponte dos Arcos",
+        "Casa de Cultura",
+    ],
+    "sao-bernardo-do-campo": [
+        "Catedral de Nossa Senhora da Concei\u00e7\u00e3o",
+        "Est\u00e1dio 1\u00ba de Maio",
+        "Teatro Elizabeth Gaspar",
+        "Pal\u00e1cio do Trabalhador",
+        "Pavilh\u00e3o Vera Cruz",
+    ],
+    # ------------------------------------------------------ africa
+    "cairo": [
+        "Great Pyramid of Giza",
+        "Great Sphinx of Giza",
+        "Sultan Hassan Mosque",
+        "Mosque of Muhammad Ali",
+        "Cairo Tower",
+    ],
+    "accra": [
+        "Independence Arch",
+        "National Theatre of Ghana",
+        "Osu Castle",
+        "Jamestown Lighthouse",
+        "Kwame Nkrumah Mausoleum",
+    ],
+    "nairobi": [
+        "Times Tower",
+        "Jamia Mosque",
+        "Parliament Buildings",
+        "Uhuru Gardens Monument",
+        "Kenyatta International Convention Centre",
+    ],
+    "kinshasa": [
+        "Palais de la Nation",
+        "Basilique Sainte-Anne du Congo",
+        "Stade des Martyrs",
+        "Kinshasa Democratic Republic of the Congo Temple",
+        "Tour de l'Echangeur",
+    ],
+    "johannesburg": [
+        "Nelson Mandela Bridge",
+        "Soccer City",
+        "Ponte City",
+        "Carlton Centre",
+        "Hillbrow Tower",
     ],
     "melbourne": [
         "Flinders Street railway station",
