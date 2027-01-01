@@ -12299,28 +12299,28 @@
           "guadalajara": {
             "guadalajara-cathedral": {
               "file": "landmarks/north-america/central-america/mexico/guadalajara/guadalajara-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 33
             },
             "hospicio-cabanas": {
               "file": "landmarks/north-america/central-america/mexico/guadalajara/hospicio-cabanas.png",
-              "width": 29,
+              "width": 31,
               "height": 26
             },
             "minerva-fountain": {
               "file": "landmarks/north-america/central-america/mexico/guadalajara/minerva-fountain.png",
-              "width": 11,
-              "height": 32
+              "width": 29,
+              "height": 25
             },
             "rotonda-de-los-jaliscienses-ilustres": {
               "file": "landmarks/north-america/central-america/mexico/guadalajara/rotonda-de-los-jaliscienses-ilustres.png",
-              "width": 11,
-              "height": 32
+              "width": 23,
+              "height": 13
             },
             "teatro-degollado": {
               "file": "landmarks/north-america/central-america/mexico/guadalajara/teatro-degollado.png",
-              "width": 39,
-              "height": 23
+              "width": 25,
+              "height": 19
             }
           },
           "iztapalapa": {
