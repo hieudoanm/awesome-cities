@@ -14367,28 +14367,28 @@
           "lima": {
             "estadio-nacional-del-peru": {
               "file": "landmarks/south-america/south-america/peru/lima/estadio-nacional-del-peru.png",
-              "width": 29,
-              "height": 16
+              "width": 37,
+              "height": 19
             },
             "huaca-pucllana": {
               "file": "landmarks/south-america/south-america/peru/lima/huaca-pucllana.png",
-              "width": 49,
-              "height": 25
+              "width": 31,
+              "height": 17
             },
             "lima-cathedral": {
               "file": "landmarks/south-america/south-america/peru/lima/lima-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 20
             },
             "monasterio-de-san-francisco": {
               "file": "landmarks/south-america/south-america/peru/lima/monasterio-de-san-francisco.png",
-              "width": 19,
-              "height": 40
+              "width": 21,
+              "height": 21
             },
             "palacio-de-gobierno": {
               "file": "landmarks/south-america/south-america/peru/lima/palacio-de-gobierno.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 15
             }
           }
         },
