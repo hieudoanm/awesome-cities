@@ -220,7 +220,7 @@ def read_png(path):
     return pixels, width, height
 
 
-def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(32, 34, 40, 255)):
+def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(0, 0, 0, 0)):
     """Nearest-neighbor upscale + grid paste of sprite PNGs into one sheet."""
     loaded = []
     for png in entries:
@@ -238,8 +238,9 @@ def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(32, 34, 40, 255)):
     chh = max(s[3] for s in loaded) + pad + 8
     width, height = cols * cw + pad, rows * chh + pad
     sheet = bytearray(width * height * 4)
-    for i in range(width * height):
-        sheet[i * 4 : i * 4 + 4] = bytes(bg)
+    if bg[3]:
+        for i in range(width * height):
+            sheet[i * 4 : i * 4 + 4] = bytes(bg)
     for idx, (_name, big, sw, sh) in enumerate(loaded):
         ox = pad + (idx % cols) * cw + (cw - pad - sw) // 2
         oy = pad + (idx // cols) * chh + (chh - 8 - pad - sh) // 2

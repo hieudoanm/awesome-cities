@@ -46,6 +46,10 @@ def scan():
     landmarks = {}
     for png in sorted((SPRITES / "landmarks").rglob("*.png")):
         rel = png.relative_to(SPRITES / "landmarks")
+        # skip loose files like the landmarks.png contact sheet at the tree
+        # root — only continent/region/country/city/file.png entries belong
+        if len(rel.parts) < 5:
+            continue
         continent, region, country, city = rel.parts[:4]
         slot = (
             landmarks.setdefault(continent, {})
