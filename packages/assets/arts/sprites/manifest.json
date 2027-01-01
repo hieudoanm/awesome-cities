@@ -7285,28 +7285,28 @@
           "quezon-city": {
             "manila-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/manila-cathedral.png",
-              "width": 25,
-              "height": 34
+              "height": 25,
+              "width": 24
             },
             "ninoy-aquino-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/ninoy-aquino-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "quezon-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/quezon-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 26,
+              "width": 23
             },
             "quezon-memorial-shrine": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/quezon-memorial-shrine.png",
-              "width": 31,
-              "height": 27
+              "height": 29,
+              "width": 17
             },
             "smart-araneta-coliseum": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/smart-araneta-coliseum.png",
-              "width": 35,
-              "height": 19
+              "height": 16,
+              "width": 27
             }
           }
         },
