@@ -26,9 +26,15 @@ def rgb(r, g, b, a=255):
 
 
 def shade(color, factor):
-    """Darken an rgb tuple toward black by factor (0..1) for shadow faces."""
+    """Scale an rgb tuple by factor, clamped: <1 darkens toward black for
+    shadow faces, >1 lightens toward white for lit faces."""
     r, g, b = color[0], color[1], color[2]
-    return (int(r * factor), int(g * factor), int(b * factor), color[3])
+    return (
+        min(255, int(r * factor)),
+        min(255, int(g * factor)),
+        min(255, int(b * factor)),
+        color[3],
+    )
 
 
 INK = rgb(31, 42, 55)
@@ -493,10 +499,16 @@ def draw_bench(c, x, y):
 
 def draw_bin(c, x, y):
     body = rgb(70, 98, 74)
+    dark = rgb(52, 74, 56)
+    # domed lid overhanging the body, ribbed sides, recessed top opening
     c.fill_rect(x - 2, y - 5, x + 2, y, body)
-    c.fill_rect(x - 3, y - 6, x + 3, y - 5, rgb(52, 74, 56))
-    c.line(x - 2, y - 3, x + 2, y - 3, rgb(52, 74, 56))
-    c.set(x, y - 4, rgb(28, 42, 32))
+    c.fill_rect(x - 3, y - 6, x + 3, y - 5, dark)
+    c.set(x, y - 7, dark)
+    c.line(x - 2, y, x + 2, y, dark)
+    for rx in (x - 1, x + 1):
+        c.line(rx, y - 4, rx, y - 1, dark)
+    c.set(x, y - 5, rgb(28, 42, 32))
+    c.set(x - 2, y - 5, rgb(96, 126, 98))
 
 
 def draw_signpost(c, x, y):
@@ -560,17 +572,25 @@ def draw_fountain(c, x, y):
 
 def draw_car(c, x, y, color=None):
     color = color or RED
+    dark = shade(color, 0.68)
+    light = shade(color, 1.18)
+    # lower body with a darker sill line, upper glasshouse stepping back at
+    # both ends — the two-box sedan silhouette
     c.fill_rect(x - 5, y - 3, x + 5, y - 1, color)
-    c.fill_rect(x - 3, y - 5, x + 2, y - 3, color)
-    c.fill_rect(x - 2, y - 5, x, y - 4, GLASS_LIGHT)
-    c.set(x + 1, y - 4, GLASS_LIGHT)
-    c.line(x - 5, y - 2, x + 5, y - 2, SAND_DARK)
+    c.line(x - 5, y - 1, x + 5, y - 1, dark)
+    c.line(x - 5, y - 3, x + 5, y - 3, light)
+    c.fill_rect(x - 3, y - 5, x + 2, y - 4, color)
+    # glass band: front and rear pillars frame a continuous window strip
+    c.fill_rect(x - 2, y - 5, x + 1, y - 4, GLASS_LIGHT)
+    c.set(x - 3, y - 4, GLASS_LIGHT)
+    c.set(x + 2, y - 4, GLASS_LIGHT)
+    c.line(x - 2, y - 5, x + 1, y - 5, shade(GLASS_LIGHT, 1.2))
+    # wheels as chunky pairs tucked under the body
     for wx in (x - 3, x + 3):
-        c.set(wx, y, INK)
-        c.set(wx, y - 1, INK)
-        c.set(wx + (1 if wx < x else -1), y, INK)
-    c.set(x - 5, y - 3, rgb(255, 226, 128))
-    c.set(x + 5, y - 3, rgb(196, 42, 48))
+        c.fill_rect(wx - (1 if wx > x else 0), y - 1, wx + (0 if wx > x else 1), y, INK)
+    # headlight and taillight
+    c.set(x + 5, y - 3, rgb(255, 226, 128))
+    c.set(x - 5, y - 3, rgb(196, 42, 48))
 
 
 def draw_boat(c, x, y):
@@ -581,6 +601,10 @@ def draw_boat(c, x, y):
     )
     c.line(x - 7, y - 2, x + 7, y - 2, rgb(96, 55, 32))
     c.line(x - 5, y - 1, x + 5, y - 1, rgb(96, 55, 32))
+    # plank lines and a lighter gunwale give the hull its wooden read
+    for px_ in (-2, 2):
+        c.set(x + px_, y - 1, rgb(105, 62, 38))
+    c.line(x - 8, y - 2, x + 8, y - 2, rgb(170, 110, 70))
     c.line(x, y - 2, x, y - 11, INK)
     c.set(x + 1, y - 12, RED)
     c.line(x + 1, y - 12, x + 3, y - 11, RED)
@@ -592,28 +616,44 @@ def draw_boat(c, x, y):
 
 def draw_bus(c, x, y, color=None):
     color = color or rgb(219, 128, 43)
+    dark = shade(color, 0.66)
+    light = shade(color, 1.15)
     c.fill_rect(x - 7, y - 6, x + 7, y - 1, color)
-    for wx in range(x - 5, x + 5, 3):
+    # roof highlight and skirt shading give the slab its volume
+    c.line(x - 7, y - 6, x + 7, y - 6, light)
+    c.line(x - 7, y - 1, x + 7, y - 1, dark)
+    # big windshield at the nose, then a rhythm of passenger windows
+    c.fill_rect(x + 5, y - 5, x + 6, y - 3, GLASS_LIGHT)
+    for wx in range(x - 5, x + 4, 3):
         c.fill_rect(wx, y - 5, wx + 1, y - 4, GLASS_LIGHT)
-    c.line(x - 7, y - 3, x + 7, y - 3, SAND_DARK)
+    # waist band and door seam
+    c.line(x - 7, y - 3, x + 7, y - 3, dark)
     c.line(x + 4, y - 6, x + 4, y - 1, INK)
-    for wx in (x - 5, x + 5):
-        c.set(wx, y, INK)
-        c.set(wx + (1 if wx < x else -1), y, INK)
-        c.set(wx, y - 1, INK)
+    # chunky wheel pairs
+    for wx in (x - 5, x + 4):
+        c.fill_rect(wx, y - 1, wx + 1, y, INK)
     c.set(x + 7, y - 2, rgb(255, 226, 128))
     c.set(x - 7, y - 2, rgb(196, 42, 48))
 
 
 def draw_doubledecker(c, x, y):
     red = rgb(196, 42, 48)
+    dark = rgb(146, 28, 34)
     c.fill_rect(x - 7, y - 8, x + 7, y - 1, red)
+    # roof highlight, skirt shading, white band between the decks
+    c.line(x - 7, y - 8, x + 7, y - 8, rgb(226, 96, 100))
+    c.line(x - 7, y - 1, x + 7, y - 1, dark)
     for wx in range(x - 5, x + 5, 3):
         c.fill_rect(wx, y - 7, wx + 1, y - 6, GLASS_LIGHT)
         c.fill_rect(wx, y - 4, wx + 1, y - 3, GLASS_LIGHT)
+    # driver's cab glass at the lower nose
+    c.set(x + 6, y - 4, GLASS_LIGHT)
+    c.set(x + 6, y - 3, GLASS_LIGHT)
     c.line(x - 7, y - 5, x + 7, y - 5, WHITE)
-    c.set(x - 5, y, INK)
-    c.set(x + 5, y, INK)
+    # grille and chunky wheel pairs
+    c.set(x + 7, y - 1, INK)
+    for wx in (x - 5, x + 4):
+        c.fill_rect(wx, y - 1, wx + 1, y, INK)
     c.set(x + 7, y - 2, rgb(255, 226, 128))
 
 
@@ -628,14 +668,23 @@ def draw_taxi(c, x, y, color=None):
 def draw_tuktuk(c, x, y, body=None):
     body = body or rgb(49, 116, 173)
     roof = rgb(240, 189, 65)
+    dark = shade(body, 0.66)
+    # canvas roof with its slight overhang — the tuktuk signature
     c.fill_rect(x - 3, y - 6, x + 3, y - 5, roof)
     c.set(x - 4, y - 5, roof)
     c.set(x + 4, y - 5, roof)
+    c.line(x - 3, y - 6, x + 3, y - 6, shade(roof, 1.15))
+    # open cabin: dark interior behind the windshield pillar
     c.fill_rect(x - 3, y - 4, x + 3, y - 1, body)
-    c.fill_rect(x + 1, y - 4, x + 3, y - 3, GLASS_LIGHT)
-    c.set(x - 2, y, INK)
+    c.fill_rect(x - 2, y - 4, x + 1, y - 2, dark)
+    c.fill_rect(x + 2, y - 4, x + 3, y - 2, GLASS_LIGHT)
+    c.line(x - 3, y - 1, x + 3, y - 1, dark)
+    # single front wheel centered, two rears at the corners
+    c.set(x + 3, y, INK)
     c.set(x + 2, y, INK)
-    c.set(x, y, INK)
+    c.set(x - 3, y, INK)
+    c.set(x - 2, y, INK)
+    c.set(x + 3, y - 3, rgb(255, 226, 128))
 
 
 def draw_scooter(c, x, y):
@@ -659,38 +708,65 @@ def draw_scooter(c, x, y):
 
 
 def draw_bicycle(c, x, y):
-    c.set(x - 3, y, INK)
-    c.set(x - 3, y - 1, INK)
-    c.set(x + 3, y, INK)
-    c.set(x + 3, y - 1, INK)
-    c.line(x - 3, y - 1, x, y - 3, INK)
-    c.line(x + 3, y - 1, x, y - 3, INK)
-    c.line(x, y - 3, x + 3, y - 1, INK)
+    frame = rgb(196, 60, 50)
+    # paired wheel pixels front and back — chunky enough to read as tires
+    c.fill_rect(x - 4, y - 1, x - 3, y, INK)
+    c.fill_rect(x + 2, y - 1, x + 3, y, INK)
+    # diamond frame in red so it separates from the black wheels
+    c.line(x - 3, y - 1, x, y - 3, frame)
+    c.line(x + 2, y - 1, x, y - 3, frame)
+    c.line(x - 3, y - 1, x + 2, y - 1, frame)
+    c.line(x + 2, y - 1, x + 1, y - 4, INK)
+    c.set(x, y - 4, INK)
+    # rider hunched forward over the bars
     c.fill_rect(x - 1, y - 6, x, y - 4, rgb(62, 92, 128))
-    c.fill_circle(x, y - 7, 1, rgb(226, 178, 132))
+    c.set(x + 1, y - 5, rgb(62, 92, 128))
+    c.set(x, y - 7, rgb(226, 178, 132))
+    c.set(x + 1, y - 7, rgb(226, 178, 132))
 
 
 def draw_jeepney(c, x, y):
     silver = rgb(196, 204, 208)
+    chrome = rgb(232, 238, 242)
     c.fill_rect(x - 8, y - 5, x + 8, y - 1, silver)
+    # long hood at the nose — the jeepney's unmistakable frontage
+    c.fill_rect(x + 8, y - 3, x + 10, y - 1, silver)
+    c.line(x + 8, y - 3, x + 10, y - 3, chrome)
+    c.fill_rect(x + 9, y - 2, x + 10, y - 2, INK)
+    c.set(x + 10, y - 3, rgb(255, 226, 128))
+    # open side windows — dark glass with chrome dividers
     for wx in range(x - 6, x + 6, 3):
         c.fill_rect(wx, y - 4, wx + 1, y - 3, GLASS_DARK)
+    # the flamboyant trim: red waist band, blue roof stripe, crown ornament
     c.line(x - 8, y - 2, x + 8, y - 2, rgb(214, 48, 49))
     c.line(x - 8, y - 6, x + 8, y - 6, rgb(45, 112, 178))
-    c.set(x - 6, y, INK)
-    c.set(x + 6, y, INK)
-    c.set(x + 8, y - 3, rgb(255, 226, 128))
+    c.set(x + 6, y - 7, rgb(240, 200, 70))
+    c.line(x - 8, y - 5, x - 8, y - 1, chrome)
+    # chunky wheels under both ends
+    c.fill_rect(x - 7, y - 1, x - 6, y, INK)
+    c.fill_rect(x + 5, y - 1, x + 6, y, INK)
 
 
 def draw_tram(c, x, y, color=None):
     color = color or rgb(228, 175, 55)
+    dark = shade(color, 0.64)
     c.fill_rect(x - 8, y - 7, x + 8, y - 1, color)
+    c.line(x - 8, y - 7, x + 8, y - 7, shade(color, 1.15))
+    c.line(x - 8, y - 1, x + 8, y - 1, dark)
     for wx in range(x - 6, x + 6, 4):
         c.fill_rect(wx, y - 6, wx + 2, y - 4, GLASS_LIGHT)
+    # big front windshield at the nose
+    c.fill_rect(x + 6, y - 6, x + 7, y - 4, GLASS_LIGHT)
+    # waist band and door seams
     c.line(x - 8, y - 2, x + 8, y - 2, INK)
-    c.line(x, y - 8, x + 3, y - 11, INK)
-    c.set(x - 5, y, INK)
-    c.set(x + 5, y, INK)
+    c.line(x - 1, y - 7, x - 1, y - 1, dark)
+    # pantograph: proper diamond shape reaching up to the wire
+    c.line(x - 1, y - 8, x + 1, y - 10, INK)
+    c.line(x + 3, y - 8, x + 1, y - 10, INK)
+    c.line(x + 1, y - 10, x + 2, y - 11, INK)
+    # bogie wheel pairs at both ends
+    for wx in (x - 6, x + 5):
+        c.fill_rect(wx, y - 1, wx + 1, y, INK)
 
 
 def draw_pickup(c, x, y, color=None):
@@ -715,24 +791,41 @@ def draw_pickup(c, x, y, color=None):
 
 def draw_phonebox(c, x, y):
     red = rgb(176, 32, 40)
-    c.fill_rect(x - 2, y - 9, x + 2, y, red)
-    c.set(x - 1, y - 10, red)
+    dark = rgb(132, 22, 30)
+    glass = rgb(238, 231, 213)
+    # K2 kiosk: domed roof stepping in, glazing bars grid, solid door bottom
+    c.fill_rect(x - 2, y - 8, x + 2, y, red)
+    c.set(x - 1, y - 9, red)
+    c.set(x, y - 9, red)
+    c.set(x + 1, y - 9, red)
     c.set(x, y - 10, red)
-    c.set(x + 1, y - 10, red)
-    c.set(x, y - 11, red)
-    for wy in (y - 7, y - 5, y - 3):
-        c.fill_rect(x - 1, wy, x + 1, wy, rgb(238, 231, 213))
-    c.line(x, y - 8, x, y - 1, red)
+    c.line(x - 2, y - 8, x + 2, y - 8, dark)
+    # window grid: cream panes in two columns with a red mullion
+    for wy in (y - 7, y - 5):
+        c.set(x - 1, wy, glass)
+        c.set(x + 1, wy, glass)
+    c.set(x - 1, y - 6, glass)
+    c.set(x + 1, y - 6, glass)
+    # door: lower solid panel with a tiny handle
+    c.fill_rect(x - 1, y - 3, x + 1, y - 1, dark)
+    c.set(x + 1, y - 2, rgb(240, 210, 120))
+    c.line(x - 2, y, x + 2, y, dark)
 
 
 def draw_postbox(c, x, y, color=None):
     color = color or rgb(196, 42, 48)
+    dark = shade(color, 0.66)
+    # pillar box: domed cap, black posting aperture, collection-times plate,
+    # base rim — the british silhouette even at five pixels
     c.fill_rect(x - 1, y - 5, x + 1, y, color)
+    c.line(x - 1, y, x + 1, y, dark)
     c.set(x - 1, y - 6, color)
     c.set(x, y - 6, color)
     c.set(x + 1, y - 6, color)
+    c.set(x, y - 7, shade(color, 1.2))
     c.line(x - 1, y - 4, x + 1, y - 4, INK)
-    c.set(x, y - 2, rgb(255, 230, 150))
+    c.set(x, y - 3, rgb(255, 230, 150))
+    c.set(x - 1, y - 5, shade(color, 1.15))
 
 
 def draw_hydrant(c, x, y):

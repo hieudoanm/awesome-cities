@@ -61,7 +61,7 @@
       "bin": {
         "file": "props/street-furniture/bin.png",
         "width": 7,
-        "height": 7
+        "height": 8
       },
       "flagpole": {
         "file": "props/street-furniture/flagpole.png",
@@ -86,12 +86,12 @@
       "phonebox": {
         "file": "props/street-furniture/phonebox.png",
         "width": 5,
-        "height": 12
+        "height": 11
       },
       "postbox": {
         "file": "props/street-furniture/postbox.png",
         "width": 3,
-        "height": 7
+        "height": 8
       },
       "signpost": {
         "file": "props/street-furniture/signpost.png",
@@ -199,12 +199,12 @@
       },
       "bicycle": {
         "file": "props/vehicles/bicycle.png",
-        "width": 7,
-        "height": 9
+        "width": 8,
+        "height": 8
       },
       "boat": {
         "file": "props/vehicles/boat.png",
-        "width": 15,
+        "width": 17,
         "height": 13
       },
       "bus": {
@@ -229,8 +229,8 @@
       },
       "jeepney": {
         "file": "props/vehicles/jeepney.png",
-        "width": 17,
-        "height": 7
+        "width": 19,
+        "height": 8
       },
       "motorcycle": {
         "file": "props/vehicles/motorcycle.png",
@@ -14554,7 +14554,7 @@
     },
     "props-vehicles": {
       "file": "props/vehicles.png",
-      "width": 486,
+      "width": 510,
       "height": 112
     }
   },
