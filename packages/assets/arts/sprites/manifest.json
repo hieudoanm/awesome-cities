@@ -10793,28 +10793,28 @@
           "vilnius": {
             "gate-of-dawn": {
               "file": "landmarks/europe/northern-europe/lithuania/vilnius/gate-of-dawn.png",
-              "width": 31,
-              "height": 21
+              "width": 17,
+              "height": 19
             },
             "gediminas-tower": {
               "file": "landmarks/europe/northern-europe/lithuania/vilnius/gediminas-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 27,
+              "height": 21
             },
             "st-anne-s-church-vilnius": {
               "file": "landmarks/europe/northern-europe/lithuania/vilnius/st-anne-s-church-vilnius.png",
-              "width": 19,
-              "height": 40
+              "width": 15,
+              "height": 32
             },
             "vilnius-cathedral": {
               "file": "landmarks/europe/northern-europe/lithuania/vilnius/vilnius-cathedral.png",
               "width": 25,
-              "height": 34
+              "height": 15
             },
             "vilnius-tv-tower": {
               "file": "landmarks/europe/northern-europe/lithuania/vilnius/vilnius-tv-tower.png",
-              "width": 13,
-              "height": 45
+              "width": 9,
+              "height": 38
             }
           }
         },
