@@ -8354,30 +8354,30 @@
             }
           },
           "navi-mumbai": {
-            "cbd-belapur-mosque": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/cbd-belapur-mosque.png",
-              "width": 37,
-              "height": 32
-            },
             "dy-patil-stadium": {
               "file": "landmarks/asia/southern-asia/india/navi-mumbai/dy-patil-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "karnala-fort": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/karnala-fort.png",
-              "width": 39,
-              "height": 17
-            },
-            "kharghar-hills-tower": {
-              "file": "landmarks/asia/southern-asia/india/navi-mumbai/kharghar-hills-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 33,
+              "height": 23
             },
             "nerul-balaji-temple": {
               "file": "landmarks/asia/southern-asia/india/navi-mumbai/nerul-balaji-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 27,
+              "height": 35
+            },
+            "kharghar-hills-tower": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/kharghar-hills-tower.png",
+              "width": 33,
+              "height": 39
+            },
+            "cbd-belapur-mosque": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/cbd-belapur-mosque.png",
+              "width": 33,
+              "height": 30
+            },
+            "karnala-fort": {
+              "file": "landmarks/asia/southern-asia/india/navi-mumbai/karnala-fort.png",
+              "width": 33,
+              "height": 38
             }
           },
           "new-delhi": {
