@@ -6318,28 +6318,28 @@
           "kyoto": {
             "fushimi-inari-shrine": {
               "file": "landmarks/asia/east-asia/japan/kyoto/fushimi-inari-shrine.png",
-              "width": 31,
-              "height": 27
+              "width": 39,
+              "height": 26
             },
             "kinkaku-ji": {
               "file": "landmarks/asia/east-asia/japan/kyoto/kinkaku-ji.png",
-              "width": 31,
-              "height": 27
+              "width": 35,
+              "height": 31
             },
             "kiyomizu-dera": {
               "file": "landmarks/asia/east-asia/japan/kyoto/kiyomizu-dera.png",
-              "width": 31,
-              "height": 27
+              "width": 34,
+              "height": 35
             },
             "kyoto-tower": {
               "file": "landmarks/asia/east-asia/japan/kyoto/kyoto-tower.png",
-              "width": 15,
-              "height": 35
+              "width": 25,
+              "height": 48
             },
             "tofuku-ji": {
               "file": "landmarks/asia/east-asia/japan/kyoto/tofuku-ji.png",
-              "width": 31,
-              "height": 27
+              "width": 37,
+              "height": 21
             }
           },
           "nagoya": {
