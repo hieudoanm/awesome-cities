@@ -30,12 +30,16 @@ public final class CurrentCityBarView: NSView {
     private let row = NSStackView()
     private let slots = (0 ..< PinnedCities.maxCount).map { _ in CitySlot() }
     private var clock: Timer?
+    private var trafficTimer: Timer?
 
     public init() {
         super.init(frame: NSRect(x: 0, y: 0, width: 1200, height: BottomBarWindow.barHeight))
         configureRow()
         clock = Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { [weak self] _ in
             Task { @MainActor in self?.tickClocks() }
+        }
+        trafficTimer = Timer.scheduledTimer(withTimeInterval: 1.0 / 15.0, repeats: true) { [weak self] _ in
+            Task { @MainActor in self?.tickTraffic() }
         }
     }
 
@@ -114,6 +118,12 @@ public final class CurrentCityBarView: NSView {
         }
     }
 
+    private func tickTraffic() {
+        for slot in slots where !slot.isHidden {
+            slot.stepTraffic()
+        }
+    }
+
     private func configureRow() {
         row.orientation = .horizontal
         row.spacing = 28
@@ -137,6 +147,7 @@ public final class CurrentCityBarView: NSView {
     var testFilledSlotCount: Int { slots.filter { $0.testHasCity }.count }
     var testVisibleSlotCount: Int { slots.filter { !$0.isHidden }.count }
     func testSlotText(_ index: Int) -> String { slots[index].testBadgeText }
+    func testSlotTraffic(_ index: Int) -> TrafficLaneView { slots[index].testTraffic }
     func testClickSlotPlaceholder(_ index: Int) { slots[index].testClickPlaceholder() }
 }
 
@@ -154,6 +165,7 @@ final class CitySlot: NSView {
     private static let verticalPadding: CGFloat = 4
 
     private let imageView = NSImageView()
+    private let traffic = TrafficLaneView()
     private let badgeLabel = NSTextField(labelWithString: "")
     private let badge = NSView()
     private let placeholder = FirstMouseButton(frame: .zero)
@@ -179,12 +191,14 @@ final class CitySlot: NSView {
         self.weather = weather
         guard let city else {
             imageView.image = nil
+            traffic.clear()
             badgeLabel.stringValue = ""
             badge.isHidden = true
             placeholder.isHidden = false
             return
         }
         placeholder.isHidden = true
+        traffic.configure(vehicles: city.vehicles, water: city.water)
         imageView.image = image.map {
             PixelArtRenderer.resizedCopy(of: $0, size: CurrentCityBarView.imageSize)
         }
@@ -199,6 +213,10 @@ final class CitySlot: NSView {
         badgeLabel.stringValue = CurrentCityBarView.badgeText(
             city: city, weather: weather, now: Date()
         )
+    }
+
+    func stepTraffic() {
+        traffic.step()
     }
 
     private func configureImageView() {
@@ -216,6 +234,14 @@ final class CitySlot: NSView {
                 equalToConstant: CurrentCityBarView.imageSize.height
             ),
             imageView.topAnchor.constraint(equalTo: topAnchor, constant: 20),
+        ])
+        traffic.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(traffic)
+        NSLayoutConstraint.activate([
+            traffic.leadingAnchor.constraint(equalTo: imageView.leadingAnchor),
+            traffic.trailingAnchor.constraint(equalTo: imageView.trailingAnchor),
+            traffic.topAnchor.constraint(equalTo: imageView.topAnchor),
+            traffic.bottomAnchor.constraint(equalTo: imageView.bottomAnchor),
         ])
     }
 
@@ -289,5 +315,6 @@ final class CitySlot: NSView {
     var testBadgeIsHidden: Bool { badge.isHidden }
     var testHasCity: Bool { city != nil }
     var testPlaceholderHidden: Bool { placeholder.isHidden }
+    var testTraffic: TrafficLaneView { traffic }
     func testClickPlaceholder() { addCityClicked() }
 }

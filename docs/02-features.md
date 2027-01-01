@@ -32,12 +32,18 @@ double-clicking closes the picker.
 
 ## Current-city bars
 
-The Touch Bar and persistent bottom bar deliberately avoid another long list:
-each shows only the selected city. The bottom bar is a transparent panel: the
-skyline, enlarged to 270×90, floats bottom-aligned so the artwork touches the
-Dock, with the city name and current temperature in a row directly above the
-image rather than overlaid on it. Keyboard and random navigation remain scoped
-by the active continent filter.
+The persistent bottom bar is a transparent world-clock panel pinned over the
+Dock: up to three pinned city slots ordered west-to-east, each with a pill
+showing the city name, temperature, and local time in the city's own IANA
+timezone. Empty slots show a dashed "+" placeholder that opens the city picker
+in pin mode. The skylines are alive: the country's vehicle sprites — tuktuks in
+Bangkok, double-deckers in London, boats in water cities — drive across the
+bottom edge, while airplanes and helicopters occasionally cross the sky. The
+Touch Bar deliberately avoids another long list: each shows only the selected
+city. The bottom bar is a transparent panel: the skyline, enlarged to 270×90,
+floats bottom-aligned so the artwork touches the Dock, with the city name and
+current temperature in a row directly above the image rather than overlaid on
+it. Keyboard and random navigation remain scoped by the active continent filter.
 
 ## Generator pipeline
 

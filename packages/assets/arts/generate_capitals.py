@@ -1438,6 +1438,7 @@ FEATURES = {
     "windmill": feature_windmill,
 }
 
+
 def feature_golden_gate(c, x, base, rng):
     """Golden Gate: international-orange suspension span, tall towers."""
     orange = rgb(205, 92, 52)
@@ -1474,7 +1475,9 @@ def feature_tower_bridge(c, x, base, rng):
         c.fill_rect(tx, base - 26, tx + 5, base - 3, stone)
         c.fill_rect(tx + 3, base - 26, tx + 5, base - 3, rgb(196, 186, 160))
         # blue gothic pinnacle caps
-        c.fill_poly([(tx - 1, base - 26), (tx + 2, base - 32), (tx + 6, base - 26)], blue)
+        c.fill_poly(
+            [(tx - 1, base - 26), (tx + 2, base - 32), (tx + 6, base - 26)], blue
+        )
         c.line(tx + 2, base - 32, tx + 2, base - 34, blue)
         # tower windows
         for wy in range(base - 22, base - 6, 5):
@@ -1592,7 +1595,13 @@ def feature_dragon_bridge(c, x, base, rng):
         points.append((px, py))
     for i in range(len(points) - 1):
         c.line(points[i][0], points[i][1], points[i + 1][0], points[i + 1][1], gold)
-        c.line(points[i][0], points[i][1] + 1, points[i + 1][0], points[i + 1][1] + 1, gold_dark)
+        c.line(
+            points[i][0],
+            points[i][1] + 1,
+            points[i + 1][0],
+            points[i + 1][1] + 1,
+            gold_dark,
+        )
     # spine ridges along the back
     for px, py in points[2::3]:
         c.set(px, py - 1, gold)
@@ -1685,6 +1694,66 @@ FEATURES["dragon_bridge"] = feature_dragon_bridge
 FEATURES["turtle_tower"] = feature_turtle_tower
 FEATURES["thien_mu"] = feature_thien_mu
 FEATURES["one_wtc"] = feature_one_wtc
+
+
+def feature_football_stadium(c, x, base, rng):
+    """English football ground: rectangular four-stand bowl, corner floodlight
+    pylons with distinctive light banks — Anfield, Old Trafford and friends."""
+    stand = rgb(168, 172, 178)
+    stand_dark = rgb(128, 132, 140)
+    roof = rgb(96, 104, 114)
+    pitch = rgb(78, 148, 82)
+    half = 16
+    # tall rear stand — two seating tiers with a horizontal division,
+    # executive boxes strip between them, roof cantilevered over the top
+    c.fill_rect(x - half, base - 11, x + half, base, stand)
+    c.fill_rect(x + half - 5, base - 11, x + half, base, stand_dark)
+    c.fill_rect(x - half - 1, base - 13, x + half + 1, base - 11, roof)
+    c.line(x - half - 1, base - 13, x + half + 1, base - 13, rgb(70, 76, 86))
+    # seating tiers: upper and lower banding with seats peeking through
+    c.line(x - half + 1, base - 6, x + half - 1, base - 6, stand_dark)
+    for sx in range(x - half + 2, x + half - 1, 4):
+        c.set(sx, base - 9, rgb(196, 42, 48) if (sx - x) % 3 else rgb(226, 232, 240))
+        c.set(
+            sx + 1, base - 3, rgb(226, 232, 240) if (sx - x) % 3 else rgb(196, 42, 48)
+        )
+    # pitch strip in front with halfway line
+    c.fill_rect(x - half + 2, base - 1, x + half - 2, base, pitch)
+    c.line(x, base - 1, x, base, WHITE)
+    # corner floodlight pylons: thick lattice masts with big lamp banks —
+    # the silhouette every English ground had before the bowl conversions
+    for fx in (x - half - 3, x + half + 3):
+        c.line(fx, base - 13, fx, base - 22, INK)
+        c.line(fx + 1, base - 13, fx + 1, base - 22, INK)
+        c.fill_rect(fx - 2, base - 26, fx + 3, base - 22, rgb(238, 240, 226))
+        for lx in range(fx - 1, fx + 3):
+            for ly in range(base - 25, base - 22):
+                c.set(lx, ly, rgb(255, 244, 196))
+
+
+def feature_wembley(c, x, base, rng):
+    """Wembley: the bowl plus the signature lattice arch spanning overhead."""
+    feature_football_stadium(c, x, base, rng)
+    arch = rgb(228, 232, 236)
+    # parabolic arch: footed at the right end, peaking high over the middle
+    x0, x1 = x - 22, x + 24
+    apex_y = base - 36
+    span = x1 - x0
+    for i in range(span + 1):
+        t = i / span
+        px = x0 + i
+        # parabola peaking slightly right of centre, feet at both ends
+        lift = 4 * t * (1 - t)
+        py = int(base - 12 - (base - 12 - apex_y) * min(1.0, lift * 1.35))
+        c.set(px, py, arch)
+        c.set(px, py - 1, arch)
+        # lattice: vertical ties descending to the roof line
+        if i % 5 == 2 and py < base - 16:
+            c.line(px, py, px, base - 14, arch)
+
+
+FEATURES["football_stadium"] = feature_football_stadium
+FEATURES["wembley"] = feature_wembley
 
 FEATURES["tv_tower"] = FEATURES["needle"]
 FEATURES["spire"] = FEATURES["monument"]
@@ -2646,6 +2715,34 @@ CITY_LANDMARKS = {
 # rather than a generic regional silhouette. Rules are ordered: specific world
 # landmarks first, then civic/religious classes, with catch-alls last.
 LANDMARK_RULES = [
+    ("wembley", "wembley"),
+    ("anfield", "football_stadium"),
+    ("old trafford", "football_stadium"),
+    ("etihad stadium", "football_stadium"),
+    ("st james' park", "football_stadium"),
+    ("elland road", "football_stadium"),
+    ("villa park", "football_stadium"),
+    ("celtic park", "football_stadium"),
+    ("ibrox", "football_stadium"),
+    ("hampden", "football_stadium"),
+    ("hillsborough", "football_stadium"),
+    ("bramall lane", "football_stadium"),
+    ("st mary's stadium", "football_stadium"),
+    ("windsor park", "football_stadium"),
+    ("murrayfield", "football_stadium"),
+    ("easter road", "football_stadium"),
+    ("ashton gate", "football_stadium"),
+    ("city ground", "football_stadium"),
+    ("emirates stadium", "football_stadium"),
+    ("tottenham hotspur stadium", "football_stadium"),
+    ("goodison", "football_stadium"),
+    ("capitol", "capitol"),
+    ("tabernacle", "dome"),
+    ("observatory", "dome"),
+    ("courthouse", "cityhall"),
+    ("borough hall", "cityhall"),
+    ("mission", "church"),
+    ("tower of the americas", "needle"),
     # specific named landmarks first — exact archetype portraits
     ("golden gate", "golden_gate"),
     ("tower bridge", "tower_bridge"),
@@ -3027,7 +3124,9 @@ def write_manifest(rows, out_dir):
             "hand-authored in the CAPITALS table and may add one classified "
             "real landmark; non-capital scenes lead with landmark archetypes "
             "classified from landmarks.csv titles, falling back to regional "
-            "palettes plus street furniture; vehicles are exported as sprite names per entry for the app's animated overlay rather than baked in. Entries are "
+            "palettes plus street furniture; vehicles are exported as sprite "
+            "names per entry for the app's animated overlay rather than "
+            "baked in. Entries are "
             "keyed for the Swift shell: capital carries the city display name, "
             "is_capital marks true national capitals."
         ),

@@ -52,7 +52,9 @@ final class BottomBarLayoutTests: XCTestCase {
         guard let row = view.subviews.first as? NSStackView,
               let slot = row.arrangedSubviews.first
         else { return XCTFail("missing slot") }
-        let badge = slot.subviews.first { !($0 is NSImageView) }
+        let badge = slot.subviews.first {
+            !($0 is NSImageView) && !($0 is TrafficLaneView) && !($0 is NSButton)
+        }
         XCTAssertNotNil(badge)
         // Slot local coordinates (y up): the badge must not overflow the top.
         XCTAssertLessThanOrEqual(badge!.frame.maxY, slot.frame.height)

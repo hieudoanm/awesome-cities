@@ -76,7 +76,10 @@ public final class CityStore {
                 region: record.region,
                 code: record.code,
                 lat: city.lat,
-                lon: city.lon
+                lon: city.lon,
+                timezone: city.timezone,
+                vehicles: city.vehicles,
+                water: city.water
             )
         }
     }

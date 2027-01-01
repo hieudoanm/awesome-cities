@@ -4,6 +4,7 @@ BUILD_DIR := build
 APP := $(BUILD_DIR)/$(APP_NAME).app
 RESOURCES := $(APP)/Contents/Resources
 CITY_ART := $(ROOT)/packages/assets/arts/cities
+VEHICLE_SPRITES := $(ROOT)/packages/assets/arts/sprites/props/vehicles
 DATA_DIR := $(ROOT)/packages/data/csv
 COUNTRIES_CSV := $(DATA_DIR)/countries.csv
 CITIES_CSV := $(DATA_DIR)/cities.csv
@@ -19,7 +20,7 @@ DMG_STAGING := $(DIST_DIR)/dmg-staging
 build: check
 	swift build -c release
 	rm -rf "$(APP)"
-	mkdir -p "$(APP)/Contents/MacOS" "$(RESOURCES)/cities"
+	mkdir -p "$(APP)/Contents/MacOS" "$(RESOURCES)/cities" "$(RESOURCES)/sprites"
 	cp ".build/release/$(APP_NAME)" "$(APP)/Contents/MacOS/$(APP_NAME)"
 	cp Info.plist "$(APP)/Contents/Info.plist"
 	cp "$(COUNTRIES_CSV)" "$(RESOURCES)/countries.csv"
@@ -27,6 +28,7 @@ build: check
 	cp "$(PROVINCES_STATES_CSV)" "$(RESOURCES)/provinces_states.csv"
 	cp "$(ICON_ICNS)" "$(RESOURCES)/AppIcon.icns"
 	rsync -a --delete "$(CITY_ART)/" "$(RESOURCES)/cities/"
+	rsync -a --delete "$(VEHICLE_SPRITES)/" "$(RESOURCES)/sprites/vehicles/"
 	codesign --force --sign - "$(APP)" >/dev/null 2>&1 || true
 	plutil -lint "$(APP)/Contents/Info.plist" >/dev/null
 	@echo "built $(APP)"
