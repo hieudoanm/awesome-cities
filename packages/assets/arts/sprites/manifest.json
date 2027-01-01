@@ -8300,30 +8300,30 @@
             }
           },
           "najafgarh": {
-            "najafgarh-church": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-church.png",
-              "width": 19,
-              "height": 40
-            },
-            "najafgarh-fort": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-fort.png",
-              "width": 39,
-              "height": 17
+            "najafgarh-stadium": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-stadium.png",
+              "width": 31,
+              "height": 13
             },
             "najafgarh-mosque": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-mosque.png",
-              "width": 37,
-              "height": 32
-            },
-            "najafgarh-stadium": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 33,
+              "height": 30
             },
             "najafgarh-temple": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-temple.png",
-              "width": 31,
-              "height": 27
+              "width": 23,
+              "height": 30
+            },
+            "najafgarh-church": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-church.png",
+              "width": 23,
+              "height": 31
+            },
+            "najafgarh-fort": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-fort.png",
+              "width": 35,
+              "height": 20
             }
           },
           "nashik": {
