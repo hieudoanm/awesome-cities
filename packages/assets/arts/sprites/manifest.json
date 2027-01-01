@@ -7787,29 +7787,29 @@
             }
           },
           "ahmedabad": {
-            "jama-masjid-ahmedabad": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/jama-masjid-ahmedabad.png",
-              "width": 37,
-              "height": 32
-            },
-            "narendra-modi-stadium": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/narendra-modi-stadium.png",
+            "sidi-saiyyed-mosque": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-saiyyed-mosque.png",
               "width": 29,
-              "height": 16
+              "height": 22
             },
             "sabarmati-ashram-memorial": {
               "file": "landmarks/asia/southern-asia/india/ahmedabad/sabarmati-ashram-memorial.png",
-              "width": 11,
-              "height": 32
+              "width": 31,
+              "height": 16
             },
-            "sidi-bashir-mosque": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-bashir-mosque.png",
-              "width": 37,
-              "height": 32
+            "adalaj-stepwell-steps": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/adalaj-stepwell-steps.png",
+              "width": 35,
+              "height": 23
             },
-            "sidi-saiyyed-mosque": {
-              "file": "landmarks/asia/southern-asia/india/ahmedabad/sidi-saiyyed-mosque.png",
-              "width": 37,
+            "narendra-modi-stadium": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/narendra-modi-stadium.png",
+              "width": 35,
+              "height": 14
+            },
+            "jama-masjid-ahmedabad": {
+              "file": "landmarks/asia/southern-asia/india/ahmedabad/jama-masjid-ahmedabad.png",
+              "width": 35,
               "height": 32
             }
           },
