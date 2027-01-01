@@ -4912,28 +4912,28 @@
           "qingyang": {
             "nanliang-revolutionary-memorial-hall": {
               "file": "landmarks/asia/east-asia/china/qingyang/nanliang-revolutionary-memorial-hall.png",
-              "width": 11,
-              "height": 32
+              "height": 23,
+              "width": 29
             },
             "ningshou-temple-pagoda": {
               "file": "landmarks/asia/east-asia/china/qingyang/ningshou-temple-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 46,
+              "width": 19
             },
             "north-grotto-temple": {
               "file": "landmarks/asia/east-asia/china/qingyang/north-grotto-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 27,
+              "width": 29
             },
             "qingyang-museum": {
               "file": "landmarks/asia/east-asia/china/qingyang/qingyang-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 13,
+              "width": 27
             },
             "zhouzu-mausoleum": {
               "file": "landmarks/asia/east-asia/china/qingyang/zhouzu-mausoleum.png",
-              "width": 29,
-              "height": 26
+              "height": 28,
+              "width": 29
             }
           },
           "qingyuan": {
