@@ -7090,28 +7090,28 @@
           "vientiane": {
             "haw-phra-kaew": {
               "file": "landmarks/asia/southeast-asia/laos/vientiane/haw-phra-kaew.png",
-              "width": 31,
-              "height": 27
+              "height": 28,
+              "width": 23
             },
             "laos-national-stadium": {
               "file": "landmarks/asia/southeast-asia/laos/vientiane/laos-national-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "patuxai-victory-monument": {
               "file": "landmarks/asia/southeast-asia/laos/vientiane/patuxai-victory-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 24,
+              "width": 23
             },
             "pha-that-luang": {
               "file": "landmarks/asia/southeast-asia/laos/vientiane/pha-that-luang.png",
-              "width": 27,
-              "height": 37
+              "height": 31,
+              "width": 23
             },
             "wat-si-saket": {
               "file": "landmarks/asia/southeast-asia/laos/vientiane/wat-si-saket.png",
-              "width": 31,
-              "height": 27
+              "height": 24,
+              "width": 23
             }
           }
         },
