@@ -8,6 +8,7 @@ final class TrafficLaneViewTests: XCTestCase {
         let lane = TrafficLaneView()
         lane.configure(vehicles: ["taxi", "car"], water: false)
         XCTAssertEqual(lane.testGroundCount, 2)
+        XCTAssertFalse(lane.testMovers().contains { $0.sprite == "boat" })
         XCTAssertTrue(lane.testDirections.contains(.right))
         XCTAssertTrue(lane.testDirections.contains(.left))
     }
@@ -48,8 +49,8 @@ final class TrafficLaneViewTests: XCTestCase {
         let leftCount = lane.testMovers().filter { $0.direction == .left }.count
         XCTAssertGreaterThanOrEqual(rightCount, 1)
         XCTAssertGreaterThanOrEqual(leftCount, 1)
-        XCTAssertLessThanOrEqual(rightCount, TrafficLaneView.maxPerLane)
-        XCTAssertLessThanOrEqual(leftCount, TrafficLaneView.maxPerLane)
+        XCTAssertLessThanOrEqual(rightCount, lane.maxPerLane)
+        XCTAssertLessThanOrEqual(leftCount, lane.maxPerLane)
     }
 
     func testSameDirectionMoversNeverOverlap() {
@@ -151,7 +152,9 @@ final class TrafficLaneViewTests: XCTestCase {
         bar.render(entries: [
             CurrentCityBarView.Entry(city: city, image: nil, weather: nil),
         ])
-        let lane = bar.testSlotTraffic(0)
+        let lane = bar.testTrafficLane
         XCTAssertGreaterThanOrEqual(lane.testGroundCount, 1)
+        // the strip lane spans all three slots end-to-end
+        XCTAssertEqual(lane.testLength, TrafficLaneView.segmentWidth * 3, accuracy: 0.1)
     }
 }

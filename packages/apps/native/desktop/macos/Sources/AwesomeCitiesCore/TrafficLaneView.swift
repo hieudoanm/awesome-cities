@@ -33,15 +33,18 @@ final class TrafficLaneView: NSView {
     private(set) var water = false
     private(set) var movers: [Mover] = []
     private var spawnCooldown: [Direction: Int] = [.right: 0, .left: 30]
-    private var ticksUntilAircraft = Int.random(in: 150 ... 500)
+    private var ticksUntilAircraft = Int.random(in: 40 ... 150)
 
     /// Lane length in scene px — one city segment by default, stretched to
     /// cover the whole strip when vehicles travel across cities.
-    private(set) var length = Self.segmentWidth
+    private(set) var length = TrafficLaneView.segmentWidth
 
     /// Movers per direction scale with the lane length: a strip three cities
     /// wide comfortably carries more traffic than a lone skyline.
     var maxPerLane: Int { max(2, Int((length / Self.segmentWidth).rounded())) + 1 }
+
+    /// Aircraft cross the sky up to two at a time.
+    static let maxAircraft = 2
 
     override init(frame: NSRect) {
         super.init(frame: frame)
@@ -118,11 +121,11 @@ final class TrafficLaneView: NSView {
         }
 
         let aircraft = movers.filter { !isGroundLane($0) }
-        if aircraft.isEmpty {
+        if aircraft.count < Self.maxAircraft {
             if ticksUntilAircraft > 0 {
                 ticksUntilAircraft -= 1
             } else {
-                let airplane = Int.random(in: 0 ..< 4) != 0
+                let airplane = Int.random(in: 0 ..< 3) != 0
                 let direction: Direction = Bool.random() ? .right : .left
                 let sprite = airplane ? "airplane" : "helicopter"
                 movers.append(Mover(
@@ -131,7 +134,7 @@ final class TrafficLaneView: NSView {
                     direction: direction,
                     laneRow: airplane ? Self.airplaneLaneRow : Self.helicopterLaneRow
                 ))
-                ticksUntilAircraft = Int.random(in: 400 ... 900)
+                ticksUntilAircraft = Int.random(in: 120 ... 400)
             }
         }
 
@@ -217,11 +220,7 @@ final class TrafficLaneView: NSView {
     }
 
     private func nextGroundSprite() -> String? {
-        var candidates = vehicles
-        if water {
-            candidates.append("boat")
-        }
-        return candidates.randomElement()
+        vehicles.randomElement()
     }
 
     private func spriteWidth(named name: String) -> Double {
@@ -236,6 +235,7 @@ final class TrafficLaneView: NSView {
     var testGroundX: Double { movers.first(where: { isGroundLane($0) })?.x ?? .nan }
     var testAirSprite: String? { movers.first(where: { !isGroundLane($0) })?.sprite }
     var testDirections: [Direction] { movers.map(\.direction) }
+    var testLength: Double { length }
     func testForceAircraftCountdown() { ticksUntilAircraft = 0 }
     func testZeroCooldowns() { spawnCooldown = [:] }
     func testMovers() -> [Mover] { movers }

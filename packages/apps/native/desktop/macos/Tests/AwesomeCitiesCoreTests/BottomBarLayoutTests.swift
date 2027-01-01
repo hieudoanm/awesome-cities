@@ -37,8 +37,8 @@ final class BottomBarLayoutTests: XCTestCase {
         guard let row = view.subviews.first as? NSStackView else {
             return XCTFail("missing row")
         }
-        // all three slots are always visible — filled or placeholder
-        XCTAssertEqual(row.frame.width, 270 * 3 + 28 * 2, accuracy: 1)
+        // slots touch — one continuous strip with no gaps between skylines
+        XCTAssertEqual(row.frame.width, 270 * 3, accuracy: 1)
         guard let slot = row.arrangedSubviews.first else { return XCTFail("missing slot") }
         XCTAssertEqual(slot.frame.width, 270, accuracy: 1)
         let image = slot.subviews.compactMap { $0 as? NSImageView }.first
@@ -72,7 +72,7 @@ final class BottomBarLayoutTests: XCTestCase {
         }
         let visible = row.arrangedSubviews.filter { !$0.isHidden }
         XCTAssertEqual(visible.count, 3)
-        XCTAssertEqual(row.frame.width, 270 * 3 + 28 * 2, accuracy: 1)
+        XCTAssertEqual(row.frame.width, 270 * 3, accuracy: 1)
         let xs = visible.map(\.frame.minX)
         XCTAssertEqual(xs, xs.sorted())
         XCTAssertGreaterThan(xs[1], xs[0] + 200)

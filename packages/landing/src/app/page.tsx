@@ -1,4 +1,5 @@
 import type { NextPage } from 'next';
+import { CityGallery } from '@/components/CityGallery';
 import { Download } from '@/components/Download';
 import { Features } from '@/components/Features';
 import { Hero } from '@/components/Hero';
@@ -10,6 +11,7 @@ const Home: NextPage = () => (
     <Navbar />
     <Hero />
     <Features />
+    <CityGallery />
     <HowItWorks />
     <Download />
   </main>
