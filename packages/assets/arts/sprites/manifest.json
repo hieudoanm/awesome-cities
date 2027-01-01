@@ -10364,28 +10364,28 @@
           "warsaw": {
             "national-stadium-warsaw": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/national-stadium-warsaw.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 36
             },
             "palace-of-culture-and-science": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/palace-of-culture-and-science.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 48
             },
             "royal-castle-warsaw": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/royal-castle-warsaw.png",
-              "width": 33,
-              "height": 26
+              "width": 35,
+              "height": 33
             },
             "sigismund-s-column": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/sigismund-s-column.png",
-              "width": 11,
-              "height": 32
+              "width": 15,
+              "height": 39
             },
             "warsaw-uprising-monument": {
               "file": "landmarks/europe/eastern-europe/poland/warsaw/warsaw-uprising-monument.png",
-              "width": 11,
-              "height": 32
+              "width": 30,
+              "height": 22
             }
           }
         },
@@ -11027,13 +11027,13 @@
           "athens": {
             "acropolis-museum": {
               "file": "landmarks/europe/southern-europe/greece/athens/acropolis-museum.png",
-              "width": 41,
-              "height": 25
+              "width": 35,
+              "height": 22
             },
             "acropolis-of-athens": {
               "file": "landmarks/europe/southern-europe/greece/athens/acropolis-of-athens.png",
-              "width": 41,
-              "height": 25
+              "width": 36,
+              "height": 27
             },
             "arch-of-hadrian": {
               "file": "landmarks/europe/southern-europe/greece/athens/arch-of-hadrian.png",
@@ -11042,13 +11042,13 @@
             },
             "panathenaic-stadium": {
               "file": "landmarks/europe/southern-europe/greece/athens/panathenaic-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 35,
+              "height": 14
             },
             "temple-of-olympian-zeus": {
               "file": "landmarks/europe/southern-europe/greece/athens/temple-of-olympian-zeus.png",
-              "width": 31,
-              "height": 27
+              "width": 32,
+              "height": 32
             }
           }
         },
