@@ -11056,28 +11056,28 @@
           "milan": {
             "castello-sforzesco": {
               "file": "landmarks/europe/southern-europe/italy/milan/castello-sforzesco.png",
-              "width": 33,
-              "height": 26
+              "width": 27,
+              "height": 25
             },
             "galleria-vittorio-emanuele-ii": {
               "file": "landmarks/europe/southern-europe/italy/milan/galleria-vittorio-emanuele-ii.png",
-              "width": 27,
-              "height": 15
+              "width": 26,
+              "height": 13
             },
             "milan-cathedral": {
               "file": "landmarks/europe/southern-europe/italy/milan/milan-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 19,
+              "height": 30
             },
             "san-siro": {
               "file": "landmarks/europe/southern-europe/italy/milan/san-siro.png",
-              "width": 44,
-              "height": 27
+              "width": 29,
+              "height": 18
             },
             "torre-velasca": {
               "file": "landmarks/europe/southern-europe/italy/milan/torre-velasca.png",
               "width": 15,
-              "height": 35
+              "height": 28
             }
           },
           "rome": {
