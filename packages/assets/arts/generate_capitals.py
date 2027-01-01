@@ -385,6 +385,58 @@ def draw_rock(c, x, y):
     c.line(x - 1, y - 2, x - 1, y - 1, rgb(101, 95, 84))
 
 
+
+def draw_pine(c, x, y, snow=False):
+    """Conifer: layered triangular boughs over a short trunk — the tree of
+    mountain, snow and northern forest scenes."""
+    trunk = rgb(96, 64, 40)
+    bough = rgb(34, 94, 58)
+    bough_dark = rgb(24, 72, 45)
+    c.fill_rect(x, y - 4, x + 1, y, trunk)
+    rows = [(y - 5, 5), (y - 7, 4), (y - 9, 3), (y - 11, 2), (y - 13, 1)]
+    for row_y, half in rows:
+        for dx in range(-half, half + 1):
+            color = bough if dx <= 0 else bough_dark
+            c.set(x + dx, row_y, color)
+            if half > 1:
+                c.set(x + dx, row_y + 1, color)
+    c.set(x, y - 14, bough)
+    if snow:
+        for hx, hy in [(0, -14), (-2, -11), (1, -9), (-3, -7), (2, -7)]:
+            c.set(x + hx, hy + (y - y), WHITE) if False else c.set(x + hx, y + hy - y + y, WHITE)
+
+
+def draw_dead_tree(c, x, y):
+    """Bare spreading branches — dry-season and desert scrubland."""
+    bark = rgb(112, 88, 62)
+    dark = rgb(88, 68, 47)
+    c.line(x, y, x, y - 7, bark)
+    c.line(x, y - 4, x - 4, y - 8, bark)
+    c.line(x - 4, y - 8, x - 6, y - 8, dark)
+    c.line(x - 4, y - 8, x - 5, y - 10, dark)
+    c.line(x, y - 5, x + 4, y - 9, bark)
+    c.line(x + 4, y - 9, x + 6, y - 8, dark)
+    c.line(x + 4, y - 9, x + 4, y - 11, dark)
+    c.line(x, y - 7, x - 1, y - 10, bark)
+    c.set(x + 1, y, dark)
+
+
+def draw_flowers(c, x, y):
+    """A small patch of wildflowers on green stems."""
+    petals = [rgb(226, 84, 92), rgb(246, 205, 82), rgb(178, 124, 220), rgb(238, 238, 240)]
+    for i, (dx, height) in enumerate([(-4, 3), (-1, 4), (1, 3), (4, 4), (2, 2)]):
+        c.line(x + dx, y, x + dx, y - height, rgb(46, 118, 60))
+        c.set(x + dx, y - height - 1, petals[i % len(petals)])
+        c.set(x + dx - 1, y - height, petals[i % len(petals)])
+    c.set(x - 2, y, rgb(46, 118, 60))
+
+
+def draw_grass(c, x, y):
+    green = rgb(64, 148, 72)
+    dark = rgb(42, 110, 52)
+    for dx, height, color in [(-4, 3, dark), (-2, 4, green), (0, 5, green), (2, 4, green), (4, 3, dark)]:
+        c.line(x + dx, y, x + dx + (1 if dx < 0 else -1 if dx > 0 else 0), y - height, color)
+
 def draw_streetlamp(c, x, y):
     c.line(x, y, x, y - 10, INK)
     c.line(x, y - 10, x + 3, y - 10, INK)
@@ -394,6 +446,62 @@ def draw_streetlamp(c, x, y):
     c.set(x + 3, y - 6, rgb(255, 233, 164))
     c.set(x + 3, y - 10, INK)
 
+
+
+def draw_bench(c, x, y):
+    wood = rgb(146, 100, 58)
+    dark = rgb(104, 69, 43)
+    c.fill_rect(x - 5, y - 4, x + 5, y - 3, wood)
+    c.fill_rect(x - 5, y - 6, x + 5, y - 5, wood)
+    c.set(x - 5, y - 7, wood)
+    c.fill_rect(x - 4, y - 2, x - 3, y, INK)
+    c.fill_rect(x + 3, y - 2, x + 4, y, INK)
+    c.set(x - 5, y - 2, dark)
+    c.set(x + 5, y - 2, dark)
+
+
+def draw_bin(c, x, y):
+    body = rgb(70, 98, 74)
+    c.fill_rect(x - 2, y - 5, x + 2, y, body)
+    c.fill_rect(x - 3, y - 6, x + 3, y - 5, rgb(52, 74, 56))
+    c.line(x - 2, y - 3, x + 2, y - 3, rgb(52, 74, 56))
+    c.set(x, y - 4, rgb(28, 42, 32))
+
+
+def draw_signpost(c, x, y):
+    c.line(x, y, x, y - 9, INK)
+    board = rgb(42, 110, 170)
+    c.fill_rect(x - 4, y - 9, x + 2, y - 8, board)
+    c.fill_poly([(x + 2, y - 10), (x + 5, y - 8), (x + 2, y - 7)], board)
+    c.fill_rect(x - 2, y - 6, x + 4, y - 5, rgb(196, 55, 55))
+    c.fill_poly([(x - 2, y - 7), (x - 5, y - 5), (x - 2, y - 4)], rgb(196, 55, 55))
+    for bx in range(x - 3, x + 1):
+        c.set(bx, y - 8, WHITE)
+
+
+def draw_flagpole(c, x, y):
+    c.line(x, y, x, y - 14, rgb(160, 168, 176))
+    c.set(x, y - 15, rgb(200, 206, 212))
+    flag = rgb(196, 55, 55)
+    c.fill_rect(x + 1, y - 14, x + 6, y - 12, flag)
+    c.set(x + 6, y - 11, flag)
+    c.set(x + 1, y - 13, WHITE)
+    c.set(x + 2, y - 13, WHITE)
+
+
+def draw_fountain(c, x, y):
+    stone = rgb(178, 182, 188)
+    water = rgb(120, 190, 228)
+    c.fill_rect(x - 5, y - 2, x + 5, y, stone)
+    c.fill_rect(x - 4, y - 1, x + 4, y - 1, water)
+    c.line(x - 5, y - 2, x + 5, y - 2, rgb(140, 144, 150))
+    c.fill_rect(x - 1, y - 4, x + 1, y - 3, stone)
+    c.set(x, y - 5, water)
+    c.set(x, y - 6, water)
+    c.set(x - 1, y - 6, water)
+    c.set(x + 1, y - 7, water)
+    c.set(x - 2, y - 5, water)
+    c.set(x + 2, y - 5, water)
 
 def draw_car(c, x, y, color=None):
     color = color or RED

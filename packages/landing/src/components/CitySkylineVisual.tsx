@@ -2,9 +2,17 @@
 // from packages/assets/arts, scaled with nearest-neighbor interpolation —
 // the same rendering discipline the menu-bar app enforces.
 const SCENES: Array<{ src: string; city: string; rotate: string }> = [
-  { src: '/scenes/london.png', city: 'london', rotate: 'rotate-1' },
-  { src: '/scenes/tokyo.png', city: 'tokyo', rotate: '-rotate-1' },
-  { src: '/scenes/paris.png', city: 'paris', rotate: 'rotate-2' },
+  { src: '/scenes/london.png', city: 'london · europe', rotate: 'rotate-1' },
+  {
+    src: '/scenes/new-york.png',
+    city: 'new york · n. america',
+    rotate: '-rotate-1',
+  },
+  {
+    src: '/scenes/rio-de-janeiro.png',
+    city: 'rio · s. america',
+    rotate: 'rotate-2',
+  },
 ];
 
 export const CitySkylineVisual = () => (
