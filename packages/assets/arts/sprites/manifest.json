@@ -8003,30 +8003,30 @@
             }
           },
           "indore": {
-            "holkar-cricket-stadium": {
-              "file": "landmarks/asia/southern-asia/india/indore/holkar-cricket-stadium.png",
-              "width": 29,
-              "height": 16
-            },
-            "indore-museum": {
-              "file": "landmarks/asia/southern-asia/india/indore/indore-museum.png",
-              "width": 27,
-              "height": 15
+            "rajwada-palace": {
+              "file": "landmarks/asia/southern-asia/india/indore/rajwada-palace.png",
+              "width": 23,
+              "height": 47
             },
             "kanch-mandir": {
               "file": "landmarks/asia/southern-asia/india/indore/kanch-mandir.png",
+              "width": 21,
+              "height": 36
+            },
+            "holkar-cricket-stadium": {
+              "file": "landmarks/asia/southern-asia/india/indore/holkar-cricket-stadium.png",
               "width": 31,
-              "height": 27
+              "height": 21
             },
             "lal-bagh-palace": {
               "file": "landmarks/asia/southern-asia/india/indore/lal-bagh-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 33,
+              "height": 23
             },
-            "rajwada-palace": {
-              "file": "landmarks/asia/southern-asia/india/indore/rajwada-palace.png",
-              "width": 41,
-              "height": 28
+            "indore-museum": {
+              "file": "landmarks/asia/southern-asia/india/indore/indore-museum.png",
+              "width": 31,
+              "height": 18
             }
           },
           "jaipur": {
