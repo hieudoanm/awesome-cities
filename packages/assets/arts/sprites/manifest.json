@@ -10335,28 +10335,28 @@
           "chisinau": {
             "eternitate-memorial": {
               "file": "landmarks/europe/eastern-europe/moldova/chisinau/eternitate-memorial.png",
-              "width": 11,
-              "height": 32
+              "width": 21,
+              "height": 23
             },
             "nativity-cathedral-chisinau": {
               "file": "landmarks/europe/eastern-europe/moldova/chisinau/nativity-cathedral-chisinau.png",
-              "width": 25,
-              "height": 34
+              "width": 17,
+              "height": 21
             },
             "parliament-of-moldova": {
               "file": "landmarks/europe/eastern-europe/moldova/chisinau/parliament-of-moldova.png",
-              "width": 35,
-              "height": 28
+              "width": 27,
+              "height": 10
             },
             "stephen-the-great-monument": {
               "file": "landmarks/europe/eastern-europe/moldova/chisinau/stephen-the-great-monument.png",
               "width": 11,
-              "height": 32
+              "height": 26
             },
             "triumphal-arch-chisinau": {
               "file": "landmarks/europe/eastern-europe/moldova/chisinau/triumphal-arch-chisinau.png",
-              "width": 25,
-              "height": 22
+              "width": 13,
+              "height": 14
             }
           }
         },
