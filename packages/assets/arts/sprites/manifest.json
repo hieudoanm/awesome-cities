@@ -7034,28 +7034,28 @@
           "surabaya": {
             "ampel-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/surabaya/ampel-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 22,
+              "width": 26
             },
             "cheng-hoo-mosque": {
               "file": "landmarks/asia/southeast-asia/indonesia/surabaya/cheng-hoo-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 19,
+              "width": 23
             },
             "gelora-bung-tomo-stadium": {
               "file": "landmarks/asia/southeast-asia/indonesia/surabaya/gelora-bung-tomo-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "heroes-monument-surabaya": {
               "file": "landmarks/asia/southeast-asia/indonesia/surabaya/heroes-monument-surabaya.png",
-              "width": 11,
-              "height": 32
+              "height": 33,
+              "width": 11
             },
             "surabaya-submarine-monument": {
               "file": "landmarks/asia/southeast-asia/indonesia/surabaya/surabaya-submarine-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 14,
+              "width": 33
             }
           },
           "tangerang": {
