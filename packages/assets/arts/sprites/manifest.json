@@ -8084,30 +8084,30 @@
             }
           },
           "kallakurichi": {
-            "our-lady-of-rosary-church-kallakurichi": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/our-lady-of-rosary-church-kallakurichi.png",
+            "ulagalanda-perumal-temple": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/ulagalanda-perumal-temple.png",
+              "width": 25,
+              "height": 33
+            },
+            "veeratteswarar-temple-thirukkoilur": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/veeratteswarar-temple-thirukkoilur.png",
+              "width": 25,
+              "height": 33
+            },
+            "melnariyappanoor-church": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/melnariyappanoor-church.png",
               "width": 25,
               "height": 35
             },
-            "kallakurichi-stadium": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-stadium.png",
-              "width": 31,
-              "height": 19
-            },
-            "kallakurichi-temple": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-temple.png",
-              "width": 23,
-              "height": 33
-            },
-            "kallakurichi-mosque": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-mosque.png",
+            "gomukhi-dam": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/gomukhi-dam.png",
               "width": 33,
-              "height": 29
+              "height": 13
             },
-            "kallakurichi-museum": {
-              "file": "landmarks/asia/southern-asia/india/kallakurichi/kallakurichi-museum.png",
-              "width": 29,
-              "height": 15
+            "adhi-thiruvarangam-temple": {
+              "file": "landmarks/asia/southern-asia/india/kallakurichi/adhi-thiruvarangam-temple.png",
+              "width": 33,
+              "height": 33
             }
           },
           "kanpur": {
