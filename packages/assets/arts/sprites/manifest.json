@@ -9462,28 +9462,28 @@
           "jerusalem": {
             "church-of-the-holy-sepulchre": {
               "file": "landmarks/asia/western-asia/israel/jerusalem/church-of-the-holy-sepulchre.png",
-              "width": 19,
-              "height": 40
+              "width": 25,
+              "height": 25
             },
             "dome-of-the-rock": {
               "file": "landmarks/asia/western-asia/israel/jerusalem/dome-of-the-rock.png",
-              "width": 25,
-              "height": 27
+              "width": 21,
+              "height": 25
             },
             "jaffa-gate": {
               "file": "landmarks/asia/western-asia/israel/jerusalem/jaffa-gate.png",
-              "width": 31,
-              "height": 21
+              "width": 29,
+              "height": 16
             },
             "tower-of-david-citadel": {
               "file": "landmarks/asia/western-asia/israel/jerusalem/tower-of-david-citadel.png",
-              "width": 39,
-              "height": 17
+              "width": 27,
+              "height": 37
             },
             "western-wall-plaza-steps": {
               "file": "landmarks/asia/western-asia/israel/jerusalem/western-wall-plaza-steps.png",
-              "width": 11,
-              "height": 32
+              "width": 35,
+              "height": 14
             }
           }
         },
@@ -10277,28 +10277,28 @@
           "prague": {
             "charles-bridge": {
               "file": "landmarks/europe/eastern-europe/czechia/prague/charles-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 35,
+              "height": 28
             },
             "petrin-lookout-tower": {
               "file": "landmarks/europe/eastern-europe/czechia/prague/petrin-lookout-tower.png",
-              "width": 23,
-              "height": 45
+              "width": 25,
+              "height": 41
             },
             "prague-astronomical-clock": {
               "file": "landmarks/europe/eastern-europe/czechia/prague/prague-astronomical-clock.png",
-              "width": 13,
-              "height": 44
+              "width": 11,
+              "height": 45
             },
             "prague-castle": {
               "file": "landmarks/europe/eastern-europe/czechia/prague/prague-castle.png",
-              "width": 33,
-              "height": 26
+              "width": 37,
+              "height": 27
             },
             "st-vitus-cathedral": {
               "file": "landmarks/europe/eastern-europe/czechia/prague/st-vitus-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 31,
+              "height": 43
             }
           }
         },
@@ -14141,28 +14141,28 @@
           "santiago": {
             "estadio-nacional-julio-martinez-pradanos": {
               "file": "landmarks/south-america/south-america/chile/santiago/estadio-nacional-julio-martinez-pradanos.png",
-              "width": 29,
-              "height": 16
+              "width": 39,
+              "height": 18
             },
             "gran-torre-santiago": {
               "file": "landmarks/south-america/south-america/chile/santiago/gran-torre-santiago.png",
-              "width": 15,
-              "height": 36
+              "width": 17,
+              "height": 32
             },
             "palacio-cousino": {
               "file": "landmarks/south-america/south-america/chile/santiago/palacio-cousino.png",
-              "width": 41,
-              "height": 28
+              "width": 22,
+              "height": 14
             },
             "palacio-de-la-moneda": {
               "file": "landmarks/south-america/south-america/chile/santiago/palacio-de-la-moneda.png",
-              "width": 41,
-              "height": 28
+              "width": 29,
+              "height": 14
             },
             "santiago-metropolitan-cathedral": {
               "file": "landmarks/south-america/south-america/chile/santiago/santiago-metropolitan-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 22,
+              "height": 19
             }
           }
         },
