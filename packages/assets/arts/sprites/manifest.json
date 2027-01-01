@@ -3535,28 +3535,28 @@
           "guankou": {
             "china-fireworks-culture-museum": {
               "file": "landmarks/asia/east-asia/china/guankou/china-fireworks-culture-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 29,
+              "width": 33
             },
             "former-residence-of-tan-sitong": {
               "file": "landmarks/asia/east-asia/china/guankou/former-residence-of-tan-sitong.png",
-              "width": 27,
-              "height": 15
+              "height": 17,
+              "width": 33
             },
             "liuyang-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-confucian-temple.png",
-              "width": 31,
-              "height": 27
+              "height": 21,
+              "width": 31
             },
             "liuyang-museum": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-museum.png",
-              "width": 27,
-              "height": 15
+              "height": 10,
+              "width": 29
             },
             "liuyang-sky-theatre": {
               "file": "landmarks/asia/east-asia/china/guankou/liuyang-sky-theatre.png",
-              "width": 27,
-              "height": 15
+              "height": 15,
+              "width": 29
             }
           },
           "guilin": {
