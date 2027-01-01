@@ -7204,109 +7204,109 @@
           "caloocan": {
             "bonifacio-monument": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/bonifacio-monument.png",
-              "height": 24,
-              "width": 15
+              "width": 15,
+              "height": 24
             },
             "caloocan-central-mosque": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-central-mosque.png",
-              "height": 23,
-              "width": 27
+              "width": 27,
+              "height": 23
             },
             "caloocan-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-city-hall.png",
-              "height": 19,
-              "width": 31
+              "width": 31,
+              "height": 19
             },
             "caloocan-sports-complex": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-sports-complex.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             },
             "san-roque-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/san-roque-cathedral.png",
-              "height": 26,
-              "width": 23
+              "width": 23,
+              "height": 26
             }
           },
           "davao": {
             "davao-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/davao-city-hall.png",
-              "height": 16,
-              "width": 29
+              "width": 29,
+              "height": 16
             },
             "lon-wa-buddhist-temple": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/lon-wa-buddhist-temple.png",
-              "height": 11,
-              "width": 23
+              "width": 23,
+              "height": 11
             },
             "rizal-park-monument-davao": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/rizal-park-monument-davao.png",
-              "height": 26,
-              "width": 11
+              "width": 11,
+              "height": 26
             },
             "san-pedro-cathedral-davao": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/san-pedro-cathedral-davao.png",
-              "height": 19,
-              "width": 19
+              "width": 19,
+              "height": 19
             },
             "up-mindanao-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/davao/up-mindanao-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             }
           },
           "manila": {
             "fort-santiago": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/fort-santiago.png",
-              "height": 17,
-              "width": 29
+              "width": 29,
+              "height": 17
             },
             "manila-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/manila-cathedral.png",
-              "height": 25,
-              "width": 24
+              "width": 24,
+              "height": 25
             },
             "rizal-memorial-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/rizal-memorial-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             },
             "rizal-monument": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/rizal-monument.png",
-              "height": 25,
-              "width": 12
+              "width": 12,
+              "height": 25
             },
             "san-agustin-church": {
               "file": "landmarks/asia/southeast-asia/philippines/manila/san-agustin-church.png",
-              "height": 26,
-              "width": 23
+              "width": 23,
+              "height": 26
             }
           },
           "quezon-city": {
             "manila-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/manila-cathedral.png",
-              "height": 25,
-              "width": 24
+              "width": 24,
+              "height": 25
             },
             "ninoy-aquino-stadium": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/ninoy-aquino-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             },
             "quezon-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/quezon-city-hall.png",
-              "height": 26,
-              "width": 23
+              "width": 23,
+              "height": 26
             },
             "quezon-memorial-shrine": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/quezon-memorial-shrine.png",
-              "height": 29,
-              "width": 17
+              "width": 17,
+              "height": 29
             },
             "smart-araneta-coliseum": {
               "file": "landmarks/asia/southeast-asia/philippines/quezon-city/smart-araneta-coliseum.png",
-              "height": 16,
-              "width": 27
+              "width": 27,
+              "height": 16
             }
           }
         },
@@ -7372,28 +7372,28 @@
           "dili": {
             "cristo-rei-of-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/cristo-rei-of-dili.png",
-              "height": 24,
-              "width": 9
+              "width": 9,
+              "height": 24
             },
             "dili-stadium": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/dili-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             },
             "immaculate-conception-cathedral-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/immaculate-conception-cathedral-dili.png",
-              "height": 25,
-              "width": 23
+              "width": 23,
+              "height": 25
             },
             "presidential-palace-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/presidential-palace-dili.png",
-              "height": 22,
-              "width": 29
+              "width": 29,
+              "height": 22
             },
             "tasi-tolu-monument": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/tasi-tolu-monument.png",
-              "height": 21,
-              "width": 17
+              "width": 17,
+              "height": 21
             }
           }
         },
@@ -7401,82 +7401,82 @@
           "can-tho": {
             "binh-thuy-temple": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/binh-thuy-temple.png",
-              "height": 24,
-              "width": 23
+              "width": 23,
+              "height": 24
             },
             "can-tho-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-bridge.png",
-              "height": 23,
-              "width": 31
+              "width": 31,
+              "height": 23
             },
             "can-tho-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-museum.png",
-              "height": 22,
-              "width": 29
+              "width": 29,
+              "height": 22
             },
             "ninh-kieu-pier-tower": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/ninh-kieu-pier-tower.png",
-              "height": 25,
-              "width": 17
+              "width": 17,
+              "height": 25
             },
             "ong-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/ong-pagoda.png",
-              "height": 11,
-              "width": 23
+              "width": 23,
+              "height": 11
             }
           },
           "hai-phong": {
             "binh-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/binh-bridge.png",
-              "height": 20,
-              "width": 31
+              "width": 31,
+              "height": 20
             },
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/du-hang-pagoda.png",
-              "height": 24,
-              "width": 23
+              "width": 23,
+              "height": 24
             },
             "hai-phong-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/hai-phong-museum.png",
-              "height": 15,
-              "width": 29
+              "width": 29,
+              "height": 15
             },
             "hai-phong-opera-house": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/hai-phong-opera-house.png",
-              "height": 22,
-              "width": 29
+              "width": 29,
+              "height": 22
             },
             "lach-tray-stadium": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/lach-tray-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             }
           },
           "haiphong": {
             "binh-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/binh-bridge.png",
-              "height": 20,
-              "width": 31
+              "width": 31,
+              "height": 20
             },
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/du-hang-pagoda.png",
-              "height": 24,
-              "width": 23
+              "width": 23,
+              "height": 24
             },
             "hai-phong-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/hai-phong-museum.png",
-              "height": 15,
-              "width": 29
+              "width": 29,
+              "height": 15
             },
             "hai-phong-opera-house": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/hai-phong-opera-house.png",
-              "height": 22,
-              "width": 29
+              "width": 29,
+              "height": 22
             },
             "lach-tray-stadium": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/lach-tray-stadium.png",
-              "height": 12,
-              "width": 29
+              "width": 29,
+              "height": 12
             }
           },
           "hanoi": {
@@ -7536,28 +7536,28 @@
           "hue": {
             "hue-cathedral": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-cathedral.png",
-              "height": 22,
-              "width": 19
+              "width": 19,
+              "height": 22
             },
             "hue-imperial-citadel": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-imperial-citadel.png",
-              "height": 22,
-              "width": 29
+              "width": 29,
+              "height": 22
             },
             "hue-museum-of-royal-fine-arts": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-museum-of-royal-fine-arts.png",
-              "height": 15,
-              "width": 29
+              "width": 29,
+              "height": 15
             },
             "thien-mu-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/thien-mu-pagoda.png",
-              "height": 31,
-              "width": 13
+              "width": 13,
+              "height": 31
             },
             "truong-tien-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/truong-tien-bridge.png",
-              "height": 10,
-              "width": 32
+              "width": 32,
+              "height": 10
             }
           }
         }
@@ -7760,11 +7760,6 @@
         },
         "india": {
           "agra": {
-            "taj-mahal": {
-              "file": "landmarks/asia/southern-asia/india/agra/taj-mahal.png",
-              "width": 33,
-              "height": 36
-            },
             "agra-fort": {
               "file": "landmarks/asia/southern-asia/india/agra/agra-fort.png",
               "width": 33,
@@ -7775,15 +7770,20 @@
               "width": 29,
               "height": 26
             },
+            "jama-masjid-agra": {
+              "file": "landmarks/asia/southern-asia/india/agra/jama-masjid-agra.png",
+              "width": 35,
+              "height": 33
+            },
             "mehtab-bagh-pavilion": {
               "file": "landmarks/asia/southern-asia/india/agra/mehtab-bagh-pavilion.png",
               "width": 33,
               "height": 26
             },
-            "jama-masjid-agra": {
-              "file": "landmarks/asia/southern-asia/india/agra/jama-masjid-agra.png",
-              "width": 35,
-              "height": 33
+            "taj-mahal": {
+              "file": "landmarks/asia/southern-asia/india/agra/taj-mahal.png",
+              "width": 33,
+              "height": 36
             }
           },
           "ahmedabad": {
@@ -7841,16 +7841,6 @@
             }
           },
           "bhopal": {
-            "taj-ul-masajid": {
-              "file": "landmarks/asia/southern-asia/india/bhopal/taj-ul-masajid.png",
-              "width": 37,
-              "height": 41
-            },
-            "sanchi-stupa": {
-              "file": "landmarks/asia/southern-asia/india/bhopal/sanchi-stupa.png",
-              "width": 29,
-              "height": 32
-            },
             "bhimbetka-monument": {
               "file": "landmarks/asia/southern-asia/india/bhopal/bhimbetka-monument.png",
               "width": 33,
@@ -7860,6 +7850,16 @@
               "file": "landmarks/asia/southern-asia/india/bhopal/bhopal-lake-bridge.png",
               "width": 35,
               "height": 17
+            },
+            "sanchi-stupa": {
+              "file": "landmarks/asia/southern-asia/india/bhopal/sanchi-stupa.png",
+              "width": 29,
+              "height": 32
+            },
+            "taj-ul-masajid": {
+              "file": "landmarks/asia/southern-asia/india/bhopal/taj-ul-masajid.png",
+              "width": 37,
+              "height": 41
             },
             "tatya-tope-stadium": {
               "file": "landmarks/asia/southern-asia/india/bhopal/tatya-tope-stadium.png",
@@ -8003,30 +8003,30 @@
             }
           },
           "indore": {
-            "rajwada-palace": {
-              "file": "landmarks/asia/southern-asia/india/indore/rajwada-palace.png",
-              "width": 23,
-              "height": 47
+            "holkar-cricket-stadium": {
+              "file": "landmarks/asia/southern-asia/india/indore/holkar-cricket-stadium.png",
+              "width": 31,
+              "height": 21
+            },
+            "indore-museum": {
+              "file": "landmarks/asia/southern-asia/india/indore/indore-museum.png",
+              "width": 31,
+              "height": 18
             },
             "kanch-mandir": {
               "file": "landmarks/asia/southern-asia/india/indore/kanch-mandir.png",
               "width": 21,
               "height": 36
             },
-            "holkar-cricket-stadium": {
-              "file": "landmarks/asia/southern-asia/india/indore/holkar-cricket-stadium.png",
-              "width": 31,
-              "height": 21
-            },
             "lal-bagh-palace": {
               "file": "landmarks/asia/southern-asia/india/indore/lal-bagh-palace.png",
               "width": 33,
               "height": 23
             },
-            "indore-museum": {
-              "file": "landmarks/asia/southern-asia/india/indore/indore-museum.png",
-              "width": 31,
-              "height": 18
+            "rajwada-palace": {
+              "file": "landmarks/asia/southern-asia/india/indore/rajwada-palace.png",
+              "width": 23,
+              "height": 47
             }
           },
           "jaipur": {
@@ -8111,25 +8111,25 @@
             }
           },
           "kanpur": {
-            "kanpur-memorial-church": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-memorial-church.png",
-              "width": 27,
-              "height": 39
-            },
-            "jk-temple-kanpur": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/jk-temple-kanpur.png",
+            "allen-forest-zoo-gate": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/allen-forest-zoo-gate.png",
               "width": 29,
-              "height": 43
+              "height": 19
             },
             "green-park-stadium": {
               "file": "landmarks/asia/southern-asia/india/kanpur/green-park-stadium.png",
               "width": 31,
               "height": 20
             },
-            "allen-forest-zoo-gate": {
-              "file": "landmarks/asia/southern-asia/india/kanpur/allen-forest-zoo-gate.png",
+            "jk-temple-kanpur": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/jk-temple-kanpur.png",
               "width": 29,
-              "height": 19
+              "height": 43
+            },
+            "kanpur-memorial-church": {
+              "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-memorial-church.png",
+              "width": 27,
+              "height": 39
             },
             "kanpur-sangrahalaya-museum": {
               "file": "landmarks/asia/southern-asia/india/kanpur/kanpur-sangrahalaya-museum.png",
@@ -8165,30 +8165,30 @@
             }
           },
           "lucknow": {
+            "ambedkar-memorial": {
+              "file": "landmarks/asia/southern-asia/india/lucknow/ambedkar-memorial.png",
+              "width": 35,
+              "height": 31
+            },
             "bara-imambara": {
               "file": "landmarks/asia/southern-asia/india/lucknow/bara-imambara.png",
               "width": 31,
               "height": 21
-            },
-            "rumi-darwaza-gate": {
-              "file": "landmarks/asia/southern-asia/india/lucknow/rumi-darwaza-gate.png",
-              "width": 21,
-              "height": 40
             },
             "chota-imambara": {
               "file": "landmarks/asia/southern-asia/india/lucknow/chota-imambara.png",
               "width": 33,
               "height": 32
             },
-            "ambedkar-memorial": {
-              "file": "landmarks/asia/southern-asia/india/lucknow/ambedkar-memorial.png",
-              "width": 35,
-              "height": 31
-            },
             "hazratganj-clock-tower": {
               "file": "landmarks/asia/southern-asia/india/lucknow/hazratganj-clock-tower.png",
               "width": 11,
               "height": 41
+            },
+            "rumi-darwaza-gate": {
+              "file": "landmarks/asia/southern-asia/india/lucknow/rumi-darwaza-gate.png",
+              "width": 21,
+              "height": 40
             }
           },
           "ludhiana": {
@@ -8219,6 +8219,21 @@
             }
           },
           "madurai": {
+            "alagar-temple": {
+              "file": "landmarks/asia/southern-asia/india/madurai/alagar-temple.png",
+              "width": 32,
+              "height": 34
+            },
+            "gandhi-memorial-museum-madurai": {
+              "file": "landmarks/asia/southern-asia/india/madurai/gandhi-memorial-museum-madurai.png",
+              "width": 33,
+              "height": 23
+            },
+            "madurai-cathedral": {
+              "file": "landmarks/asia/southern-asia/india/madurai/madurai-cathedral.png",
+              "width": 27,
+              "height": 40
+            },
             "meenakshi-temple": {
               "file": "landmarks/asia/southern-asia/india/madurai/meenakshi-temple.png",
               "width": 30,
@@ -8228,21 +8243,6 @@
               "file": "landmarks/asia/southern-asia/india/madurai/thirumalai-nayakkar-palace.png",
               "width": 31,
               "height": 30
-            },
-            "alagar-temple": {
-              "file": "landmarks/asia/southern-asia/india/madurai/alagar-temple.png",
-              "width": 32,
-              "height": 34
-            },
-            "madurai-cathedral": {
-              "file": "landmarks/asia/southern-asia/india/madurai/madurai-cathedral.png",
-              "width": 27,
-              "height": 40
-            },
-            "gandhi-memorial-museum-madurai": {
-              "file": "landmarks/asia/southern-asia/india/madurai/gandhi-memorial-museum-madurai.png",
-              "width": 33,
-              "height": 23
             }
           },
           "mumbai": {
@@ -8283,15 +8283,15 @@
               "width": 29,
               "height": 20
             },
-            "sitabuldi-fort": {
-              "file": "landmarks/asia/southern-asia/india/nagpur/sitabuldi-fort.png",
-              "width": 32,
-              "height": 28
-            },
             "orange-city-cathedral": {
               "file": "landmarks/asia/southern-asia/india/nagpur/orange-city-cathedral.png",
               "width": 27,
               "height": 38
+            },
+            "sitabuldi-fort": {
+              "file": "landmarks/asia/southern-asia/india/nagpur/sitabuldi-fort.png",
+              "width": 32,
+              "height": 28
             },
             "vidarbha-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/india/nagpur/vidarbha-cricket-stadium.png",
@@ -8655,28 +8655,28 @@
           "isfahan": {
             "ali-qapu-palace": {
               "file": "landmarks/asia/southern-asia/iran/isfahan/ali-qapu-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 17,
+              "height": 14
             },
             "shah-mosque-isfahan": {
               "file": "landmarks/asia/southern-asia/iran/isfahan/shah-mosque-isfahan.png",
-              "width": 37,
-              "height": 32
+              "width": 19,
+              "height": 21
             },
             "sheikh-lotfollah-mosque": {
               "file": "landmarks/asia/southern-asia/iran/isfahan/sheikh-lotfollah-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 13,
+              "height": 11
             },
             "si-o-se-pol-bridge": {
               "file": "landmarks/asia/southern-asia/iran/isfahan/si-o-se-pol-bridge.png",
-              "width": 41,
-              "height": 21
+              "width": 29,
+              "height": 10
             },
             "vank-cathedral": {
               "file": "landmarks/asia/southern-asia/iran/isfahan/vank-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 15,
+              "height": 14
             }
           },
           "karaj": {
@@ -8709,28 +8709,28 @@
           "mashhad": {
             "goharshad-mosque": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/goharshad-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 21,
+              "height": 21
             },
             "imam-reza-shrine": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/imam-reza-shrine.png",
-              "width": 31,
-              "height": 27
+              "width": 21,
+              "height": 16
             },
             "imam-reza-stadium": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/imam-reza-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "mashhad-museum": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/mashhad-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 9
             },
             "tomb-of-nader-shah": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/tomb-of-nader-shah.png",
-              "width": 11,
-              "height": 32
+              "width": 15,
+              "height": 12
             }
           },
           "tabriz": {
@@ -8959,54 +8959,54 @@
             "chaukhandi-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/chaukhandi-monument.png",
               "width": 11,
-              "height": 32
+              "height": 11
             },
             "frere-hall": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/frere-hall.png",
-              "width": 27,
-              "height": 15
+              "width": 20,
+              "height": 12
             },
             "mazar-e-quaid": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/mazar-e-quaid.png",
-              "width": 11,
-              "height": 32
+              "width": 19,
+              "height": 15
             },
             "mohatta-palace": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/mohatta-palace.png",
-              "width": 41,
-              "height": 28
+              "width": 18,
+              "height": 11
             },
             "national-stadium-karachi": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/national-stadium-karachi.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             }
           },
           "lahore": {
             "badshahi-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/lahore/badshahi-mosque.png",
-              "width": 37,
-              "height": 32
+              "width": 29,
+              "height": 20
             },
             "gaddafi-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/lahore/gaddafi-stadium.png",
-              "width": 29,
-              "height": 16
+              "width": 25,
+              "height": 11
             },
             "lahore-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/lahore/lahore-fort.png",
-              "width": 39,
-              "height": 17
+              "width": 18,
+              "height": 11
             },
             "lahore-museum": {
               "file": "landmarks/asia/southern-asia/pakistan/lahore/lahore-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 17,
+              "height": 9
             },
             "minar-e-pakistan": {
               "file": "landmarks/asia/southern-asia/pakistan/lahore/minar-e-pakistan.png",
-              "width": 7,
-              "height": 41
+              "width": 11,
+              "height": 21
             }
           },
           "multan": {
@@ -12741,28 +12741,28 @@
           "dallas": {
             "bank-of-america-plaza-tower-dallas": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/bank-of-america-plaza-tower-dallas.png",
-              "height": 40,
-              "width": 13
+              "width": 13,
+              "height": 40
             },
             "dallas-cathedral": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/dallas-cathedral.png",
-              "height": 43,
-              "width": 24
+              "width": 24,
+              "height": 43
             },
             "dallas-museum-of-art": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/dallas-museum-of-art.png",
-              "height": 13,
-              "width": 29
+              "width": 29,
+              "height": 13
             },
             "margaret-hunt-hill-bridge": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/margaret-hunt-hill-bridge.png",
-              "height": 30,
-              "width": 33
+              "width": 33,
+              "height": 30
             },
             "reunion-tower": {
               "file": "landmarks/north-america/northern-america/united-states/dallas/reunion-tower.png",
-              "height": 43,
-              "width": 13
+              "width": 13,
+              "height": 43
             }
           },
           "houston": {
