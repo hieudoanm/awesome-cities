@@ -8300,30 +8300,30 @@
             }
           },
           "najafgarh": {
-            "najafgarh-stadium": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-stadium.png",
-              "width": 31,
-              "height": 13
-            },
-            "najafgarh-mosque": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-mosque.png",
-              "width": 33,
-              "height": 30
-            },
-            "najafgarh-temple": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-temple.png",
-              "width": 23,
-              "height": 30
-            },
-            "najafgarh-church": {
-              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-church.png",
-              "width": 23,
-              "height": 31
-            },
             "najafgarh-fort": {
               "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-fort.png",
               "width": 35,
               "height": 20
+            },
+            "pavapuri-jain-temple": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/pavapuri-jain-temple.png",
+              "width": 25,
+              "height": 32
+            },
+            "najafgarh-jheel": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-jheel.png",
+              "width": 33,
+              "height": 13
+            },
+            "bijwasan-mosque": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/bijwasan-mosque.png",
+              "width": 33,
+              "height": 30
+            },
+            "najafgarh-stadium": {
+              "file": "landmarks/asia/southern-asia/india/najafgarh/najafgarh-stadium.png",
+              "width": 31,
+              "height": 13
             }
           },
           "nashik": {
