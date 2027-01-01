@@ -581,18 +581,25 @@ def draw_airplane(c, x, y):
     body = rgb(236, 240, 244)
     belly = rgb(178, 190, 200)
     fin = rgb(196, 55, 55)
-    c.fill_rect(x - 7, y - 1, x + 6, y, body)
-    c.line(x - 7, y, x + 6, y, belly)
+    c.fill_rect(x - 7, y - 1, x + 5, y, body)
+    c.line(x - 7, y, x + 5, y, belly)
+    c.set(x + 6, y - 1, body)
+    c.set(x + 6, y, body)
     c.set(x + 7, y - 1, body)
-    c.set(x - 8, y - 1, body)
-    c.set(x + 6, y - 2, GLASS_DARK)
-    c.set(x + 5, y - 2, GLASS_DARK)
-    for wx in range(x - 4, x + 4, 2):
+    c.set(x - 8, y, body)
+    c.set(x + 5, y - 1, GLASS_DARK)
+    c.set(x + 4, y - 1, GLASS_DARK)
+    for wx in range(x - 4, x + 2, 2):
         c.set(wx, y - 1, GLASS_DARK)
-    c.fill_poly([(x - 8, y - 1), (x - 8, y - 4), (x - 5, y - 1)], fin)
-    c.fill_poly([(x - 1, y), (x - 6, y + 3), (x - 2, y + 3), (x + 2, y)], body)
-    c.set(x - 4, y + 3, belly)
-    c.fill_poly([(x - 1, y - 1), (x - 4, y - 3), (x - 2, y - 3), (x + 1, y - 1)], body)
+    # tail fin and horizontal stabilizer
+    c.line(x - 7, y - 2, x - 6, y - 4, fin)
+    c.line(x - 8, y - 2, x - 7, y - 3, fin)
+    c.line(x - 8, y - 1, x - 10, y - 2, body)
+    # main wing sweeping back under the fuselage, with an engine pod
+    c.line(x + 2, y + 1, x - 2, y + 4, body)
+    c.line(x + 1, y + 1, x - 3, y + 4, body)
+    c.set(x - 3, y + 3, belly)
+    c.set(x - 2, y + 3, belly)
 
 
 def draw_helicopter(c, x, y):
@@ -619,19 +626,23 @@ def draw_helicopter(c, x, y):
 
 def draw_motorcycle(c, x, y):
     frame = rgb(196, 55, 55)
-    for wx in (x - 3, x + 3):
-        c.set(wx, y, INK)
-        c.set(wx, y - 1, INK)
-        inner = wx - 1 if wx > x else wx + 1
-        c.set(inner, y, INK)
-    c.line(x - 3, y - 1, x, y - 3, INK)
-    c.line(x + 3, y - 1, x + 1, y - 4, INK)
-    c.fill_rect(x - 1, y - 3, x + 1, y - 2, frame)
-    c.set(x + 1, y - 5, INK)
-    c.set(x + 2, y - 5, INK)
-    c.fill_rect(x - 1, y - 6, x, y - 4, rgb(40, 48, 60))
+    # chunky wheel pairs, rear and front
+    c.fill_rect(x - 4, y - 1, x - 3, y, INK)
+    c.fill_rect(x + 2, y - 1, x + 3, y, INK)
+    # low red frame rail connecting the wheels, with tank and seat
+    c.line(x - 2, y - 2, x + 2, y - 2, frame)
+    c.set(x, y - 3, frame)
+    c.set(x + 1, y - 3, frame)
+    c.set(x - 2, y - 3, INK)
+    c.set(x - 1, y - 3, INK)
+    # front fork and handlebar
+    c.line(x + 2, y - 3, x + 1, y - 5, INK)
+    c.set(x + 1, y - 6, INK)
+    # rider leaning forward, dark leathers, bright full-face helmet
+    c.fill_rect(x - 2, y - 6, x - 1, y - 4, rgb(40, 48, 60))
+    c.set(x, y - 5, rgb(40, 48, 60))
     c.fill_circle(x, y - 8, 1, rgb(232, 238, 242))
-    c.line(x - 3, y - 2, x - 4, y - 3, rgb(160, 168, 176))
+    c.set(x + 1, y - 8, GLASS_DARK)
 
 
 VEHICLE_DRAW = {
@@ -1882,6 +1893,202 @@ def canonical_feature(name):
     return ALIASES.get(name, name)
 
 
+# ---------------------------------------------------------------- Ho Chi Minh
+
+
+def draw_independence_palace(c, x, base):
+    """Reunification/Independence Palace: horizontal white modernist slab with
+    the signature concrete lattice facade and rooftop pavilion."""
+    wall = rgb(238, 234, 222)
+    shade = rgb(206, 200, 184)
+    lattice = rgb(172, 166, 150)
+    width = 44
+    x0, x1 = x - width // 2, x + width // 2
+    top = base - 16
+    c.fill_rect(x0, top, x1, base, wall)
+    c.fill_rect(x1 - 3, top, x1, base, shade)
+    # horizontal floor lines — the strong horizontal rhythm of the real facade
+    for fy in range(top + 3, base - 1, 4):
+        c.line(x0, fy, x1, fy, lattice)
+    # vertical bamboo-like lattice columns across the front
+    for cx in range(x0 + 2, x1 - 2, 4):
+        c.line(cx, top + 1, cx, base - 1, shade)
+    # recessed dark window strips between the lattice
+    for cx in range(x0 + 4, x1 - 3, 4):
+        for fy in range(top + 2, base - 2, 4):
+            c.fill_rect(cx - 1, fy, cx, fy + 1, GLASS_DARK)
+    # central entrance portico
+    c.fill_rect(x - 3, base - 6, x + 3, base, shade)
+    c.fill_rect(x - 2, base - 5, x + 2, base, INK)
+    # rooftop pavilion and flag
+    c.fill_rect(x - 6, top - 3, x + 6, top - 1, wall)
+    c.line(x, top - 3, x, top - 8, INK)
+    c.line(x, top - 8, x + 3, top - 7, rgb(196, 42, 48))
+
+
+def draw_notre_dame_saigon(c, x, base):
+    """Notre-Dame Cathedral Basilica of Saigon: red brick, twin bell towers."""
+    brick = rgb(178, 84, 58)
+    brick_dark = rgb(146, 64, 44)
+    cream = rgb(240, 230, 208)
+    width = 30
+    x0, x1 = x - width // 2, x + width // 2
+    top = base - 12
+    # nave body
+    c.fill_rect(x0 + 4, top + 4, x1 - 4, base, brick)
+    c.fill_rect(x1 - 8, top + 4, x1 - 4, base, brick_dark)
+    # twin towers
+    for tx in (x0 + 1, x1 - 6):
+        c.fill_rect(tx, base - 22, tx + 5, base, brick)
+        c.fill_rect(tx + 4, base - 22, tx + 5, base, brick_dark)
+        # belfry openings
+        c.fill_rect(tx + 1, base - 20, tx + 3, base - 16, INK)
+        c.fill_rect(tx + 2, base - 20, tx + 2, base - 16, brick)
+        # white tower caps with cross
+        c.fill_rect(tx - 1, base - 24, tx + 6, base - 22, cream)
+        c.line(tx + 2, base - 24, tx + 2, base - 28, cream)
+        c.line(tx + 1, base - 26, tx + 3, base - 26, cream)
+        # brick horizontal banding
+        for by in range(base - 14, base, 4):
+            c.line(tx, by, tx + 4, by, brick_dark)
+    # triangular gable rising between the towers
+    for i in range(6):
+        span = 9 - i
+        c.line(x - span, top + 4 - i, x + span, top + 4 - i, brick)
+        if i >= 4:
+            c.line(x - span, top + 4 - i, x + span, top + 4 - i, brick_dark)
+    # rose window set into the gable face
+    c.fill_circle(x, top + 3, 2, cream)
+    c.set(x, top + 3, brick_dark)
+    c.line(x - 1, top + 3, x + 1, top + 3, brick_dark)
+    c.line(x, top + 2, x, top + 4, brick_dark)
+    # arched doorway
+    c.fill_rect(x - 2, base - 5, x + 2, base, INK)
+    c.set(x - 2, base - 5, brick_dark)
+    c.set(x + 2, base - 5, brick_dark)
+
+
+def draw_ben_thanh_market(c, x, base):
+    """Ben Thanh Market: long cream market hall, arched entries, and the
+    signature clock tower over the south entrance."""
+    cream = rgb(240, 228, 192)
+    shade = rgb(212, 196, 158)
+    roof = rgb(150, 84, 56)
+    width = 46
+    x0, x1 = x - width // 2, x + width // 2
+    hall_top = base - 8
+    # main hall
+    c.fill_rect(x0, hall_top, x1, base, cream)
+    c.fill_rect(x1 - 4, hall_top, x1, base, shade)
+    # long roof ridge
+    c.fill_rect(x0 - 1, hall_top - 2, x1 + 1, hall_top - 1, roof)
+    c.line(x0 + 2, hall_top - 3, x1 - 2, hall_top - 3, roof)
+    # repeating arched entrances along the facade
+    for ax in range(x0 + 3, x1 - 3, 6):
+        c.fill_rect(ax, base - 4, ax + 2, base, INK)
+        c.set(ax, base - 4, shade)
+        c.set(ax + 2, base - 4, shade)
+    # clock tower over the centre entrance
+    tw = 6
+    tx0 = x - tw // 2
+    c.fill_rect(tx0, base - 18, tx0 + tw, hall_top, cream)
+    c.fill_rect(tx0 + tw - 2, base - 18, tx0 + tw, hall_top, shade)
+    c.fill_rect(tx0 - 1, base - 20, tx0 + tw + 1, base - 18, roof)
+    # pyramid cap + flag
+    for i in range(3):
+        c.line(tx0 + 1 + i, base - 21 - i, tx0 + tw - 1 - i, base - 21 - i, roof)
+    c.line(x, base - 24, x, base - 27, INK)
+    c.line(x, base - 27, x + 2, base - 26, rgb(196, 42, 48))
+    # the clock face — the single most recognisable detail
+    c.fill_rect(tx0 + 1, base - 17, tx0 + tw - 1, base - 14, WHITE)
+    c.set(x, base - 16, INK)
+    c.line(x, base - 15, x, base - 16, INK)
+    c.line(x, base - 15, x + 1, base - 15, INK)
+
+
+def draw_bitexco_tower(c, x, base):
+    """Bitexco Financial Tower: tapering glass shaft with the cantilevered
+    helipad jutting out near the top — the detail that makes it Bitexco."""
+    glass = rgb(74, 140, 180)
+    glass_dark = rgb(52, 108, 146)
+    glass_light = rgb(120, 186, 216)
+    height = 42
+    top = base - height
+    # tapering shaft: 11 wide at base stepping to 7 at crown
+    for yy in range(top, base + 1):
+        t = (yy - top) / height
+        half = int(3.5 + (1 - t) * 2)
+        c.line(x - half, yy, x + half, yy, glass)
+        c.line(x + max(0, half - 1), yy, x + half, yy, glass_dark)
+    # vertical glazing lines
+    for dx in (-2, 0, 2):
+        c.line(x + dx, top + 2, x + dx, base - 1, glass_dark)
+    # floor banding
+    for fy in range(top + 4, base, 5):
+        c.line(x - 3, fy, x + 3, fy, glass_light)
+    # crown
+    c.fill_rect(x - 2, top - 2, x + 2, top, glass_dark)
+    c.line(x, top - 2, x, top - 5, INK)
+    # helipad — cantilevered disc on the right face, about 3/4 up
+    hy = top + 9
+    c.fill_rect(x + 4, hy, x + 11, hy + 2, rgb(96, 108, 120))
+    c.fill_rect(x + 4, hy + 2, x + 11, hy + 2, rgb(64, 74, 86))
+    c.set(x + 8, hy - 1, WHITE)
+    c.line(x + 7, hy, x + 9, hy, WHITE)
+    c.line(x + 5, hy + 3, x + 3, hy + 6, rgb(96, 108, 120))
+    # lobby podium
+    c.fill_rect(x - 8, base - 4, x + 8, base, rgb(226, 230, 234))
+    c.fill_rect(x - 7, base - 3, x + 7, base - 1, GLASS_DARK)
+
+
+def draw_landmark81(c, x, base):
+    """Landmark 81: supertall cluster of stepped tiers closing into a mast."""
+    glass = rgb(88, 128, 168)
+    glass_dark = rgb(62, 96, 132)
+    glass_light = rgb(138, 180, 214)
+    height = 46
+    # central spine — full height, narrowing in tiers
+    tiers = [
+        (base, base - 12, 8),
+        (base - 12, base - 24, 6),
+        (base - 24, base - 36, 5),
+        (base - 36, base - height, 3),
+    ]
+    for y0, y1, half in tiers:
+        c.fill_rect(x - half, y1, x + half, y0, glass)
+        c.fill_rect(x + half - 1, y1, x + half, y0, glass_dark)
+    # stepped shoulder blocks flanking the spine
+    c.fill_rect(x - 12, base - 6, x - 8, base, glass)
+    c.fill_rect(x + 8, base - 6, x + 12, base, glass_dark)
+    c.fill_rect(x - 10, base - 10, x - 7, base - 6, glass)
+    c.fill_rect(x + 7, base - 10, x + 10, base - 6, glass_dark)
+    c.fill_rect(x - 9, base - 16, x - 6, base - 10, glass)
+    c.fill_rect(x + 6, base - 16, x + 9, base - 10, glass_dark)
+    # glazing grid on the spine
+    for fy in range(base - height + 2, base - 1, 4):
+        c.line(x - 3, fy, x + 3, fy, glass_light)
+    for dx in (-1, 1):
+        c.line(x + dx, base - height + 1, x + dx, base - 2, glass_dark)
+    # mast + beacon
+    c.line(x, base - height, x, base - height - 4, INK)
+    c.set(x, base - height - 5, rgb(226, 96, 96))
+
+
+
+# Bespoke per-city landmark sprites: hand-authored portraits of specific real
+# buildings with hand-tuned x positions, taking precedence over the generic
+# archetype layer. value: [(slug, draw_fn, x), ...] left-to-right paint order.
+BESPOKE_LANDMARKS = {
+    "ho-chi-minh-city": [
+        ("notre-dame-cathedral-basilica", draw_notre_dame_saigon, 20),
+        ("independence-palace", draw_independence_palace, 54),
+        ("ben-thanh-market", draw_ben_thanh_market, 95),
+        ("bitexco-financial-tower", draw_bitexco_tower, 138),
+        ("landmark-81", draw_landmark81, 166),
+    ],
+}
+
+
 def positions_for(count):
     if count == 1:
         return [90]
@@ -1892,21 +2099,27 @@ def positions_for(count):
     return [28, 70, 112, 154][:count]
 
 
-def render_capital(country, capital, env, feature_names, region="", code=""):
+def render_capital(
+    country, capital, env, feature_names, region="", code="", city_id=""
+):
     rng = random.Random(f"{country}:{capital}")
     c = Canvas()
     draw_backdrop(c, env, rng)
     draw_skyline(c, env, feature_names, rng)
     draw_foreground(c, env, rng)
 
-    features = []
-    for name in feature_names:
-        canonical = canonical_feature(name)
-        if canonical not in features:
-            features.append(canonical)
-    positions = positions_for(len(features))
-    for feature, x in zip(features, positions, strict=False):
-        FEATURES[feature](c, x, BASE_Y, rng)
+    if city_id in BESPOKE_LANDMARKS:
+        for _slug, draw, x in BESPOKE_LANDMARKS[city_id]:
+            draw(c, x, BASE_Y)
+    else:
+        features = []
+        for name in feature_names:
+            canonical = canonical_feature(name)
+            if canonical not in features:
+                features.append(canonical)
+        positions = positions_for(len(features))
+        for feature, x in zip(features, positions, strict=False):
+            FEATURES[feature](c, x, BASE_Y, rng)
 
     draw_sprites(c, code, region, env, rng)
 
@@ -1937,6 +2150,9 @@ def validate_capitals():
             if canonical not in FEATURES:
                 errors.append(f"{country}/{capital}: unknown feature {feature}")
     valid_ids = {row["id"] for row in load_cities()}
+    for city_id in BESPOKE_LANDMARKS:
+        if city_id not in valid_ids:
+            errors.append(f"BESPOKE_LANDMARKS key missing from cities.csv: {city_id}")
     for city_id, features in CITY_LANDMARKS.items():
         if city_id not in valid_ids:
             errors.append(f"CITY_LANDMARKS key missing from cities.csv: {city_id}")
@@ -2516,6 +2732,7 @@ def build_corpus():
                 "lat": float(city["lat"]),
                 "lon": float(city["lon"]),
                 "timezone": city.get("timezone", ""),
+                "id": city["id"],
                 "env": env,
                 "features": feature_names,
                 "path": path,
@@ -2636,6 +2853,7 @@ def main():
             entry["features"],
             region=entry["region"],
             code=entry["code"],
+            city_id=entry["id"],
         )
         canvas.write_png(path)
         rendered += 1
