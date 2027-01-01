@@ -41,7 +41,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         installMenu()
 
         let mainWindow = TouchBarWindow(
-            contentRect: NSRect(x: 0, y: 0, width: 640, height: 430),
+            contentRect: NSRect(x: 0, y: 0, width: 640, height: 520),
             styleMask: [.titled, .closable, .miniaturizable, .resizable, .fullSizeContentView],
             backing: .buffered,
             defer: false
@@ -231,24 +231,22 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         weatherIconView.contentTintColor = .labelColor
         weatherIconView.setContentHuggingPriority(.required, for: .horizontal)
 
-        let bottomSpacer = NSView()
-        bottomSpacer.setContentHuggingPriority(.defaultLow, for: .horizontal)
-        let bottomBar = NSStackView(views: [cityNameLabel, weatherIconView, weatherLabel, bottomSpacer])
+        let bottomBar = NSStackView(views: [cityNameLabel, weatherIconView, weatherLabel])
         bottomBar.orientation = .horizontal
-        bottomBar.spacing = 12
+        bottomBar.spacing = 8
         bottomBar.alignment = .centerY
 
         let content = NSStackView(views: [
             titleLabel,
             pickerRow,
             detailView,
+            pinRackView,
             bottomBar,
         ])
         content.orientation = .vertical
         content.alignment = .centerX
         content.spacing = 12
         content.edgeInsets = NSEdgeInsets(top: 34, left: 30, bottom: 22, right: 30)
-        bottomBar.widthAnchor.constraint(equalTo: content.widthAnchor, constant: -60).isActive = true
         return GlassEffect.windowBackground(containing: content)
     }
 
