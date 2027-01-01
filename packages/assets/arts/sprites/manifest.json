@@ -7204,28 +7204,28 @@
           "caloocan": {
             "bonifacio-monument": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/bonifacio-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 24,
+              "width": 15
             },
             "caloocan-central-mosque": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-central-mosque.png",
-              "width": 37,
-              "height": 32
+              "height": 23,
+              "width": 27
             },
             "caloocan-city-hall": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-city-hall.png",
-              "width": 29,
-              "height": 35
+              "height": 19,
+              "width": 31
             },
             "caloocan-sports-complex": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/caloocan-sports-complex.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "san-roque-cathedral": {
               "file": "landmarks/asia/southeast-asia/philippines/caloocan/san-roque-cathedral.png",
-              "width": 25,
-              "height": 34
+              "height": 26,
+              "width": 23
             }
           },
           "davao": {
