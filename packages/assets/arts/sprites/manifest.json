@@ -7372,28 +7372,28 @@
           "dili": {
             "cristo-rei-of-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/cristo-rei-of-dili.png",
-              "width": 17,
-              "height": 26
+              "height": 24,
+              "width": 9
             },
             "dili-stadium": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/dili-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             },
             "immaculate-conception-cathedral-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/immaculate-conception-cathedral-dili.png",
-              "width": 25,
-              "height": 34
+              "height": 25,
+              "width": 23
             },
             "presidential-palace-dili": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/presidential-palace-dili.png",
-              "width": 41,
-              "height": 28
+              "height": 22,
+              "width": 29
             },
             "tasi-tolu-monument": {
               "file": "landmarks/asia/southeast-asia/timor-leste/dili/tasi-tolu-monument.png",
-              "width": 11,
-              "height": 32
+              "height": 21,
+              "width": 17
             }
           }
         },
