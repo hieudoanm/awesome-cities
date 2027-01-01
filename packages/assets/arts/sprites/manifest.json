@@ -12434,28 +12434,28 @@
           "puebla": {
             "biblioteca-palafoxiana": {
               "file": "landmarks/north-america/central-america/mexico/puebla/biblioteca-palafoxiana.png",
-              "width": 27,
+              "width": 29,
               "height": 15
             },
             "capilla-del-rosario": {
               "file": "landmarks/north-america/central-america/mexico/puebla/capilla-del-rosario.png",
-              "width": 19,
-              "height": 40
+              "width": 21,
+              "height": 25
             },
             "estadio-cuauhtemoc": {
               "file": "landmarks/north-america/central-america/mexico/puebla/estadio-cuauhtemoc.png",
-              "width": 29,
-              "height": 16
+              "width": 31,
+              "height": 13
             },
             "fort-of-loreto": {
               "file": "landmarks/north-america/central-america/mexico/puebla/fort-of-loreto.png",
-              "width": 39,
-              "height": 17
+              "width": 29,
+              "height": 18
             },
             "puebla-cathedral": {
               "file": "landmarks/north-america/central-america/mexico/puebla/puebla-cathedral.png",
-              "width": 25,
-              "height": 34
+              "width": 27,
+              "height": 26
             }
           },
           "santiago-de-queretaro": {
