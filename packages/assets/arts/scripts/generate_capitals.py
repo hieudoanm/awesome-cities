@@ -11,7 +11,6 @@ import json
 import random
 import re
 import struct
-import sys
 import unicodedata
 import zlib
 from pathlib import Path
@@ -3018,11 +3017,6 @@ def _load_bespoke_modules():
     folder = Path(__file__).resolve().parent / "generate"
     if not folder.is_dir():
         return
-    # Modules import shared kits (e.g. `from _ealib import ...`) as flat
-    # siblings — the generate/ folder must be importable for them to resolve.
-    folder_str = str(folder)
-    if folder_str not in sys.path:
-        sys.path.insert(0, folder_str)
     for module_path in sorted(folder.glob("*.py")):
         if module_path.stem.startswith("_"):
             continue
@@ -4976,6 +4970,104 @@ CURATED_TITLES = {
         "Zunyi City Wall Gate",
         "Zunyi Stadium",
         "Phoenix Hill Monument Zunyi",
+    ],
+    "bozhou": [
+        "Huaxilou Flower Theatre",
+        "Cao Cao Underground Troop Passage",
+        "Huazu Temple",
+        "Nanjing Lane Money House",
+        "Bozhou Museum",
+    ],
+    "guankou": [
+        "Liuyang Sky Theatre",
+        "Liuyang Confucian Temple",
+        "Liuyang Museum",
+        "China Fireworks Culture Museum",
+        "Former Residence of Tan Sitong",
+    ],
+    "huainan": [
+        "Shouxian Ancient City Wall",
+        "Anhui Chu Culture Museum",
+        "Shouzhou Confucian Temple",
+        "Bao'en Temple Shouxian",
+        "Huainan Olympic Sports Center Stadium",
+    ],
+    "jiading": [
+        "Fahua Pagoda",
+        "Jiading Confucius Temple",
+        "Qiuxiapu Garden",
+        "Guyi Garden",
+        "Jiading Museum",
+    ],
+    "jiangyin": [
+        "Jiangyin Yangtze River Bridge",
+        "Xingguo Pagoda",
+        "Xu Xiake Former Residence",
+        "Huaxi Golden Tower",
+        "Jiangyin Fortress Museum",
+    ],
+    "jieyang": [
+        "Jinxian Gate",
+        "Jieyang Confucian Temple",
+        "Jieyang Tower",
+        "Jieyang City God Temple",
+        "Former Residence of Ding Richang",
+    ],
+    "linyi": [
+        "Linyi Radio and Television Tower",
+        "Wang Xizhi Former Residence",
+        "Yinqueshan Han Tombs Bamboo Slips Museum",
+        "Linyi Museum",
+        "Menglianggu Battle Memorial Hall",
+    ],
+    "liupanshui": [
+        "Duge Bridge",
+        "Guizhou Third Front Construction Museum",
+        "Minghu Rainbow Bridge",
+        "Wumeng Grassland",
+        "Yushe National Forest Park",
+    ],
+    "luan": [
+        "Duobao'an Pagoda",
+        "Guanyin Temple Pagoda Lu'an",
+        "Wanxi Museum",
+        "Dabieshan Revolutionary History Memorial Hall",
+        "Yunlu Bridge",
+    ],
+    "qingyang": [
+        "North Grotto Temple",
+        "Zhouzu Mausoleum",
+        "Qingyang Museum",
+        "Nanliang Revolutionary Memorial Hall",
+        "Ningshou Temple Pagoda",
+    ],
+    "taizhou": [
+        "Wanghai Tower",
+        "Mei Lanfang Memorial Hall",
+        "Guangxiao Temple Taizhou",
+        "Taizhou Museum",
+        "Memorial Hall of the Birthplace of the PLA Navy",
+    ],
+    "wanzhou": [
+        "Xishan Clock Tower",
+        "Tianshengcheng Fortress Ruins",
+        "Chongqing Three Gorges Immigration Memorial",
+        "Ciyun Temple Wanzhou",
+        "Second Wanzhou Yangtze River Bridge",
+    ],
+    "wuhu": [
+        "Zhongjiang Pagoda",
+        "Guangji Temple Wuhu",
+        "Wuhu Catholic Church",
+        "Zhe Pagoda",
+        "Wuhu Yangtze River Bridge",
+    ],
+    "zhangjiagang": [
+        "Lingfeng Tower Xiangshan",
+        "Xiangshan Temple Zhangjiagang",
+        "Dongdu Yuan Jianzhen Monument",
+        "Zhangjiagang Museum",
+        "Shanghai-Suzhou-Nantong Yangtze River Bridge",
     ],
     "agra": [
         "Taj Mahal",
