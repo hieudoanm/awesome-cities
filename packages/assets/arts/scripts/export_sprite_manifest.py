@@ -65,6 +65,9 @@ def scan():
     # category contact sheets live next to their sprite subfolders
     for png in sorted((SPRITES / "props").glob("*.png")):
         manifest["sheets"][f"props-{png.stem}"] = entry(png)
+    landmarks_sheet = SPRITES / "landmarks" / "landmarks.png"
+    if landmarks_sheet.exists():
+        manifest["sheets"]["landmarks"] = entry(landmarks_sheet)
 
     counts = {
         "props": sum(len(v) for v in manifest["props"].values()),

@@ -14556,6 +14556,11 @@
       "file": "props/vehicles.png",
       "width": 510,
       "height": 112
+    },
+    "landmarks": {
+      "file": "landmarks/landmarks.png",
+      "width": 1254,
+      "height": 22690
     }
   },
   "counts": {
