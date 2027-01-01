@@ -7175,28 +7175,28 @@
           "yangon": {
             "chaukhtatgyi-buddha": {
               "file": "landmarks/asia/southeast-asia/myanmar/yangon/chaukhtatgyi-buddha.png",
-              "width": 15,
-              "height": 26
+              "height": 12,
+              "width": 28
             },
             "karaweik-palace": {
               "file": "landmarks/asia/southeast-asia/myanmar/yangon/karaweik-palace.png",
-              "width": 41,
-              "height": 28
+              "height": 15,
+              "width": 27
             },
             "shwedagon-pagoda": {
               "file": "landmarks/asia/southeast-asia/myanmar/yangon/shwedagon-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 36,
+              "width": 27
             },
             "sule-pagoda": {
               "file": "landmarks/asia/southeast-asia/myanmar/yangon/sule-pagoda.png",
-              "width": 27,
-              "height": 37
+              "height": 28,
+              "width": 13
             },
             "thuwunna-stadium": {
               "file": "landmarks/asia/southeast-asia/myanmar/yangon/thuwunna-stadium.png",
-              "width": 29,
-              "height": 16
+              "height": 12,
+              "width": 29
             }
           }
         },
