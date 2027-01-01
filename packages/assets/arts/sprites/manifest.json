@@ -8413,25 +8413,25 @@
               "width": 29,
               "height": 26
             },
-            "mahavir-mandir": {
-              "file": "landmarks/asia/southern-asia/india/patna/mahavir-mandir.png",
-              "width": 31,
-              "height": 27
-            },
-            "moin-ul-haq-stadium": {
-              "file": "landmarks/asia/southern-asia/india/patna/moin-ul-haq-stadium.png",
-              "width": 29,
-              "height": 16
+            "takht-sri-patna-sahib": {
+              "file": "landmarks/asia/southern-asia/india/patna/takht-sri-patna-sahib.png",
+              "width": 35,
+              "height": 30
             },
             "patna-museum": {
               "file": "landmarks/asia/southern-asia/india/patna/patna-museum.png",
-              "width": 27,
-              "height": 15
+              "width": 35,
+              "height": 28
             },
-            "takht-sri-patna-sahib": {
-              "file": "landmarks/asia/southern-asia/india/patna/takht-sri-patna-sahib.png",
+            "mahavir-mandir": {
+              "file": "landmarks/asia/southern-asia/india/patna/mahavir-mandir.png",
+              "width": 27,
+              "height": 36
+            },
+            "moin-ul-haq-stadium": {
+              "file": "landmarks/asia/southern-asia/india/patna/moin-ul-haq-stadium.png",
               "width": 31,
-              "height": 27
+              "height": 20
             }
           },
           "pimpri-chinchwad": {
