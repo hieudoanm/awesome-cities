@@ -110,13 +110,11 @@ def draw_estadio_el_campin(c, x, base):
     # the famous curved grandstand cover: a gentle shell arc stepping
     # down toward the ends — drawn as a shallow stepped arc
     shell = rgb(216, 210, 198)
-    for i, (sx, sw, sy) in enumerate(
-        [
-            (x - 13, 6, 9),
-            (x - 7, 8, 11),
-            (x + 1, 8, 11),
-            (x + 9, 4, 9),
-        ]
+    for sx, sw, sy in (
+        (x - 13, 6, 9),
+        (x - 7, 8, 11),
+        (x + 1, 8, 11),
+        (x + 9, 4, 9),
     ):
         c.fill_rect(sx, base - sy, sx + sw, base - sy + 2, shell)
     c.line(x - 13, base - 9, x + 13, base - 9, dark)
