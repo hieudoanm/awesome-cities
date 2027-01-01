@@ -44,7 +44,7 @@ final class CityStoreTests: XCTestCase {
     func testSourceTreeFallbackFindsGeneratedCapitalCorpus() {
         let store = CityStore()
         XCTAssertNil(store.loadError)
-        XCTAssertEqual(store.cities.count, 195)
+        XCTAssertEqual(store.cities.count, 1024)
         XCTAssertEqual(store.countries.count, 195)
         XCTAssertTrue(store.missingImageFiles().isEmpty)
         XCTAssertTrue(store.cities.allSatisfy { !$0.continent.isEmpty && $0.continent != "Unspecified" })

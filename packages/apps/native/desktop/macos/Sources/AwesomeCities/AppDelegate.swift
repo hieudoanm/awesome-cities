@@ -15,6 +15,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let detailView = CityDetailView()
     private let locationService = LocationService()
     private let locationLabel = NSTextField(labelWithString: "")
+    private let weatherLabel = NSTextField(labelWithString: "")
+    private let weatherIconView = NSImageView()
+    private var weatherTask: Task<Void, Never>?
+    private var statusItem: NSStatusItem?
+    private var currentWeather: WeatherCondition?
     private let continentPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let cityPopup = NSPopUpButton(frame: .zero, pullsDown: false)
     private let titleLabel = NSTextField(labelWithString: "AwesomeCities Capitals")
@@ -64,6 +69,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         installKeyboardMonitor()
+        observeWindowClose(mainWindow)
         render()
         startLocationDetection()
         mainWindow.makeKeyAndOrderFront(nil)
@@ -71,7 +77,70 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationShouldTerminateAfterLastWindowClosed(_: NSApplication) -> Bool {
-        true
+        // Closing the window does not quit the app: it becomes a menu-bar
+        // presence carrying the current weather instead.
+        false
+    }
+
+    private func observeWindowClose(_ mainWindow: NSWindow) {
+        NotificationCenter.default.addObserver(
+            forName: NSWindow.willCloseNotification,
+            object: mainWindow,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor [weak self] in
+                self?.enterMenuBarMode()
+            }
+        }
+    }
+
+    private func enterMenuBarMode() {
+        NSApp.setActivationPolicy(.accessory)
+        guard statusItem == nil else { return }
+        let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
+        let menu = NSMenu()
+        let openItem = NSMenuItem(
+            title: "Open AwesomeCities",
+            action: #selector(reopenWindow),
+            keyEquivalent: ""
+        )
+        openItem.target = self
+        let quitItem = NSMenuItem(
+            title: "Quit AwesomeCities",
+            action: #selector(quitApplication),
+            keyEquivalent: "q"
+        )
+        quitItem.target = self
+        menu.addItem(openItem)
+        menu.addItem(.separator())
+        menu.addItem(quitItem)
+        item.menu = menu
+        statusItem = item
+        updateStatusItem()
+    }
+
+    private func updateStatusItem() {
+        guard let button = statusItem?.button else { return }
+        if let weather = currentWeather {
+            button.image = NSImage(
+                systemSymbolName: weather.symbolName,
+                accessibilityDescription: weather.summary
+            )
+            button.imagePosition = .imageLeft
+            button.title = weather.temperatureText
+        } else {
+            button.image = NSImage(
+                systemSymbolName: "building.2.fill",
+                accessibilityDescription: "AwesomeCities"
+            )
+            button.title = ""
+        }
+    }
+
+    @objc private func reopenWindow() {
+        NSApp.setActivationPolicy(.regular)
+        window?.makeKeyAndOrderFront(nil)
+        NSApp.activate(ignoringOtherApps: true)
     }
 
     private func configureContinentPopup() {
@@ -126,10 +195,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         locationLabel.font = .systemFont(ofSize: 11, weight: .medium)
         locationLabel.textColor = .labelColor
         locationLabel.lineBreakMode = .byTruncatingTail
+        weatherLabel.font = .systemFont(ofSize: 11, weight: .medium)
+        weatherLabel.textColor = .labelColor
+        weatherIconView.imageScaling = .scaleProportionallyDown
+        weatherIconView.symbolConfiguration = NSImage.SymbolConfiguration(pointSize: 11, weight: .medium)
+        weatherIconView.contentTintColor = .labelColor
+        weatherIconView.setContentHuggingPriority(.required, for: .horizontal)
 
         let bottomSpacer = NSView()
         bottomSpacer.setContentHuggingPriority(.defaultLow, for: .horizontal)
-        let bottomBar = NSStackView(views: [locationLabel, bottomSpacer, hintLabel])
+        let bottomBar = NSStackView(views: [locationLabel, weatherIconView, weatherLabel, bottomSpacer, hintLabel])
         bottomBar.orientation = .horizontal
         bottomBar.spacing = 12
         bottomBar.alignment = .centerY
@@ -180,6 +255,42 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 "\(scope) · swipe the Touch Bar scrubber · ←/→ navigate · space random · \(assetState)"
         }
         touchBarController.render()
+        refreshWeather()
+    }
+
+    /// Weather follows the selected city. Latest-wins: a slow response for a
+    /// city the user has already navigated away from is discarded.
+    private func refreshWeather() {
+        weatherTask?.cancel()
+        guard let city = selection.selectedCity,
+              let lat = city.lat,
+              let lon = city.lon
+        else {
+            applyWeather(nil)
+            return
+        }
+        weatherTask = Task { [weak self] in
+            guard let self else { return }
+            let condition = try? await WeatherService.fetch(latitude: lat, longitude: lon)
+            guard !Task.isCancelled else { return }
+            applyWeather(condition)
+        }
+    }
+
+    private func applyWeather(_ condition: WeatherCondition?) {
+        currentWeather = condition
+        if let condition {
+            weatherLabel.stringValue = "\(condition.temperatureText) \(condition.summary)"
+            weatherIconView.image = NSImage(
+                systemSymbolName: condition.symbolName,
+                accessibilityDescription: condition.summary
+            )
+        } else {
+            weatherLabel.stringValue = ""
+            weatherIconView.image = nil
+        }
+        touchBarController.renderWeather(condition)
+        updateStatusItem()
     }
 
     private func startLocationDetection() {

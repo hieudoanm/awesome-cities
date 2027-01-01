@@ -4,10 +4,20 @@ import XCTest
 
 @MainActor
 final class TouchBarControllerTests: XCTestCase {
-    func testTouchBarDeclaresOnlyTheCityStripItem() {
+    func testTouchBarDeclaresWeatherThenCityStrip() {
         let context = makeContext()
         let touchBar = context.controller.makeTouchBar()
-        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.cityStrip])
+        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.weather, .cityStrip])
+    }
+
+    func testWeatherItemRendersConditionAndClears() {
+        let context = makeContext()
+        let touchBar = context.controller.makeTouchBar()
+        let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .weather)
+        XCTAssertNotNil(item?.view)
+        context.controller.renderWeather(WeatherCondition(temperatureC: 28.4, weatherCode: 2))
+        context.controller.renderWeather(nil)
+        // Nil collapses the item without throwing — the strip keeps full width.
     }
 
     func testCityItemUsesSharedStripAndUnknownIdentifierReturnsNil() {
