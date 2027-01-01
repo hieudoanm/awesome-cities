@@ -1724,6 +1724,11 @@
             }
           },
           "al-ain-city": {
+            "al-ain-camel-market": {
+              "file": "landmarks/asia/western-asia/united-arab-emirates/al-ain-city/al-ain-camel-market.png",
+              "width": 27,
+              "height": 15
+            },
             "hazza-bin-zayed-stadium": {
               "file": "landmarks/asia/western-asia/united-arab-emirates/al-ain-city/hazza-bin-zayed-stadium.png",
               "width": 29,
@@ -4547,6 +4552,253 @@
     },
     "south-america": {
       "south-america": {
+        "argentina": {
+          "buenos-aires": {
+            "casa-rosada": {
+              "file": "landmarks/south-america/south-america/argentina/buenos-aires/casa-rosada.png",
+              "width": 41,
+              "height": 28
+            },
+            "la-bombonera": {
+              "file": "landmarks/south-america/south-america/argentina/buenos-aires/la-bombonera.png",
+              "width": 44,
+              "height": 27
+            },
+            "obelisco-de-buenos-aires": {
+              "file": "landmarks/south-america/south-america/argentina/buenos-aires/obelisco-de-buenos-aires.png",
+              "width": 13,
+              "height": 35
+            },
+            "puente-de-la-mujer": {
+              "file": "landmarks/south-america/south-america/argentina/buenos-aires/puente-de-la-mujer.png",
+              "width": 41,
+              "height": 24
+            },
+            "teatro-colon": {
+              "file": "landmarks/south-america/south-america/argentina/buenos-aires/teatro-colon.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "cordoba": {
+            "cordoba-cathedral": {
+              "file": "landmarks/south-america/south-america/argentina/cordoba/cordoba-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-mario-alberto-kempes": {
+              "file": "landmarks/south-america/south-america/argentina/cordoba/estadio-mario-alberto-kempes.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-los-capuchinos": {
+              "file": "landmarks/south-america/south-america/argentina/cordoba/iglesia-de-los-capuchinos.png",
+              "width": 19,
+              "height": 40
+            },
+            "palacio-ferreyra": {
+              "file": "landmarks/south-america/south-america/argentina/cordoba/palacio-ferreyra.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-del-libertador-san-martin": {
+              "file": "landmarks/south-america/south-america/argentina/cordoba/teatro-del-libertador-san-martin.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "mendoza": {
+            "basilica-de-san-francisco": {
+              "file": "landmarks/south-america/south-america/argentina/mendoza/basilica-de-san-francisco.png",
+              "width": 37,
+              "height": 34
+            },
+            "estadio-feliciano-gambarte": {
+              "file": "landmarks/south-america/south-america/argentina/mendoza/estadio-feliciano-gambarte.png",
+              "width": 29,
+              "height": 16
+            },
+            "estadio-malvinas-argentinas": {
+              "file": "landmarks/south-america/south-america/argentina/mendoza/estadio-malvinas-argentinas.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-al-ejercito-de-los-andes": {
+              "file": "landmarks/south-america/south-america/argentina/mendoza/monumento-al-ejercito-de-los-andes.png",
+              "width": 11,
+              "height": 32
+            },
+            "teatro-independencia": {
+              "file": "landmarks/south-america/south-america/argentina/mendoza/teatro-independencia.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "rosario": {
+            "estadio-gigante-de-arroyito": {
+              "file": "landmarks/south-america/south-america/argentina/rosario/estadio-gigante-de-arroyito.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-nacional-a-la-bandera": {
+              "file": "landmarks/south-america/south-america/argentina/rosario/monumento-nacional-a-la-bandera.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-de-los-leones": {
+              "file": "landmarks/south-america/south-america/argentina/rosario/palacio-de-los-leones.png",
+              "width": 41,
+              "height": 28
+            },
+            "rosario-cathedral": {
+              "file": "landmarks/south-america/south-america/argentina/rosario/rosario-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "teatro-el-circulo": {
+              "file": "landmarks/south-america/south-america/argentina/rosario/teatro-el-circulo.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "bolivia": {
+          "cochabamba": {
+            "cochabamba-cathedral": {
+              "file": "landmarks/south-america/south-america/bolivia/cochabamba/cochabamba-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "convento-de-santa-teresa": {
+              "file": "landmarks/south-america/south-america/bolivia/cochabamba/convento-de-santa-teresa.png",
+              "width": 19,
+              "height": 40
+            },
+            "cristo-de-la-concordia": {
+              "file": "landmarks/south-america/south-america/bolivia/cochabamba/cristo-de-la-concordia.png",
+              "width": 17,
+              "height": 26
+            },
+            "estadio-felix-capriles": {
+              "file": "landmarks/south-america/south-america/bolivia/cochabamba/estadio-felix-capriles.png",
+              "width": 29,
+              "height": 16
+            },
+            "palacio-portales": {
+              "file": "landmarks/south-america/south-america/bolivia/cochabamba/palacio-portales.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "el-alto": {
+            "estadio-municipal-de-el-alto": {
+              "file": "landmarks/south-america/south-america/bolivia/el-alto/estadio-municipal-de-el-alto.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-el-alto": {
+              "file": "landmarks/south-america/south-america/bolivia/el-alto/iglesia-de-el-alto.png",
+              "width": 19,
+              "height": 40
+            },
+            "monumento-a-los-heroes-de-la-guerra-del-pacifico": {
+              "file": "landmarks/south-america/south-america/bolivia/el-alto/monumento-a-los-heroes-de-la-guerra-del-pacifico.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-municipal-de-el-alto": {
+              "file": "landmarks/south-america/south-america/bolivia/el-alto/palacio-municipal-de-el-alto.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-municipal-de-el-alto": {
+              "file": "landmarks/south-america/south-america/bolivia/el-alto/teatro-municipal-de-el-alto.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "la-paz": {
+            "estadio-hernando-siles": {
+              "file": "landmarks/south-america/south-america/bolivia/la-paz/estadio-hernando-siles.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-san-francisco-de-la-paz": {
+              "file": "landmarks/south-america/south-america/bolivia/la-paz/iglesia-de-san-francisco-de-la-paz.png",
+              "width": 19,
+              "height": 40
+            },
+            "la-paz-cathedral": {
+              "file": "landmarks/south-america/south-america/bolivia/la-paz/la-paz-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "palacio-quemado": {
+              "file": "landmarks/south-america/south-america/bolivia/la-paz/palacio-quemado.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-municipal-de-la-paz": {
+              "file": "landmarks/south-america/south-america/bolivia/la-paz/teatro-municipal-de-la-paz.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "santa-cruz-de-la-sierra": {
+            "estadio-ramon-tahuichi-aguilera": {
+              "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/estadio-ramon-tahuichi-aguilera.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-a-la-bandera-de-santa-cruz": {
+              "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/monumento-a-la-bandera-de-santa-cruz.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-de-la-prefectura": {
+              "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/palacio-de-la-prefectura.png",
+              "width": 41,
+              "height": 28
+            },
+            "santa-cruz-de-la-sierra-cathedral": {
+              "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/santa-cruz-de-la-sierra-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "teatro-municipal-de-santa-cruz": {
+              "file": "landmarks/south-america/south-america/bolivia/santa-cruz-de-la-sierra/teatro-municipal-de-santa-cruz.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "sucre": {
+            "casa-de-la-libertad": {
+              "file": "landmarks/south-america/south-america/bolivia/sucre/casa-de-la-libertad.png",
+              "width": 27,
+              "height": 15
+            },
+            "convento-de-la-recoleta": {
+              "file": "landmarks/south-america/south-america/bolivia/sucre/convento-de-la-recoleta.png",
+              "width": 19,
+              "height": 40
+            },
+            "estadio-olimpico-patria": {
+              "file": "landmarks/south-america/south-america/bolivia/sucre/estadio-olimpico-patria.png",
+              "width": 29,
+              "height": 16
+            },
+            "palacio-de-la-glorieta": {
+              "file": "landmarks/south-america/south-america/bolivia/sucre/palacio-de-la-glorieta.png",
+              "width": 41,
+              "height": 28
+            },
+            "sucre-cathedral": {
+              "file": "landmarks/south-america/south-america/bolivia/sucre/sucre-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
         "brazil": {
           "belem": {
             "basilica-de-nazare": {
@@ -4735,8 +4987,8 @@
           "fortaleza": {
             "catedral-metropolitana-de-fortaleza": {
               "file": "landmarks/south-america/south-america/brazil/fortaleza/catedral-metropolitana-de-fortaleza.png",
-              "width": 25,
-              "height": 34
+              "width": 39,
+              "height": 17
             },
             "estadio-castelao": {
               "file": "landmarks/south-america/south-america/brazil/fortaleza/estadio-castelao.png",
@@ -5294,6 +5546,748 @@
               "height": 15
             }
           }
+        },
+        "chile": {
+          "concepcion": {
+            "concepcion-cathedral": {
+              "file": "landmarks/south-america/south-america/chile/concepcion/concepcion-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-municipal-de-concepcion": {
+              "file": "landmarks/south-america/south-america/chile/concepcion/estadio-municipal-de-concepcion.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-a-la-independencia-de-chile": {
+              "file": "landmarks/south-america/south-america/chile/concepcion/monumento-a-la-independencia-de-chile.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-de-tribunales-de-concepcion": {
+              "file": "landmarks/south-america/south-america/chile/concepcion/palacio-de-tribunales-de-concepcion.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-universidad-de-concepcion": {
+              "file": "landmarks/south-america/south-america/chile/concepcion/teatro-universidad-de-concepcion.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "santiago": {
+            "estadio-nacional-julio-martinez-pradanos": {
+              "file": "landmarks/south-america/south-america/chile/santiago/estadio-nacional-julio-martinez-pradanos.png",
+              "width": 29,
+              "height": 16
+            },
+            "gran-torre-santiago": {
+              "file": "landmarks/south-america/south-america/chile/santiago/gran-torre-santiago.png",
+              "width": 15,
+              "height": 36
+            },
+            "palacio-cousino": {
+              "file": "landmarks/south-america/south-america/chile/santiago/palacio-cousino.png",
+              "width": 41,
+              "height": 28
+            },
+            "palacio-de-la-moneda": {
+              "file": "landmarks/south-america/south-america/chile/santiago/palacio-de-la-moneda.png",
+              "width": 41,
+              "height": 28
+            },
+            "santiago-metropolitan-cathedral": {
+              "file": "landmarks/south-america/south-america/chile/santiago/santiago-metropolitan-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          },
+          "vina-del-mar": {
+            "castillo-wulff": {
+              "file": "landmarks/south-america/south-america/chile/vina-del-mar/castillo-wulff.png",
+              "width": 33,
+              "height": 26
+            },
+            "estadio-sausalito": {
+              "file": "landmarks/south-america/south-america/chile/vina-del-mar/estadio-sausalito.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-los-carmelitas": {
+              "file": "landmarks/south-america/south-america/chile/vina-del-mar/iglesia-de-los-carmelitas.png",
+              "width": 19,
+              "height": 40
+            },
+            "palacio-rioja": {
+              "file": "landmarks/south-america/south-america/chile/vina-del-mar/palacio-rioja.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-municipal-de-vina-del-mar": {
+              "file": "landmarks/south-america/south-america/chile/vina-del-mar/teatro-municipal-de-vina-del-mar.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "colombia": {
+          "barranquilla": {
+            "barranquilla-cathedral": {
+              "file": "landmarks/south-america/south-america/colombia/barranquilla/barranquilla-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "castillo-de-san-antonio-de-salgar": {
+              "file": "landmarks/south-america/south-america/colombia/barranquilla/castillo-de-san-antonio-de-salgar.png",
+              "width": 33,
+              "height": 26
+            },
+            "estadio-metropolitano-roberto-melendez": {
+              "file": "landmarks/south-america/south-america/colombia/barranquilla/estadio-metropolitano-roberto-melendez.png",
+              "width": 29,
+              "height": 16
+            },
+            "museo-del-caribe": {
+              "file": "landmarks/south-america/south-america/colombia/barranquilla/museo-del-caribe.png",
+              "width": 27,
+              "height": 15
+            },
+            "teatro-amira-de-la-rosa": {
+              "file": "landmarks/south-america/south-america/colombia/barranquilla/teatro-amira-de-la-rosa.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "bogota": {
+            "estadio-el-campin": {
+              "file": "landmarks/south-america/south-america/colombia/bogota/estadio-el-campin.png",
+              "width": 29,
+              "height": 16
+            },
+            "monserrate-sanctuary": {
+              "file": "landmarks/south-america/south-america/colombia/bogota/monserrate-sanctuary.png",
+              "width": 19,
+              "height": 40
+            },
+            "museo-del-oro": {
+              "file": "landmarks/south-america/south-america/colombia/bogota/museo-del-oro.png",
+              "width": 27,
+              "height": 15
+            },
+            "primatial-cathedral-of-bogota": {
+              "file": "landmarks/south-america/south-america/colombia/bogota/primatial-cathedral-of-bogota.png",
+              "width": 25,
+              "height": 34
+            },
+            "torre-colpatria": {
+              "file": "landmarks/south-america/south-america/colombia/bogota/torre-colpatria.png",
+              "width": 15,
+              "height": 35
+            }
+          },
+          "cali": {
+            "cali-cathedral": {
+              "file": "landmarks/south-america/south-america/colombia/cali/cali-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "cristo-rey": {
+              "file": "landmarks/south-america/south-america/colombia/cali/cristo-rey.png",
+              "width": 17,
+              "height": 26
+            },
+            "estadio-olimpico-pascual-guerrero": {
+              "file": "landmarks/south-america/south-america/colombia/cali/estadio-olimpico-pascual-guerrero.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-san-antonio": {
+              "file": "landmarks/south-america/south-america/colombia/cali/iglesia-de-san-antonio.png",
+              "width": 19,
+              "height": 40
+            },
+            "teatro-jorge-isaacs": {
+              "file": "landmarks/south-america/south-america/colombia/cali/teatro-jorge-isaacs.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "cartagena": {
+            "cartagena-cathedral": {
+              "file": "landmarks/south-america/south-america/colombia/cartagena/cartagena-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "castillo-san-felipe-de-barajas": {
+              "file": "landmarks/south-america/south-america/colombia/cartagena/castillo-san-felipe-de-barajas.png",
+              "width": 33,
+              "height": 26
+            },
+            "monumento-a-la-india-catalina": {
+              "file": "landmarks/south-america/south-america/colombia/cartagena/monumento-a-la-india-catalina.png",
+              "width": 11,
+              "height": 32
+            },
+            "teatro-heredia": {
+              "file": "landmarks/south-america/south-america/colombia/cartagena/teatro-heredia.png",
+              "width": 27,
+              "height": 15
+            },
+            "torre-del-reloj": {
+              "file": "landmarks/south-america/south-america/colombia/cartagena/torre-del-reloj.png",
+              "width": 13,
+              "height": 44
+            }
+          },
+          "cucuta": {
+            "catedral-de-san-jose-de-cucuta": {
+              "file": "landmarks/south-america/south-america/colombia/cucuta/catedral-de-san-jose-de-cucuta.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-general-santander": {
+              "file": "landmarks/south-america/south-america/colombia/cucuta/estadio-general-santander.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-a-la-batalla-de-cucuta": {
+              "file": "landmarks/south-america/south-america/colombia/cucuta/monumento-a-la-batalla-de-cucuta.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-municipal-de-cucuta": {
+              "file": "landmarks/south-america/south-america/colombia/cucuta/palacio-municipal-de-cucuta.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-zulima": {
+              "file": "landmarks/south-america/south-america/colombia/cucuta/teatro-zulima.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "kennedy": {
+            "estadio-el-campin": {
+              "file": "landmarks/south-america/south-america/colombia/kennedy/estadio-el-campin.png",
+              "width": 29,
+              "height": 16
+            },
+            "estadio-metropolitano-de-techo": {
+              "file": "landmarks/south-america/south-america/colombia/kennedy/estadio-metropolitano-de-techo.png",
+              "width": 29,
+              "height": 16
+            },
+            "gold-museum-bogota": {
+              "file": "landmarks/south-america/south-america/colombia/kennedy/gold-museum-bogota.png",
+              "width": 27,
+              "height": 15
+            },
+            "iglesia-de-san-miguel-arcangel": {
+              "file": "landmarks/south-america/south-america/colombia/kennedy/iglesia-de-san-miguel-arcangel.png",
+              "width": 19,
+              "height": 40
+            }
+          },
+          "medellin": {
+            "estadio-atanasio-girardot": {
+              "file": "landmarks/south-america/south-america/colombia/medellin/estadio-atanasio-girardot.png",
+              "width": 29,
+              "height": 16
+            },
+            "medellin-cathedral": {
+              "file": "landmarks/south-america/south-america/colombia/medellin/medellin-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "museo-de-antioquia": {
+              "file": "landmarks/south-america/south-america/colombia/medellin/museo-de-antioquia.png",
+              "width": 27,
+              "height": 15
+            },
+            "palacio-de-la-cultura": {
+              "file": "landmarks/south-america/south-america/colombia/medellin/palacio-de-la-cultura.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-pablo-tobon-uribe": {
+              "file": "landmarks/south-america/south-america/colombia/medellin/teatro-pablo-tobon-uribe.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "ecuador": {
+          "cuenca": {
+            "catedral-de-la-inmaculada-concepcion": {
+              "file": "landmarks/south-america/south-america/ecuador/cuenca/catedral-de-la-inmaculada-concepcion.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-alejandro-serrano-aguilar": {
+              "file": "landmarks/south-america/south-america/ecuador/cuenca/estadio-alejandro-serrano-aguilar.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-del-sagrario": {
+              "file": "landmarks/south-america/south-america/ecuador/cuenca/iglesia-del-sagrario.png",
+              "width": 19,
+              "height": 40
+            },
+            "puente-roto": {
+              "file": "landmarks/south-america/south-america/ecuador/cuenca/puente-roto.png",
+              "width": 41,
+              "height": 24
+            },
+            "teatro-carlos-cueva-tamariz": {
+              "file": "landmarks/south-america/south-america/ecuador/cuenca/teatro-carlos-cueva-tamariz.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "guayaquil": {
+            "estadio-monumental-isidro-romero-carbo": {
+              "file": "landmarks/south-america/south-america/ecuador/guayaquil/estadio-monumental-isidro-romero-carbo.png",
+              "width": 29,
+              "height": 16
+            },
+            "faro-cerro-santa-ana": {
+              "file": "landmarks/south-america/south-america/ecuador/guayaquil/faro-cerro-santa-ana.png",
+              "width": 11,
+              "height": 30
+            },
+            "guayaquil-cathedral": {
+              "file": "landmarks/south-america/south-america/ecuador/guayaquil/guayaquil-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "palacio-municipal-de-guayaquil": {
+              "file": "landmarks/south-america/south-america/ecuador/guayaquil/palacio-municipal-de-guayaquil.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-centro-de-arte": {
+              "file": "landmarks/south-america/south-america/ecuador/guayaquil/teatro-centro-de-arte.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "quito": {
+            "basilica-del-voto-nacional": {
+              "file": "landmarks/south-america/south-america/ecuador/quito/basilica-del-voto-nacional.png",
+              "width": 37,
+              "height": 34
+            },
+            "cathedral-of-quito": {
+              "file": "landmarks/south-america/south-america/ecuador/quito/cathedral-of-quito.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-olimpico-atahualpa": {
+              "file": "landmarks/south-america/south-america/ecuador/quito/estadio-olimpico-atahualpa.png",
+              "width": 29,
+              "height": 16
+            },
+            "iglesia-de-la-compania-de-jesus": {
+              "file": "landmarks/south-america/south-america/ecuador/quito/iglesia-de-la-compania-de-jesus.png",
+              "width": 19,
+              "height": 40
+            },
+            "virgen-del-panecillo": {
+              "file": "landmarks/south-america/south-america/ecuador/quito/virgen-del-panecillo.png",
+              "width": 14,
+              "height": 22
+            }
+          }
+        },
+        "guyana": {
+          "georgetown": {
+            "city-hall-georgetown": {
+              "file": "landmarks/south-america/south-america/guyana/georgetown/city-hall-georgetown.png",
+              "width": 29,
+              "height": 35
+            },
+            "georgetown-lighthouse": {
+              "file": "landmarks/south-america/south-america/guyana/georgetown/georgetown-lighthouse.png",
+              "width": 11,
+              "height": 30
+            },
+            "parliament-building-of-guyana": {
+              "file": "landmarks/south-america/south-america/guyana/georgetown/parliament-building-of-guyana.png",
+              "width": 35,
+              "height": 28
+            },
+            "st-george-s-cathedral": {
+              "file": "landmarks/south-america/south-america/guyana/georgetown/st-george-s-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "stabroek-market": {
+              "file": "landmarks/south-america/south-america/guyana/georgetown/stabroek-market.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "paraguay": {
+          "asuncion": {
+            "asuncion-cathedral": {
+              "file": "landmarks/south-america/south-america/paraguay/asuncion/asuncion-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-defensores-del-chaco": {
+              "file": "landmarks/south-america/south-america/paraguay/asuncion/estadio-defensores-del-chaco.png",
+              "width": 29,
+              "height": 16
+            },
+            "palacio-de-los-lopez": {
+              "file": "landmarks/south-america/south-america/paraguay/asuncion/palacio-de-los-lopez.png",
+              "width": 41,
+              "height": 28
+            },
+            "panteon-nacional-de-los-heroes": {
+              "file": "landmarks/south-america/south-america/paraguay/asuncion/panteon-nacional-de-los-heroes.png",
+              "width": 29,
+              "height": 26
+            },
+            "teatro-municipal-de-asuncion": {
+              "file": "landmarks/south-america/south-america/paraguay/asuncion/teatro-municipal-de-asuncion.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "peru": {
+          "arequipa": {
+            "arequipa-cathedral": {
+              "file": "landmarks/south-america/south-america/peru/arequipa/arequipa-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-monumental-de-la-unsa": {
+              "file": "landmarks/south-america/south-america/peru/arequipa/estadio-monumental-de-la-unsa.png",
+              "width": 29,
+              "height": 16
+            },
+            "monasterio-de-santa-catalina": {
+              "file": "landmarks/south-america/south-america/peru/arequipa/monasterio-de-santa-catalina.png",
+              "width": 19,
+              "height": 40
+            },
+            "palacio-de-gobierno-de-arequipa": {
+              "file": "landmarks/south-america/south-america/peru/arequipa/palacio-de-gobierno-de-arequipa.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-municipal-de-arequipa": {
+              "file": "landmarks/south-america/south-america/peru/arequipa/teatro-municipal-de-arequipa.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "callao": {
+            "catedral-del-callao": {
+              "file": "landmarks/south-america/south-america/peru/callao/catedral-del-callao.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-miguel-grau": {
+              "file": "landmarks/south-america/south-america/peru/callao/estadio-miguel-grau.png",
+              "width": 29,
+              "height": 16
+            },
+            "faro-de-la-punta": {
+              "file": "landmarks/south-america/south-america/peru/callao/faro-de-la-punta.png",
+              "width": 11,
+              "height": 30
+            },
+            "fortaleza-del-real-felipe": {
+              "file": "landmarks/south-america/south-america/peru/callao/fortaleza-del-real-felipe.png",
+              "width": 39,
+              "height": 17
+            },
+            "teatro-municipal-del-callao": {
+              "file": "landmarks/south-america/south-america/peru/callao/teatro-municipal-del-callao.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "cusco": {
+            "cristo-blanco": {
+              "file": "landmarks/south-america/south-america/peru/cusco/cristo-blanco.png",
+              "width": 17,
+              "height": 26
+            },
+            "cusco-cathedral": {
+              "file": "landmarks/south-america/south-america/peru/cusco/cusco-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-garcilaso": {
+              "file": "landmarks/south-america/south-america/peru/cusco/estadio-garcilaso.png",
+              "width": 29,
+              "height": 16
+            },
+            "qorikancha": {
+              "file": "landmarks/south-america/south-america/peru/cusco/qorikancha.png",
+              "width": 31,
+              "height": 27
+            },
+            "sacsayhuaman": {
+              "file": "landmarks/south-america/south-america/peru/cusco/sacsayhuaman.png",
+              "width": 39,
+              "height": 17
+            }
+          },
+          "lima": {
+            "estadio-nacional-del-peru": {
+              "file": "landmarks/south-america/south-america/peru/lima/estadio-nacional-del-peru.png",
+              "width": 29,
+              "height": 16
+            },
+            "huaca-pucllana": {
+              "file": "landmarks/south-america/south-america/peru/lima/huaca-pucllana.png",
+              "width": 49,
+              "height": 25
+            },
+            "lima-cathedral": {
+              "file": "landmarks/south-america/south-america/peru/lima/lima-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "monasterio-de-san-francisco": {
+              "file": "landmarks/south-america/south-america/peru/lima/monasterio-de-san-francisco.png",
+              "width": 19,
+              "height": 40
+            },
+            "palacio-de-gobierno": {
+              "file": "landmarks/south-america/south-america/peru/lima/palacio-de-gobierno.png",
+              "width": 41,
+              "height": 28
+            }
+          },
+          "trujillo": {
+            "chan-chan": {
+              "file": "landmarks/south-america/south-america/peru/trujillo/chan-chan.png",
+              "width": 21,
+              "height": 19
+            },
+            "estadio-mansiche": {
+              "file": "landmarks/south-america/south-america/peru/trujillo/estadio-mansiche.png",
+              "width": 29,
+              "height": 16
+            },
+            "huaca-de-la-luna": {
+              "file": "landmarks/south-america/south-america/peru/trujillo/huaca-de-la-luna.png",
+              "width": 49,
+              "height": 25
+            },
+            "palacio-iturregui": {
+              "file": "landmarks/south-america/south-america/peru/trujillo/palacio-iturregui.png",
+              "width": 41,
+              "height": 28
+            },
+            "trujillo-cathedral": {
+              "file": "landmarks/south-america/south-america/peru/trujillo/trujillo-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "suriname": {
+          "paramaribo": {
+            "fort-zeelandia": {
+              "file": "landmarks/south-america/south-america/suriname/paramaribo/fort-zeelandia.png",
+              "width": 39,
+              "height": 17
+            },
+            "mosque-keizerstraat": {
+              "file": "landmarks/south-america/south-america/suriname/paramaribo/mosque-keizerstraat.png",
+              "width": 37,
+              "height": 32
+            },
+            "neveh-shalom-synagogue": {
+              "file": "landmarks/south-america/south-america/suriname/paramaribo/neveh-shalom-synagogue.png",
+              "width": 29,
+              "height": 26
+            },
+            "presidential-palace-of-suriname": {
+              "file": "landmarks/south-america/south-america/suriname/paramaribo/presidential-palace-of-suriname.png",
+              "width": 41,
+              "height": 28
+            },
+            "saint-peter-and-paul-cathedral": {
+              "file": "landmarks/south-america/south-america/suriname/paramaribo/saint-peter-and-paul-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
+        },
+        "uruguay": {
+          "montevideo": {
+            "estadio-centenario": {
+              "file": "landmarks/south-america/south-america/uruguay/montevideo/estadio-centenario.png",
+              "width": 44,
+              "height": 27
+            },
+            "montevideo-cathedral": {
+              "file": "landmarks/south-america/south-america/uruguay/montevideo/montevideo-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "palacio-salvo": {
+              "file": "landmarks/south-america/south-america/uruguay/montevideo/palacio-salvo.png",
+              "width": 15,
+              "height": 36
+            },
+            "puerta-de-la-ciudadela": {
+              "file": "landmarks/south-america/south-america/uruguay/montevideo/puerta-de-la-ciudadela.png",
+              "width": 31,
+              "height": 21
+            },
+            "teatro-solis": {
+              "file": "landmarks/south-america/south-america/uruguay/montevideo/teatro-solis.png",
+              "width": 27,
+              "height": 15
+            }
+          }
+        },
+        "venezuela": {
+          "barquisimeto": {
+            "catedral-de-barquisimeto": {
+              "file": "landmarks/south-america/south-america/venezuela/barquisimeto/catedral-de-barquisimeto.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-metropolitano-de-lara": {
+              "file": "landmarks/south-america/south-america/venezuela/barquisimeto/estadio-metropolitano-de-lara.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-al-sol-naciente": {
+              "file": "landmarks/south-america/south-america/venezuela/barquisimeto/monumento-al-sol-naciente.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-de-gobierno-de-lara": {
+              "file": "landmarks/south-america/south-america/venezuela/barquisimeto/palacio-de-gobierno-de-lara.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-juares": {
+              "file": "landmarks/south-america/south-america/venezuela/barquisimeto/teatro-juares.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "caracas": {
+            "caracas-cathedral": {
+              "file": "landmarks/south-america/south-america/venezuela/caracas/caracas-cathedral.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-olimpico-de-la-ucv": {
+              "file": "landmarks/south-america/south-america/venezuela/caracas/estadio-olimpico-de-la-ucv.png",
+              "width": 29,
+              "height": 16
+            },
+            "panteon-nacional-de-venezuela": {
+              "file": "landmarks/south-america/south-america/venezuela/caracas/panteon-nacional-de-venezuela.png",
+              "width": 29,
+              "height": 26
+            },
+            "teatro-teresa-carreno": {
+              "file": "landmarks/south-america/south-america/venezuela/caracas/teatro-teresa-carreno.png",
+              "width": 27,
+              "height": 15
+            },
+            "torres-de-parque-central": {
+              "file": "landmarks/south-america/south-america/venezuela/caracas/torres-de-parque-central.png",
+              "width": 15,
+              "height": 36
+            }
+          },
+          "ciudad-guayana": {
+            "catedral-de-san-felix": {
+              "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/catedral-de-san-felix.png",
+              "width": 25,
+              "height": 34
+            },
+            "estadio-cachamay": {
+              "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/estadio-cachamay.png",
+              "width": 29,
+              "height": 16
+            },
+            "museo-de-arte-moderno-jesus-soto": {
+              "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/museo-de-arte-moderno-jesus-soto.png",
+              "width": 27,
+              "height": 15
+            },
+            "puente-de-angostura": {
+              "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/puente-de-angostura.png",
+              "width": 41,
+              "height": 24
+            },
+            "teatro-municipal-de-puerto-ordaz": {
+              "file": "landmarks/south-america/south-america/venezuela/ciudad-guayana/teatro-municipal-de-puerto-ordaz.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "maracaibo": {
+            "basilica-de-nuestra-senora-de-chiquinquira": {
+              "file": "landmarks/south-america/south-america/venezuela/maracaibo/basilica-de-nuestra-senora-de-chiquinquira.png",
+              "width": 37,
+              "height": 34
+            },
+            "estadio-jose-encarnacion-romero": {
+              "file": "landmarks/south-america/south-america/venezuela/maracaibo/estadio-jose-encarnacion-romero.png",
+              "width": 29,
+              "height": 16
+            },
+            "palacio-de-los-condores": {
+              "file": "landmarks/south-america/south-america/venezuela/maracaibo/palacio-de-los-condores.png",
+              "width": 41,
+              "height": 28
+            },
+            "puente-general-rafael-urdaneta": {
+              "file": "landmarks/south-america/south-america/venezuela/maracaibo/puente-general-rafael-urdaneta.png",
+              "width": 41,
+              "height": 24
+            },
+            "teatro-baralt": {
+              "file": "landmarks/south-america/south-america/venezuela/maracaibo/teatro-baralt.png",
+              "width": 27,
+              "height": 15
+            }
+          },
+          "valencia-ve": {
+            "estadio-jose-bernardo-perez": {
+              "file": "landmarks/south-america/south-america/venezuela/valencia-ve/estadio-jose-bernardo-perez.png",
+              "width": 29,
+              "height": 16
+            },
+            "monumento-a-la-batalla-de-carabobo": {
+              "file": "landmarks/south-america/south-america/venezuela/valencia-ve/monumento-a-la-batalla-de-carabobo.png",
+              "width": 11,
+              "height": 32
+            },
+            "palacio-municipal-de-valencia": {
+              "file": "landmarks/south-america/south-america/venezuela/valencia-ve/palacio-municipal-de-valencia.png",
+              "width": 41,
+              "height": 28
+            },
+            "teatro-municipal-de-valencia": {
+              "file": "landmarks/south-america/south-america/venezuela/valencia-ve/teatro-municipal-de-valencia.png",
+              "width": 27,
+              "height": 15
+            },
+            "valencia-cathedral": {
+              "file": "landmarks/south-america/south-america/venezuela/valencia-ve/valencia-cathedral.png",
+              "width": 25,
+              "height": 34
+            }
+          }
         }
       }
     }
@@ -5323,7 +6317,7 @@
   "counts": {
     "features": 76,
     "props": 36,
-    "landmarks": 831,
-    "cities": 236
+    "landmarks": 1011,
+    "cities": 272
   }
 }

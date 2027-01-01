@@ -55,6 +55,17 @@ def slugify_title(title):
 def target_countries():
     """country code set — the curated-landmark scope."""
     return {
+        "AR",
+        "BO",
+        "CL",
+        "CO",
+        "EC",
+        "GY",
+        "PE",
+        "PY",
+        "SR",
+        "UY",
+        "VE",
         "AE",
         "AU",
         "BR",
