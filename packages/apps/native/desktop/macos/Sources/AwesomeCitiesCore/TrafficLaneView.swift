@@ -11,8 +11,10 @@ import AppKit
 /// vehicles can never overlap — the entry-gap guard keeps spacing clean.
 @MainActor
 final class TrafficLaneView: NSView {
-    /// Scene coordinate system shared with the artwork: 180×60 px, row 0 at top.
-    static let sceneWidth = 180.0
+    /// Scene coordinate system shared with the artwork: 180 px wide per city
+    /// segment, 60 px tall, row 0 at top. The lane length stretches when one
+    /// lane spans several city segments end-to-end in the strip.
+    static let segmentWidth = 180.0
     static let sceneHeight = 60.0
 
     enum Direction: Double {
@@ -33,8 +35,13 @@ final class TrafficLaneView: NSView {
     private var spawnCooldown: [Direction: Int] = [.right: 0, .left: 30]
     private var ticksUntilAircraft = Int.random(in: 150 ... 500)
 
-    /// Up to two movers per direction lane; aircraft fly one at a time.
-    static let maxPerLane = 2
+    /// Lane length in scene px — one city segment by default, stretched to
+    /// cover the whole strip when vehicles travel across cities.
+    private(set) var length = Self.segmentWidth
+
+    /// Movers per direction scale with the lane length: a strip three cities
+    /// wide comfortably carries more traffic than a lone skyline.
+    var maxPerLane: Int { max(2, Int((length / Self.segmentWidth).rounded())) + 1 }
 
     override init(frame: NSRect) {
         super.init(frame: frame)
@@ -53,12 +60,14 @@ final class TrafficLaneView: NSView {
     static let rightLaneSpeed = 1.1
     static let leftLaneSpeed = 1.2
 
-    /// Reconfigure for a new city. Repeated renders of the same city must not
-    /// reset the animation, so identical specs are ignored.
-    func configure(vehicles newVehicles: [String], water isWater: Bool) {
-        guard newVehicles != vehicles || isWater != water else { return }
+    /// Reconfigure for a new city set. Repeated renders of the same spec must
+    /// not reset the animation, so identical inputs are ignored.
+    func configure(vehicles newVehicles: [String], water isWater: Bool, length newLength: Double? = nil) {
+        let laneLength = newLength ?? Self.segmentWidth
+        guard newVehicles != vehicles || isWater != water || laneLength != length else { return }
         vehicles = newVehicles
         water = isWater
+        length = laneLength
         movers = []
         spawnCooldown = [.right: 0, .left: 30]
         // seed one mover per direction mid-lane so the bar never starts lifeless
@@ -75,7 +84,10 @@ final class TrafficLaneView: NSView {
     }
 
     func clear() {
-        configure(vehicles: [], water: false)
+        vehicles = []
+        water = false
+        movers = []
+        setNeedsDisplay(bounds)
     }
 
     /// One animation tick — driven by the bar's shared timer at ~15fps.
@@ -92,7 +104,7 @@ final class TrafficLaneView: NSView {
 
         for direction in [Direction.right, .left] {
             let lane = movers.filter { $0.direction == direction && isGroundLane($0) }
-            guard lane.count < Self.maxPerLane else { continue }
+            guard lane.count < maxPerLane else { continue }
             if (spawnCooldown[direction] ?? 0) > 0 {
                 spawnCooldown[direction] = (spawnCooldown[direction] ?? 0) - 1
                 continue
@@ -128,6 +140,8 @@ final class TrafficLaneView: NSView {
         }
     }
 
+    override func hitTest(_: NSPoint) -> NSView? { nil }
+
     override func draw(_: NSRect) {
         guard !movers.isEmpty else { return }
         NSGraphicsContext.current?.imageInterpolation = .none
@@ -135,7 +149,7 @@ final class TrafficLaneView: NSView {
         // frame — sprites would stay visible crossing the transparent gaps
         // between slots instead of vanishing at the skyline edge
         NSBezierPath(rect: bounds).addClip()
-        let scale = bounds.width / Self.sceneWidth
+        let scale = bounds.width / length
         for mover in movers {
             let facingLeft = mover.direction == .left
             guard let image = VehicleSprites.image(named: mover.sprite, facingLeft: facingLeft) else { continue }
@@ -168,13 +182,13 @@ final class TrafficLaneView: NSView {
     private func entryX(for direction: Direction, sprite: String) -> Double {
         direction == .right
             ? -spriteWidth(named: sprite)
-            : Self.sceneWidth
+            : length
     }
 
     private func midLaneSeed(for direction: Direction) -> Double {
         direction == .right
-            ? Double.random(in: 10 ... 80)
-            : Double.random(in: 100 ... 170)
+            ? Double.random(in: 10 ... length * 0.45)
+            : Double.random(in: length * 0.55 ... length - 10)
     }
 
     private func spawnedMover(sprite: String, direction: Direction, x: Double) -> Mover {
@@ -184,7 +198,7 @@ final class TrafficLaneView: NSView {
     private func exited(_ mover: Mover) -> Bool {
         switch mover.direction {
         case .right:
-            return mover.x > Self.sceneWidth + 2
+            return mover.x > length + 2
         case .left:
             return mover.x < -spriteWidth(named: mover.sprite) - 2
         }
@@ -198,7 +212,7 @@ final class TrafficLaneView: NSView {
         case .right:
             return mover.x > width + 26
         case .left:
-            return mover.x < Self.sceneWidth - width - 26
+            return mover.x < length - width - 26
         }
     }
 

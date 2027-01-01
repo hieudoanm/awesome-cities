@@ -284,10 +284,21 @@ def draw_skyline(c, env, features, rng):
         & set(features)
     )
     colors = building_colors(env)
+    # landmarks stand proud: filler towers thin out around the positions the
+    # feature layer will occupy, and occasional gaps open elsewhere — the
+    # fabric frames the monuments instead of walling them in
+    landmark_xs = positions_for(min(len(features), 5)) if features else []
     x = 2
     while x < W - 4:
         bw = rng.randint(5, 10)
+        near_landmark = any(abs((x + bw // 2) - lx) < 15 for lx in landmark_xs)
+        gap_chance = 0.55 if near_landmark else 0.12
+        if rng.random() < gap_chance:
+            x += bw + rng.randint(2, 5)
+            continue
         bh = rng.randint(10, 24) + (rng.randint(6, 18) if modern else 0)
+        if near_landmark:
+            bh = min(bh, rng.randint(8, 15))
         top = BASE_Y - bh
         color = rng.choice(colors)
         right = min(x + bw, W - 1)
@@ -1684,6 +1695,35 @@ def feature_one_wtc(c, x, base, rng):
     c.set(x, top - 8, rgb(226, 96, 96))
 
 
+
+def feature_transamerica(c, x, base, rng):
+    """Transamerica Pyramid: white tapering pyramid tower with the winged
+    shoulder fins and a spire — SF's unmistakable silhouette."""
+    white = rgb(232, 230, 224)
+    shade = rgb(198, 195, 186)
+    height = 40
+    top = base - height
+    half0 = 7
+    for yy in range(top, base + 1):
+        t = (yy - top) / height
+        half = max(1, int(half0 * (1 - t) + 0.5))
+        c.line(x - half, yy, x + half, yy, white)
+        c.line(x + half, yy, x + half, yy, shade)
+    # horizontal floor banding
+    for fy in range(top + 6, base, 6):
+        half = max(1, int(half0 * (fy - top) / height))
+        c.line(x - half + 1, fy, x + half - 1, fy, shade)
+    # the two vertical fins — elevator/stair wings on opposing faces
+    fin_top = base - int(height * 0.55)
+    c.line(x - 2, fin_top, x - 2, base, shade)
+    c.line(x + 2, fin_top, x + 2, base, shade)
+    # spire
+    c.fill_rect(x - 1, top - 2, x + 1, top, white)
+    c.line(x, top - 2, x, top - 6, INK)
+
+
+FEATURES["transamerica"] = feature_transamerica
+
 FEATURES["golden_gate"] = feature_golden_gate
 FEATURES["tower_bridge"] = feature_tower_bridge
 FEATURES["empire_state"] = feature_empire_state
@@ -2411,7 +2451,9 @@ def positions_for(count):
         return [58, 122]
     if count == 3:
         return [36, 90, 144]
-    return [28, 70, 112, 154][:count]
+    if count == 4:
+        return [28, 70, 112, 154]
+    return [20, 56, 92, 128, 160][:count]
 
 
 def render_capital(
@@ -2744,6 +2786,7 @@ LANDMARK_RULES = [
     ("mission", "church"),
     ("tower of the americas", "needle"),
     # specific named landmarks first — exact archetype portraits
+    ("transamerica", "transamerica"),
     ("golden gate", "golden_gate"),
     ("tower bridge", "tower_bridge"),
     ("empire state", "empire_state"),
@@ -3577,10 +3620,10 @@ def build_corpus():
             [(i + 1, t) for i, t in enumerate(CURATED_TITLES.get(city["id"], []))]
         )
         for pick in curated_title_picks:
-            if pick not in classified and len(classified) < 3:
+            if pick not in classified and len(classified) < 5:
                 classified.append(pick)
         for pick in csv_picks:
-            if pick not in classified and len(classified) < 3:
+            if pick not in classified and len(classified) < 5:
                 classified.append(pick)
         env = authored_row[2]
         if is_capital:
