@@ -7,4 +7,7 @@ extension NSTouchBarItem.Identifier {
     static let weather = NSTouchBarItem.Identifier(
         "com.hieudoanm.awesomecities.weather"
     )
+    static let controlStrip = NSTouchBarItem.Identifier(
+        "com.hieudoanm.awesomecities.control-strip"
+    )
 }

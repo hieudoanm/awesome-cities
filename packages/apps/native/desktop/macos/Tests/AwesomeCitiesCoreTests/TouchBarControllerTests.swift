@@ -7,7 +7,7 @@ final class TouchBarControllerTests: XCTestCase {
     func testTouchBarDeclaresWeatherThenSelectedCity() {
         let context = makeContext()
         let touchBar = context.controller.makeTouchBar()
-        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.weather, .selectedCity])
+        XCTAssertEqual(touchBar.defaultItemIdentifiers, [.weather, .selectedCity, .controlStrip])
     }
 
     func testWeatherItemRendersConditionAndClears() {
@@ -73,6 +73,46 @@ final class TouchBarControllerTests: XCTestCase {
     private struct Context {
         let selection: CitySelectionController
         let controller: TouchBarController
+    }
+
+    func testControlStripItemBuildsCompactly() {
+        let context = makeContext()
+        let touchBar = context.controller.makeTouchBar()
+        let item = context.controller.touchBar(touchBar, makeItemForIdentifier: .controlStrip)
+        XCTAssertNotNil(item?.view)
+    }
+
+    func testControlStripPinStateToggles() {
+        let context = makeContext()
+        // pin/unpin must never crash regardless of hardware support; when the
+        // runtime API exists the state flag tracks the calls.
+        context.controller.pinToControlStrip()
+        context.controller.unpinFromControlStrip()
+        XCTAssertFalse(context.controller.isPinnedToControlStrip)
+    }
+
+    func testControlStripWeatherFlowsToStripLabel() {
+        let context = makeContext()
+        context.controller.renderWeather(WeatherCondition(temperatureC: 21.2, weatherCode: 1))
+        // the strip label mirrors the weather even when unpinned — the item
+        // simply never shows anywhere until presented
+        XCTAssertEqual(context.controller.testStripText, "21°")
+    }
+
+    func testStripShowsUpToThreeCitiesWithBadges() {
+        let context = makeContext()
+        let three = Array(context.selection.cities.prefix(3))
+        context.controller.render(cities: three)
+        XCTAssertEqual(context.controller.testStripViewBadges, 3)
+        XCTAssertEqual(context.controller.testStripBadge(0), three[0].capital)
+    }
+
+    func testStripTrafficLaneIsConfiguredFromCityVehicles() {
+        let context = makeContext()
+        let three = Array(context.selection.cities.prefix(3))
+        context.controller.render(cities: three)
+        // the shared lane spans all three slots so vehicles travel across
+        XCTAssertGreaterThanOrEqual(context.controller.testStripLaneLength, 540 - 0.5)
     }
 
     private func makeContext() -> Context {

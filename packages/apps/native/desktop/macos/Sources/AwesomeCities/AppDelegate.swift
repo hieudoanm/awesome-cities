@@ -61,6 +61,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         mainWindow.touchBar = touchBar
         window = mainWindow
 
+        if UserDefaults.standard.object(forKey: Self.touchBarPinKey) as? Bool ?? true {
+            touchBarController.pinToControlStrip()
+        }
+
         selection.onChange = { [weak self] in
             self?.render()
         }
@@ -163,6 +167,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         )
         openItem.target = self
         menu.addItem(openItem)
+        let stripItem = NSMenuItem(
+            title: "Pin Touch Bar in Control Strip",
+            action: #selector(toggleControlStripPin),
+            keyEquivalent: ""
+        )
+        stripItem.target = self
+        stripItem.state = touchBarController.isPinnedToControlStrip ? .on : .off
+        menu.addItem(stripItem)
         menu.addItem(.separator())
         let quitItem = NSMenuItem(
             title: "Quit AwesomeCities",
@@ -199,6 +211,18 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 accessibilityDescription: "AwesomeCities"
             )
             button.title = ""
+        }
+    }
+
+    private static let touchBarPinKey = "touchBarControlStripPinned"
+
+    @objc private func toggleControlStripPin() {
+        if touchBarController.isPinnedToControlStrip {
+            touchBarController.unpinFromControlStrip()
+            UserDefaults.standard.set(false, forKey: Self.touchBarPinKey)
+        } else {
+            touchBarController.pinToControlStrip()
+            UserDefaults.standard.set(true, forKey: Self.touchBarPinKey)
         }
     }
 

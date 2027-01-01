@@ -26,7 +26,51 @@ public final class BottomBarWindow: NSPanel {
         contentView.autoresizingMask = [.width, .height]
         self.contentView = contentView
         positionOverDock()
+        startDockTracking()
     }
+
+    private var dockObserver: NSObjectProtocol?
+    private var dockPoll: Timer?
+
+    /// The Dock's size, position, and auto-hide state all reshape
+    /// `visibleFrame` without any screen reconfiguration the system reliably
+    /// notifies about — so the bar tracks two ways: the screen-parameters
+    /// notification covers display rearrangement, and a slow poll covers the
+    /// Dock size slider and auto-hide toggles. Repositioning only happens
+    /// when the target frame actually differs, so the poll costs nothing in
+    /// the steady state.
+    private func startDockTracking() {
+        dockObserver = NotificationCenter.default.addObserver(
+            forName: NSApplication.didChangeScreenParametersNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor [weak self] in
+                self?.positionOverDock()
+            }
+        }
+        dockPoll = Timer.scheduledTimer(withTimeInterval: 1.5, repeats: true) { [weak self] _ in
+            Task { @MainActor [weak self] in
+                self?.repositionIfNeeded()
+            }
+        }
+    }
+
+    private func repositionIfNeeded() {
+        guard let screen = NSScreen.main else { return }
+        let target = NSRect(
+            x: screen.frame.minX,
+            y: screen.visibleFrame.minY,
+            width: screen.frame.width,
+            height: Self.barHeight
+        )
+        if frame != target {
+            setFrame(target, display: true)
+        }
+    }
+
+    /// Test seam — the tracked frame the dock geometry currently implies.
+    var testDockTargetY: CGFloat? { NSScreen.main?.visibleFrame.minY }
 
     /// Pin the bar to the bottom of the main screen: full width, its bottom
     /// edge flush with the top of the Dock area (`visibleFrame` already
