@@ -13038,28 +13038,28 @@
           "washington-d-c": {
             "jefferson-memorial": {
               "file": "landmarks/north-america/northern-america/united-states/washington-d-c/jefferson-memorial.png",
-              "width": 11,
-              "height": 32
+              "width": 25,
+              "height": 21
             },
             "lincoln-memorial": {
               "file": "landmarks/north-america/northern-america/united-states/washington-d-c/lincoln-memorial.png",
-              "width": 11,
-              "height": 32
+              "width": 29,
+              "height": 15
             },
             "united-states-capitol": {
               "file": "landmarks/north-america/northern-america/united-states/washington-d-c/united-states-capitol.png",
-              "width": 45,
-              "height": 27
+              "width": 29,
+              "height": 29
             },
             "washington-monument": {
               "file": "landmarks/north-america/northern-america/united-states/washington-d-c/washington-monument.png",
               "width": 11,
-              "height": 32
+              "height": 47
             },
             "white-house": {
               "file": "landmarks/north-america/northern-america/united-states/washington-d-c/white-house.png",
-              "width": 37,
-              "height": 17
+              "width": 29,
+              "height": 13
             }
           }
         }
