@@ -44,17 +44,28 @@ def draw_kaduna_city_hall(c, x, base):
 
 
 def draw_ahmadu_bello(c, x, base):
-    """Ahmadu Bello Stadium: the Kaduna bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Ahmadu Bello Stadium: jane drew and maxwell fry's 1965 modernist
+    arena — the imposing covered main stand with its long cantilevered
+    roof, open concrete terraces curving around."""
+    concrete = rgb(206, 200, 190)
+    dark = rgb(152, 148, 140)
+    green = rgb(90, 148, 88)
+    rust = rgb(188, 106, 62)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # mid-century open terraces — stepped horizontal bands
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, dark)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    # tartan track + pitch
+    c.fill_rect(x - 7, base - 4, x + 7, base - 1, rust)
+    c.fill_rect(x - 4, base - 3, x + 4, base - 1, green)
+    # the great modernist cantilever roof — thin slab on slim columns,
+    # the longest element of the composition
+    c.fill_rect(x - 10, base - 9, x + 10, base - 8, concrete)
+    c.line(x - 10, base - 9, x + 10, base - 9, dark)
+    for cx in range(x - 9, x + 10, 3):
+        c.line(cx, base - 8, cx, base - 4, dark)
 
 
 def draw_lugard_tower(c, x, base):

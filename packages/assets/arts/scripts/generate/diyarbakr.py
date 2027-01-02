@@ -78,16 +78,29 @@ def draw_goat_tower(c, x, base):
 
 
 def draw_diyarbakir_stadium(c, x, base):
-    """Diyarbakir Stadium: the anatolian bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Diyarbakir Stadium: the eight-armed star arena — octagonal footprint
+    echoing the black basalt city walls, red-and-green watermelon seat
+    mosaic inside."""
+    basalt = rgb(96, 92, 88)
+    dark = rgb(64, 60, 58)
+    red = rgb(196, 52, 40)
+    green = rgb(90, 148, 88)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
+    # the angular star-fortress drum — chamfered octagon corners
+    c.fill_poly([
+        (x0 + 3, base - 6), (x0 + width - 3, base - 6), (x0 + width, base - 3),
+        (x0 + width, base), (x0, base), (x0, base - 3),
+    ], basalt)
+    c.line(x0 + 3, base - 6, x0 + width - 3, base - 6, dark)
+    # red accent panels on the points of the star
+    for px in (x0 + 2, x - 1, x0 + width - 4):
+        c.fill_rect(px, base - 5, px + 2, base - 2, red)
+    # red-and-green seat mosaic glimpsed over the rim
+    for i, px in enumerate(range(x - 8, x + 8, 2)):
+        c.fill_rect(px, base - 7, px + 1, base - 6, red if i % 2 else green)
+    # pale roof plane and white membrane edge
+    c.fill_rect(x0 + 2, base - 8, x0 + width - 2, base - 7, rgb(232, 230, 224))
     c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
 
 

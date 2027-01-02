@@ -66,17 +66,29 @@ def draw_kopje_monument(c, x, base):
 
 
 def draw_zim_sports_stadium(c, x, base):
-    """National Sports Stadium, Zimbabwe: the great bowl — continuous
-    ring, white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """National Sports Stadium: the chinese-built 1987 colossus west of the
+    kopje — vast open concrete bowl of 31 bays, one roofed main grandstand,
+    tall floodlight pylons."""
+    concrete = rgb(198, 194, 186)
+    dark = rgb(148, 146, 140)
+    green = rgb(90, 148, 88)
+    rust = rgb(188, 106, 62)
     width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # the open bowl with bay rhythm
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    for bx in range(x0 + 3, x0 + width - 3, 3):
+        c.line(bx, base - 5, bx, base, dark)
+    # rust tartan track and pitch
+    c.fill_rect(x - 7, base - 4, x + 7, base - 1, rust)
+    c.fill_rect(x - 5, base - 3, x + 5, base - 1, green)
+    # the one long roofed grandstand slab
+    c.fill_rect(x - 8, base - 8, x + 8, base - 7, concrete)
+    c.line(x - 8, base - 8, x + 8, base - 8, dark)
+    # four tall floodlight pylons at the corners
+    for fx in (x - 13, x - 6, x + 6, x + 13):
+        c.line(fx, base - 4, fx, base - 13, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 13, rgb(226, 226, 220))
 
 
 def draw_harare_museum(c, x, base):

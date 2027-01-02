@@ -9,21 +9,31 @@ CITY_ID = "lilongwe"
 
 
 def draw_lilongwe_cathedral(c, x, base):
-    """Lilongwe Cathedral: the catholic cathedral — modern gabled nave,
-    detached bell tower."""
-    cream = rgb(228, 220, 204)
-    dark = rgb(182, 174, 158)
-    slate = rgb(98, 102, 110)
-    c.fill_rect(x - 8, base - 8, x + 6, base, cream)
-    c.fill_poly([(x - 8, base - 8), (x - 1, base - 13), (x + 6, base - 8)], slate)
-    for wx in range(x - 6, x + 5, 3):
-        c.line(wx, base - 2, wx, base - 5, INK)
-    # detached bell tower
-    tx = x + 9
-    c.fill_rect(tx - 1, base - 12, tx + 1, base, cream)
-    c.fill_rect(tx - 1, base - 10, tx + 1, base - 8, INK)
-    c.fill_poly([(tx - 2, base - 12), (tx, base - 15), (tx + 2, base - 12)], slate)
-    c.line(tx, base - 15, tx, base - 17, GOLD)
+    """Maula Cathedral: our lady of africa — low modern spreading nave under
+    a broad hip roof, semicircular brick bell tower at the corner, green
+    white and blue stained glass bands."""
+    brick = rgb(178, 122, 84)
+    dark = rgb(128, 86, 56)
+    roof = rgb(110, 112, 106)
+    width = 18
+    x0 = x - width // 2
+    # the low spreading nave
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, brick)
+    # coloured glass bands — green white blue
+    for i, col in enumerate((rgb(84, 140, 110), rgb(232, 230, 220), rgb(96, 130, 170))):
+        c.fill_rect(x0 + 3 + i * 5, base - 3, x0 + 5 + i * 5, base - 1, col)
+    # the broad hip roof sweeping low over the whole nave
+    c.fill_poly([
+        (x0, base - 4), (x0 + 3, base - 7), (x0 + width - 3, base - 7), (x0 + width, base - 4),
+    ], roof)
+    c.line(x0, base - 4, x0 + 3, base - 7, dark)
+    c.line(x0 + width - 3, base - 7, x0 + width, base - 4, dark)
+    # semicircular brick bell tower at the corner
+    c.fill_rect(x0 + width + 1, base - 8, x0 + width + 3, base, brick)
+    c.fill_ellipse(x0 + width + 2, base - 8, 1, 1, brick)
+    c.set(x0 + width + 2, base - 9, rgb(150, 100, 66))
+    c.line(x0 + width + 2, base - 9, x0 + width + 2, base - 11, INK)
+    c.set(x0 + width + 2, base - 10, GOLD)
 
 
 def draw_lilongwe_mosque(c, x, base):

@@ -72,17 +72,31 @@ def draw_praia_palace(c, x, base):
 
 
 def draw_varzea(c, x, base):
-    """Estádio da Várzea: the island bowl — continuous ring, cantilevered
-    main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Estadio da Varzea: praia's old municipal ground on avenida cidade de
+    lisboa — single low west grandstand with its simple cover, open terracing
+    elsewhere, the plateau skyline behind."""
+    concrete = rgb(204, 200, 192)
+    dark = rgb(150, 148, 142)
+    green = rgb(90, 148, 88)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    # low open terracing ring
+    c.fill_rect(x0 + 2, base - 3, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, dark)
+    # the pitch
+    c.fill_rect(x - 7, base - 2, x + 7, base - 1, green)
+    # the small west grandstand — stepped seats under a flat cover
+    c.fill_rect(x - 5, base - 6, x + 5, base - 4, concrete)
+    for sy in range(base - 6, base - 3):
+        c.line(x - 5, sy, x + 5, sy, dark)
+    c.fill_rect(x - 6, base - 8, x + 6, base - 7, concrete)
+    c.line(x - 6, base - 8, x + 6, base - 8, dark)
+    c.line(x - 6, base - 7, x - 5, base - 6, dark)
+    c.line(x + 6, base - 7, x + 5, base - 6, dark)
+    # modest floodlight poles
+    for fx in (x - 10, x + 10):
+        c.line(fx, base - 3, fx, base - 9, dark)
+        c.set(fx, base - 9, rgb(255, 240, 180))
 
 
 def draw_donga_maria(c, x, base):

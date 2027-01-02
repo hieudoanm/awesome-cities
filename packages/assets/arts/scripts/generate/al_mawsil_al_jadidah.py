@@ -32,33 +32,53 @@ def draw_mosul_grand_mosque(c, x, base):
 
 
 def draw_mosul_museum_new(c, x, base):
-    """Mosul Museum: the assyrian treasure house — modernist mass,
-    deep shadowed entrance, canopy slab."""
-    cream = rgb(228, 220, 200)
-    dark = rgb(184, 176, 156)
-    width = 16
+    """Mosul Museum: mohamed makiya's modernist masterwork — the long
+    horizontal hall of 1974, pointed islamic arch screen on the entrance
+    facade, deep shadow reveals."""
+    stone = rgb(214, 202, 180)
+    dark = rgb(160, 148, 128)
+    width = 20
     x0 = x - width // 2
-    c.fill_rect(x0, base - 5, x0 + width, base, cream)
+    # long horizontal modernist slab
+    c.fill_rect(x0, base - 5, x0 + width, base, stone)
     c.line(x0, base - 5, x0 + width, base - 5, dark)
-    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
-    for wx in range(x0 + 2, x0 + width - 2, 4):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    c.fill_rect(x0 - 1, base - 6, x0 + width + 1, base - 5, cream)
-    c.line(x0 - 1, base - 6, x0 + width + 1, base - 6, dark)
+    # makiya's pointed-arch screen across the facade
+    for ax in range(x0 + 2, x0 + width - 2, 4):
+        c.fill_rect(ax, base - 4, ax + 1, base - 2, INK)
+        c.set(ax, base - 5, INK)
+        c.set(ax + 1, base - 5, INK)
+    # deep entrance portal — taller pointed arch
+    c.fill_rect(x - 1, base - 4, x + 1, base, INK)
+    c.fill_poly([(x - 2, base - 5), (x, base - 7), (x + 2, base - 5)], INK)
+    # roofline parapet band
+    c.line(x0, base - 6, x0 + width, base - 6, stone)
+    c.line(x0, base - 6, x0 + width, base - 6, dark)
 
 
 def draw_mosul_stadium_new(c, x, base):
-    """Mosul Stadium: the nineveh bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Mosul Stadium: the tigris-side olympic bowl — bare concrete ring of
+    open tiers, simple cantilever cover on the west stand, tall lattice
+    floodlight masts."""
+    concrete = rgb(196, 192, 184)
+    dark = rgb(146, 144, 138)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    for bx in range(x0 + 3, x0 + width - 3, 4):
+        c.line(bx, base - 4, bx, base, dark)
+    c.fill_rect(x - 6, base - 3, x + 6, base - 1, green)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # simple flat cantilever cover — west stand only
+    c.fill_rect(x - 5, base - 8, x + 5, base - 7, concrete)
+    c.line(x - 5, base - 8, x + 5, base - 8, dark)
+    c.line(x - 5, base - 7, x - 5, base - 4, dark)
+    c.line(x + 5, base - 7, x + 5, base - 4, dark)
+    # lattice floodlight masts — crossed steel texture
+    for fx in (x - 12, x + 12):
+        c.line(fx, base - 4, fx, base - 12, dark)
+        c.line(fx - 1, base - 6, fx + 1, base - 9, dark)
+        c.fill_rect(fx - 1, base - 13, fx + 1, base - 12, rgb(226, 226, 220))
 
 
 def draw_old_city_wall(c, x, base):

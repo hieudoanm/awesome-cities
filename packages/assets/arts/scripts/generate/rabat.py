@@ -99,22 +99,35 @@ def draw_chellah_gate(c, x, base):
 
 
 def draw_moulay_abdellah(c, x, base):
-    """Prince Moulay Abdellah Stadium: the national bowl — sweeping
-    continuous ring, dramatic cantilevered roof ring in white."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    """Prince Moulay Abdellah Stadium: the 2025 populous arena — nineteen
+    thousand champagne-gold aluminium triangles shimmering on the facade
+    like fez embroidery, the steep kop rising inside."""
+    gold = rgb(216, 178, 96)
+    dark = rgb(150, 120, 64)
+    green = rgb(90, 148, 88)
+    width = 26
     x0 = x - width // 2
-    # stands ring
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    # floating roof ring
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-    # support pylons
-    for px in (x0 + 4, x0 + width - 4):
-        c.line(px, base - 8, px, base - 4, dark)
+    # the golden triangle facade — shimmering parametric skin
+    for row in range(4):
+        for i, px in enumerate(range(x0 + 2, x0 + width - 2, 2)):
+            hi = (i + row) % 3 == 0
+            col = rgb(232, 200, 128) if hi else gold
+            c.fill_rect(px, base - 5 + row, px + 1, base - 4 + row, col)
+    # triangle texture — point accents
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.set(px, base - 5, dark)
+    c.fill_rect(x0, base - 1, x0 + width, base, rgb(190, 160, 100))
+    # pitch glimpsed inside the bowl
+    c.fill_rect(x - 5, base - 6, x + 5, base - 5, green)
+    # the 360 roof ring floating over the golden drum
+    c.fill_rect(x0 + 1, base - 8, x0 + width - 1, base - 7, rgb(236, 230, 216))
+    c.line(x0 + 1, base - 8, x0 + width - 1, base - 8, dark)
+    # palm trees of the green belt flanking
+    for px in (x0 - 2, x0 + width + 2):
+        c.line(px, base, px, base - 4, rgb(96, 70, 40))
+        c.line(px, base - 4, px - 2, base - 6, rgb(80, 128, 70))
+        c.line(px, base - 4, px + 2, base - 6, rgb(80, 128, 70))
+        c.line(px, base - 4, px, base - 7, rgb(80, 128, 70))
 
 
 LANDMARKS = [

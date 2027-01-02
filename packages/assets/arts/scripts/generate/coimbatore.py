@@ -33,13 +33,26 @@ def draw_perur_temple(c,x,base):
 
 
 def draw_voc_park_stadium(c,x,base):
-    """VOC Park Stadium: compact city sports ground — oval terrace, green field
-    and simple scoreboard."""
-    concrete=rgb(170,166,148); dark=rgb(78,84,80); green=rgb(58,132,72)
-    c.fill_ellipse(x,base-5,15,6,concrete);c.fill_ellipse(x,base-5,12,4,dark)
-    c.fill_ellipse(x,base-5,8,3,green);c.fill_rect(x-7,base-5,x+7,base-3,green)
-    c.fill_rect(x-4,base-12,x+4,base-9,INK);c.fill_rect(x-3,base-11,x+3,base-10,rgb(220,210,160))
-    for mx in (x-12,x+12):c.line(mx,base-7,mx,base-16,dark);c.set(mx,base-17,rgb(230,220,150))
+    """VOC Park Stadium: coimbatore's municipal ground — intimate concrete
+    stands tight to the pitch, small pavilion roof, the tall old lattice
+    floodlight pylons of a 1980s indian venue."""
+    concrete = rgb(204,200,192)
+    dark = rgb(150,148,142)
+    green = rgb(90,148,88)
+    width = 22
+    x0 = x - width//2
+    c.fill_rect(x0+1, base-3, x0+width-1, base, concrete)
+    c.line(x0+1, base-3, x0+width-1, base-3, dark)
+    c.fill_rect(x-6, base-2, x+6, base, green)
+    c.fill_rect(x-4, base-6, x+4, base-5, concrete)
+    c.line(x-4, base-6, x+4, base-6, dark)
+    c.line(x-4, base-5, x-4, base-3, dark)
+    c.line(x+4, base-5, x+4, base-3, dark)
+    for fx in (x-10, x+10):
+        c.line(fx, base-3, fx, base-12, dark)
+        c.line(fx-1, base-5, fx+1, base-8, dark)
+        c.line(fx+1, base-5, fx-1, base-8, dark)
+        c.fill_rect(fx-1, base-13, fx+1, base-12, rgb(226,226,220))
 
 
 def draw_gass_forest_museum(c,x,base):

@@ -95,17 +95,31 @@ def draw_bahrain_wtc(c, x, base):
 
 
 def draw_bahrain_stadium(c, x, base):
-    """Bahrain National Stadium: the island bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Bahrain National Stadium: the riffa landmark — the huge red-and-white
+    sail-like roof sweeping over the main grandstand, steeply angled
+    floodlight masts leaning over the bowl."""
+    concrete = rgb(204, 200, 192)
+    dark = rgb(148, 146, 140)
+    red = rgb(196, 52, 40)
+    white = rgb(238, 236, 230)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # open bowl and pitch
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.fill_rect(x - 6, base - 3, x + 6, base - 1, green)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # the great sail roof — red-and-white striped canvas bellying upward
+    for i in range(9):
+        col = red if i % 2 == 0 else white
+        c.fill_rect(x - 9 + i * 2, base - 9 - (2 if 2 <= i <= 5 else 1), x - 8 + i * 2, base - 6, col)
+    c.line(x - 9, base - 6, x + 9, base - 6, dark)
+    c.line(x - 9, base - 8, x + 9, base - 11, dark)
+    # steeply angled floodlight masts
+    for fx, lean in ((x - 12, -1), (x + 12, 1)):
+        c.line(fx, base - 4, fx + lean * 2, base - 13, dark)
+        c.fill_rect(fx + lean * 2 - 1, base - 15, fx + lean * 2 + 1, base - 13, white)
+        c.set(fx + lean * 2, base - 14, rgb(255, 240, 180))
 
 
 LANDMARKS = [
