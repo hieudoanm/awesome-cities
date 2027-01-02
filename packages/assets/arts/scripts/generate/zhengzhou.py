@@ -49,21 +49,54 @@ def draw_shaolin_monastery_pagoda(c, x, base):
 
 
 def draw_henan_museum(c, x, base):
-    """Henan Museum: civic museum — bold horizontal slab, slit windows, plinth."""
-    museum_box(c, x, base, 15, STONE, GREY_TILE, "pitch")
-
+    """Henan Museum: Zhengzhou's crowned-pyramid museum modeled on the Yuan
+    observatory — ochre stepped mass with inverted funnel crown."""
+    ochre = rgb(178, 138, 76)
+    dark = rgb(112, 82, 48)
+    glass = rgb(112, 166, 190)
+    ink = rgb(32, 28, 26)
+    # stepped pyramid body
+    for level, (w, h) in enumerate([(24, 4), (19, 4), (14, 4), (9, 4)]):
+        yy = base - level * 4
+        c.fill_rect(x - w // 2, yy - h, x + w // 2, yy, ochre)
+        c.line(x - w // 2, yy - h, x + w // 2, yy - h, dark)
+    # vertical pale-blue light slot down the front
+    c.fill_rect(x - 1, base - 16, x + 1, base - 2, glass)
+    # inverted square-funnel crown
+    c.fill_poly([(x - 4, base - 17), (x + 4, base - 17), (x + 7, base - 22), (x - 7, base - 22)], dark)
+    c.fill_rect(x - 2, base - 2, x + 2, base, ink)
 
 def draw_zhengzhou_stadium(c, x, base):
-    """Zhengzhou Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 25, "full")
-
+    """Zhengzhou Stadium: broad central-plains arena with copper-red seats and
+    square pylons recalling bronze ritual vessels."""
+    grey = rgb(164, 166, 158)
+    copper = rgb(178, 86, 48)
+    green = rgb(58, 132, 72)
+    bronze = rgb(126, 96, 52)
+    c.fill_ellipse(x, base - 5, 14, 6, grey)
+    c.fill_ellipse(x, base - 5, 11, 4, copper)
+    c.fill_ellipse(x, base - 5, 7, 2, green)
+    c.fill_rect(x - 7, base - 5, x + 7, base - 3, green)
+    for px in (x - 12, x + 12):
+        c.fill_rect(px - 1, base - 14, px + 1, base - 7, bronze)
+        c.fill_rect(px - 2, base - 15, px + 2, base - 13, bronze)
 
 def draw_city_god_temple_zhengzhou(c, x, base):
-    """City God Temple Zhengzhou: chinese temple hall — columned body under a heavy
-    hip roof with lifted eaves."""
-    temple_hall(c, x, base, 11, RED_WALL, GREY_TILE)
-
+    """City God Temple of Zhengzhou: dense old-city temple with red walls,
+    guardian gate and layered grey opera-tower roofs."""
+    red = rgb(154, 58, 42)
+    tile = rgb(72, 72, 68)
+    gold = rgb(216, 178, 74)
+    ink = rgb(32, 28, 26)
+    c.fill_rect(x - 10, base - 8, x + 10, base, red)
+    c.fill_rect(x - 2, base - 5, x + 2, base, ink)
+    c.fill_poly([(x - 13, base - 8), (x, base - 13), (x + 13, base - 8)], tile)
+    # taller rear opera/gate tower creates the temple silhouette
+    c.fill_rect(x - 4, base - 15, x + 4, base - 10, red)
+    c.fill_poly([(x - 7, base - 15), (x, base - 19), (x + 7, base - 15)], tile)
+    c.fill_rect(x - 2, base - 12, x + 2, base - 10, gold)
+    c.set(x - 12, base - 9, tile)
+    c.set(x + 12, base - 9, tile)
 
 BESPOKE = {
     "zhengzhou": [
