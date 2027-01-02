@@ -32,9 +32,31 @@ def draw_big_wild_goose_pagoda(c, x, base):
 
 
 def draw_xi_an_city_wall_gate(c, x, base):
-    """Xi'an City Wall Gate: the massive ming wall — crenellated rampart and the
-    three-eaved gatehouse astride the arch."""
-    city_wall(c, x, base, 18, 6)
+    """Xi'an City Wall Gate: the ming fortification's great barbican — wide
+    brick rampart with dense battlements, triple-eaved gate tower on its
+    high arched passage, the best-preserved wall in china."""
+    brick = rgb(148, 142, 134)
+    dark = rgb(110, 104, 96)
+    timber = rgb(150, 84, 52)
+    roof = rgb(84, 86, 92)
+    width = 24
+    x0 = x - width // 2
+    # the great rampart — massive battered brick mass
+    c.fill_poly([(x0, base), (x0 + 1, base - 5), (x0 + width - 1, base - 5), (x0 + width, base)], brick)
+    # dense battlements — the long crenellated crown
+    for px in range(x0, x0 + width, 2):
+        c.fill_rect(px, base - 6, px + 1, base - 5, brick)
+    c.line(x0 + 1, base - 5, x0 + width - 1, base - 5, dark)
+    # high arched passage — the barbican gate void
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    c.fill_ellipse(x, base - 3, 1, 1, INK)
+    # the triple-eaved gate tower astride the wall
+    c.fill_rect(x - 3, base - 8, x + 3, base - 6, timber)
+    c.fill_poly([(x - 4, base - 8), (x - 3, base - 10), (x + 3, base - 10), (x + 4, base - 8)], roof)
+    c.fill_rect(x - 2, base - 12, x + 2, base - 10, timber)
+    c.fill_poly([(x - 3, base - 12), (x - 2, base - 14), (x + 2, base - 14), (x + 3, base - 12)], roof)
+    c.line(x - 3, base - 12, x - 2, base - 14, INK)
+    c.line(x + 2, base - 14, x + 3, base - 12, INK)
 
 
 def draw_bell_tower_of_xi_an(c, x, base):
