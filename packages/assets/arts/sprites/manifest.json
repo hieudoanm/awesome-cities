@@ -2725,28 +2725,28 @@
           "bao-an": {
             "bao-an-library-tower": {
               "file": "landmarks/asia/east-asia/china/bao-an/bao-an-library-tower.png",
-              "width": 5,
-              "height": 21
+              "height": 17,
+              "width": 15
             },
             "bao-an-stadium": {
               "file": "landmarks/asia/east-asia/china/bao-an/bao-an-stadium.png",
-              "width": 37,
-              "height": 15
+              "height": 12,
+              "width": 25
             },
             "fenghuang-temple": {
               "file": "landmarks/asia/east-asia/china/bao-an/fenghuang-temple.png",
-              "width": 19,
-              "height": 8
+              "height": 11,
+              "width": 25
             },
             "shenzhen-bay-sports-center": {
               "file": "landmarks/asia/east-asia/china/bao-an/shenzhen-bay-sports-center.png",
-              "width": 33,
-              "height": 15
+              "height": 10,
+              "width": 30
             },
             "xixiang-temple": {
               "file": "landmarks/asia/east-asia/china/bao-an/xixiang-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 10,
+              "width": 16
             }
           },
           "baoding": {
@@ -6237,28 +6237,28 @@
           "fukuoka": {
             "fukuoka-castle-ruins": {
               "file": "landmarks/asia/east-asia/japan/fukuoka/fukuoka-castle-ruins.png",
-              "width": 15,
-              "height": 14
+              "height": 13,
+              "width": 25
             },
             "fukuoka-paypay-dome": {
               "file": "landmarks/asia/east-asia/japan/fukuoka/fukuoka-paypay-dome.png",
-              "width": 23,
-              "height": 8
+              "height": 8,
+              "width": 23
             },
             "fukuoka-tower": {
               "file": "landmarks/asia/east-asia/japan/fukuoka/fukuoka-tower.png",
-              "width": 7,
-              "height": 19
+              "height": 19,
+              "width": 7
             },
             "hakozaki-shrine": {
               "file": "landmarks/asia/east-asia/japan/fukuoka/hakozaki-shrine.png",
-              "width": 19,
-              "height": 8
+              "height": 11,
+              "width": 21
             },
             "kushida-shrine": {
               "file": "landmarks/asia/east-asia/japan/fukuoka/kushida-shrine.png",
-              "width": 18,
-              "height": 10
+              "height": 10,
+              "width": 18
             }
           },
           "kawasaki": {
