@@ -69,17 +69,23 @@ def draw_mali_museum(c, x, base):
 
 
 def draw_26_mars(c, x, base):
-    """Stade du 26 Mars: the national bowl — continuous ring, sweeping
-    white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Stade du 26 Mars: Bamako's partly sunken Chinese-built national
+    stadium — bare concrete tiers, open bowl, one modest grandstand roof."""
+    concrete = rgb(190, 184, 172)
+    dark = rgb(142, 136, 126)
+    earth = rgb(160, 100, 62)
     width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # reddish earth berm around the sunken bowl
+    c.fill_poly([(x0, base), (x0 + 3, base - 3), (x0 + width - 3, base - 3), (x0 + width, base)], earth)
+    c.fill_rect(x0 + 3, base - 5, x0 + width - 3, base - 1, concrete)
+    # double-tier long side, bare concrete rather than a wrapped shell
+    c.line(x0 + 4, base - 3, x0 + width - 4, base - 3, dark)
+    c.line(x0 + 5, base - 5, x0 + width - 5, base - 5, dark)
+    c.fill_rect(x - 7, base - 7, x + 7, base - 6, rgb(214, 210, 198))
+    c.line(x - 7, base - 7, x + 7, base - 7, dark)
+    for px in range(x - 5, x + 6, 3):
+        c.line(px, base - 6, px, base - 5, dark)
 
 
 def draw_independance_bamako(c, x, base):

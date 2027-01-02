@@ -33,17 +33,25 @@ def draw_jubilee_fountain(c, x, base):
 
 
 def draw_keenan_stadium(c, x, base):
-    """Keenan Stadium: the steel city cricket ground — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Keenan Stadium: the steel city's cricket ground — low open terraces,
+    green outfield, and four black lattice floodlight towers."""
+    concrete = rgb(202, 198, 188)
+    dark = rgb(110, 112, 108)
+    green = rgb(58, 126, 72)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_ellipse(x, base - 3, 13, 4, concrete)
+    c.fill_ellipse(x, base - 2, 9, 2, green)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, rgb(148, 144, 134))
+    # modest pavilion roof on one side
+    c.fill_rect(x - 4, base - 7, x + 5, base - 6, rgb(224, 220, 208))
+    c.line(x - 4, base - 7, x + 5, base - 7, dark)
+    # Tata-steel black lattice masts
+    for fx in (x0 + 1, x0 + width - 1):
+        c.line(fx, base, fx, base - 13, INK)
+        c.line(fx - 1, base - 4, fx + 1, base - 8, INK)
+        c.line(fx + 1, base - 4, fx - 1, base - 8, INK)
+        c.fill_rect(fx - 2, base - 15, fx + 2, base - 13, rgb(232, 232, 222))
 
 
 def draw_dimna_dam(c, x, base):

@@ -80,17 +80,23 @@ def draw_church_square(c, x, base):
 
 
 def draw_loftus(c, x, base):
-    """Loftus Versfeld Stadium: the rugby cathedral — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    """Loftus Versfeld: Pretoria's tight rectangular rugby ground — steep
+    blue stands hard against the pitch and a long white grandstand roof."""
+    blue = rgb(46, 82, 156)
+    dark = rgb(116, 122, 130)
+    white = rgb(228, 228, 222)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # rectangular four-stand enclosure, no athletics bowl
+    c.fill_rect(x0 + 2, base - 7, x0 + width - 2, base, blue)
+    c.fill_rect(x0 + 5, base - 4, x0 + width - 5, base - 1, rgb(54, 124, 70))
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # long white roof floating above the west stand
+    c.fill_rect(x0 + 3, base - 10, x0 + width - 6, base - 8, white)
+    c.line(x0 + 3, base - 10, x0 + width - 6, base - 10, dark)
+    for sx in range(x0 + 5, x0 + width - 7, 5):
+        c.line(sx, base - 8, sx, base - 6, dark)
 
 
 def draw_pretoria_city_hall(c, x, base):

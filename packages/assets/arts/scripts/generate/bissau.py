@@ -70,17 +70,20 @@ def draw_fortaleza_amura(c, x, base):
 
 
 def draw_24_setembro(c, x, base):
-    """Estádio 24 de Setembro: the national bowl — modest concrete ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Estádio 24 de Setembro: Bissau's low open national stadium — a
+    simple concrete ring, warm yellow seats, tiny covered grandstand."""
+    concrete = rgb(204, 196, 178)
+    dark = rgb(150, 142, 126)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, rgb(198, 158, 48))
+    c.line(x0 + 4, base - 3, x0 + width - 4, base - 3, rgb(176, 56, 44))
+    c.fill_rect(x - 4, base - 7, x + 4, base - 6, rgb(226, 220, 202))
+    c.line(x - 4, base - 7, x + 4, base - 7, dark)
+    # squat scoreboard mast at one end
+    c.line(x0 + width + 1, base, x0 + width + 1, base - 8, dark)
+    c.fill_rect(x0 + width - 1, base - 9, x0 + width + 3, base - 7, rgb(66, 72, 78))
 
 
 def draw_herois_independencia(c, x, base):

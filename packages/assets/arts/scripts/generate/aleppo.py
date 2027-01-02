@@ -109,17 +109,25 @@ def draw_baron_hotel(c, x, base):
 
 
 def draw_aleppo_stadium(c, x, base):
-    """Aleppo International Stadium: the syrian bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Aleppo International Stadium: a colossal all-covered concrete
+    bowl — three stacked tiers beneath the enormous continuous shell."""
+    concrete = rgb(206, 205, 196)
+    dark = rgb(154, 154, 148)
+    shadow = rgb(86, 94, 104)
+    width = 29
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # massive outer drum and three seating tiers
+    c.fill_rect(x0 + 2, base - 7, x0 + width - 2, base, concrete)
+    c.fill_rect(x0 + 4, base - 6, x0 + width - 4, base - 5, shadow)
+    for yy in (base - 4, base - 2):
+        c.line(x0 + 2, yy, x0 + width - 2, yy, dark)
+    # the vast roof slab, carried as one continuous ring
+    c.fill_ellipse(x, base - 9, 14, 3, concrete)
+    c.fill_ellipse(x, base - 9, 10, 1, rgb(226, 226, 220))
+    c.line(x0 + 1, base - 9, x0 + width - 1, base - 9, dark)
+    # radial ribs in the concrete shell
+    for rx in range(x0 + 3, x0 + width - 2, 4):
+        c.line(rx, base - 10, rx + 1, base - 7, dark)
 
 
 LANDMARKS = [

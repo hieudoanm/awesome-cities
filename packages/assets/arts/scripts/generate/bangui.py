@@ -56,17 +56,25 @@ def draw_independence_monument(c, x, base):
 
 
 def draw_boganda_stadium(c, x, base):
-    """Barthelemy Boganda Stadium: the national bowl — continuous ring,
-    simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
+    """Barthélemy Boganda Stadium: Bangui's open national bowl — uncovered
+    terraces with one small covered main stand and tall corner pylons."""
+    concrete = rgb(204, 198, 184)
+    dark = rgb(150, 144, 132)
+    green = rgb(62, 128, 76)
+    width = 25
     x0 = x - width // 2
     c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    c.fill_rect(x0 + 5, base - 4, x0 + width - 5, base - 2, green)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    # compact flat canopy only over the central grandstand
+    c.fill_rect(x - 5, base - 9, x + 5, base - 8, rgb(224, 220, 208))
+    c.line(x - 5, base - 9, x + 5, base - 9, dark)
+    for sx in (x - 5, x + 5):
+        c.line(sx, base - 8, sx, base - 5, dark)
+    # slender corner floodlights
+    for fx in (x0, x0 + width):
+        c.line(fx, base, fx, base - 11, dark)
+        c.line(fx - 1, base - 11, fx + 1, base - 11, rgb(236, 232, 218))
 
 
 def draw_notre_dame_fatima(c, x, base):

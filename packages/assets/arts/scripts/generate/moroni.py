@@ -65,17 +65,19 @@ def draw_moroni_lighthouse(c, x, base):
 
 
 def draw_stade_moroni(c, x, base):
-    """Stade de Moroni: the island bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
+    """Stade de Moroni: a small island ground at the foot of green volcanic
+    slopes — low white ring, one simple roof."""
+    concrete = rgb(212, 208, 196)
+    dark = rgb(154, 150, 140)
+    width = 22
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # green volcanic shoulder rising behind the little ground
+    c.fill_poly([(x0 - 2, base - 4), (x - 2, base - 12), (x0 + width + 3, base - 4)], rgb(64, 128, 76))
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.fill_rect(x0 + 4, base - 3, x0 + width - 4, base - 2, rgb(54, 122, 70))
+    c.fill_rect(x - 4, base - 7, x + 4, base - 6, rgb(232, 228, 216))
+    c.line(x - 4, base - 7, x + 4, base - 7, dark)
 
 
 def draw_ancienne_mosquee(c, x, base):

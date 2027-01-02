@@ -48,35 +48,45 @@ def draw_providence_baptist(c, x, base):
 
 
 def draw_monrovia_grand_mosque(c, x, base):
-    """Monrovia Grand Mosque: the white mosque — central dome, twin
-    minarets, wide arcaded frontage."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(66, 124, 92)
-    c.fill_rect(x - 8, base - 5, x + 8, base, white)
-    for ax in range(x - 6, x + 7, 3):
-        c.fill_rect(ax, base - 3, ax + 1, base, rgb(84, 72, 58))
-    paint_dome(c, x, base - 5, 3, white, dark)
-    c.line(x, base - 8, x, base - 10, GOLD)
-    for tx in (x - 10, x + 9):
-        c.fill_rect(tx, base - 13, tx + 1, base, white)
-        c.fill_rect(tx - 1, base - 9, tx + 2, base - 8, dark)
-        c.fill_poly([(tx - 1, base - 13), (tx, base - 16), (tx + 2, base - 13)], green)
-        c.line(tx, base - 16, tx, base - 18, GOLD)
+    """Monrovia's central mosque: the emerald-and-white Benson Street
+    facade, pointed arcade, one slender crescent-crowned minaret."""
+    white = rgb(238, 238, 226)
+    green = rgb(36, 132, 82)
+    dark = rgb(166, 170, 156)
+    # multi-storey city facade with green horizontal trim
+    c.fill_rect(x - 8, base - 7, x + 5, base, white)
+    c.line(x - 8, base - 4, x + 5, base - 4, green)
+    c.line(x - 8, base - 7, x + 5, base - 7, green)
+    for ax in range(x - 6, x + 4, 3):
+        c.fill_rect(ax, base - 3, ax + 1, base, INK)
+        c.set(ax, base - 4, INK)
+        c.set(ax + 1, base - 4, INK)
+    # slim minaret at the corner, banded green and white
+    tx = x + 8
+    c.fill_rect(tx - 1, base - 14, tx + 1, base, white)
+    c.line(tx - 1, base - 9, tx + 1, base - 9, green)
+    c.line(tx - 1, base - 5, tx + 1, base - 5, green)
+    c.fill_poly([(tx - 2, base - 14), (tx, base - 17), (tx + 2, base - 14)], green)
+    c.line(tx, base - 17, tx, base - 19, GOLD)
+    c.set(tx + 1, base - 20, GOLD)
 
 
 def draw_tubman_stadium(c, x, base):
-    """Antoinette Tubman Stadium: the Monrovia bowl — continuous concrete
-    ring, cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Antoinette Tubman Stadium: compact downtown football ground —
+    rectangular stands, reddish running track, tiny covered grandstand."""
+    concrete = rgb(198, 194, 184)
+    dark = rgb(148, 144, 136)
+    clay = rgb(170, 92, 56)
+    width = 24
     x0 = x - width // 2
+    # compact rectangular ground rather than a continuous Olympic ring
     c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    c.fill_rect(x0 + 4, base - 4, x0 + width - 4, base - 1, clay)
+    c.fill_rect(x0 + 6, base - 3, x0 + width - 6, base - 2, rgb(60, 126, 72))
+    c.fill_rect(x - 5, base - 8, x + 5, base - 7, rgb(226, 222, 210))
+    c.line(x - 5, base - 8, x + 5, base - 8, dark)
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.line(px, base - 5, px, base - 4, dark)
 
 
 def draw_executive_mansion(c, x, base):

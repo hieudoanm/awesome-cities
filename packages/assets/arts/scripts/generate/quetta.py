@@ -41,52 +41,66 @@ def draw_quetta_museum(c, x, base):
 
 
 def draw_jinnah_clock(c, x, base):
-    """Jinnah Road Clock Tower: the cantonment timekeeper — square
-    stone shaft, clock crown, pyramid cap."""
-    stone = rgb(212, 196, 170)
-    dark = rgb(170, 156, 132)
-    c.fill_rect(x - 2, base - 4, x + 2, base, stone)
-    c.fill_rect(x - 1, base - 10, x + 1, base - 4, stone)
-    c.line(x - 2, base - 4, x - 2, base, dark)
-    c.line(x - 1, base - 10, x - 1, base - 4, dark)
-    c.line(x + 1, base - 10, x + 1, base - 4, dark)
-    c.fill_circle(x, base - 9, 1, INK)
-    c.set(x, base - 9, stone)
-    c.fill_poly([(x - 2, base - 11), (x, base - 14), (x + 2, base - 11)], rgb(100, 104, 112))
-    c.line(x, base - 14, x, base - 16, GOLD)
+    """Jinnah Road clock tower: a colonial bazaar timepiece — broad arched
+    stone base, octagonal shaft, white clock face and little domed cupola."""
+    stone = rgb(214, 192, 154)
+    dark = rgb(160, 138, 104)
+    white = rgb(238, 234, 218)
+    # broad base with arched opening
+    c.fill_rect(x - 3, base - 4, x + 3, base, stone)
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    c.set(x - 1, base - 4, INK)
+    c.set(x + 1, base - 4, INK)
+    # tapering/octagonal upper shaft
+    c.fill_poly([(x - 2, base - 4), (x - 1, base - 11), (x + 1, base - 11), (x + 2, base - 4)], stone)
+    c.line(x - 1, base - 8, x + 1, base - 8, dark)
+    c.fill_circle(x, base - 10, 1, white)
+    c.set(x, base - 10, INK)
+    # domed cupola rather than a plain pyramid
+    c.fill_ellipse(x, base - 11, 2, 2, rgb(92, 116, 116))
+    c.line(x, base - 13, x, base - 15, GOLD)
 
 
 def draw_bugti_stadium(c, x, base):
-    """Bugti Stadium: the balochistan bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Bugti Stadium: Quetta's mountain-ringed cricket ground — low sandstone
+    terraces, white pavilion roof, stark floodlights."""
+    sand = rgb(204, 186, 150)
+    dark = rgb(150, 132, 100)
+    width = 25
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # mountain silhouettes behind the compact ground
+    c.fill_poly([(x0 - 1, base - 5), (x - 6, base - 10), (x - 1, base - 5)], rgb(132, 126, 112))
+    c.fill_poly([(x - 1, base - 5), (x + 6, base - 11), (x0 + width + 1, base - 5)], rgb(148, 140, 124))
+    c.fill_ellipse(x, base - 2, 12, 3, sand)
+    c.fill_ellipse(x, base - 2, 8, 1, rgb(64, 128, 74))
+    c.line(x0 + 1, base - 3, x0 + width - 1, base - 3, dark)
+    # small white pavilion canopy
+    c.fill_rect(x - 4, base - 7, x + 4, base - 6, rgb(232, 229, 218))
+    c.line(x - 4, base - 7, x + 4, base - 7, dark)
+    for fx in (x0 + 1, x0 + width - 1):
+        c.line(fx, base, fx, base - 12, INK)
+        c.fill_rect(fx - 1, base - 13, fx + 1, base - 12, rgb(236, 234, 224))
 
 
 def draw_cantonment_church(c, x, base):
-    """Quetta Cantonment Church: the garrison church — brick nave,
-    lancet windows, small bell tower with spire."""
-    brick = rgb(186, 112, 70)
-    dark = rgb(148, 84, 50)
-    c.fill_rect(x - 5, base - 5, x + 2, base, brick)
-    c.line(x - 5, base - 5, x + 2, base - 5, dark)
-    c.fill_poly([(x - 5, base - 5), (x - 2, base - 8), (x + 2, base - 5)], rgb(150, 92, 62))
-    for wx in (x - 3, x):
+    """Quetta cantonment church: a stone Raj garrison church — grey gabled
+    nave, lancets, squat castellated bell tower."""
+    stone = rgb(184, 178, 164)
+    dark = rgb(132, 126, 114)
+    slate = rgb(88, 94, 102)
+    c.fill_rect(x - 7, base - 5, x + 2, base, stone)
+    c.fill_poly([(x - 7, base - 5), (x - 3, base - 9), (x + 2, base - 5)], slate)
+    for wx in (x - 5, x - 2):
         c.fill_rect(wx, base - 3, wx, base - 1, INK)
         c.set(wx, base - 4, INK)
-    tx = x + 3
-    c.fill_rect(tx, base - 9, tx + 2, base, brick)
-    c.line(tx, base - 9, tx, base, dark)
-    c.fill_rect(tx - 1, base - 7, tx + 3, base - 6, dark)
-    c.fill_poly([(tx - 1, base - 9), (tx + 1, base - 11), (tx + 3, base - 9)], rgb(100, 104, 112))
-    c.line(tx + 1, base - 11, tx + 1, base - 13, GOLD)
+    # squat square tower with crenellated parapet
+    tx = x + 4
+    c.fill_rect(tx - 1, base - 8, tx + 2, base, stone)
+    c.line(tx - 1, base - 8, tx - 1, base, dark)
+    for mx in (tx - 1, tx, tx + 1, tx + 2):
+        c.set(mx, base - 9, stone)
+    c.fill_rect(tx, base - 5, tx + 1, base - 3, INK)
+    c.line(tx, base - 9, tx, base - 11, GOLD)
 
 
 LANDMARKS = [

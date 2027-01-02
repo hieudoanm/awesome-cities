@@ -46,15 +46,29 @@ def draw_kharghar_hills_tower(c,x,base):
     c.line(x,base-34,x,base-38,dark)
 
 
-def draw_cbd_belapur_mosque(c,x,base):
-    """CBD Belapur Mosque: urban neighborhood mosque — clean white prayer hall,
-    green central dome and paired modern minarets."""
-    white=rgb(238,236,218); green=rgb(56,126,88)
-    c.fill_rect(x-12,base-10,x+12,base,white)
-    for cx in (x-6,x,x+6):c.fill_circle(cx,base-6,2,INK);c.fill_rect(cx-2,base-6,cx+2,base,INK)
-    c.fill_circle(x,base-14,5,green);c.fill_rect(x-5,base-14,x+5,base-10,green);c.line(x,base-19,x,base-23,GOLD)
-    for mx in (x-14,x+14):
-        c.fill_rect(mx-1,base-22,mx+1,base,white);c.fill_circle(mx,base-24,2,green);c.line(mx,base-26,mx,base-29,GOLD)
+def draw_cbd_belapur_mosque(c, x, base):
+    """CBD Belapur mosque: a crisp contemporary neighbourhood mosque —
+    white lattice facade, shallow green dome, one off-centre minaret."""
+    white = rgb(238, 238, 226)
+    shade = rgb(190, 194, 178)
+    green = rgb(48, 136, 96)
+    # broad prayer hall, flat roof and deep lattice screen
+    c.fill_rect(x - 8, base - 6, x + 6, base, white)
+    c.line(x - 8, base - 6, x + 6, base - 6, shade)
+    for wx in range(x - 6, x + 5, 3):
+        for wy in (base - 4, base - 2):
+            c.set(wx, wy, green)
+            c.set(wx + 1, wy - 1, green)
+    c.fill_rect(x - 2, base - 3, x, base, INK)
+    # shallow central green dome, almost hidden behind the parapet
+    c.fill_ellipse(x, base - 6, 4, 2, green)
+    c.line(x, base - 8, x, base - 10, GOLD)
+    # off-centre square modern minaret with small pavilion cap
+    tx = x + 9
+    c.fill_rect(tx - 1, base - 14, tx + 1, base, white)
+    c.line(tx - 2, base - 10, tx + 2, base - 10, shade)
+    c.fill_poly([(tx - 2, base - 14), (tx, base - 17), (tx + 2, base - 14)], green)
+    c.line(tx, base - 17, tx, base - 19, GOLD)
 
 
 def draw_karnala_fort(c,x,base):

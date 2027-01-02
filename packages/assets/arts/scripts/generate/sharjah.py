@@ -121,17 +121,24 @@ def draw_eye_wheel(c, x, base):
 
 
 def draw_sharjah_stadium(c, x, base):
-    """Sharjah Stadium: the gulf bowl — continuous ring, sweeping white
-    cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Sharjah Cricket Stadium: compact Gulf cricket ground — paired white
+    wing canopies over the grandstands and huge lattice floodlights."""
+    concrete = rgb(208, 202, 188)
+    dark = rgb(146, 142, 132)
+    white = rgb(236, 234, 226)
+    width = 25
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_ellipse(x, base - 3, 12, 3, concrete)
+    c.fill_ellipse(x, base - 2, 8, 1, rgb(62, 132, 76))
+    c.line(x0 + 1, base - 3, x0 + width - 1, base - 3, dark)
+    # two wing-like canopies, the famous small-stadium silhouette
+    c.fill_poly([(x - 10, base - 7), (x - 5, base - 10), (x - 1, base - 7)], white)
+    c.fill_poly([(x + 1, base - 7), (x + 5, base - 10), (x + 10, base - 7)], white)
+    c.line(x - 5, base - 10, x - 5, base - 5, dark)
+    c.line(x + 5, base - 10, x + 5, base - 5, dark)
+    for fx in (x0, x0 + width):
+        c.line(fx, base, fx, base - 13, dark)
+        c.fill_rect(fx - 1, base - 15, fx + 1, base - 13, white)
 
 
 LANDMARKS = [

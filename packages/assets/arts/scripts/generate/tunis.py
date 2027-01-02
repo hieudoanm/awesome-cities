@@ -103,17 +103,23 @@ def draw_bardo(c, x, base):
 
 
 def draw_rades(c, x, base):
-    """Stade Olympique de Radès: the national bowl — continuous ring with
-    the sweeping white roof ring on cantilever arms."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    """Stade Olympique de Radès: the vast Olympic oval — blue seating
+    tiers and the sweeping white roof carried on external cantilever arms."""
+    concrete = rgb(204, 202, 194)
+    blue = rgb(52, 100, 176)
+    white = rgb(232, 232, 226)
+    dark = rgb(150, 150, 144)
+    width = 30
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_rect(x0 + 2, base - 6, x0 + width - 2, base, concrete)
+    c.fill_rect(x0 + 4, base - 5, x0 + width - 4, base - 3, blue)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # the elliptical floating roof ribbon
+    c.fill_ellipse(x, base - 9, 14, 2, white)
+    c.line(x0 + 1, base - 9, x0 + width - 1, base - 9, dark)
+    # repeated cantilever ribs outside the drum
+    for rx in range(x0 + 3, x0 + width - 2, 3):
+        c.line(rx, base - 9, rx + 1, base - 6, dark)
 
 
 LANDMARKS = [

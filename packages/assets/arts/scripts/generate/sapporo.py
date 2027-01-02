@@ -3,16 +3,10 @@ BESPOKE_LANDMARKS by the loader at the end of generate_capitals.py.
 """
 
 from _ealib import (
-    GREY_TILE,
-    IMPERIAL_YELLOW,
-    INK,
-    RED_WALL,
-    STONE,
-    WHITE_WALL,
-    museum_box,
-    rgb,
-    shade,
-    temple_hall,
+    GREY_TILE, IMPERIAL_YELLOW, INK, RED_WALL,
+    STONE, WHITE_WALL, museum_box, rgb,
+    shade, temple_hall, DARK_TILE, GOLD,
+    torii,
 )
 
 
@@ -59,9 +53,20 @@ def draw_sapporo_clock_tower(c, x, base):
 
 
 def draw_hokkaido_shrine(c, x, base):
-    """Hokkaido Shrine: chinese temple hall — columned body under a heavy hip roof
-    with lifted eaves."""
-    temple_hall(c, x, base, 13, RED_WALL, IMPERIAL_YELLOW)
+    """Hokkaido Shrine: a Shinto sanctuary in Maruyama forest — dark
+    timber worship hall with deep gabled roof behind a simple torii."""
+    timber = rgb(116, 78, 48)
+    darkwood = rgb(76, 52, 34)
+    roof = rgb(82, 88, 84)
+    # torii in front
+    for px in (x - 7, x + 6):
+        c.fill_rect(px, base - 7, px + 1, base, timber)
+    c.fill_rect(x - 8, base - 8, x + 8, base - 7, timber)
+    # broad irimoya-like gabled worship hall behind
+    c.fill_rect(x - 5, base - 5, x + 5, base, timber)
+    c.fill_poly([(x - 7, base - 5), (x, base - 10), (x + 7, base - 5)], roof)
+    c.line(x, base - 10, x, base - 11, darkwood)
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
 
 
 def draw_sapporo_dome(c, x, base):
@@ -77,9 +82,23 @@ def draw_sapporo_dome(c, x, base):
 
 
 def draw_sapporo_beer_museum(c, x, base):
-    """Sapporo Beer Museum: civic museum — bold horizontal slab, slit windows,
-    plinth."""
-    museum_box(c, x, base, 16, STONE, GREY_TILE, "curve")
+    """Sapporo Beer Museum: the 1890 red-brick malt factory — gabled
+    Germanic facade, tall chimney and the red Kaitakushi star."""
+    brick = rgb(158, 58, 42)
+    dark = rgb(106, 38, 30)
+    slate = rgb(76, 80, 82)
+    # gabled red-brick factory hall
+    c.fill_rect(x - 7, base - 6, x + 5, base, brick)
+    c.fill_poly([(x - 7, base - 6), (x - 1, base - 10), (x + 5, base - 6)], brick)
+    c.line(x - 7, base - 6, x + 5, base - 6, dark)
+    for wx in range(x - 5, x + 4, 3):
+        c.fill_rect(wx, base - 4, wx + 1, base - 2, INK)
+    # tall chimney with the red star emblem
+    c.fill_rect(x + 7, base - 15, x + 9, base, brick)
+    c.line(x + 7, base - 12, x + 9, base - 12, dark)
+    c.set(x + 8, base - 14, rgb(220, 34, 34))
+    # star on the gable too
+    c.set(x - 1, base - 7, rgb(220, 34, 34))
 
 
 BESPOKE = {

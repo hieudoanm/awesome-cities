@@ -86,34 +86,42 @@ def draw_nineveh_gate(c, x, base):
 
 
 def draw_mosul_museum(c, x, base):
-    """Mosul Museum: the assyrian treasure house — modernist mass,
-    deep shadowed entrance, lamassu relief hint."""
-    cream = rgb(228, 220, 200)
-    dark = rgb(184, 176, 156)
-    width = 16
+    """Mosul Cultural Museum: Mohamed Makiya's monolithic Nineveh-stone
+    modernism — tall arched portal, slit windows, Assyrian mass."""
+    stone = rgb(210, 190, 154)
+    dark = rgb(158, 138, 104)
+    width = 17
     x0 = x - width // 2
-    c.fill_rect(x0, base - 5, x0 + width, base, cream)
-    c.line(x0, base - 5, x0 + width, base - 5, dark)
-    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
-    for wx in range(x0 + 2, x0 + width - 2, 4):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    # canopy slab
-    c.fill_rect(x0 - 1, base - 6, x0 + width + 1, base - 5, cream)
-    c.line(x0 - 1, base - 6, x0 + width + 1, base - 6, dark)
+    # monolithic stone block with stepped top terrace
+    c.fill_rect(x0, base - 6, x0 + width, base, stone)
+    c.fill_rect(x0 + 2, base - 8, x0 + width - 3, base - 6, stone)
+    c.line(x0, base - 6, x0 + width, base - 6, dark)
+    # tall Assyrian-arched entrance recessed in shadow
+    c.fill_rect(x - 2, base - 5, x + 2, base, INK)
+    c.fill_rect(x - 1, base - 6, x + 1, base - 5, INK)
+    # narrow horizontal clerestory slits
+    for wx in (x0 + 2, x0 + width - 5):
+        c.fill_rect(wx, base - 7, wx + 2, base - 7, INK)
+    c.line(x0 + 2, base - 8, x0 + width - 3, base - 8, dark)
 
 
 def draw_mosul_stadium(c, x, base):
-    """Mosul Stadium: the nineveh bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Mosul Stadium: the big Nineveh athletics bowl — open concrete
+    terraces, a partial upper deck, and angular light pylons."""
+    concrete = rgb(204, 198, 184)
+    dark = rgb(148, 142, 130)
+    width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.line(x0 + 3, base - 4, x0 + width - 3, base - 4, rgb(170, 164, 150))
+    # partial second tier rising only along the main side
+    c.fill_rect(x - 9, base - 8, x + 8, base - 5, concrete)
+    c.line(x - 9, base - 8, x + 8, base - 8, dark)
+    # two raked pylons with crossbar lamp heads
+    for fx, lean in ((x0 + 1, -1), (x0 + width - 1, 1)):
+        c.line(fx, base, fx + lean, base - 12, dark)
+        c.line(fx + lean - 1, base - 12, fx + lean + 1, base - 12, rgb(232, 230, 220))
 
 
 LANDMARKS = [

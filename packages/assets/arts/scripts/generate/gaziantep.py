@@ -91,17 +91,23 @@ def draw_gaziantep_museum(c, x, base):
 
 
 def draw_kalyon_stadium(c, x, base):
-    """Kalyon Stadium: the red-and-white bowl — continuous ring,
-    sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Kalyon Stadium: Gaziantep's enclosed football ground — a rounded
+    white outer shell wrapped by the red club-colour ribbon."""
+    white = rgb(226, 226, 220)
+    dark = rgb(166, 166, 160)
+    red = rgb(178, 42, 48)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # closed rectangular bowl with rounded shoulders
+    c.fill_rect(x0 + 3, base - 8, x0 + width - 3, base, white)
+    c.fill_poly([(x0 + 3, base - 8), (x0 + 7, base - 11), (x0 + width - 7, base - 11), (x0 + width - 3, base - 8)], white)
+    c.line(x0 + 4, base - 8, x0 + width - 4, base - 8, dark)
+    # red horizontal wrap and vertical panel rhythm
+    c.line(x0 + 3, base - 5, x0 + width - 3, base - 5, red)
+    c.line(x0 + 3, base - 4, x0 + width - 3, base - 4, red)
+    for rx in range(x0 + 5, x0 + width - 3, 4):
+        c.line(rx, base - 8, rx, base - 1, rgb(202, 202, 196))
+    c.line(x0 + 7, base - 11, x0 + width - 7, base - 11, dark)
 
 
 LANDMARKS = [

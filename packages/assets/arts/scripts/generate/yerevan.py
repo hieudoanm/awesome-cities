@@ -101,17 +101,22 @@ def draw_yerevan_opera(c, x, base):
 
 
 def draw_vazgen_stadium(c, x, base):
-    """Vazgen Sargsyan — Republican Stadium: the armenian bowl —
-    continuous ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Vazgen Sargsyan Republican Stadium: Yerevan's hillside bowl —
+    curved concrete shell carved into the slope, Armenian tricolour seats."""
+    concrete = rgb(204, 198, 186)
+    dark = rgb(148, 142, 132)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # hillside shoulder behind the bowl
+    c.fill_poly([(x0 - 1, base), (x - 5, base - 7), (x + 4, base - 5), (x0 + width + 1, base)], rgb(126, 122, 104))
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    # red-blue-orange seating bands inside the open ring
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, rgb(188, 48, 48))
+    c.line(x0 + 4, base - 3, x0 + width - 4, base - 3, rgb(50, 92, 160))
+    c.line(x0 + 4, base - 2, x0 + width - 4, base - 2, rgb(218, 132, 44))
+    # curved shell roof only on the high side
+    c.fill_poly([(x - 10, base - 7), (x - 3, base - 10), (x + 8, base - 9), (x + 10, base - 7)], rgb(226, 224, 216))
+    c.line(x - 10, base - 7, x + 10, base - 7, dark)
 
 
 LANDMARKS = [

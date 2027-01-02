@@ -67,17 +67,22 @@ def draw_st_josephs_banjul(c, x, base):
 
 
 def draw_independence_stadium(c, x, base):
-    """Independence Stadium, Bakau: the national bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Independence Stadium, Bakau: low open terraces painted in the
+    Gambian national colours, with a small roof over the main stand."""
+    concrete = rgb(196, 192, 182)
+    dark = rgb(144, 140, 132)
     width = 26
     x0 = x - width // 2
     c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    # green-blue-red painted terrace bands
+    c.line(x0 + 3, base - 4, x0 + width - 3, base - 4, rgb(40, 132, 78))
+    c.line(x0 + 3, base - 3, x0 + width - 3, base - 3, rgb(45, 96, 158))
+    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, rgb(184, 48, 48))
+    # small central roof and its two supporting columns
+    c.fill_rect(x - 6, base - 8, x + 6, base - 7, rgb(228, 224, 214))
+    c.line(x - 6, base - 8, x + 6, base - 8, dark)
+    c.line(x - 4, base - 7, x - 4, base - 5, dark)
+    c.line(x + 4, base - 7, x + 4, base - 5, dark)
 
 
 def draw_albert_market(c, x, base):

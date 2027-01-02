@@ -69,17 +69,24 @@ def draw_lyallpur_museum(c, x, base):
 
 
 def draw_iqbal_stadium(c, x, base):
-    """Iqbal Stadium: the cricket ground of the textile city — continuous
-    ring, sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Iqbal Stadium: Faisalabad's cricket ground — circular concrete
+    terraces, the little white pavilion, and very tall floodlight masts."""
+    concrete = rgb(204, 199, 188)
+    dark = rgb(150, 146, 136)
+    white = rgb(232, 229, 218)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_ellipse(x, base - 3, 13, 4, concrete)
+    c.fill_ellipse(x, base - 3, 9, 2, rgb(72, 132, 76))
+    c.line(x0 + 1, base - 3, x0 + width - 1, base - 3, dark)
+    # pavilion with pitched roof at the back of the ring
+    c.fill_rect(x - 5, base - 8, x + 5, base - 5, white)
+    c.fill_poly([(x - 6, base - 8), (x, base - 11), (x + 6, base - 8)], rgb(120, 96, 72))
+    c.fill_rect(x - 1, base - 7, x + 1, base - 5, INK)
+    # cricket floodlights — four slender lattice poles
+    for fx in (x0 + 1, x0 + 5, x0 + width - 6, x0 + width - 1):
+        c.line(fx, base, fx, base - 13, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 13, rgb(238, 236, 224))
 
 
 def draw_st_thomas(c, x, base):

@@ -33,50 +33,61 @@ def draw_three_dikgosi(c, x, base):
 
 
 def draw_christ_king_gaborone(c, x, base):
-    """Christ the King Cathedral, Gaborone: the catholic cathedral —
-    modern gabled nave, detached bell tower."""
-    cream = rgb(228, 220, 204)
-    dark = rgb(182, 174, 158)
-    slate = rgb(98, 102, 110)
-    c.fill_rect(x - 8, base - 8, x + 6, base, cream)
-    c.fill_poly([(x - 8, base - 8), (x - 1, base - 13), (x + 6, base - 8)], slate)
-    for wx in range(x - 6, x + 5, 3):
-        c.line(wx, base - 2, wx, base - 5, INK)
+    """Christ the King Cathedral: post-independence tropical modernism —
+    a steep gabled nave beside the tall open cross belfry."""
+    cream = rgb(230, 222, 202)
+    shadow = rgb(174, 164, 144)
+    roof = rgb(86, 96, 104)
+    # steep modern nave, almost an A-frame
+    c.fill_poly([(x - 8, base), (x - 1, base - 13), (x + 6, base)], cream)
+    c.fill_poly([(x - 8, base), (x - 1, base - 13), (x + 6, base), (x + 5, base - 1), (x - 1, base - 11), (x - 7, base - 1)], roof)
+    c.fill_rect(x - 2, base - 3, x + 1, base, INK)
+    # detached open belfry — two posts and the high cross
     tx = x + 9
-    c.fill_rect(tx - 1, base - 12, tx + 1, base, cream)
-    c.fill_rect(tx - 1, base - 10, tx + 1, base - 8, INK)
-    c.fill_poly([(tx - 2, base - 12), (tx, base - 15), (tx + 2, base - 12)], slate)
-    c.line(tx, base - 15, tx, base - 17, GOLD)
+    c.line(tx - 1, base, tx - 1, base - 13, cream)
+    c.line(tx + 1, base, tx + 1, base - 13, cream)
+    c.line(tx - 2, base - 10, tx + 2, base - 10, shadow)
+    c.line(tx, base - 13, tx, base - 17, GOLD)
+    c.line(tx - 1, base - 15, tx + 1, base - 15, GOLD)
 
 
 def draw_botswana_museum(c, x, base):
-    """National Museum of Botswana: the cultural hall — long low mass,
-    hipped roof, deep veranda."""
-    cream = rgb(228, 218, 198)
-    dark = rgb(184, 174, 154)
-    iron = rgb(148, 128, 100)
-    width = 18
-    x0 = x - width // 2
-    c.fill_rect(x0, base - 6, x0 + width, base, cream)
-    for px in range(x0 + 1, x0 + width, 3):
+    """National Museum of Botswana: the low beige museum wing and the
+    traditional thatched rondavel in its cultural village."""
+    beige = rgb(216, 198, 164)
+    dark = rgb(166, 148, 118)
+    thatch = rgb(132, 96, 52)
+    # long single-storey gallery with covered walkway
+    c.fill_rect(x - 10, base - 5, x + 4, base, beige)
+    c.line(x - 10, base - 5, x + 4, base - 5, dark)
+    c.fill_rect(x - 11, base - 6, x + 5, base - 5, rgb(226, 210, 178))
+    for px in range(x - 8, x + 4, 3):
         c.line(px, base - 4, px, base, dark)
-    for wx in range(x0 + 2, x0 + width - 1, 4):
-        c.fill_rect(wx, base - 4, wx + 1, base - 2, rgb(100, 128, 148))
-    c.fill_poly([(x0 - 1, base - 6), (x0 + 3, base - 9), (x0 + width - 3, base - 9), (x0 + width + 1, base - 6)], iron)
+    # round rondavel with conical thatch at the right
+    rx = x + 8
+    c.fill_rect(rx - 3, base - 4, rx + 3, base, rgb(190, 148, 96))
+    c.fill_poly([(rx - 5, base - 4), (rx, base - 10), (rx + 5, base - 4)], thatch)
+    c.line(rx, base - 10, rx, base - 11, dark)
+    c.fill_rect(rx - 1, base - 2, rx, base, INK)
 
 
 def draw_botswana_stadium(c, x, base):
-    """Botswana National Stadium: the national bowl — continuous ring,
-    white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Botswana National Stadium: a low open bowl with blue seating and
+    the neat white canopy over the main grandstand."""
+    concrete = rgb(196, 194, 186)
+    dark = rgb(146, 144, 136)
+    blue = rgb(55, 104, 178)
+    width = 25
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    c.fill_rect(x0 + 4, base - 4, x0 + width - 4, base - 2, blue)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.fill_rect(x - 6, base - 8, x + 6, base - 7, rgb(230, 228, 220))
+    c.fill_poly([(x - 6, base - 8), (x, base - 10), (x + 6, base - 8)], rgb(230, 228, 220))
+    c.line(x - 6, base - 8, x + 6, base - 8, dark)
+    for fx in (x0, x0 + width):
+        c.line(fx, base, fx, base - 10, dark)
+        c.set(fx, base - 11, GOLD)
 
 
 def draw_botswana_parliament(c, x, base):
