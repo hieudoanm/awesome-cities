@@ -77,17 +77,24 @@ def draw_civ_museum(c, x, base):
 
 
 def draw_yamoussoukro_stadium(c, x, base):
-    """Stade de Yamoussoukro: the modern bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    """Stade de Yamoussoukro: the modern Ivorian bowl — continuous white roof and orange seat band"""
+    concrete = rgb(200, 196, 184)
+    seat = rgb(208, 104, 42)
+    shell = rgb(236, 234, 226)
+    accent = rgb(224, 118, 44)
+    dark = rgb(118, 122, 126)
+    width = 29
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # continuous floating roof ring
+    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, shell)
     c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_grand_mosque_yamoussoukro(c, x, base):

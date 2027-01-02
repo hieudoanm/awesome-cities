@@ -25,37 +25,48 @@ def draw_ayub_monument(c, x, base):
 
 
 def draw_rawalpindi_cricket(c, x, base):
-    """Rawalpindi Cricket Stadium: the pindi bowl — continuous ring,
-    sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Rawalpindi Cricket Stadium: the low open Pindi cricket bowl —
+    shallow concrete terraces, green outfield rim, tall slim floodlights."""
+    concrete = rgb(196, 190, 178)
+    dark = rgb(118, 122, 126)
+    seat = rgb(72, 126, 86)
+    shell = rgb(232, 230, 220)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    c.fill_rect(x0 + 1, base - 4, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 6, x0 + width - 3, base - 4, seat)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # cricket ground's low profile: only a small central press-box canopy
+    c.fill_rect(x - 4, base - 9, x + 4, base - 8, shell)
+    c.line(x - 4, base - 9, x + 4, base - 9, dark)
+    c.line(x - 3, base - 8, x - 3, base - 6, dark)
+    c.line(x + 3, base - 8, x + 3, base - 6, dark)
+    # unusually prominent slender floodlight masts
+    for fx in (x0 - 1, x0 + width + 1):
+        c.line(fx, base, fx, base - 15, dark)
+        c.fill_rect(fx - 1, base - 17, fx + 1, base - 15, shell)
+        c.line(fx - 1, base - 16, fx + 1, base - 16, rgb(228, 214, 120))
 
 
 def draw_st_pauls(c, x, base):
-    """St Paul's Church Rawalpindi: the garrison church of the raj —
-    red brick nave, lancet windows, small bell tower."""
-    brick = rgb(186, 112, 70)
-    dark = rgb(148, 84, 50)
-    c.fill_rect(x - 5, base - 5, x + 2, base, brick)
-    c.line(x - 5, base - 5, x + 2, base - 5, dark)
-    c.fill_poly([(x - 5, base - 5), (x - 2, base - 8), (x + 2, base - 5)], rgb(150, 92, 62))
-    for wx in (x - 3, x):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-        c.set(wx, base - 4, INK)
-    # small bell tower
-    tx = x + 3
-    c.fill_rect(tx, base - 9, tx + 2, base, brick)
-    c.line(tx, base - 9, tx, base, dark)
-    c.fill_rect(tx - 1, base - 7, tx + 3, base - 6, dark)
-    c.fill_poly([(tx - 1, base - 9), (tx + 1, base - 11), (tx + 3, base - 9)], rgb(100, 104, 112))
-    c.line(tx + 1, base - 11, tx + 1, base - 13, GOLD)
+    """St Paul's Church Rawalpindi: the presbyterian garrison church —
+    grey masonry nave, steep pink roof, small conical corner turret."""
+    grey = rgb(154, 154, 148)
+    dark = rgb(112, 112, 108)
+    pink = rgb(184, 104, 82)
+    c.fill_rect(x - 8, base - 6, x + 5, base, grey)
+    c.fill_poly([(x - 8, base - 6), (x - 1, base - 11), (x + 5, base - 6)], pink)
+    # long lancet windows, including the stained-glass rhythm
+    for wx in range(x - 6, x + 4, 3):
+        c.fill_rect(wx, base - 4, wx, base - 2, rgb(64, 96, 126))
+        c.set(wx, base - 5, INK)
+    # compact corner bell turret with conical cap
+    tx = x + 7
+    c.fill_rect(tx - 1, base - 10, tx + 1, base, grey)
+    c.fill_rect(tx, base - 7, tx, base - 5, INK)
+    c.fill_poly([(tx - 2, base - 10), (tx, base - 14), (tx + 2, base - 10)], pink)
+    c.line(tx, base - 14, tx, base - 16, GOLD)
+    c.fill_rect(x - 1, base - 3, x + 1, base, rgb(64, 48, 34))
 
 
 def draw_rawalpindi_station(c, x, base):

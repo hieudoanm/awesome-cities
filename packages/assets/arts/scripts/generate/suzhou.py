@@ -16,9 +16,19 @@ from _ealib import (
 
 
 def draw_humble_administrator_garden_pavilion(c, x, base):
-    """Humble Administrator Garden Pavilion: open pavilion form — compact columned
-    hall under a tiled hip roof."""
-    temple_hall(c, x, base, 7, RED_WALL, IMPERIAL_YELLOW, roof_rise=2)
+    """Humble Administrator's Garden pavilion: a light open waterside
+    ting — slim columns, low rail, broad flying tile roof over the pond."""
+    water = rgb(72, 118, 150)
+    wood = rgb(140, 82, 52)
+    roof = rgb(82, 88, 84)
+    c.fill_rect(x - 9, base - 1, x + 9, base, water)
+    c.line(x - 6, base - 2, x + 6, base - 2, rgb(196, 188, 170))
+    for px in (x - 4, x - 1, x + 2, x + 5):
+        c.line(px, base - 2, px, base - 6, wood)
+    c.line(x - 4, base - 4, x + 5, base - 4, rgb(178, 150, 112))
+    c.fill_poly([(x - 7, base - 6), (x, base - 10), (x + 8, base - 6), (x + 6, base - 5), (x - 6, base - 5)], roof)
+    c.set(x - 7, base - 7, roof)
+    c.set(x + 8, base - 7, roof)
 
 
 def draw_north_temple_pagoda(c, x, base):
@@ -39,8 +49,14 @@ def draw_north_temple_pagoda(c, x, base):
 
 
 def draw_panmen_gate_suzhou(c, x, base):
-    """Panmen Gate Suzhou: crenellated city wall section with arched gate tower."""
-    city_wall(c, x, base, 19)
+    """Panmen Gate: Suzhou's surviving water-and-land gate — brick wall
+    and tower with a second low water arch opening onto the canal."""
+    city_wall(c, x, base, 19, height=7)
+    # the water gate: canal-blue arch beside the land passage
+    water = rgb(72, 116, 150)
+    c.fill_rect(x + 5, base - 2, x + 8, base, water)
+    c.line(x + 5, base - 3, x + 8, base - 3, rgb(116, 98, 78))
+    c.line(x - 10, base, x + 10, base, rgb(72, 116, 150))
 
 
 def draw_tiger_hill_pagoda(c, x, base):
@@ -63,7 +79,7 @@ def draw_tiger_hill_pagoda(c, x, base):
 def draw_suzhou_olympic_sports_centre(c, x, base):
     """Suzhou Olympic Sports Centre: modern stadium ring — concrete tiers, roof
     shell, floodlight pylons."""
-    stadium_bowl(c, x, base, 27, "partial")
+    stadium_bowl(c, x, base, 29, "full", shell=rgb(214, 199, 209), band=rgb(190, 60, 50))
 
 
 BESPOKE = {

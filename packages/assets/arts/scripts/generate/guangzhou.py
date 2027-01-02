@@ -86,7 +86,7 @@ def draw_sacred_heart_cathedral_guangzhou(c, x, base):
 def draw_tianhe_stadium(c, x, base):
     """Tianhe Stadium: modern stadium ring — concrete tiers, roof shell, floodlight
     pylons."""
-    stadium_bowl(c, x, base, 28, "full")
+    stadium_bowl(c, x, base, 26, "full", shell=rgb(234, 199, 196), band=rgb(226, 174, 54))
 
 
 BESPOKE = {

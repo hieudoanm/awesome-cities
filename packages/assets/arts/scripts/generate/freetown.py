@@ -31,21 +31,26 @@ def draw_st_georges(c, x, base):
 
 
 def draw_freetown_central_mosque(c, x, base):
-    """Freetown Central Mosque: the white mosque — central dome, twin
-    minarets, arcaded prayer hall."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(66, 124, 92)
+    """Freetown Central Mosque: the white-and-green jami'ul atiq —
+    large green dome and two solid square-to-octagonal minarets."""
+    white = rgb(240, 238, 230)
+    dark = rgb(190, 188, 180)
+    green = rgb(46, 126, 82)
     c.fill_rect(x - 8, base - 5, x + 8, base, white)
+    c.line(x - 8, base - 5, x + 8, base - 5, green)
     for ax in range(x - 6, x + 7, 3):
-        c.fill_rect(ax, base - 3, ax + 1, base, rgb(84, 72, 58))
-    paint_dome(c, x, base - 5, 3, white, dark)
-    c.line(x, base - 8, x, base - 10, GOLD)
+        c.fill_rect(ax, base - 3, ax + 1, base, rgb(72, 82, 72))
+        c.set(ax, base - 4, rgb(72, 82, 72))
+    # dominant green central dome
+    paint_dome(c, x, base - 5, 4, green, rgb(34, 98, 64))
+    c.line(x, base - 9, x, base - 12, GOLD)
+    # solid masonry minarets — not pencil slim
     for tx in (x - 10, x + 9):
-        c.fill_rect(tx, base - 13, tx + 1, base, white)
-        c.fill_rect(tx - 1, base - 9, tx + 2, base - 8, dark)
-        c.fill_poly([(tx - 1, base - 13), (tx, base - 16), (tx + 2, base - 13)], green)
-        c.line(tx, base - 16, tx, base - 18, GOLD)
+        c.fill_rect(tx - 1, base - 11, tx + 2, base, white)
+        c.line(tx + 2, base - 11, tx + 2, base, dark)
+        c.fill_rect(tx - 2, base - 8, tx + 3, base - 7, green)
+        c.fill_poly([(tx - 1, base - 11), (tx, base - 14), (tx + 2, base - 11)], green)
+        c.line(tx, base - 14, tx, base - 16, GOLD)
 
 
 def draw_cotton_tree(c, x, base):
@@ -71,17 +76,24 @@ def draw_cotton_tree(c, x, base):
 
 
 def draw_sierra_leone_stadium(c, x, base):
-    """Sierra Leone National Stadium: the Freetown bowl — continuous
-    concrete ring, cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Sierra Leone National Stadium: the Freetown bowl — green seating ring with a compact cantilevered grandstand roof"""
+    concrete = rgb(196, 192, 184)
+    seat = rgb(58, 124, 82)
+    shell = rgb(228, 226, 218)
+    accent = rgb(44, 130, 82)
+    dark = rgb(118, 122, 126)
+    width = 25
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # deep cantilevered roof over the main grandstand
+    c.fill_poly([(x0 + 3, base - 7), (x0 + width // 2 + 3, base - 11), (x0 + width - 2, base - 8), (x0 + width - 3, base - 7)], shell)
+    c.line(x0 + 3, base - 7, x0 + width // 2 + 3, base - 11, dark)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_cape_lighthouse(c, x, base):

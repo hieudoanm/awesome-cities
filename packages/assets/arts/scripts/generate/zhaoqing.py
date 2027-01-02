@@ -4,52 +4,56 @@ BESPOKE_LANDMARKS by the loader at the end of generate_capitals.py.
 
 from _ealib import (
     GREY_TILE,
-    IMPERIAL_YELLOW,
     RED_WALL,
-    STONE,
-    TEMPLE_GREEN,
-    arch_bridge,
+    city_wall,
+    hip_roof,
     museum_box,
     pagoda,
-    stadium_bowl,
+    rgb,
     temple_hall,
 )
 
 
-def draw_zhaoqing_yuejiang_bridge(c, x, base):
-    """Zhaoqing Yuejiang Bridge: multi-arched stone bridge over the water."""
-    arch_bridge(c, x, base, 24, 3)
+def draw_chongxi_pagoda(c, x, base):
+    """Chongxi Pagoda: Zhaoqing's 1585 octagonal river-locking pagoda —
+    nine exterior storeys of brick, tall and densely eaved."""
+    pagoda(c, x, base, 7, 7, rgb(170, 116, 82), rgb(96, 88, 80), taper=1)
+
+
+def draw_yuejiang_tower(c, x, base):
+    """Yuejiang Tower: the riverside Ming academy tower — two broad
+    roofed storeys looking over the Xi River."""
+    c.fill_rect(x - 10, base - 1, x + 10, base, rgb(72, 116, 150))
+    temple_hall(c, x, base, 10, RED_WALL, GREY_TILE, roof_rise=3)
+    hip_roof(c, x - 4, x + 4, base - 9, 2, GREY_TILE, ridge=False)
+
+
+def draw_piyun_tower(c, x, base):
+    """Piyun Tower: the watchtower rising from Zhaoqing's rare surviving
+    Song brick city wall."""
+    city_wall(c, x, base, 18, height=6)
+    temple_hall(c, x, base - 7, 6, RED_WALL, GREY_TILE, roof_rise=2, steps=False)
 
 
 def draw_zhaoqing_museum(c, x, base):
-    """Zhaoqing Museum: civic museum — bold horizontal slab, slit windows, plinth."""
-    museum_box(c, x, base, 14, STONE, GREY_TILE, "flat")
+    """Zhaoqing Museum: compact civic museum mass with a shallow dark
+    pitched roof."""
+    museum_box(c, x, base, 16, rgb(196, 186, 168), rgb(98, 96, 90), "pitch")
 
 
-def draw_zhaoqing_stadium(c, x, base):
-    """Zhaoqing Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 24, "partial")
-
-
-def draw_zhaoqing_confucius_temple(c, x, base):
-    """Zhaoqing Confucius Temple: chinese temple hall — columned body under a heavy
-    hip roof with lifted eaves."""
-    temple_hall(c, x, base, 13, RED_WALL, IMPERIAL_YELLOW)
-
-
-def draw_chongxi_pagoda(c, x, base):
-    """Chongxi Pagoda: multi-eaved pagoda — stacked storeys, flying roofs, finial
-    mast."""
-    pagoda(c, x, base, 6, 7, RED_WALL, TEMPLE_GREEN)
+def draw_deqing_confucian_temple(c, x, base):
+    """Deqing Confucian Temple: the Song-Yuan Dacheng hall — south
+    China's treasured timber hall under a double-eaved grey roof."""
+    temple_hall(c, x, base, 15, rgb(158, 72, 48), GREY_TILE, roof_rise=4)
+    hip_roof(c, x - 5, x + 5, base - 9, 2, GREY_TILE, ridge=False)
 
 
 BESPOKE = {
     "zhaoqing": [
-        ("zhaoqing-yuejiang-bridge", draw_zhaoqing_yuejiang_bridge, 20),
-        ("zhaoqing-museum", draw_zhaoqing_museum, 56),
-        ("zhaoqing-stadium", draw_zhaoqing_stadium, 94),
-        ("zhaoqing-confucius-temple", draw_zhaoqing_confucius_temple, 130),
-        ("chongxi-pagoda", draw_chongxi_pagoda, 162),
+        ("chongxi-pagoda", draw_chongxi_pagoda, 20),
+        ("yuejiang-tower", draw_yuejiang_tower, 56),
+        ("piyun-tower-zhaoqing", draw_piyun_tower, 94),
+        ("zhaoqing-museum", draw_zhaoqing_museum, 130),
+        ("deqing-confucian-temple", draw_deqing_confucian_temple, 162),
     ]
 }

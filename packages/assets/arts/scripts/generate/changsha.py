@@ -47,13 +47,13 @@ def draw_orange_isle_mao_statue(c, x, base):
 def draw_helong_stadium(c, x, base):
     """Helong Stadium: modern stadium ring — concrete tiers, roof shell, floodlight
     pylons."""
-    stadium_bowl(c, x, base, 24, "full")
+    stadium_bowl(c, x, base, 30, "full", shell=rgb(212, 212, 200), band=rgb(74, 132, 92))
 
 
 def draw_hunan_provincial_museum(c, x, base):
     """Hunan Provincial Museum: civic museum — bold horizontal slab, slit windows,
     plinth."""
-    museum_box(c, x, base, 19, STONE, GREY_TILE, "curve")
+    museum_box(c, x, base, 14, rgb(197, 196, 173), rgb(116, 89, 75), "flat")
 
 
 BESPOKE = {

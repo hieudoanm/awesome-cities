@@ -2,7 +2,6 @@
 
 from generate.landmark_kit import GOLD, INK, rgb, shade
 from generate.europe_kit import modern_tower, stadium
-from generate.manila import draw_manila_cathedral
 
 CITY_ID = "quezon-city"
 
@@ -27,6 +26,31 @@ def draw_araneta(c, x, base):
     c.line(x - 13, base, x + 13, base, shade(concrete, 0.55))
 
 
+def draw_santo_domingo(c, x, base):
+    """Santo Domingo Church, Quezon City: Jose Maria Zaragoza's art-deco
+    mission-modern basilica — receding planes, triple portals, squat tower,
+    huge relief frieze."""
+    concrete = rgb(218, 204, 178)
+    dark = rgb(168, 154, 130)
+    glass = rgb(72, 104, 134)
+    # broad stepped art-deco facade, receding toward the center
+    c.fill_rect(x - 9, base - 5, x + 9, base, concrete)
+    c.fill_rect(x - 7, base - 8, x + 7, base - 5, concrete)
+    c.fill_rect(x - 4, base - 11, x + 4, base - 8, concrete)
+    for sx in (-8, -6, 6, 8):
+        c.line(x + sx, base - 5, x + sx, base, dark)
+    # triple portals and the high relief band above them
+    for px in (x - 5, x, x + 5):
+        c.fill_rect(px - 1, base - 3, px, base, INK)
+    c.line(x - 6, base - 5, x + 6, base - 5, gold := rgb(188, 142, 66))
+    c.fill_rect(x - 2, base - 7, x + 2, base - 6, gold)
+    # squat side tower and simple cross
+    tx = x + 10
+    c.fill_rect(tx - 1, base - 12, tx + 1, base, concrete)
+    c.fill_rect(tx, base - 8, tx, base - 6, glass)
+    c.line(tx, base - 12, tx, base - 15, GOLD)
+    c.line(tx - 1, base - 14, tx + 1, base - 14, GOLD)
+
 def draw_city_hall(c, x, base):
     """Quezon City Hall: modern civic tower above a low podium."""
     c.fill_rect(x - 11, base - 7, x + 11, base, rgb(180, 178, 160))
@@ -42,7 +66,7 @@ BESPOKE = {
     CITY_ID: [
         ("quezon-memorial-shrine", draw_quezon_memorial, 20),
         ("smart-araneta-coliseum", draw_araneta, 56),
-        ("manila-cathedral", draw_manila_cathedral, 94),
+        ("santo-domingo-church-quezon-city", draw_santo_domingo, 94),
         ("quezon-city-hall", draw_city_hall, 128),
         ("ninoy-aquino-stadium", draw_ninoy_aquino, 162),
     ]

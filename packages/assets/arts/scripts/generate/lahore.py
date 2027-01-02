@@ -95,38 +95,53 @@ def draw_minar_e_pakistan(c, x, base):
 
 
 def draw_lahore_museum(c, x, base):
-    """Lahore Museum: the red-brick treasure house of the raj — the
-    fasting buddha's home, anglo-mughal mass, arched verandas, small
-    central dome."""
-    red = rgb(178, 94, 64)
-    dark = rgb(140, 70, 46)
-    cream = rgb(232, 222, 200)
-    width = 16
+    """Lahore Museum: Bhai Ram Singh's indo-saracenic red-brick frontispiece —
+    the tall stupa-like central dome, corner chatris, deep arched veranda."""
+    brick = rgb(174, 82, 52)
+    dark = rgb(132, 58, 38)
+    cream = rgb(232, 216, 184)
+    width = 18
     x0 = x - width // 2
-    c.fill_rect(x0, base - 5, x0 + width, base, red)
-    c.line(x0, base - 5, x0 + width, base - 5, dark)
-    # cream banding — the anglo-mughal striping
-    c.line(x0, base - 3, x0 + width, base - 3, cream)
-    # arched veranda
+    c.fill_rect(x0, base - 5, x0 + width, base, brick)
+    c.line(x0, base - 2, x0 + width, base - 2, dark)
+    # deep arched veranda rhythm
     for ax in range(x0 + 2, x0 + width - 1, 4):
-        c.fill_rect(ax, base - 3, ax, base - 1, INK)
-    # small central dome + finial
-    c.fill_ellipse(x, base - 5, 2, 1, cream)
-    c.line(x, base - 6, x, base - 8, GOLD)
+        c.fill_rect(ax, base - 3, ax + 1, base, INK)
+        c.set(ax, base - 4, INK)
+    # central raised frontispiece and the stupa-like dome
+    c.fill_rect(x - 3, base - 8, x + 3, base - 5, brick)
+    c.fill_ellipse(x, base - 8, 3, 2, cream)
+    c.line(x, base - 10, x, base - 13, cream)
+    c.set(x, base - 14, GOLD)
+    # small corner chatris — the pavilion caps
+    for dx in (x0 + 1, x0 + width - 2):
+        c.fill_rect(dx, base - 7, dx + 1, base - 5, brick)
+        c.fill_ellipse(dx, base - 7, 1, 1, cream)
+        c.set(dx, base - 9, GOLD)
 
 
 def draw_gaddafi_stadium(c, x, base):
-    """Gaddafi Stadium: the cricket colosseum — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Gaddafi Stadium: Nayyar Ali Dada’s red-brick cricket colosseum — repeated arches beneath the sweeping white roof"""
+    concrete = rgb(176, 88, 58)
+    seat = rgb(64, 108, 76)
+    shell = rgb(232, 230, 220)
+    accent = rgb(168, 48, 38)
+    dark = rgb(118, 122, 126)
+    width = 29
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # arched brick facade beneath a slim sweeping roof
+    for ax in range(x0 + 4, x0 + width - 3, 5):
+        c.fill_rect(ax, base - 3, ax + 1, base, INK)
+        c.set(ax, base - 4, INK)
+    c.fill_poly([(x0 + 2, base - 7), (x, base - 11), (x0 + width - 2, base - 7), (x0 + width - 3, base - 6), (x0 + 3, base - 6)], shell)
+    c.line(x0 + 2, base - 7, x, base - 11, dark)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 LANDMARKS = [

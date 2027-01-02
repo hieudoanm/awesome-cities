@@ -93,17 +93,26 @@ def draw_independence_museum(c, x, base):
 
 
 def draw_independence_stadium_wh(c, x, base):
-    """Independence Stadium, Windhoek: the national bowl — continuous
-    ring, simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
+    """Independence Stadium, Windhoek: the Namibian national bowl — simple open concrete ring with blue seating and four masts"""
+    concrete = rgb(194, 190, 182)
+    seat = rgb(54, 96, 150)
+    shell = rgb(232, 230, 220)
+    accent = rgb(44, 108, 168)
+    dark = rgb(118, 122, 126)
+    width = 25
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # open bowl with tall corner floodlight pylons
+    for fx in (x0 - 1, x0 + width + 1):
+        c.line(fx, base, fx, base - 12, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 12, shell)
+        c.line(fx - 1, base - 13, fx + 1, base - 13, accent)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 LANDMARKS = [

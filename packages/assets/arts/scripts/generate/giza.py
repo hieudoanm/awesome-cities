@@ -111,19 +111,24 @@ def draw_egyptian_museum_annex(c, x, base):
 
 
 def draw_30_june_stadium(c, x, base):
-    """30 June Stadium: the modern air-defense bowl — sweeping white
-    roof canopy ring over the continuous stands."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """30 June Stadium: the Cairo air-defense bowl — crisp white ring over dark blue seats"""
+    concrete = rgb(202, 200, 192)
+    seat = rgb(54, 76, 122)
+    shell = rgb(236, 236, 230)
+    accent = rgb(52, 96, 150)
+    dark = rgb(118, 122, 126)
     width = 28
     x0 = x - width // 2
-    # stands ring
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    # sweeping canopy — continuous ring floating above
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # continuous floating roof ring
+    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, shell)
     c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 LANDMARKS = [

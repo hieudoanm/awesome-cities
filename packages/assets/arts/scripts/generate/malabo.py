@@ -26,34 +26,53 @@ def draw_malabo_cathedral(c, x, base):
 
 
 def draw_malabo_mosque(c, x, base):
-    """Malabo Grand Mosque: the green-domed grand mosque — white prayer
-    hall, pencil minaret."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(74, 130, 86)
-    c.fill_rect(x - 7, base - 5, x + 7, base, white)
-    c.line(x - 7, base - 5, x + 7, base - 5, dark)
-    paint_dome(c, x, base - 5, 3, green)
-    for wx in range(x - 5, x + 6, 3):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
+    """Central Mosque of Malabo: the 2015 neo-moorish city mosque —
+    cream multi-story facade, emerald horseshoe arches, central cupola,
+    one slender corner minaret."""
+    cream = rgb(238, 228, 204)
+    dark = rgb(188, 176, 150)
+    green = rgb(38, 132, 96)
+    goldtrim = rgb(206, 166, 72)
+    c.fill_rect(x - 8, base - 8, x + 7, base, cream)
+    c.line(x - 8, base - 4, x + 7, base - 4, dark)
+    # two tiers of emerald horseshoe-arched windows
+    for wy in (base - 6, base - 2):
+        for wx in range(x - 6, x + 6, 3):
+            c.fill_rect(wx, wy - 1, wx + 1, wy + 1, green)
+            c.set(wx, wy - 2, green)
+    c.line(x - 8, base - 8, x + 7, base - 8, goldtrim)
+    # central cupola and crescent finial
+    paint_dome(c, x - 1, base - 8, 3, green, rgb(28, 98, 72))
+    c.line(x - 1, base - 11, x - 1, base - 14, GOLD)
+    # slender corner minaret with balcony
     tx = x + 9
-    c.fill_rect(tx, base - 11, tx + 1, base, white)
-    c.fill_rect(tx - 1, base - 8, tx + 2, base - 7, dark)
-    c.fill_poly([(tx - 1, base - 11), (tx, base - 14), (tx + 2, base - 11)], green)
+    c.fill_rect(tx, base - 15, tx + 1, base, cream)
+    c.fill_rect(tx - 1, base - 10, tx + 2, base - 9, green)
+    c.fill_poly([(tx - 1, base - 15), (tx, base - 18), (tx + 2, base - 15)], green)
+    c.line(tx, base - 18, tx, base - 20, GOLD)
 
 
 def draw_estadio_malabo(c, x, base):
-    """Estadio de Malabo: the island bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Estadio de Malabo: the compact island bowl — low concrete terraces, red seats, open corners"""
+    concrete = rgb(196, 192, 182)
+    seat = rgb(158, 58, 48)
+    shell = rgb(230, 228, 218)
+    accent = rgb(178, 54, 44)
+    dark = rgb(118, 122, 126)
     width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # open bowl with tall corner floodlight pylons
+    for fx in (x0 - 1, x0 + width + 1):
+        c.line(fx, base, fx, base - 12, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 12, shell)
+        c.line(fx - 1, base - 13, fx + 1, base - 13, accent)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_la_paz_tower(c, x, base):

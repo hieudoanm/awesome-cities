@@ -64,17 +64,24 @@ def draw_oba_palace(c, x, base):
 
 
 def draw_ogbemudia(c, x, base):
-    """Samuel Ogbemudia Stadium: the Edo bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Samuel Ogbemudia Stadium: the rebuilt Edo bowl — green seat tiers and a deep cantilevered main-stand canopy"""
+    concrete = rgb(194, 190, 178)
+    seat = rgb(54, 120, 70)
+    shell = rgb(226, 224, 214)
+    accent = rgb(34, 132, 70)
+    dark = rgb(118, 122, 126)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # deep cantilevered roof over the main grandstand
+    c.fill_poly([(x0 + 3, base - 7), (x0 + width // 2 + 3, base - 11), (x0 + width - 2, base - 8), (x0 + width - 3, base - 7)], shell)
+    c.line(x0 + 3, base - 7, x0 + width // 2 + 3, base - 11, dark)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_holy_cross_benin(c, x, base):

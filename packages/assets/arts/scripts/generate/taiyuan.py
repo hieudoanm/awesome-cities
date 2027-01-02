@@ -39,18 +39,18 @@ def draw_jinci_temple(c, x, base):
 
 def draw_taiyuan_cathedral(c, x, base):
     """Taiyuan Cathedral: gabled church nave with spire."""
-    church(c, x, base, rgb(216, 200, 170), GREY_TILE, 12)
+    church(c, x, base, rgb(217, 214, 171), rgb(118, 116, 115), 10)
 
 
 def draw_shanxi_stadium(c, x, base):
     """Shanxi Stadium: modern stadium ring — concrete tiers, roof shell, floodlight
     pylons."""
-    stadium_bowl(c, x, base, 30, "partial")
+    stadium_bowl(c, x, base, 30, "partial", shell=rgb(212, 214, 206), band=rgb(120, 118, 126))
 
 
 def draw_drum_tower_taiyuan(c, x, base):
     """Drum Tower Taiyuan: multi-tier tower on an arched brick base."""
-    gate_tower(c, x, base, 9, 2)
+    gate_tower(c, x, base, 10, 3, body=rgb(165, 69, 51), roof=rgb(103, 112, 103))
 
 
 BESPOKE = {

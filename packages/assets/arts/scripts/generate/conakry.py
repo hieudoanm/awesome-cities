@@ -68,17 +68,26 @@ def draw_monument_22_novembre(c, x, base):
 
 
 def draw_28_septembre(c, x, base):
-    """Stade du 28 Septembre: the national bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Stade du 28 Septembre: the national bowl — broad concrete terraces with red-gold seating and four light masts"""
+    concrete = rgb(194, 188, 176)
+    seat = rgb(168, 70, 48)
+    shell = rgb(232, 230, 220)
+    accent = rgb(216, 164, 44)
+    dark = rgb(118, 122, 126)
+    width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
     c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # open bowl with tall corner floodlight pylons
+    for fx in (x0 - 1, x0 + width + 1):
+        c.line(fx, base, fx, base - 12, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 12, shell)
+        c.line(fx - 1, base - 13, fx + 1, base - 13, accent)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_guinea_museum(c, x, base):

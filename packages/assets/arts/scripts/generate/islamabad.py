@@ -72,17 +72,26 @@ def draw_margalla_pavilion(c, x, base):
 
 
 def draw_jinnah_stadium(c, x, base):
-    """Jinnah Stadium: the capital bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Jinnah Stadium: the broad capital athletics bowl, blue seating tiers open to the Margalla sky"""
+    concrete = rgb(202, 198, 188)
+    seat = rgb(62, 102, 156)
+    shell = rgb(232, 232, 226)
+    accent = rgb(44, 120, 172)
+    dark = rgb(118, 122, 126)
+    width = 27
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # stepped concrete bowl and colored seat tiers
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base, concrete)
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, seat)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    c.line(x0 + 4, base - 4, x0 + width - 4, base - 4, dark)
+    # open bowl with tall corner floodlight pylons
+    for fx in (x0 - 1, x0 + width + 1):
+        c.line(fx, base, fx, base - 12, dark)
+        c.fill_rect(fx - 1, base - 14, fx + 1, base - 12, shell)
+        c.line(fx - 1, base - 13, fx + 1, base - 13, accent)
+    # identity stripe in the stadium livery
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, accent)
 
 
 def draw_lok_virsa(c, x, base):

@@ -61,13 +61,13 @@ def draw_elephant_trunk_hill(c, x, base):
 
 def draw_jingjiang_palace_gate(c, x, base):
     """Jingjiang Palace Gate: crenellated city wall section with arched gate tower."""
-    city_wall(c, x, base, 16)
+    city_wall(c, x, base, 17, height=7)
 
 
 def draw_guilin_stadium(c, x, base):
     """Guilin Stadium: modern stadium ring — concrete tiers, roof shell, floodlight
     pylons."""
-    stadium_bowl(c, x, base, 25, "partial")
+    stadium_bowl(c, x, base, 27, "partial", shell=rgb(203, 203, 213), band=rgb(55, 105, 170))
 
 
 def draw_fubo_hill_pavilion(c, x, base):
