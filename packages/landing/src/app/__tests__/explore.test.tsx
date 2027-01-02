@@ -9,11 +9,18 @@ vi.mock('next/navigation', () => ({
   useParams: () => ({}),
 }));
 
+async function renderPage(
+  page: unknown,
+  props: Record<string, unknown>
+): Promise<string> {
+  const result = await (page as (p: unknown) => unknown)(props);
+  return renderToStaticMarkup(result as ReactElement);
+}
+
 describe('explore/page.tsx', () => {
   it('renders without crashing', async () => {
     const mod = await import('../explore/page');
-    const element = (await mod.default({})) as ReactElement;
-    const html = renderToStaticMarkup(element);
+    const html = await renderPage(mod.default, {} as never);
     expect(html).toContain('all 512 cities');
   });
 
