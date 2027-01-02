@@ -2,16 +2,7 @@
 BESPOKE_LANDMARKS by the loader at the end of generate_capitals.py.
 """
 
-from _ealib import (
-    GOLD,
-    GREY_TILE,
-    RED_WALL,
-    TEMPLE_GREEN,
-    hip_roof,
-    rgb,
-    stadium_bowl,
-    temple_hall,
-)
+from _ealib import GOLD, INK, GREY_TILE, hip_roof, rgb
 
 
 def draw_yellow_crane_tower(c, x, base):
@@ -32,9 +23,32 @@ def draw_yellow_crane_tower(c, x, base):
 
 
 def draw_guiyuan_temple(c, x, base):
-    """Guiyuan Temple: chinese temple hall — columned body under a heavy hip roof
-    with lifted eaves."""
-    temple_hall(c, x, base, 14, RED_WALL, GREY_TILE)
+    """Guiyuan Temple: the 500-arhat monastery — deep yellow plaster walls,
+    broad double-eaved grey roofs stacked over the arhat hall, the temple
+    gate wall in front."""
+    yellow = rgb(216, 178, 92)
+    dark = rgb(150, 118, 58)
+    tile = rgb(96, 94, 90)
+    # enclosing gate wall with round moon gate
+    c.fill_rect(x - 13, base - 3, x - 8, base, yellow)
+    c.fill_rect(x + 8, base - 3, x + 13, base, yellow)
+    c.fill_rect(x - 13, base - 4, x - 8, base - 3, tile)
+    c.fill_rect(x + 8, base - 4, x + 13, base - 3, tile)
+    # main hall body — yellow plaster with column shadows
+    c.fill_rect(x - 7, base - 7, x + 7, base, yellow)
+    for cx in range(x - 6, x + 7, 3):
+        c.line(cx, base - 7, cx, base, dark)
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    # lower broad eave
+    c.fill_poly([(x - 9, base - 7), (x, base - 10), (x + 9, base - 7)], tile)
+    c.set(x - 10, base - 8, tile)
+    c.set(x + 10, base - 8, tile)
+    # upper storey and second great eave — the double-eave profile
+    c.fill_rect(x - 5, base - 12, x + 5, base - 10, yellow)
+    c.fill_poly([(x - 7, base - 12), (x, base - 15), (x + 7, base - 12)], tile)
+    c.set(x - 8, base - 13, tile)
+    c.set(x + 8, base - 13, tile)
+    c.line(x, base - 15, x, base - 16, GOLD)
 
 
 def draw_wuhan_yangtze_river_bridge(c, x, base):
@@ -58,15 +72,54 @@ def draw_wuhan_yangtze_river_bridge(c, x, base):
 
 
 def draw_wuhan_sports_center_stadium(c, x, base):
-    """Wuhan Sports Center Stadium: modern stadium ring — concrete tiers, roof
-    shell, floodlight pylons."""
-    stadium_bowl(c, x, base, 31, "full")
+    """Wuhan Sports Center Stadium: the 'cloud sails' bowl — white tensile
+    membrane roof petals hanging from four great concrete corner pylons
+    over an open oval of stands."""
+    concrete = rgb(176, 172, 158)
+    dark = rgb(96, 100, 96)
+    shell = rgb(232, 230, 222)
+    green = rgb(74, 140, 80)
+    # four corner pylons leaning outward, taller than the shell
+    for fx, lean in ((x - 13, -1), (x - 6, 0), (x + 6, 0), (x + 13, 1)):
+        c.line(fx, base - 4, fx + lean, base - 15, concrete)
+        c.line(fx + 1, base - 4, fx + lean + 1, base - 15, concrete)
+    # open oval of stands and green field
+    c.fill_ellipse(x, base - 3, 12, 4, concrete)
+    c.fill_ellipse(x, base - 3, 9, 3, green)
+    c.fill_rect(x - 8, base - 3, x + 8, base - 1, green)
+    # the membrane sails — scalloped white panels slung between pylon tops
+    c.fill_poly([(x - 13, base - 13), (x - 6, base - 10), (x, base - 12), (x - 6, base - 8)], shell)
+    c.fill_poly([(x + 13, base - 13), (x + 6, base - 10), (x, base - 12), (x + 6, base - 8)], shell)
+    c.line(x - 13, base - 13, x - 6, base - 10, dark)
+    c.line(x + 13, base - 13, x + 6, base - 10, dark)
 
 
 def draw_gude_temple(c, x, base):
-    """Gude Temple: chinese temple hall — columned body under a heavy hip roof with
-    lifted eaves."""
-    temple_hall(c, x, base, 12, RED_WALL, TEMPLE_GREEN)
+    """Gude Temple: the Yuantong Hall hybrid — square concrete basilica of
+    gothic lancets and rose window crowned by nine burmese spires, nowhere
+    else in china looks like this."""
+    concrete = rgb(188, 178, 160)
+    dark = rgb(128, 120, 104)
+    gold = rgb(196, 150, 70)
+    # the square hall
+    c.fill_rect(x - 9, base - 8, x + 9, base, concrete)
+    # pointed lancet arches across the facade
+    for wx in range(x - 7, x + 8, 4):
+        c.fill_rect(wx, base - 5, wx + 1, base - 1, INK)
+        c.set(wx, base - 6, INK)
+    # rose window above the entry
+    c.fill_circle(x, base - 6, 1, dark)
+    c.set(x, base - 6, INK)
+    # heavy cornice with lotus posts
+    c.line(x - 9, base - 8, x + 9, base - 8, dark)
+    for px in range(x - 8, x + 9, 2):
+        c.set(px, base - 9, dark)
+    # crown of burmese spires — big central, smaller flanking
+    for sx, h, w in ((x, 8, 3), (x - 5, 5, 2), (x + 5, 5, 2), (x - 8, 4, 1), (x + 8, 4, 1)):
+        ytop = base - 9 - h
+        c.fill_rect(sx - w // 2, base - 11, sx + w // 2, base - 9, gold)
+        c.fill_poly([(sx - w // 2 - 1, base - 11), (sx, ytop), (sx + w // 2 + 1, base - 11)], gold)
+        c.set(sx, ytop - 1, GOLD)
 
 
 BESPOKE = {

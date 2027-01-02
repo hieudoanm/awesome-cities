@@ -2779,28 +2779,28 @@
           "baoji": {
             "baoji-bronze-ware-museum": {
               "file": "landmarks/asia/east-asia/china/baoji/baoji-bronze-ware-museum.png",
-              "width": 19,
-              "height": 9
+              "height": 15,
+              "width": 33
             },
             "baoji-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/baoji/baoji-confucius-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 12,
+              "width": 31
             },
             "baoji-stadium": {
               "file": "landmarks/asia/east-asia/china/baoji/baoji-stadium.png",
-              "width": 31,
-              "height": 15
+              "height": 16,
+              "width": 27
             },
             "famen-temple": {
               "file": "landmarks/asia/east-asia/china/baoji/famen-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 27,
+              "width": 17
             },
             "jintai-temple": {
               "file": "landmarks/asia/east-asia/china/baoji/jintai-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 22,
+              "width": 27
             }
           },
           "baoshan": {
@@ -4345,28 +4345,28 @@
           "liuzhou": {
             "liuzhou-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/liuzhou/liuzhou-confucius-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 18,
+              "width": 21
             },
             "liuzhou-museum": {
               "file": "landmarks/asia/east-asia/china/liuzhou/liuzhou-museum.png",
-              "width": 21,
-              "height": 10
+              "height": 9,
+              "width": 27
             },
             "liuzhou-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/liuzhou/liuzhou-sports-center-stadium.png",
-              "width": 33,
-              "height": 15
+              "height": 14,
+              "width": 29
             },
             "xilai-temple": {
               "file": "landmarks/asia/east-asia/china/liuzhou/xilai-temple.png",
-              "width": 15,
-              "height": 8
+              "height": 21,
+              "width": 31
             },
             "yufeng-mountain-temple": {
               "file": "landmarks/asia/east-asia/china/liuzhou/yufeng-mountain-temple.png",
-              "width": 19,
-              "height": 8
+              "height": 22,
+              "width": 23
             }
           },
           "luan": {
@@ -4966,28 +4966,28 @@
           "quanzhou": {
             "kaiyuan-temple-quanzhou": {
               "file": "landmarks/asia/east-asia/china/quanzhou/kaiyuan-temple-quanzhou.png",
-              "width": 19,
-              "height": 8
+              "height": 19,
+              "width": 25
             },
             "luoyang-bridge": {
               "file": "landmarks/asia/east-asia/china/quanzhou/luoyang-bridge.png",
-              "width": 27,
-              "height": 6
+              "height": 10,
+              "width": 31
             },
             "qingjing-mosque": {
               "file": "landmarks/asia/east-asia/china/quanzhou/qingjing-mosque.png",
-              "width": 21,
-              "height": 14
+              "height": 12,
+              "width": 18
             },
             "quanzhou-museum": {
               "file": "landmarks/asia/east-asia/china/quanzhou/quanzhou-museum.png",
-              "width": 19,
-              "height": 9
+              "height": 16,
+              "width": 27
             },
             "quanzhou-stadium": {
               "file": "landmarks/asia/east-asia/china/quanzhou/quanzhou-stadium.png",
-              "width": 35,
-              "height": 15
+              "height": 19,
+              "width": 29
             }
           },
           "qujing": {
@@ -5560,28 +5560,28 @@
           "wuhan": {
             "gude-temple": {
               "file": "landmarks/asia/east-asia/china/wuhan/gude-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 19,
+              "width": 19
             },
             "guiyuan-temple": {
               "file": "landmarks/asia/east-asia/china/wuhan/guiyuan-temple.png",
-              "width": 19,
-              "height": 8
+              "height": 17,
+              "width": 27
             },
             "wuhan-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/wuhan/wuhan-sports-center-stadium.png",
-              "width": 37,
-              "height": 15
+              "height": 16,
+              "width": 30
             },
             "wuhan-yangtze-river-bridge": {
               "file": "landmarks/asia/east-asia/china/wuhan/wuhan-yangtze-river-bridge.png",
-              "width": 31,
-              "height": 10
+              "height": 10,
+              "width": 31
             },
             "yellow-crane-tower": {
               "file": "landmarks/asia/east-asia/china/wuhan/yellow-crane-tower.png",
-              "width": 11,
-              "height": 25
+              "height": 25,
+              "width": 11
             }
           },
           "wuhu": {
