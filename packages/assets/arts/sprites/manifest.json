@@ -675,28 +675,28 @@
           "juba": {
             "dr-john-garang-mausoleum": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/dr-john-garang-mausoleum.png",
-              "width": 30,
-              "height": 9
+              "height": 9,
+              "width": 30
             },
             "juba-cathedral": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-cathedral.png",
-              "width": 20,
-              "height": 15
+              "height": 15,
+              "width": 20
             },
             "juba-clock-tower": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-clock-tower.png",
-              "width": 5,
-              "height": 19
+              "height": 19,
+              "width": 5
             },
             "juba-grand-mosque": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-grand-mosque.png",
-              "width": 23,
-              "height": 16
+              "height": 16,
+              "width": 23
             },
             "juba-national-stadium": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-national-stadium.png",
-              "width": 21,
-              "height": 10
+              "height": 10,
+              "width": 21
             }
           }
         },
@@ -1048,28 +1048,28 @@
           "kisangani": {
             "kisangani-cathedral": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-cathedral.png",
-              "width": 18,
-              "height": 13
+              "height": 13,
+              "width": 18
             },
             "kisangani-central-mosque": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-central-mosque.png",
-              "width": 19,
-              "height": 14
+              "height": 12,
+              "width": 18
             },
             "kisangani-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-stadium.png",
-              "width": 21,
-              "height": 10
+              "height": 13,
+              "width": 23
             },
             "tshopo-river-bridge": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/tshopo-river-bridge.png",
-              "width": 27,
-              "height": 7
+              "height": 7,
+              "width": 27
             },
             "wagenia-falls-monument": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/wagenia-falls-monument.png",
-              "width": 21,
-              "height": 9
+              "height": 9,
+              "width": 21
             }
           },
           "lubumbashi": {
@@ -1102,28 +1102,28 @@
           "mbuji-mayi": {
             "kasai-oriental-museum": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/kasai-oriental-museum.png",
-              "width": 21,
-              "height": 9
+              "height": 7,
+              "width": 17
             },
             "mbuji-mayi-cathedral": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-cathedral.png",
-              "width": 20,
-              "height": 17
+              "height": 17,
+              "width": 20
             },
             "mbuji-mayi-central-mosque": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-central-mosque.png",
-              "width": 19,
-              "height": 14
+              "height": 15,
+              "width": 16
             },
             "mbuji-mayi-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-stadium.png",
-              "width": 21,
-              "height": 10
+              "height": 10,
+              "width": 25
             },
             "tshibwe-bridge-monument": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/tshibwe-bridge-monument.png",
-              "width": 25,
-              "height": 14
+              "height": 14,
+              "width": 25
             }
           }
         },

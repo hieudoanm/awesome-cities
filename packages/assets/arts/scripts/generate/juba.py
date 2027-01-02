@@ -62,17 +62,26 @@ def draw_garang_mausoleum(c, x, base):
 
 
 def draw_juba_stadium(c, x, base):
-    """Juba National Stadium: the national bowl — continuous ring,
-    simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Juba National Stadium: south sudan's national ground — the single
+    covered grandstand with its bright metal roof, open earth-and-concrete
+    banks around, slender light poles."""
+    concrete = rgb(206, 200, 190)
+    dark = rgb(152, 148, 140)
+    roof = rgb(200, 210, 218)
+    green = rgb(90, 148, 88)
     width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.fill_rect(x0 + 2, base - 3, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, dark)
+    c.fill_rect(x - 7, base - 2, x + 7, base, green)
+    c.fill_rect(x - 5, base - 5, x + 5, base - 3, concrete)
+    c.fill_rect(x - 6, base - 7, x + 6, base - 6, roof)
+    c.line(x - 6, base - 7, x + 6, base - 7, dark)
+    for cx in range(x - 5, x + 6, 4):
+        c.line(cx, base - 6, cx, base - 5, dark)
+    for fx in (x - 10, x + 10):
+        c.line(fx, base - 2, fx, base - 9, dark)
+        c.set(fx, base - 9, rgb(255, 240, 180))
 
 
 def draw_juba_clock_tower(c, x, base):

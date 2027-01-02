@@ -25,20 +25,24 @@ def draw_kisangani_cathedral(c, x, base):
 
 
 def draw_kisangani_mosque(c, x, base):
-    """Kisangani Central Mosque: the green-domed central mosque — white
-    prayer hall, pencil minaret."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(74, 130, 86)
-    c.fill_rect(x - 7, base - 5, x + 7, base, white)
-    c.line(x - 7, base - 5, x + 7, base - 5, dark)
-    paint_dome(c, x, base - 5, 3, green)
-    for wx in range(x - 5, x + 6, 3):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    tx = x + 9
-    c.fill_rect(tx, base - 11, tx + 1, base, white)
-    c.fill_rect(tx - 1, base - 8, tx + 2, base - 7, dark)
-    c.fill_poly([(tx - 1, base - 11), (tx, base - 14), (tx + 2, base - 11)], green)
+    """Kisangani Central Mosque: the grande mosquee of boyoma — broad white
+    prayer hall, large green dome over the mihrab axis, twin square
+    minarets with green pyramid caps."""
+    white = rgb(236, 234, 226)
+    dark = rgb(170, 168, 160)
+    green = rgb(74, 132, 96)
+    width = 16
+    x0 = x - width // 2
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, white)
+    for ax in range(x0 + 3, x0 + width - 3, 3):
+        c.fill_rect(ax, base - 3, ax + 1, base - 1, INK)
+    c.line(x0 + 2, base - 4, x0 + width - 2, base - 4, dark)
+    c.fill_ellipse(x, base - 5, 4, 3, green)
+    c.line(x, base - 8, x, base - 10, GOLD)
+    for mx in (x0, x0 + width - 2):
+        c.fill_rect(mx, base - 8, mx + 1, base, white)
+        c.fill_poly([(mx - 1, base - 8), (mx, base - 11), (mx + 2, base - 8)], green)
+        c.set(mx + 1, base - 11, GOLD)
 
 
 def draw_tshopo_bridge(c, x, base):
@@ -59,17 +63,24 @@ def draw_tshopo_bridge(c, x, base):
 
 
 def draw_kisangani_stadium(c, x, base):
-    """Kisangani Stadium: the riverside bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Stade Lumumba: kisangani's river-city ground — weathered concrete
+    terraces, small central covered tribune, the tall light pylons rising
+    over the congo canopy."""
+    concrete = rgb(190, 186, 178)
+    dark = rgb(140, 138, 132)
+    green = rgb(90, 148, 88)
     width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.fill_rect(x0 + 2, base - 3, x0 + width - 2, base, concrete)
+    for bx in range(x0 + 3, x0 + width - 3, 4):
+        c.line(bx, base - 3, bx, base, dark)
+    c.fill_rect(x - 6, base - 2, x + 6, base, green)
+    c.fill_rect(x - 3, base - 6, x + 3, base - 4, concrete)
+    c.fill_poly([(x - 4, base - 6), (x, base - 8), (x + 4, base - 6)], rgb(170, 120, 84))
+    c.line(x - 4, base - 6, x, base - 8, dark)
+    for fx in (x - 10, x + 10):
+        c.line(fx, base - 3, fx, base - 11, dark)
+        c.fill_rect(fx - 1, base - 12, fx + 1, base - 11, rgb(226, 226, 220))
 
 
 def draw_wagenia(c, x, base):
