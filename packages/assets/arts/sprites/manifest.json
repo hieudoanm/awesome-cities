@@ -2752,28 +2752,28 @@
           "baoding": {
             "ancient-lotus-pond": {
               "file": "landmarks/asia/east-asia/china/baoding/ancient-lotus-pond.png",
-              "width": 15,
-              "height": 9
+              "height": 9,
+              "width": 27
             },
             "baoding-museum": {
               "file": "landmarks/asia/east-asia/china/baoding/baoding-museum.png",
-              "width": 19,
-              "height": 10
+              "height": 8,
+              "width": 19
             },
             "baoding-people-s-stadium": {
               "file": "landmarks/asia/east-asia/china/baoding/baoding-people-s-stadium.png",
-              "width": 31,
-              "height": 15
+              "height": 13,
+              "width": 27
             },
             "daci-temple": {
               "file": "landmarks/asia/east-asia/china/baoding/daci-temple.png",
-              "width": 15,
-              "height": 8
+              "height": 20,
+              "width": 11
             },
             "zhili-governor-office": {
               "file": "landmarks/asia/east-asia/china/baoding/zhili-governor-office.png",
-              "width": 15,
-              "height": 9
+              "height": 16,
+              "width": 18
             }
           },
           "baoji": {
@@ -3157,28 +3157,28 @@
           "chengtangcun": {
             "tengzhou-church": {
               "file": "landmarks/asia/east-asia/china/chengtangcun/tengzhou-church.png",
-              "width": 13,
-              "height": 17
+              "height": 13,
+              "width": 15
             },
             "tengzhou-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/chengtangcun/tengzhou-confucius-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 9,
+              "width": 25
             },
             "tengzhou-museum": {
               "file": "landmarks/asia/east-asia/china/chengtangcun/tengzhou-museum.png",
-              "width": 19,
-              "height": 9
+              "height": 7,
+              "width": 19
             },
             "tengzhou-olympic-center-stadium": {
               "file": "landmarks/asia/east-asia/china/chengtangcun/tengzhou-olympic-center-stadium.png",
-              "width": 37,
-              "height": 15
+              "height": 11,
+              "width": 27
             },
             "tengzhou-pagoda": {
               "file": "landmarks/asia/east-asia/china/chengtangcun/tengzhou-pagoda.png",
-              "width": 11,
-              "height": 19
+              "height": 31,
+              "width": 13
             }
           },
           "chongqing": {
@@ -4480,28 +4480,28 @@
           "minhang": {
             "longhua-temple-minhang": {
               "file": "landmarks/asia/east-asia/china/minhang/longhua-temple-minhang.png",
-              "width": 15,
-              "height": 8
+              "height": 28,
+              "width": 13
             },
             "minhang-cultural-square-tower": {
               "file": "landmarks/asia/east-asia/china/minhang/minhang-cultural-square-tower.png",
-              "width": 5,
-              "height": 18
+              "height": 18,
+              "width": 17
             },
             "minhang-museum": {
               "file": "landmarks/asia/east-asia/china/minhang/minhang-museum.png",
-              "width": 21,
-              "height": 10
+              "height": 10,
+              "width": 21
             },
             "minhang-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/minhang/minhang-sports-center-stadium.png",
-              "width": 35,
-              "height": 15
+              "height": 12,
+              "width": 25
             },
             "qibao-ancient-town": {
               "file": "landmarks/asia/east-asia/china/minhang/qibao-ancient-town.png",
-              "width": 20,
-              "height": 9
+              "height": 7,
+              "width": 27
             }
           },
           "nanchang": {
