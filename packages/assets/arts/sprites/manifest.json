@@ -271,8 +271,8 @@
           "gitega": {
             "gitega-cathedral": {
               "file": "landmarks/africa/eastern-africa/burundi/gitega/gitega-cathedral.png",
-              "width": 18,
-              "height": 13
+              "width": 25,
+              "height": 25
             },
             "gitega-central-mosque": {
               "file": "landmarks/africa/eastern-africa/burundi/gitega/gitega-central-mosque.png",
@@ -286,8 +286,8 @@
             },
             "ingoma-stadium": {
               "file": "landmarks/africa/eastern-africa/burundi/gitega/ingoma-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 31,
+              "height": 14
             },
             "royal-palace-of-gitega": {
               "file": "landmarks/africa/eastern-africa/burundi/gitega/royal-palace-of-gitega.png",
@@ -417,7 +417,7 @@
             "bukhungu-stadium": {
               "file": "landmarks/africa/eastern-africa/kenya/kakamega/bukhungu-stadium.png",
               "width": 21,
-              "height": 10
+              "height": 9
             },
             "crying-stone-monument": {
               "file": "landmarks/africa/eastern-africa/kenya/kakamega/crying-stone-monument.png",
@@ -426,13 +426,13 @@
             },
             "kakamega-cathedral": {
               "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-cathedral.png",
-              "width": 17,
-              "height": 18
+              "width": 13,
+              "height": 11
             },
             "kakamega-central-mosque": {
               "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-central-mosque.png",
-              "width": 19,
-              "height": 14
+              "width": 13,
+              "height": 9
             },
             "kakamega-forest-gate": {
               "file": "landmarks/africa/eastern-africa/kenya/kakamega/kakamega-forest-gate.png",
@@ -559,8 +559,8 @@
           "maputo": {
             "estadio-do-zimpeto": {
               "file": "landmarks/africa/eastern-africa/mozambique/maputo/estadio-do-zimpeto.png",
-              "width": 27,
-              "height": 11
+              "width": 29,
+              "height": 13
             },
             "fortress-of-maputo": {
               "file": "landmarks/africa/eastern-africa/mozambique/maputo/fortress-of-maputo.png",
@@ -588,8 +588,8 @@
           "kigali": {
             "amahoro-stadium": {
               "file": "landmarks/africa/eastern-africa/rwanda/kigali/amahoro-stadium.png",
-              "width": 27,
-              "height": 11
+              "width": 32,
+              "height": 14
             },
             "kigali-city-tower": {
               "file": "landmarks/africa/eastern-africa/rwanda/kigali/kigali-city-tower.png",
@@ -608,8 +608,8 @@
             },
             "sainte-famille-cathedral": {
               "file": "landmarks/africa/eastern-africa/rwanda/kigali/sainte-famille-cathedral.png",
-              "width": 17,
-              "height": 18
+              "width": 27,
+              "height": 29
             }
           }
         },
@@ -632,8 +632,8 @@
             },
             "stad-linite": {
               "file": "landmarks/africa/eastern-africa/seychelles/victoria/stad-linite.png",
-              "width": 21,
-              "height": 10
+              "width": 35,
+              "height": 15
             },
             "victoria-clocktower": {
               "file": "landmarks/africa/eastern-africa/seychelles/victoria/victoria-clocktower.png",
@@ -799,8 +799,8 @@
             },
             "national-heroes-stadium": {
               "file": "landmarks/africa/eastern-africa/zambia/lusaka/national-heroes-stadium.png",
-              "width": 27,
-              "height": 11
+              "width": 23,
+              "height": 10
             },
             "national-museum-lusaka": {
               "file": "landmarks/africa/eastern-africa/zambia/lusaka/national-museum-lusaka.png",
@@ -905,7 +905,7 @@
           "yaounde": {
             "ahmadou-ahidjo-stadium": {
               "file": "landmarks/africa/middle-africa/cameroon/yaounde/ahmadou-ahidjo-stadium.png",
-              "width": 27,
+              "width": 25,
               "height": 11
             },
             "cathedral-of-our-lady-of-victories-yaounde": {
@@ -925,8 +925,8 @@
             },
             "yaounde-central-mosque": {
               "file": "landmarks/africa/middle-africa/cameroon/yaounde/yaounde-central-mosque.png",
-              "width": 23,
-              "height": 15
+              "width": 15,
+              "height": 13
             }
           }
         },
@@ -979,12 +979,12 @@
             "national-museum-of-chad": {
               "file": "landmarks/africa/middle-africa/chad/n-djamena/national-museum-of-chad.png",
               "width": 21,
-              "height": 9
+              "height": 8
             },
             "stade-idriss-deby": {
               "file": "landmarks/africa/middle-africa/chad/n-djamena/stade-idriss-deby.png",
-              "width": 21,
-              "height": 10
+              "width": 25,
+              "height": 8
             }
           }
         },
@@ -1095,8 +1095,8 @@
             },
             "tp-mazembe-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi/tp-mazembe-stadium.png",
-              "width": 27,
-              "height": 11
+              "width": 29,
+              "height": 20
             }
           },
           "mbuji-mayi": {
@@ -1190,7 +1190,7 @@
             "estadio-12-de-julho": {
               "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/estadio-12-de-julho.png",
               "width": 21,
-              "height": 11
+              "height": 8
             },
             "fort-sao-sebastao": {
               "file": "landmarks/africa/middle-africa/sao-tome-and-principe/sao-tome/fort-sao-sebastao.png",
@@ -1464,8 +1464,8 @@
             },
             "omdurman-stadium": {
               "file": "landmarks/africa/northern-africa/sudan/omdurman/omdurman-stadium.png",
-              "width": 23,
-              "height": 11
+              "width": 29,
+              "height": 12
             }
           }
         },
@@ -1538,13 +1538,13 @@
             },
             "mbabane-mosque": {
               "file": "landmarks/africa/southern-africa/eswatini/mbabane/mbabane-mosque.png",
-              "width": 19,
-              "height": 14
+              "width": 31,
+              "height": 29
             },
             "our-lady-of-the-assumption-cathedral-mbabane": {
               "file": "landmarks/africa/southern-africa/eswatini/mbabane/our-lady-of-the-assumption-cathedral-mbabane.png",
-              "width": 18,
-              "height": 13
+              "width": 23,
+              "height": 31
             },
             "parliament-of-eswatini": {
               "file": "landmarks/africa/southern-africa/eswatini/mbabane/parliament-of-eswatini.png",
@@ -1553,8 +1553,8 @@
             },
             "somhlolo-national-stadium": {
               "file": "landmarks/africa/southern-africa/eswatini/mbabane/somhlolo-national-stadium.png",
-              "width": 21,
-              "height": 10
+              "width": 33,
+              "height": 13
             }
           }
         },
@@ -1572,8 +1572,8 @@
             },
             "maseru-central-mosque": {
               "file": "landmarks/africa/southern-africa/lesotho/maseru/maseru-central-mosque.png",
-              "width": 19,
-              "height": 14
+              "width": 31,
+              "height": 24
             },
             "parliament-of-lesotho": {
               "file": "landmarks/africa/southern-africa/lesotho/maseru/parliament-of-lesotho.png",
@@ -1582,8 +1582,8 @@
             },
             "setsoto-stadium": {
               "file": "landmarks/africa/southern-africa/lesotho/maseru/setsoto-stadium.png",
-              "width": 21,
-              "height": 10
+              "width": 33,
+              "height": 16
             }
           }
         },
@@ -1743,8 +1743,8 @@
             },
             "regina-mundi-church": {
               "file": "landmarks/africa/southern-africa/south-africa/soweto/regina-mundi-church.png",
-              "width": 18,
-              "height": 13
+              "width": 27,
+              "height": 22
             },
             "vilakazi-street-museum": {
               "file": "landmarks/africa/southern-africa/south-africa/soweto/vilakazi-street-museum.png",
@@ -1779,8 +1779,8 @@
             },
             "stade-charles-de-gaulle": {
               "file": "landmarks/africa/western-africa/benin/porto-novo/stade-charles-de-gaulle.png",
-              "width": 23,
-              "height": 11
+              "width": 27,
+              "height": 14
             }
           }
         },
@@ -1847,7 +1847,7 @@
             "felix-houphouet-boigny-stadium": {
               "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/felix-houphouet-boigny-stadium.png",
               "width": 27,
-              "height": 11
+              "height": 14
             },
             "grand-mosque-of-abidjan": {
               "file": "landmarks/africa/western-africa/cote-d-ivoire/abidjan/grand-mosque-of-abidjan.png",
@@ -2344,7 +2344,7 @@
             "sani-abacha-stadium": {
               "file": "landmarks/africa/western-africa/nigeria/kano/sani-abacha-stadium.png",
               "width": 23,
-              "height": 11
+              "height": 16
             }
           },
           "lagos": {
@@ -2414,8 +2414,8 @@
             },
             "liberation-stadium": {
               "file": "landmarks/africa/western-africa/nigeria/port-harcourt/liberation-stadium.png",
-              "width": 23,
-              "height": 11
+              "width": 29,
+              "height": 15
             },
             "port-harcourt-city-hall": {
               "file": "landmarks/africa/western-africa/nigeria/port-harcourt/port-harcourt-city-hall.png",
@@ -2496,8 +2496,8 @@
             },
             "lome-grand-mosque": {
               "file": "landmarks/africa/western-africa/togo/lome/lome-grand-mosque.png",
-              "width": 23,
-              "height": 19
+              "width": 27,
+              "height": 29
             },
             "sacred-heart-cathedral-lome": {
               "file": "landmarks/africa/western-africa/togo/lome/sacred-heart-cathedral-lome.png",
@@ -2506,8 +2506,8 @@
             },
             "stade-de-kegue": {
               "file": "landmarks/africa/western-africa/togo/lome/stade-de-kegue.png",
-              "width": 25,
-              "height": 11
+              "width": 29,
+              "height": 13
             },
             "togo-national-museum": {
               "file": "landmarks/africa/western-africa/togo/lome/togo-national-museum.png",
@@ -2524,8 +2524,8 @@
           "almaty": {
             "almaty-central-stadium": {
               "file": "landmarks/asia/central-asia/kazakhstan/almaty/almaty-central-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 21,
+              "height": 10
             },
             "central-mosque-almaty": {
               "file": "landmarks/asia/central-asia/kazakhstan/almaty/central-mosque-almaty.png",
@@ -2624,8 +2624,8 @@
             },
             "pamir-stadium": {
               "file": "landmarks/asia/central-asia/tajikistan/dushanbe/pamir-stadium.png",
-              "width": 21,
-              "height": 10
+              "width": 31,
+              "height": 15
             },
             "rudaki-monument": {
               "file": "landmarks/asia/central-asia/tajikistan/dushanbe/rudaki-monument.png",
@@ -2833,27 +2833,27 @@
           "baotou": {
             "baotou-museum": {
               "file": "landmarks/asia/east-asia/china/baotou/baotou-museum.png",
-              "width": 17,
-              "height": 9
+              "width": 21,
+              "height": 10
             },
             "baotou-olympic-sports-center": {
               "file": "landmarks/asia/east-asia/china/baotou/baotou-olympic-sports-center.png",
-              "width": 37,
+              "width": 33,
               "height": 15
             },
             "baotou-paradise-temple": {
               "file": "landmarks/asia/east-asia/china/baotou/baotou-paradise-temple.png",
-              "width": 17,
+              "width": 15,
               "height": 8
             },
             "nanhai-temple": {
               "file": "landmarks/asia/east-asia/china/baotou/nanhai-temple.png",
-              "width": 17,
+              "width": 19,
               "height": 8
             },
             "wudang-zhao-monastery": {
               "file": "landmarks/asia/east-asia/china/baotou/wudang-zhao-monastery.png",
-              "width": 19,
+              "width": 21,
               "height": 8
             }
           },
@@ -2887,17 +2887,17 @@
           "bazhong": {
             "bazhong-church": {
               "file": "landmarks/asia/east-asia/china/bazhong/bazhong-church.png",
-              "width": 11,
+              "width": 13,
               "height": 17
             },
             "bazhong-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/bazhong/bazhong-confucius-temple.png",
-              "width": 19,
-              "height": 8
+              "width": 17,
+              "height": 9
             },
             "bazhong-museum": {
               "file": "landmarks/asia/east-asia/china/bazhong/bazhong-museum.png",
-              "width": 21,
+              "width": 19,
               "height": 10
             },
             "bazhong-stadium": {
@@ -3022,13 +3022,13 @@
           "changsha": {
             "helong-stadium": {
               "file": "landmarks/asia/east-asia/china/changsha/helong-stadium.png",
-              "width": 31,
+              "width": 37,
               "height": 15
             },
             "hunan-provincial-museum": {
               "file": "landmarks/asia/east-asia/china/changsha/hunan-provincial-museum.png",
-              "width": 21,
-              "height": 10
+              "width": 17,
+              "height": 9
             },
             "orange-isle-mao-statue": {
               "file": "landmarks/asia/east-asia/china/changsha/orange-isle-mao-statue.png",
@@ -3211,27 +3211,27 @@
           "cixi": {
             "cixi-catholic-church": {
               "file": "landmarks/asia/east-asia/china/cixi/cixi-catholic-church.png",
-              "width": 11,
+              "width": 15,
               "height": 17
             },
             "cixi-museum": {
               "file": "landmarks/asia/east-asia/china/cixi/cixi-museum.png",
-              "width": 17,
+              "width": 19,
               "height": 10
             },
             "cixi-temple": {
               "file": "landmarks/asia/east-asia/china/cixi/cixi-temple.png",
-              "width": 17,
+              "width": 19,
               "height": 8
             },
             "ningbo-cixi-stadium": {
               "file": "landmarks/asia/east-asia/china/cixi/ningbo-cixi-stadium.png",
-              "width": 31,
+              "width": 39,
               "height": 15
             },
             "tongji-bridge": {
               "file": "landmarks/asia/east-asia/china/cixi/tongji-bridge.png",
-              "width": 27,
+              "width": 25,
               "height": 6
             }
           },
@@ -3528,7 +3528,7 @@
             },
             "tianhe-stadium": {
               "file": "landmarks/asia/east-asia/china/guangzhou/tianhe-stadium.png",
-              "width": 35,
+              "width": 33,
               "height": 15
             }
           },
@@ -3572,13 +3572,13 @@
             },
             "guilin-stadium": {
               "file": "landmarks/asia/east-asia/china/guilin/guilin-stadium.png",
-              "width": 31,
+              "width": 33,
               "height": 15
             },
             "jingjiang-palace-gate": {
               "file": "landmarks/asia/east-asia/china/guilin/jingjiang-palace-gate.png",
-              "width": 17,
-              "height": 13
+              "width": 15,
+              "height": 12
             },
             "sun-and-moon-pagodas": {
               "file": "landmarks/asia/east-asia/china/guilin/sun-and-moon-pagodas.png",
@@ -3864,18 +3864,18 @@
             },
             "huizhou-museum": {
               "file": "landmarks/asia/east-asia/china/huizhou/huizhou-museum.png",
-              "width": 21,
+              "width": 19,
               "height": 10
             },
             "huizhou-olympic-stadium": {
               "file": "landmarks/asia/east-asia/china/huizhou/huizhou-olympic-stadium.png",
-              "width": 35,
+              "width": 37,
               "height": 15
             },
             "huizhou-west-lake-pavilion": {
               "file": "landmarks/asia/east-asia/china/huizhou/huizhou-west-lake-pavilion.png",
-              "width": 13,
-              "height": 8
+              "width": 17,
+              "height": 9
             },
             "sizhou-pagoda": {
               "file": "landmarks/asia/east-asia/china/huizhou/sizhou-pagoda.png",
@@ -4021,13 +4021,13 @@
           "jinan": {
             "baotu-spring-pavilion": {
               "file": "landmarks/asia/east-asia/china/jinan/baotu-spring-pavilion.png",
-              "width": 13,
+              "width": 15,
               "height": 8
             },
             "daming-lake-pavilion": {
               "file": "landmarks/asia/east-asia/china/jinan/daming-lake-pavilion.png",
-              "width": 13,
-              "height": 8
+              "width": 17,
+              "height": 9
             },
             "hongjialou-cathedral": {
               "file": "landmarks/asia/east-asia/china/jinan/hongjialou-cathedral.png",
@@ -4036,13 +4036,13 @@
             },
             "jinan-olympic-stadium": {
               "file": "landmarks/asia/east-asia/china/jinan/jinan-olympic-stadium.png",
-              "width": 37,
+              "width": 39,
               "height": 15
             },
             "thousand-buddha-temple": {
               "file": "landmarks/asia/east-asia/china/jinan/thousand-buddha-temple.png",
-              "width": 17,
-              "height": 8
+              "width": 19,
+              "height": 9
             }
           },
           "jinhua": {
@@ -4399,7 +4399,7 @@
           "luliang": {
             "luliang-church": {
               "file": "landmarks/asia/east-asia/china/luliang/luliang-church.png",
-              "width": 13,
+              "width": 15,
               "height": 17
             },
             "luliang-confucius-temple": {
@@ -4414,12 +4414,12 @@
             },
             "luliang-museum": {
               "file": "landmarks/asia/east-asia/china/luliang/luliang-museum.png",
-              "width": 17,
-              "height": 9
+              "width": 19,
+              "height": 10
             },
             "luliang-stadium": {
               "file": "landmarks/asia/east-asia/china/luliang/luliang-stadium.png",
-              "width": 33,
+              "width": 39,
               "height": 15
             }
           },
@@ -4620,17 +4620,17 @@
             },
             "guangxi-sports-centre": {
               "file": "landmarks/asia/east-asia/china/nanning/guangxi-sports-centre.png",
-              "width": 33,
+              "width": 37,
               "height": 15
             },
             "nanning-bridge": {
               "file": "landmarks/asia/east-asia/china/nanning/nanning-bridge.png",
               "width": 29,
-              "height": 13
+              "height": 16
             },
             "nanning-mosque": {
               "file": "landmarks/asia/east-asia/china/nanning/nanning-mosque.png",
-              "width": 21,
+              "width": 23,
               "height": 14
             },
             "yongjiang-pagoda": {
@@ -4696,7 +4696,7 @@
           "ningbo": {
             "king-ashoka-temple": {
               "file": "landmarks/asia/east-asia/china/ningbo/king-ashoka-temple.png",
-              "width": 19,
+              "width": 17,
               "height": 8
             },
             "ningbo-cathedral": {
@@ -4706,7 +4706,7 @@
             },
             "ningbo-olympic-sports-centre": {
               "file": "landmarks/asia/east-asia/china/ningbo/ningbo-olympic-sports-centre.png",
-              "width": 35,
+              "width": 33,
               "height": 15
             },
             "tianfeng-pagoda": {
@@ -4716,7 +4716,7 @@
             },
             "tianyi-pavilion": {
               "file": "landmarks/asia/east-asia/china/ningbo/tianyi-pavilion.png",
-              "width": 13,
+              "width": 17,
               "height": 8
             }
           },
@@ -5047,27 +5047,27 @@
           "shangqiu": {
             "guide-fu-confucian-temple": {
               "file": "landmarks/asia/east-asia/china/shangqiu/guide-fu-confucian-temple.png",
-              "width": 15,
-              "height": 8
+              "width": 17,
+              "height": 9
             },
             "shangqiu-church": {
               "file": "landmarks/asia/east-asia/china/shangqiu/shangqiu-church.png",
-              "width": 11,
+              "width": 13,
               "height": 17
             },
             "shangqiu-mosque": {
               "file": "landmarks/asia/east-asia/china/shangqiu/shangqiu-mosque.png",
-              "width": 21,
+              "width": 23,
               "height": 14
             },
             "shangqiu-museum": {
               "file": "landmarks/asia/east-asia/china/shangqiu/shangqiu-museum.png",
-              "width": 17,
+              "width": 23,
               "height": 10
             },
             "shangqiu-stadium": {
               "file": "landmarks/asia/east-asia/china/shangqiu/shangqiu-stadium.png",
-              "width": 33,
+              "width": 39,
               "height": 15
             }
           },
@@ -5182,7 +5182,7 @@
           "shijiazhuang": {
             "hebei-museum": {
               "file": "landmarks/asia/east-asia/china/shijiazhuang/hebei-museum.png",
-              "width": 21,
+              "width": 23,
               "height": 10
             },
             "longxing-temple": {
@@ -5192,7 +5192,7 @@
             },
             "shijiazhuang-stadium": {
               "file": "landmarks/asia/east-asia/china/shijiazhuang/shijiazhuang-stadium.png",
-              "width": 35,
+              "width": 37,
               "height": 15
             },
             "xumi-pagoda-zhengding": {
@@ -5202,35 +5202,35 @@
             },
             "zhaozhou-bridge-museum": {
               "file": "landmarks/asia/east-asia/china/shijiazhuang/zhaozhou-bridge-museum.png",
-              "width": 29,
-              "height": 13
+              "width": 31,
+              "height": 12
             }
           },
           "shiyan": {
             "nanyan-temple": {
               "file": "landmarks/asia/east-asia/china/shiyan/nanyan-temple.png",
-              "width": 19,
+              "width": 17,
               "height": 8
             },
             "shiyan-museum": {
               "file": "landmarks/asia/east-asia/china/shiyan/shiyan-museum.png",
-              "width": 17,
-              "height": 9
+              "width": 19,
+              "height": 10
             },
             "shiyan-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/shiyan/shiyan-sports-center-stadium.png",
-              "width": 31,
+              "width": 35,
               "height": 15
             },
             "wudang-golden-hall": {
               "file": "landmarks/asia/east-asia/china/shiyan/wudang-golden-hall.png",
               "width": 15,
-              "height": 9
+              "height": 10
             },
             "zixiao-temple": {
               "file": "landmarks/asia/east-asia/china/shiyan/zixiao-temple.png",
-              "width": 17,
-              "height": 8
+              "width": 19,
+              "height": 9
             }
           },
           "songjiang": {
@@ -5300,12 +5300,12 @@
             },
             "panmen-gate-suzhou": {
               "file": "landmarks/asia/east-asia/china/suzhou/panmen-gate-suzhou.png",
-              "width": 19,
+              "width": 17,
               "height": 13
             },
             "suzhou-olympic-sports-centre": {
               "file": "landmarks/asia/east-asia/china/suzhou/suzhou-olympic-sports-centre.png",
-              "width": 33,
+              "width": 35,
               "height": 15
             },
             "tiger-hill-pagoda": {
@@ -5344,8 +5344,8 @@
           "taiyuan": {
             "drum-tower-taiyuan": {
               "file": "landmarks/asia/east-asia/china/taiyuan/drum-tower-taiyuan.png",
-              "width": 11,
-              "height": 15
+              "width": 13,
+              "height": 20
             },
             "jinci-temple": {
               "file": "landmarks/asia/east-asia/china/taiyuan/jinci-temple.png",
@@ -5359,7 +5359,7 @@
             },
             "taiyuan-cathedral": {
               "file": "landmarks/asia/east-asia/china/taiyuan/taiyuan-cathedral.png",
-              "width": 13,
+              "width": 11,
               "height": 17
             },
             "twin-pagoda-temple-taiyuan": {
@@ -5511,18 +5511,18 @@
             },
             "weifang-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/weifang/weifang-confucius-temple.png",
-              "width": 19,
+              "width": 17,
               "height": 8
             },
             "weifang-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/weifang/weifang-sports-center-stadium.png",
-              "width": 35,
+              "width": 37,
               "height": 15
             },
             "weifang-world-kite-museum": {
               "file": "landmarks/asia/east-asia/china/weifang/weifang-world-kite-museum.png",
               "width": 19,
-              "height": 9
+              "height": 10
             },
             "wenxing-pagoda": {
               "file": "landmarks/asia/east-asia/china/weifang/wenxing-pagoda.png",
@@ -5642,27 +5642,27 @@
             "108-pagodas": {
               "file": "landmarks/asia/east-asia/china/wuzhong/108-pagodas.png",
               "width": 11,
-              "height": 24
+              "height": 19
             },
             "wuzhong-mosque": {
               "file": "landmarks/asia/east-asia/china/wuzhong/wuzhong-mosque.png",
-              "width": 21,
+              "width": 23,
               "height": 14
             },
             "wuzhong-museum": {
               "file": "landmarks/asia/east-asia/china/wuzhong/wuzhong-museum.png",
-              "width": 19,
-              "height": 9
+              "width": 15,
+              "height": 10
             },
             "wuzhong-stadium": {
               "file": "landmarks/asia/east-asia/china/wuzhong/wuzhong-stadium.png",
-              "width": 31,
+              "width": 37,
               "height": 15
             },
             "yellow-river-tower": {
               "file": "landmarks/asia/east-asia/china/wuzhong/yellow-river-tower.png",
               "width": 5,
-              "height": 21
+              "height": 17
             }
           },
           "xi-an": {
@@ -5836,7 +5836,7 @@
             "wenchang-tower": {
               "file": "landmarks/asia/east-asia/china/yangzhou/wenchang-tower.png",
               "width": 7,
-              "height": 20
+              "height": 18
             },
             "wuting-bridge": {
               "file": "landmarks/asia/east-asia/china/yangzhou/wuting-bridge.png",
@@ -5845,12 +5845,12 @@
             },
             "yangzhou-museum": {
               "file": "landmarks/asia/east-asia/china/yangzhou/yangzhou-museum.png",
-              "width": 19,
-              "height": 10
+              "width": 17,
+              "height": 9
             },
             "yangzhou-sports-park-stadium": {
               "file": "landmarks/asia/east-asia/china/yangzhou/yangzhou-sports-park-stadium.png",
-              "width": 37,
+              "width": 35,
               "height": 15
             }
           },
@@ -5938,7 +5938,7 @@
           "yiwu": {
             "guyue-bridge": {
               "file": "landmarks/asia/east-asia/china/yiwu/guyue-bridge.png",
-              "width": 27,
+              "width": 25,
               "height": 6
             },
             "yiwu-catholic-church": {
@@ -5948,12 +5948,12 @@
             },
             "yiwu-mosque": {
               "file": "landmarks/asia/east-asia/china/yiwu/yiwu-mosque.png",
-              "width": 21,
+              "width": 23,
               "height": 14
             },
             "yiwu-museum": {
               "file": "landmarks/asia/east-asia/china/yiwu/yiwu-museum.png",
-              "width": 21,
+              "width": 19,
               "height": 10
             },
             "yiwu-stadium": {
@@ -6074,26 +6074,26 @@
             "chongxi-pagoda": {
               "file": "landmarks/asia/east-asia/china/zhaoqing/chongxi-pagoda.png",
               "width": 11,
-              "height": 34
+              "height": 19
             },
             "zhaoqing-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/zhaoqing/zhaoqing-confucius-temple.png",
               "width": 17,
-              "height": 8
+              "height": 9
             },
             "zhaoqing-museum": {
               "file": "landmarks/asia/east-asia/china/zhaoqing/zhaoqing-museum.png",
-              "width": 17,
+              "width": 19,
               "height": 9
             },
             "zhaoqing-stadium": {
               "file": "landmarks/asia/east-asia/china/zhaoqing/zhaoqing-stadium.png",
-              "width": 31,
+              "width": 37,
               "height": 15
             },
             "zhaoqing-yuejiang-bridge": {
               "file": "landmarks/asia/east-asia/china/zhaoqing/zhaoqing-yuejiang-bridge.png",
-              "width": 27,
+              "width": 25,
               "height": 6
             }
           },
@@ -6400,7 +6400,7 @@
             "hikawa-shrine": {
               "file": "landmarks/asia/east-asia/japan/saitama/hikawa-shrine.png",
               "width": 15,
-              "height": 8
+              "height": 9
             },
             "omiya-bonsai-museum": {
               "file": "landmarks/asia/east-asia/japan/saitama/omiya-bonsai-museum.png",
@@ -6420,7 +6420,7 @@
             "tobu-zoo-tower": {
               "file": "landmarks/asia/east-asia/japan/saitama/tobu-zoo-tower.png",
               "width": 5,
-              "height": 19
+              "height": 17
             }
           },
           "sapporo": {
@@ -7719,8 +7719,8 @@
             },
             "khulna-stadium": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/khulna-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 31,
+              "height": 12
             },
             "sixty-dome-mosque": {
               "file": "landmarks/asia/southern-asia/bangladesh/khulna/sixty-dome-mosque.png",
@@ -7961,8 +7961,8 @@
             },
             "nahar-singh-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/india/faridabad/nahar-singh-cricket-stadium.png",
-              "width": 31,
-              "height": 18
+              "width": 23,
+              "height": 13
             },
             "raja-nahar-singh-palace": {
               "file": "landmarks/asia/southern-asia/india/faridabad/raja-nahar-singh-palace.png",
@@ -8543,35 +8543,30 @@
             }
           },
           "surat": {
-            "surat-castle": {
-              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
-              "width": 39,
-              "height": 21
-            },
-            "swaminarayan-temple-surat": {
-              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
-              "width": 27,
-              "height": 33
-            },
             "dutch-garden-mausoleum": {
               "file": "landmarks/asia/southern-asia/india/surat/dutch-garden-mausoleum.png",
               "width": 23,
               "height": 27
-            },
-            "surat-diamond-bourse": {
-              "file": "landmarks/asia/southern-asia/india/surat/surat-diamond-bourse.png",
-              "width": 33,
-              "height": 25
             },
             "sardar-vallabhbhai-patel-museum": {
               "file": "landmarks/asia/southern-asia/india/surat/sardar-vallabhbhai-patel-museum.png",
               "width": 27,
               "height": 27
             },
-            "chintamani-jain-temple": {
-              "file": "landmarks/asia/southern-asia/india/surat/chintamani-jain-temple.png",
-              "width": 25,
-              "height": 32
+            "surat-castle": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-castle.png",
+              "width": 39,
+              "height": 21
+            },
+            "surat-diamond-bourse": {
+              "file": "landmarks/asia/southern-asia/india/surat/surat-diamond-bourse.png",
+              "width": 33,
+              "height": 25
+            },
+            "swaminarayan-temple-surat": {
+              "file": "landmarks/asia/southern-asia/india/surat/swaminarayan-temple-surat.png",
+              "width": 27,
+              "height": 33
             }
           },
           "thane": {
@@ -8702,8 +8697,8 @@
             },
             "karaj-stadium": {
               "file": "landmarks/asia/southern-asia/iran/karaj/karaj-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 23,
+              "height": 13
             },
             "shah-abbasi-palace-karaj": {
               "file": "landmarks/asia/southern-asia/iran/karaj/shah-abbasi-palace-karaj.png",
@@ -8919,8 +8914,8 @@
             },
             "gujranwala-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/gujranwala-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 29,
+              "height": 14
             },
             "haveli-of-maharaja-ranjit-singh": {
               "file": "landmarks/asia/southern-asia/pakistan/gujranwala/haveli-of-maharaja-ranjit-singh.png",
@@ -9023,7 +9018,7 @@
             "multan-cricket-stadium": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/multan-cricket-stadium.png",
               "width": 25,
-              "height": 11
+              "height": 14
             },
             "multan-fort-ruins": {
               "file": "landmarks/asia/southern-asia/pakistan/multan/multan-fort-ruins.png",
@@ -9042,10 +9037,20 @@
             }
           },
           "peshawar": {
+            "arbab-niaz-stadium": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/arbab-niaz-stadium.png",
+              "width": 25,
+              "height": 11
+            },
             "bala-hissar-fort": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/bala-hissar-fort.png",
               "width": 20,
               "height": 12
+            },
+            "islamia-college-peshawar": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
+              "width": 19,
+              "height": 13
             },
             "mahabat-khan-mosque": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/mahabat-khan-mosque.png",
@@ -9056,21 +9061,6 @@
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/peshawar-museum.png",
               "width": 17,
               "height": 9
-            },
-            "islamia-college-peshawar": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
-              "width": 19,
-              "height": 13
-            },
-            "arbab-niaz-stadium": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/arbab-niaz-stadium.png",
-              "width": 25,
-              "height": 11
-            },
-            "cunningham-clock-tower-peshawar": {
-              "file": "landmarks/asia/southern-asia/pakistan/peshawar/cunningham-clock-tower-peshawar.png",
-              "width": 5,
-              "height": 17
             }
           },
           "quetta": {
@@ -9106,19 +9096,14 @@
               "width": 7,
               "height": 14
             },
-            "rawalpindi-cricket-stadium": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/rawalpindi-cricket-stadium.png",
-              "width": 25,
-              "height": 11
-            },
-            "st-paul-s-church-rawalpindi": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/st-paul-s-church-rawalpindi.png",
-              "width": 12,
-              "height": 14
-            },
             "railway-station-rawalpindi": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/railway-station-rawalpindi.png",
               "width": 21,
+              "height": 11
+            },
+            "rawalpindi-cricket-stadium": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/rawalpindi-cricket-stadium.png",
+              "width": 25,
               "height": 11
             },
             "sarafa-bazaar-gate": {
@@ -9126,10 +9111,10 @@
               "width": 10,
               "height": 8
             },
-            "army-museum-rawalpindi": {
-              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/army-museum-rawalpindi.png",
-              "width": 19,
-              "height": 7
+            "st-paul-s-church-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/st-paul-s-church-rawalpindi.png",
+              "width": 12,
+              "height": 14
             }
           }
         },
@@ -9202,7 +9187,7 @@
             },
             "baku-olympic-stadium": {
               "file": "landmarks/asia/western-asia/azerbaijan/baku/baku-olympic-stadium.png",
-              "width": 25,
+              "width": 21,
               "height": 11
             },
             "flame-towers": {
@@ -9284,8 +9269,8 @@
           "tbilisi": {
             "boris-paichadze-stadium": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/boris-paichadze-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 33,
+              "height": 14
             },
             "metekhi-church": {
               "file": "landmarks/asia/western-asia/georgia/tbilisi/metekhi-church.png",
@@ -9426,8 +9411,8 @@
             },
             "erbil-stadium": {
               "file": "landmarks/asia/western-asia/iraq/erbil/erbil-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 27,
+              "height": 12
             },
             "great-mosque-of-erbil": {
               "file": "landmarks/asia/western-asia/iraq/erbil/great-mosque-of-erbil.png",
@@ -9569,7 +9554,7 @@
             },
             "camille-chamoun-stadium": {
               "file": "landmarks/asia/western-asia/lebanon/beirut/camille-chamoun-stadium.png",
-              "width": 25,
+              "width": 24,
               "height": 11
             },
             "mohammad-al-amin-mosque": {
@@ -9613,8 +9598,8 @@
             },
             "sultan-qaboos-stadium": {
               "file": "landmarks/asia/western-asia/oman/muscat/sultan-qaboos-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 33,
+              "height": 14
             }
           }
         },
@@ -9695,8 +9680,8 @@
             },
             "king-abdullah-sports-city": {
               "file": "landmarks/asia/western-asia/saudi-arabia/jeddah/king-abdullah-sports-city.png",
-              "width": 25,
-              "height": 11
+              "width": 29,
+              "height": 14
             },
             "king-fahd-fountain-monument": {
               "file": "landmarks/asia/western-asia/saudi-arabia/jeddah/king-fahd-fountain-monument.png",
@@ -9900,8 +9885,8 @@
           "bursa": {
             "bursa-ataturk-stadium": {
               "file": "landmarks/asia/western-asia/turkey/bursa/bursa-ataturk-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 32,
+              "height": 15
             },
             "bursa-city-walls": {
               "file": "landmarks/asia/western-asia/turkey/bursa/bursa-city-walls.png",
@@ -10045,8 +10030,8 @@
             },
             "kadir-has-stadium": {
               "file": "landmarks/asia/western-asia/turkey/kayseri/kadir-has-stadium.png",
-              "width": 25,
-              "height": 11
+              "width": 21,
+              "height": 10
             },
             "kayseri-castle": {
               "file": "landmarks/asia/western-asia/turkey/kayseri/kayseri-castle.png",
@@ -10072,7 +10057,7 @@
             },
             "konya-stadium": {
               "file": "landmarks/asia/western-asia/turkey/konya/konya-stadium.png",
-              "width": 25,
+              "width": 23,
               "height": 11
             },
             "mevlana-museum-mausoleum": {
@@ -10283,8 +10268,8 @@
             },
             "vasil-levski-national-stadium": {
               "file": "landmarks/europe/eastern-europe/bulgaria/sofia/vasil-levski-national-stadium.png",
-              "width": 29,
-              "height": 12
+              "width": 25,
+              "height": 14
             }
           }
         },
@@ -14575,7 +14560,7 @@
   },
   "counts": {
     "props": 51,
-    "landmarks": 2563,
+    "landmarks": 2560,
     "cities": 512
   }
 }

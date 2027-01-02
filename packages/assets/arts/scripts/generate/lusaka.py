@@ -63,18 +63,25 @@ def draw_zambia_museum(c, x, base):
 
 
 def draw_heroes_stadium(c, x, base):
-    """National Heroes Stadium, Lusaka: the memorial bowl — continuous
-    ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    """National Heroes Stadium, Lusaka: the chinese-built 2014 bowl — white
+    segmented petal canopies curving over each stand separately, gaps at the
+    corners, red seat flash."""
+    white = rgb(236, 238, 240)
+    dark = rgb(180, 184, 188)
+    red = rgb(190, 60, 50)
+    width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, rgb(100, 106, 112))
+    c.fill_rect(x0 + 3, base - 3, x0 + width - 3, base, white)
+    # red seat flash at the ring line
+    c.line(x0 + 3, base - 1, x0 + width - 3, base - 1, red)
+    # segmented petal canopies — three distinct curved shell segments
+    for cx, wseg in ((x0 + 6, 5), (x, 6), (x0 + width - 6, 5)):
+        c.fill_ellipse(cx, base - 8, wseg // 2 + 2, 1, white)
+        c.line(cx - wseg // 2 - 2, base - 8, cx + wseg // 2 + 2, base - 8, dark)
+    # corner gaps — the open dark notches between petals
+    for px in (x0 + 2, x0 + width - 2):
+        c.set(px, base - 7, rgb(32, 34, 42))
 
 def draw_nkwazi_house(c, x, base):
     """Nkwazi House Tower: the government office tower — concrete slab,

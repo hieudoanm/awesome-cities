@@ -43,34 +43,44 @@ def draw_ndjamena_cathedral(c, x, base):
 
 
 def draw_chad_museum(c, x, base):
-    """National Museum of Chad: the sahelian collections — long low
-    hall, hipped roof, deep veranda."""
-    cream = rgb(228, 218, 198)
-    dark = rgb(184, 174, 154)
-    iron = rgb(148, 128, 100)
+    """National Museum of Chad: the white modernist block — long low
+    exhibition hall on a raised plinth, deep brise-soleil concrete grilles,
+    flat parasol roof."""
+    white = rgb(238, 236, 228)
+    dark = rgb(190, 186, 178)
     width = 18
     x0 = x - width // 2
-    c.fill_rect(x0, base - 6, x0 + width, base, cream)
-    for px in range(x0 + 1, x0 + width, 3):
-        c.line(px, base - 4, px, base, dark)
-    for wx in range(x0 + 2, x0 + width - 1, 4):
-        c.fill_rect(wx, base - 4, wx + 1, base - 2, rgb(100, 128, 148))
-    c.fill_poly([(x0 - 1, base - 6), (x0 + 3, base - 9), (x0 + width - 3, base - 9), (x0 + width + 1, base - 6)], iron)
-
+    # raised plinth
+    c.fill_rect(x0, base - 1, x0 + width, base, dark)
+    # long low hall
+    c.fill_rect(x0 + 1, base - 5, x0 + width - 1, base - 1, white)
+    c.line(x0 + 1, base - 5, x0 + width - 1, base - 5, dark)
+    # brise-soleil grilles — deep vertical concrete fins
+    for px in range(x0 + 2, x0 + width - 1, 3):
+        c.line(px, base - 5, px, base - 1, dark)
+    # flat parasol roof — floating slab wider than the hall
+    c.fill_rect(x0 - 1, base - 7, x0 + width + 1, base - 6, white)
+    c.line(x0 - 1, base - 7, x0 + width + 1, base - 7, dark)
 
 def draw_idriss_deby_stadium(c, x, base):
-    """Stade Idriss Deby: the national bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Stade Idriss Déby: the renovated national omnisports arena — white ring
+    with alternating canopy panels, blue seat band, athletic track apron."""
+    white = rgb(232, 234, 236)
+    dark = rgb(178, 180, 184)
+    blue = rgb(70, 110, 170)
+    track = rgb(196, 120, 70)
     width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    # ochre track apron
+    c.fill_rect(x0, base - 1, x0 + width, base, track)
+    # the ring with a blue seat band
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base - 1, white)
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, blue)
+    # alternating canopy panels — raised rectangle teeth around the rim
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.fill_rect(px, base - 7, px + 2, base - 5, white)
+        c.line(px, base - 7, px + 2, base - 7, dark)
 
 def draw_monument_nation(c, x, base):
     """Monument de la Nation, N'Djamena: the national monument — the

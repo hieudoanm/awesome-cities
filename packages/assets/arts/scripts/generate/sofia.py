@@ -39,8 +39,28 @@ def draw_rotunda(c, x, base):
 
 
 def draw_vasil_levski(c, x, base):
-    """Vasil Levski National Stadium: broad open athletics bowl with low concrete rim."""
-    stadium(c, x, base, rgb(170, 164, 148), fins=True)
+    """Vasil Levski National Stadium: the historic bowl in borisova gradina —
+    open concrete ring, blue seat sweep, athletics track apron, tall corner
+    floodlight masts."""
+    concrete = rgb(190, 188, 182)
+    dark = rgb(148, 146, 140)
+    blue = rgb(70, 110, 170)
+    track = rgb(196, 120, 70)
+    width = 24
+    x0 = x - width // 2
+    # ochre athletics track apron
+    c.fill_rect(x0, base - 1, x0 + width, base, track)
+    # open concrete bowl — no roof
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base - 1, concrete)
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    # blue seat sweep — the national colour band
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, blue)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, blue)
+    # tall corner floodlight masts
+    for px in (x0 + 2, x0 + width - 2):
+        c.line(px, base - 5, px, base - 13, dark)
+        c.line(px - 1, base - 13, px + 1, base - 13, INK)
+
 
 
 BESPOKE = {

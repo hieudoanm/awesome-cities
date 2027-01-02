@@ -98,18 +98,23 @@ def draw_gidan_makama(c, x, base):
 
 
 def draw_sani_abacha(c, x, base):
-    """Sani Abacha Stadium: the Kano bowl — continuous concrete ring,
-    simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Sani Abacha Stadium, Kano: the vast open northern bowl — exposed
+    concrete ring, no roof, four very tall light pylons towering over the
+    terraces."""
+    concrete = rgb(190, 184, 172)
+    dark = rgb(148, 142, 132)
     width = 26
     x0 = x - width // 2
+    # open concrete ring — no roof at all
     c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
-
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    # tier banding down the exposed terraces
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, dark)
+    c.line(x0 + 2, base - 1, x0 + width - 2, base - 1, dark)
+    # four very tall light pylons — the stadium's signature verticals
+    for px in (x0 + 3, x0 + 9, x0 + width - 9, x0 + width - 3):
+        c.line(px, base - 5, px, base - 14, dark)
+        c.fill_rect(px - 1, base - 15, px + 1, base - 14, INK)
 
 LANDMARKS = [
     ("kano-city-wall-gate", draw_city_wall_gate, 20),

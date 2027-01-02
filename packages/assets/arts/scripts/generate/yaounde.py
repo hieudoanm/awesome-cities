@@ -26,21 +26,25 @@ def draw_our_lady_victories(c, x, base):
 
 
 def draw_yaounde_mosque(c, x, base):
-    """Yaounde Central Mosque: the green-domed central mosque — white
-    prayer hall, twin pencil minarets."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(74, 130, 86)
-    c.fill_rect(x - 8, base - 5, x + 8, base, white)
-    c.line(x - 8, base - 5, x + 8, base - 5, dark)
-    paint_dome(c, x, base - 5, 3, green)
-    for wx in range(x - 6, x + 7, 3):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    for tx in (x - 10, x + 9):
-        c.fill_rect(tx, base - 12, tx + 1, base, white)
-        c.fill_rect(tx - 1, base - 9, tx + 2, base - 8, dark)
-        c.fill_poly([(tx - 1, base - 12), (tx, base - 15), (tx + 2, base - 12)], green)
-
+    """Yaoundé Central Mosque: the white city-centre mosque — square prayer
+    hall under a wide shallow green dome, single tall octagonal minaret."""
+    white = rgb(240, 240, 234)
+    dark = rgb(192, 192, 184)
+    green = rgb(70, 140, 90)
+    # square prayer hall
+    c.fill_rect(x - 5, base - 4, x + 5, base, white)
+    c.line(x - 5, base - 4, x + 5, base - 4, dark)
+    # arched entry
+    c.fill_rect(x - 1, base - 2, x + 1, base, INK)
+    # the wide shallow green dome — flattened copper cap
+    c.fill_ellipse(x, base - 4, 4, 2, green)
+    c.line(x, base - 6, x, base - 7, GOLD)
+    # single tall octagonal minaret — balcony ring near the top
+    c.fill_rect(x + 7, base - 11, x + 8, base, white)
+    c.line(x + 7, base - 11, x + 7, base, dark)
+    c.line(x + 8, base - 11, x + 8, base, dark)
+    c.fill_rect(x + 6, base - 9, x + 9, base - 8, dark)
+    c.fill_poly([(x + 7, base - 11), (x + 7, base - 13), (x + 8, base - 13), (x + 8, base - 11)], green)
 
 def draw_reunification_monument(c, x, base):
     """Monument of Reunification, Yaounde: the spiral cone — the great
@@ -67,18 +71,23 @@ def draw_reunification_monument(c, x, base):
 
 
 def draw_ahidjo_stadium(c, x, base):
-    """Ahmadou Ahidjo Stadium: the national bowl — continuous ring,
-    sweeping white cantilevered roof ring."""
+    """Ahmadou Ahidjo Stadium: the renovated lions' den — sweeping red steel
+    roof ring fully covering the bowl, sharp cantilevered edge, the afcon
+    venue."""
+    red = rgb(196, 54, 44)
+    red_d = rgb(150, 38, 32)
     white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
+    width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 110))
     c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # the full red canopy ring — sweeping and sharp-edged
+    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, red)
+    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, red_d)
+    c.line(x0 + 2, base - 7, x0 + width - 2, base - 7, red_d)
+    # cantilever rib hints under the edge
+    for px in range(x0 + 4, x0 + width - 2, 5):
+        c.set(px, base - 6, red_d)
 
 def draw_hilton_yaounde(c, x, base):
     """Hilton Yaounde: the hilltop hotel tower — concrete slab, grid

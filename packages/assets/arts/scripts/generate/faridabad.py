@@ -44,13 +44,26 @@ def draw_baba_farid_tomb(c,x,base):
 
 
 def draw_nahar_singh_cricket_stadium(c,x,base):
-    """Nahar Singh Cricket Stadium: Faridabad cricket ground — oval stands,
-    green square and compact pavilion."""
-    concrete=rgb(170,166,148); dark=rgb(78,84,80); green=rgb(58,132,72)
-    c.fill_ellipse(x,base-5,15,6,concrete);c.fill_ellipse(x,base-5,12,4,dark)
-    c.fill_ellipse(x,base-5,8,3,green);c.fill_rect(x-7,base-5,x+7,base-3,green)
-    c.fill_rect(x-5,base-12,x+5,base-8,concrete);c.fill_poly([(x-6,base-12),(x,base-15),(x+6,base-12)],dark)
-    for mx in (x-12,x+12):c.line(mx,base-7,mx,base-16,dark);c.set(mx,base-17,rgb(230,220,150))
+    """Nahar Singh Stadium: faridabad's cricket oval — low ring of concrete
+    stands around the green square, deep pavilion roof at one end, slim
+    floodlight pair."""
+    green = rgb(84, 140, 88)
+    concrete = rgb(206, 202, 194)
+    dark = rgb(160, 156, 150)
+    width = 24
+    x0 = x - width // 2
+    # green outfield apron
+    c.fill_rect(x0 + 1, base - 1, x0 + width - 1, base, green)
+    # low concrete ring
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base - 1, concrete)
+    c.line(x0 + 2, base - 4, x0 + width - 2, base - 4, dark)
+    # deep pavilion roof at one end
+    c.fill_poly([(x0 + width - 9, base - 4), (x0 + width - 8, base - 8), (x0 + width - 2, base - 8), (x0 + width - 3, base - 4)], concrete)
+    c.line(x0 + width - 8, base - 8, x0 + width - 2, base - 8, dark)
+    # slim floodlight pair over the open end
+    for px in (x0 + 3, x0 + 7):
+        c.line(px, base - 4, px, base - 11, dark)
+        c.fill_rect(px - 1, base - 12, px + 1, base - 11, INK)
 
 
 def draw_anangpur_dam(c,x,base):

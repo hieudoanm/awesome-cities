@@ -69,18 +69,22 @@ def draw_sao_tome_palace(c, x, base):
 
 
 def draw_12_julho(c, x, base):
-    """Estádio 12 de Julho: the island bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
+    """Estádio 12 de Julho: the tiny island national stadium — one covered
+    grandstand with a deep simple pitched roof, open grass around."""
+    green = rgb(96, 140, 92)
+    white = rgb(236, 236, 230)
+    dark = rgb(180, 180, 172)
+    width = 20
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 10, x + 6, base - 9, concrete)
-    c.line(x - 6, base - 10, x + 6, base - 10, dark)
-
+    # open grass surrounds
+    c.fill_rect(x0, base - 1, x0 + width, base, green)
+    # the single grandstand — small concrete mass
+    c.fill_rect(x0 + 4, base - 3, x0 + width - 4, base - 1, rgb(200, 196, 188))
+    c.line(x0 + 4, base - 3, x0 + width - 4, base - 3, dark)
+    # deep simple pitched roof over the grandstand only
+    c.fill_poly([(x0 + 3, base - 3), (x - 1, base - 7), (x0 + width - 3, base - 3)], white)
+    c.line(x0 + 3, base - 3, x - 1, base - 7, dark)
+    c.line(x - 1, base - 7, x0 + width - 3, base - 3, dark)
 
 def draw_independence_sao_tome(c, x, base):
     """Independence Monument, São Tomé: the white vertical stele —

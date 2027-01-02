@@ -9,50 +9,59 @@ CITY_ID = "kakamega"
 
 
 def draw_kakamega_cathedral(c, x, base):
-    """Kakamega Cathedral: the diocesan church — red-brick gabled nave,
-    small bell gable at the west front."""
-    brick = rgb(162, 94, 66)
-    dark = rgb(126, 72, 50)
-    slate = rgb(96, 100, 108)
-    c.fill_rect(x - 8, base - 8, x + 8, base, brick)
-    c.fill_poly([(x - 8, base - 8), (x, base - 13), (x + 8, base - 8)], slate)
-    for wx in range(x - 6, x + 7, 3):
-        c.line(wx, base - 2, wx, base - 5, INK)
-    c.fill_rect(x - 1, base - 15, x + 1, base - 13, brick)
-    c.fill_rect(x - 1, base - 14, x + 1, base - 13, INK)
-    c.line(x, base - 15, x, base - 17, GOLD)
-
+    """Kakamega Cathedral: the red-brick mission church — long nave under a
+    steep pitched roof, squat square bell tower at the corner."""
+    brick = rgb(172, 88, 62)
+    dark = rgb(132, 64, 46)
+    roof = rgb(88, 74, 66)
+    # long nave
+    c.fill_rect(x - 5, base - 4, x + 3, base, brick)
+    c.line(x - 5, base - 2, x + 3, base - 2, dark)
+    # steep pitched roof
+    c.fill_poly([(x - 6, base - 4), (x - 1, base - 8), (x + 4, base - 4)], roof)
+    c.line(x - 6, base - 4, x - 1, base - 8, INK)
+    # squat square bell tower at the corner — flat capped
+    c.fill_rect(x + 4, base - 7, x + 6, base, brick)
+    c.line(x + 4, base - 7, x + 6, base - 7, dark)
+    c.fill_rect(x + 4, base - 8, x + 6, base - 7, roof)
+    # cross
+    c.line(x + 5, base - 8, x + 5, base - 10, GOLD)
 
 def draw_kakamega_mosque(c, x, base):
-    """Kakamega Central Mosque: the green-domed central mosque — white
-    prayer hall, pencil minaret."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(74, 130, 86)
-    c.fill_rect(x - 7, base - 5, x + 7, base, white)
-    c.line(x - 7, base - 5, x + 7, base - 5, dark)
-    paint_dome(c, x, base - 5, 3, green)
-    for wx in range(x - 5, x + 6, 3):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    tx = x + 9
-    c.fill_rect(tx, base - 11, tx + 1, base, white)
-    c.fill_rect(tx - 1, base - 8, tx + 2, base - 7, dark)
-    c.fill_poly([(tx - 1, base - 11), (tx, base - 14), (tx + 2, base - 11)], green)
-
+    """Kakamega Central Mosque: the modest town mosque — cream prayer hall,
+    small white dome, short single minaret with green cap."""
+    cream = rgb(238, 228, 206)
+    dark = rgb(192, 182, 162)
+    green = rgb(70, 140, 90)
+    # cream prayer hall — wider than tall
+    c.fill_rect(x - 6, base - 3, x + 4, base, cream)
+    c.line(x - 6, base - 3, x + 4, base - 3, dark)
+    # small white dome over the centre
+    c.fill_ellipse(x - 1, base - 3, 3, 2, rgb(244, 242, 236))
+    c.line(x - 1, base - 5, x - 1, base - 6, GOLD)
+    # short single minaret with green conical cap
+    c.fill_rect(x + 5, base - 7, x + 6, base, cream)
+    c.line(x + 5, base - 7, x + 5, base, dark)
+    c.fill_poly([(x + 5, base - 7), (x + 5, base - 9), (x + 7, base - 9), (x + 6, base - 7)], green)
 
 def draw_bukhungu(c, x, base):
-    """Bukhungu Stadium: the western kenya bowl — continuous ring,
-    simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Bukhungu Stadium: the home of western kenya football — one proper
+    grandstand with a white cantilever roof, open grass banking on the other
+    three sides."""
+    white = rgb(234, 236, 238)
+    dark = rgb(178, 182, 186)
+    green = rgb(96, 140, 92)
     width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    # open grass banking — low green ring, no structure
+    c.fill_rect(x0 + 2, base - 2, x0 + width - 2, base, green)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, rgb(74, 112, 72))
+    # the one proper grandstand — concrete mass on the left half
+    c.fill_rect(x0 + 3, base - 4, x0 + 13, base - 2, rgb(196, 194, 186))
+    c.line(x0 + 3, base - 4, x0 + 13, base - 4, dark)
+    # white cantilever roof over the grandstand only
+    c.fill_poly([(x0 + 2, base - 4), (x0 + 3, base - 8), (x0 + 14, base - 8), (x0 + 13, base - 4)], white)
+    c.line(x0 + 3, base - 8, x0 + 14, base - 8, dark)
 
 def draw_crying_stone(c, x, base):
     """Crying Stone of Kakamega — Ilesi: the legendary weeping rock —
