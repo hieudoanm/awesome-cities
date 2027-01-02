@@ -387,28 +387,28 @@
           "addis-ababa": {
             "addis-ababa-stadium": {
               "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/addis-ababa-stadium.png",
-              "width": 23,
-              "height": 11
+              "height": 9,
+              "width": 25
             },
             "holy-trinity-cathedral-addis-ababa": {
               "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/holy-trinity-cathedral-addis-ababa.png",
-              "width": 20,
-              "height": 18
+              "height": 18,
+              "width": 20
             },
             "menelik-palace": {
               "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/menelik-palace.png",
-              "width": 25,
-              "height": 14
+              "height": 14,
+              "width": 25
             },
             "meskel-square-monument": {
               "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/meskel-square-monument.png",
-              "width": 13,
-              "height": 17
+              "height": 17,
+              "width": 13
             },
             "national-museum-of-ethiopia": {
               "file": "landmarks/africa/eastern-africa/ethiopia/addis-ababa/national-museum-of-ethiopia.png",
-              "width": 21,
-              "height": 9
+              "height": 9,
+              "width": 21
             }
           }
         },
@@ -472,28 +472,28 @@
           "antananarivo": {
             "andafiavaratra-palace": {
               "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/andafiavaratra-palace.png",
-              "width": 19,
-              "height": 14
+              "height": 14,
+              "width": 19
             },
             "cathedral-of-the-immaculate-conception-antananarivo": {
               "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/cathedral-of-the-immaculate-conception-antananarivo.png",
-              "width": 18,
-              "height": 18
+              "height": 18,
+              "width": 18
             },
             "lake-anosy-monument": {
               "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/lake-anosy-monument.png",
-              "width": 19,
-              "height": 17
+              "height": 17,
+              "width": 19
             },
             "mahamasina-stadium": {
               "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/mahamasina-stadium.png",
-              "width": 25,
-              "height": 11
+              "height": 12,
+              "width": 23
             },
             "rova-of-antananarivo": {
               "file": "landmarks/africa/eastern-africa/madagascar/antananarivo/rova-of-antananarivo.png",
-              "width": 25,
-              "height": 19
+              "height": 19,
+              "width": 25
             }
           }
         },
@@ -501,28 +501,28 @@
           "lilongwe": {
             "bingu-national-stadium": {
               "file": "landmarks/africa/eastern-africa/malawi/lilongwe/bingu-national-stadium.png",
-              "width": 27,
-              "height": 11
+              "height": 20,
+              "width": 25
             },
             "kamuzu-mausoleum": {
               "file": "landmarks/africa/eastern-africa/malawi/lilongwe/kamuzu-mausoleum.png",
-              "width": 17,
-              "height": 12
+              "height": 12,
+              "width": 17
             },
             "lilongwe-cathedral": {
               "file": "landmarks/africa/eastern-africa/malawi/lilongwe/lilongwe-cathedral.png",
-              "width": 20,
-              "height": 18
+              "height": 18,
+              "width": 20
             },
             "lilongwe-central-mosque": {
               "file": "landmarks/africa/eastern-africa/malawi/lilongwe/lilongwe-central-mosque.png",
-              "width": 23,
-              "height": 15
+              "height": 15,
+              "width": 23
             },
             "parliament-of-malawi": {
               "file": "landmarks/africa/eastern-africa/malawi/lilongwe/parliament-of-malawi.png",
-              "width": 23,
-              "height": 14
+              "height": 14,
+              "width": 23
             }
           }
         },
@@ -849,28 +849,28 @@
           "luanda": {
             "agostinho-neto-mausoleum": {
               "file": "landmarks/africa/middle-africa/angola/luanda/agostinho-neto-mausoleum.png",
-              "width": 13,
-              "height": 23
+              "height": 23,
+              "width": 13
             },
             "estadio-11-de-novembro": {
               "file": "landmarks/africa/middle-africa/angola/luanda/estadio-11-de-novembro.png",
-              "width": 27,
-              "height": 11
+              "height": 11,
+              "width": 27
             },
             "fortress-of-sao-miguel-luanda": {
               "file": "landmarks/africa/middle-africa/angola/luanda/fortress-of-sao-miguel-luanda.png",
-              "width": 21,
-              "height": 13
+              "height": 13,
+              "width": 21
             },
             "iron-palace-luanda": {
               "file": "landmarks/africa/middle-africa/angola/luanda/iron-palace-luanda.png",
-              "width": 21,
-              "height": 11
+              "height": 11,
+              "width": 21
             },
             "luanda-cathedral": {
               "file": "landmarks/africa/middle-africa/angola/luanda/luanda-cathedral.png",
-              "width": 18,
-              "height": 13
+              "height": 13,
+              "width": 18
             }
           }
         },
@@ -2638,28 +2638,28 @@
           "ashgabat": {
             "arch-of-neutrality": {
               "file": "landmarks/asia/central-asia/turkmenistan/ashgabat/arch-of-neutrality.png",
-              "width": 17,
-              "height": 20
+              "height": 20,
+              "width": 17
             },
             "ashgabat-stadium": {
               "file": "landmarks/asia/central-asia/turkmenistan/ashgabat/ashgabat-stadium.png",
-              "width": 25,
-              "height": 11
+              "height": 20,
+              "width": 23
             },
             "independence-monument-ashgabat": {
               "file": "landmarks/asia/central-asia/turkmenistan/ashgabat/independence-monument-ashgabat.png",
-              "width": 13,
-              "height": 23
+              "height": 23,
+              "width": 13
             },
             "turkmenbashi-mosque": {
               "file": "landmarks/asia/central-asia/turkmenistan/ashgabat/turkmenbashi-mosque.png",
-              "width": 27,
-              "height": 19
+              "height": 19,
+              "width": 27
             },
             "wedding-palace-dome": {
               "file": "landmarks/asia/central-asia/turkmenistan/ashgabat/wedding-palace-dome.png",
-              "width": 13,
-              "height": 17
+              "height": 17,
+              "width": 13
             }
           }
         },
@@ -8709,28 +8709,28 @@
           "mashhad": {
             "goharshad-mosque": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/goharshad-mosque.png",
-              "width": 21,
-              "height": 21
+              "height": 21,
+              "width": 21
             },
             "imam-reza-shrine": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/imam-reza-shrine.png",
-              "width": 21,
-              "height": 16
+              "height": 16,
+              "width": 21
             },
             "imam-reza-stadium": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/imam-reza-stadium.png",
-              "width": 25,
-              "height": 11
+              "height": 15,
+              "width": 23
             },
             "mashhad-museum": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/mashhad-museum.png",
-              "width": 17,
-              "height": 9
+              "height": 9,
+              "width": 17
             },
             "tomb-of-nader-shah": {
               "file": "landmarks/asia/southern-asia/iran/mashhad/tomb-of-nader-shah.png",
-              "width": 15,
-              "height": 12
+              "height": 12,
+              "width": 15
             }
           },
           "tabriz": {
@@ -8958,28 +8958,28 @@
           "karachi": {
             "chaukhandi-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/chaukhandi-monument.png",
-              "width": 11,
-              "height": 11
+              "height": 11,
+              "width": 11
             },
             "frere-hall": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/frere-hall.png",
-              "width": 20,
-              "height": 12
+              "height": 12,
+              "width": 20
             },
             "mazar-e-quaid": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/mazar-e-quaid.png",
-              "width": 19,
-              "height": 15
+              "height": 15,
+              "width": 19
             },
             "mohatta-palace": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/mohatta-palace.png",
-              "width": 18,
-              "height": 11
+              "height": 11,
+              "width": 18
             },
             "national-stadium-karachi": {
               "file": "landmarks/asia/southern-asia/pakistan/karachi/national-stadium-karachi.png",
-              "width": 25,
-              "height": 11
+              "height": 16,
+              "width": 31
             }
           },
           "lahore": {
@@ -9858,28 +9858,28 @@
           "antalya": {
             "antalya-museum": {
               "file": "landmarks/asia/western-asia/turkey/antalya/antalya-museum.png",
-              "width": 21,
-              "height": 8
+              "height": 8,
+              "width": 21
             },
             "antalya-stadium": {
               "file": "landmarks/asia/western-asia/turkey/antalya/antalya-stadium.png",
-              "width": 25,
-              "height": 11
+              "height": 9,
+              "width": 25
             },
             "hadrian-s-gate-antalya": {
               "file": "landmarks/asia/western-asia/turkey/antalya/hadrian-s-gate-antalya.png",
-              "width": 19,
-              "height": 8
+              "height": 8,
+              "width": 19
             },
             "hidirlik-tower": {
               "file": "landmarks/asia/western-asia/turkey/antalya/hidirlik-tower.png",
-              "width": 9,
-              "height": 13
+              "height": 13,
+              "width": 9
             },
             "yivli-minaret": {
               "file": "landmarks/asia/western-asia/turkey/antalya/yivli-minaret.png",
-              "width": 5,
-              "height": 21
+              "height": 21,
+              "width": 5
             }
           },
           "bursa": {

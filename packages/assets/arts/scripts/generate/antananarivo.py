@@ -70,17 +70,29 @@ def draw_cathedral_tana(c, x, base):
 
 
 def draw_mahamasina(c, x, base):
-    """Mahamasina Stadium: the capital's bowl — continuous ring,
-    white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Mahamasina / Kianja Barea: the rebuilt national stadium — great metal
+    ravinala traveller's-palm fronds fanning around the facade, the
+    imerina hills form in the roofline."""
+    sand = rgb(216, 204, 184)
+    dark = rgb(150, 140, 122)
+    steel = rgb(120, 128, 132)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # the drum and pitch
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, sand)
+    c.fill_rect(x - 6, base - 3, x + 6, base - 1, green)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # ravinala fronds — great fan-shaped metal leaves on the facade
+    for cx in (x - 9, x - 3, x + 3, x + 9):
+        c.line(cx, base - 5, cx - 2, base - 10, steel)
+        c.line(cx, base - 5, cx, base - 11, steel)
+        c.line(cx, base - 5, cx + 2, base - 10, steel)
+        c.set(cx - 1, base - 9, steel)
+        c.set(cx + 1, base - 9, steel)
+    # perforated panel texture between the fronds
+    for px in range(x0 + 3, x0 + width - 3, 3):
+        c.set(px, base - 4, dark)
 
 
 def draw_lake_anosy(c, x, base):

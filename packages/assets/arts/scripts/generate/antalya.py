@@ -98,17 +98,30 @@ def draw_antalya_museum(c, x, base):
 
 
 def draw_antalya_stadium(c, x, base):
-    """Antalya Stadium: the mediterranean bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Antalya Stadium: the perfect-circle arena — red-and-white mosaic
+    cladding wrapping the round drum on its pedestal, the flat solar-panel
+    roof covering everything, first of turkey's solar stadiums."""
+    white = rgb(236, 232, 226)
+    red = rgb(196, 60, 48)
+    dark = rgb(140, 138, 132)
+    green = rgb(90, 148, 88)
+    panel = rgb(70, 90, 120)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # circular drum with the red/white mosaic — alternating panels
+    for i, px in enumerate(range(x0 + 2, x0 + width - 2, 2)):
+        col = red if i % 3 in (0,) else white
+        c.fill_rect(px, base - 6, px + 1, base, col)
+    c.line(x0 + 2, base - 6, x0 + width - 2, base - 6, dark)
+    # pedestal plinth beneath the drum
+    c.fill_rect(x0, base - 1, x0 + width, base, rgb(180, 176, 168))
+    # flat roof plane of solar panels covering the whole circle
+    c.fill_rect(x0 + 1, base - 8, x0 + width - 1, base - 6, panel)
+    for gx in range(x0 + 2, x0 + width - 2, 3):
+        c.line(gx, base - 8, gx, base - 6, rgb(50, 66, 92))
+    c.line(x0 + 1, base - 8, x0 + width - 1, base - 8, dark)
+    # pitch glimpse at the open centre
+    c.fill_rect(x - 4, base - 5, x + 4, base - 3, green)
 
 
 LANDMARKS = [

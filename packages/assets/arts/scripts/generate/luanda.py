@@ -69,17 +69,27 @@ def draw_luanda_cathedral(c, x, base):
 
 
 def draw_11_novembro(c, x, base):
-    """Estadio 11 de Novembro: the great angolan bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Estadio 11 de Novembro: angola's welwitschia stadium — the fully
+    covered two-tier ring whose roof petals radiate like the desert
+    plant's strap leaves, elegant facade fins wrapping the drum."""
+    shell = rgb(232, 230, 224)
+    dark = rgb(170, 170, 164)
+    green = rgb(90, 148, 88)
     width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # facade drum — vertical fin rhythm wrapping the two tiers
+    c.fill_rect(x0 + 2, base - 6, x0 + width - 2, base, rgb(214, 210, 200))
+    for fx in range(x0 + 3, x0 + width - 2, 2):
+        c.line(fx, base - 6, fx, base, dark)
+    # pitch glimpse
+    c.fill_rect(x - 5, base - 3, x + 5, base - 1, green)
+    # the welwitschia roof — radiating strap-leaf petals over the rim
+    for px in range(x0 + 2, x0 + width - 2, 3):
+        c.line(px, base - 6, px - 1, base - 10, shell)
+        c.line(px, base - 6, px + 1, base - 10, shell)
+        c.set(px, base - 10, dark)
+    # continuous crown ring binding the petals
+    c.line(x0 + 1, base - 8, x0 + width - 1, base - 8, dark)
 
 
 def draw_neto_mausoleum(c, x, base):

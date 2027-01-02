@@ -44,17 +44,33 @@ def draw_lilongwe_mosque(c, x, base):
 
 
 def draw_bingu_stadium(c, x, base):
-    """Bingu National Stadium: the great new chinese-built bowl —
-    continuous ring, sweeping white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Bingu National Stadium: the chinese-built landmark — its four great
+    steel truss arches leaping 300m over the bowl, the roof hanging
+    beneath them, two tiers split by the box strip."""
+    concrete = rgb(200, 198, 192)
+    dark = rgb(140, 142, 140)
+    arch = rgb(232, 232, 236)
+    green = rgb(90, 148, 88)
+    blue = rgb(90, 120, 178)
     width = 28
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # two-tier stands — blue seats, box strip splitting the tiers
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    c.fill_rect(x0 + 3, base - 6, x0 + width - 3, base - 4, blue)
+    c.line(x0 + 3, base - 5, x0 + width - 3, base - 5, dark)
+    # the pitch
+    c.fill_rect(x - 6, base - 3, x + 6, base - 1, green)
+    # the four giant truss arches — paired great leaps over the bowl
+    for ax0, ax1, rise in ((x - 12, x + 12, 9), (x - 8, x + 8, 12)):
+        steps = 16
+        for s in range(steps):
+            t = s / (steps - 1)
+            ax = round(ax0 + (ax1 - ax0) * t)
+            ay = base - 6 - round(rise * (1 - (2 * t - 1) ** 2))
+            c.set(ax, ay, arch)
+            c.set(ax, ay - 1, arch)
+    # deck suspended under the arches
+    c.line(x - 11, base - 7, x + 11, base - 7, dark)
 
 
 def draw_malawi_parliament(c, x, base):

@@ -90,17 +90,36 @@ def draw_wedding_palace(c, x, base):
 
 
 def draw_ashgabat_stadium(c, x, base):
-    """Ashgabat Stadium: the olympic complex bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Ashgabat Olympic Stadium: the white marble bowl crowned by the
+    largest horse head in the world — the great akhal-teke profile rising
+    off the northern roof, the 82-metre torch lance above it."""
+    white = rgb(240, 240, 236)
+    dark = rgb(170, 172, 168)
+    gold = rgb(228, 190, 84)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # the white marble bowl, gold signage band
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, white)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, gold)
+    c.fill_rect(x - 5, base - 3, x + 5, base - 1, green)
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    # the white ptfe roof plane
+    c.fill_rect(x0 + 3, base - 7, x0 + width - 3, base - 5, white)
+    c.line(x0 + 3, base - 7, x0 + width - 3, base - 7, dark)
+    # the great horse head rearing off the roof — arched neck, long head,
+    # pricked ears: the largest horse symbol in the world
+    c.fill_poly([(x + 1, base - 7), (x + 2, base - 11), (x + 3, base - 14), (x + 5, base - 15), (x + 7, base - 14), (x + 8, base - 12), (x + 6, base - 11), (x + 5, base - 8), (x + 4, base - 7)], white)
+    c.line(x + 2, base - 11, x + 3, base - 14, dark)
+    # pricked ear tips and the extended muzzle
+    c.set(x + 4, base - 16, white)
+    c.set(x + 6, base - 16, white)
+    c.line(x + 7, base - 13, x + 9, base - 11, white)
+    c.set(x + 9, base - 11, dark)
+    # the torch lance above it all with golden flame
+    c.line(x + 8, base - 7, x + 8, base - 17, dark)
+    c.set(x + 8, base - 18, gold)
+    c.set(x + 8, base - 19, rgb(240, 120, 40))
 
 
 LANDMARKS = [

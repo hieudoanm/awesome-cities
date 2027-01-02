@@ -106,17 +106,28 @@ def draw_mashhad_museum(c, x, base):
 
 
 def draw_imam_reza_stadium(c, x, base):
-    """Imam Reza Stadium: the khorasan bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Imam Reza Stadium: iran's first full tensile cable roof — the steel
+    compression ring crown floating high above the bowl on its cable web,
+    membrane skin glowing beneath the ring."""
+    shell = rgb(236, 234, 226)
+    dark = rgb(130, 134, 132)
+    concrete = rgb(198, 194, 186)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # seating bowl and pitch
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.fill_rect(x - 6, base - 3, x + 6, base - 1, green)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # membrane skin slung low over the stands
+    c.fill_rect(x0 + 3, base - 6, x0 + width - 3, base - 4, shell)
+    # the cable web — radiating lines up to the crown
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.line(px, base - 6, x, base - 12, dark)
+    # the compression ring crown floating high — the illuminated ellipse
+    c.fill_ellipse(x, base - 12, 9, 2, shell)
+    c.line(x - 9, base - 12, x + 9, base - 12, GOLD)
+    c.fill_ellipse(x, base - 12, 7, 1, dark)
 
 
 LANDMARKS = [

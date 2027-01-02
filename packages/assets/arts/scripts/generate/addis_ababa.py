@@ -88,17 +88,31 @@ def draw_meskel_monument(c, x, base):
 
 
 def draw_addis_stadium(c, x, base):
-    """Addis Ababa Stadium: the national bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
+    """Addis Ababa Stadium: the 1940 italian-era concrete bowl — low open
+    tiers all around, the single cantilevered roof of the main grandstand,
+    athletics track ring around the pitch."""
+    concrete = rgb(198, 192, 182)
+    dark = rgb(150, 146, 138)
+    rust = rgb(188, 106, 62)
+    green = rgb(90, 148, 88)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    # open concrete tiers — stepped ring, no cover for most of the bowl
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.fill_rect(x0 + 3, base - 5, x0 + width - 3, base - 4, dark)
+    # terraced step lines of the old open seating
+    for sx in range(x0 + 4, x0 + width - 3, 4):
+        c.line(sx, base - 3, sx + 2, base - 3, dark)
+    # the pitch and rust-coloured athletics track
+    c.fill_rect(x - 7, base - 4, x + 7, base - 2, rust)
+    c.fill_rect(x - 5, base - 3, x + 5, base - 2, green)
+    # the one covered grandstand — its thin cantilevered roof slab
+    c.fill_rect(x - 8, base - 8, x + 8, base - 7, concrete)
+    c.line(x - 8, base - 8, x + 8, base - 8, dark)
+    c.line(x - 8, base - 7, x - 8, base - 5, dark)
+    c.line(x + 8, base - 7, x + 8, base - 5, dark)
+    # small scoreboard block at the open end
+    c.fill_rect(x - 13, base - 6, x - 10, base - 4, INK)
 
 
 LANDMARKS = [

@@ -80,17 +80,29 @@ def draw_mohatta_palace(c, x, base):
 
 
 def draw_national_stadium(c, x, base):
-    """National Stadium Karachi: the cricket cathedral — continuous
-    ring, sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """National Stadium Karachi: the cricket cathedral — every enclosure
+    ringed by scalloped white teflon membrane roofs, the great oval
+    outfield, floodlight pylons at the rim."""
+    shell = rgb(240, 240, 236)
+    dark = rgb(150, 152, 148)
+    concrete = rgb(196, 194, 186)
+    green = rgb(96, 152, 92)
+    pitch = rgb(214, 196, 150)
+    # the broad cricket oval
+    c.fill_ellipse(x, base - 4, 13, 4, concrete)
+    c.fill_ellipse(x, base - 4, 10, 3, green)
+    c.fill_rect(x - 8, base - 4, x + 8, base - 3, green)
+    # the pale pitch strip square in the middle
+    c.fill_rect(x - 2, base - 4, x + 2, base - 3, pitch)
+    # continuous scalloped membrane ring — repeating shell arcs
+    for px in range(x - 12, x + 11, 4):
+        c.fill_poly([(px, base - 7), (px + 2, base - 9), (px + 4, base - 7)], shell)
+        c.line(px, base - 7, px + 2, base - 9, dark)
+    # twin floodlight pylons with lamp heads
+    for fx in (x - 14, x + 14):
+        c.line(fx, base - 4, fx, base - 13, dark)
+        c.fill_rect(fx - 1, base - 15, fx + 1, base - 13, shell)
+        c.set(fx, base - 14, rgb(255, 240, 180))
 
 
 def draw_chaukhandi(c, x, base):
