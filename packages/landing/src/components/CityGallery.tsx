@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 // The corpus demo: real generated scenes streamed straight from the
 // repository — raw.githubusercontent.com URLs into packages/assets/arts,
 // so the gallery is always the current corpus with no copy step. Transparent
@@ -133,6 +135,11 @@ export const CityGallery = () => (
       <p className="text-base-content/40 mt-8 text-center font-mono text-xs">
         transparent silhouettes · 180×60 · alpha 0 or 255, never in between
       </p>
+      <div className="mt-6 text-center">
+        <Link href="/explore" className="btn btn-neutral rounded-full">
+          browse all 512 cities →
+        </Link>
+      </div>
     </div>
   </section>
 );

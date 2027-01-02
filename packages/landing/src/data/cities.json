@@ -1,0 +1,4098 @@
+[
+  {
+    "name": "Gitega",
+    "slug": "gitega",
+    "path": "africa/eastern-africa/burundi/gitega",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "burundi"
+  },
+  {
+    "name": "Moroni",
+    "slug": "moroni",
+    "path": "africa/eastern-africa/comoros/moroni",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "comoros"
+  },
+  {
+    "name": "Djibouti City",
+    "slug": "djibouti-city",
+    "path": "africa/eastern-africa/djibouti/djibouti-city",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "djibouti"
+  },
+  {
+    "name": "Asmara",
+    "slug": "asmara",
+    "path": "africa/eastern-africa/eritrea/asmara",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "eritrea"
+  },
+  {
+    "name": "Addis Ababa",
+    "slug": "addis-ababa",
+    "path": "africa/eastern-africa/ethiopia/addis-ababa",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "ethiopia"
+  },
+  {
+    "name": "Kakamega",
+    "slug": "kakamega",
+    "path": "africa/eastern-africa/kenya/kakamega",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "kenya"
+  },
+  {
+    "name": "Nairobi",
+    "slug": "nairobi",
+    "path": "africa/eastern-africa/kenya/nairobi",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "kenya"
+  },
+  {
+    "name": "Antananarivo",
+    "slug": "antananarivo",
+    "path": "africa/eastern-africa/madagascar/antananarivo",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "madagascar"
+  },
+  {
+    "name": "Lilongwe",
+    "slug": "lilongwe",
+    "path": "africa/eastern-africa/malawi/lilongwe",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "malawi"
+  },
+  {
+    "name": "Port Louis",
+    "slug": "port-louis",
+    "path": "africa/eastern-africa/mauritius/port-louis",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "mauritius"
+  },
+  {
+    "name": "Maputo",
+    "slug": "maputo",
+    "path": "africa/eastern-africa/mozambique/maputo",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "mozambique"
+  },
+  {
+    "name": "Kigali",
+    "slug": "kigali",
+    "path": "africa/eastern-africa/rwanda/kigali",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "rwanda"
+  },
+  {
+    "name": "Victoria",
+    "slug": "victoria",
+    "path": "africa/eastern-africa/seychelles/victoria",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "seychelles"
+  },
+  {
+    "name": "Mogadishu",
+    "slug": "mogadishu",
+    "path": "africa/eastern-africa/somalia/mogadishu",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "somalia"
+  },
+  {
+    "name": "Juba",
+    "slug": "juba",
+    "path": "africa/eastern-africa/south-sudan/juba",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "south sudan"
+  },
+  {
+    "name": "Dar es Salaam",
+    "slug": "dar-es-salaam",
+    "path": "africa/eastern-africa/tanzania/dar-es-salaam",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "tanzania"
+  },
+  {
+    "name": "Dodoma",
+    "slug": "dodoma",
+    "path": "africa/eastern-africa/tanzania/dodoma",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "tanzania"
+  },
+  {
+    "name": "Kampala",
+    "slug": "kampala",
+    "path": "africa/eastern-africa/uganda/kampala",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "uganda"
+  },
+  {
+    "name": "Lusaka",
+    "slug": "lusaka",
+    "path": "africa/eastern-africa/zambia/lusaka",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "zambia"
+  },
+  {
+    "name": "Harare",
+    "slug": "harare",
+    "path": "africa/eastern-africa/zimbabwe/harare",
+    "continent": "africa",
+    "region": "eastern africa",
+    "country": "zimbabwe"
+  },
+  {
+    "name": "Luanda",
+    "slug": "luanda",
+    "path": "africa/middle-africa/angola/luanda",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "angola"
+  },
+  {
+    "name": "Douala",
+    "slug": "douala",
+    "path": "africa/middle-africa/cameroon/douala",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "cameroon"
+  },
+  {
+    "name": "Yaound\u00e9",
+    "slug": "yaounde",
+    "path": "africa/middle-africa/cameroon/yaounde",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "cameroon"
+  },
+  {
+    "name": "Bangui",
+    "slug": "bangui",
+    "path": "africa/middle-africa/central-african-republic/bangui",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "central african republic"
+  },
+  {
+    "name": "N'Djamena",
+    "slug": "n-djamena",
+    "path": "africa/middle-africa/chad/n-djamena",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "chad"
+  },
+  {
+    "name": "Brazzaville",
+    "slug": "brazzaville",
+    "path": "africa/middle-africa/congo/brazzaville",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "congo"
+  },
+  {
+    "name": "Kinshasa",
+    "slug": "kinshasa",
+    "path": "africa/middle-africa/democratic-republic-of-the-congo/kinshasa",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "democratic republic of the congo"
+  },
+  {
+    "name": "Kisangani",
+    "slug": "kisangani",
+    "path": "africa/middle-africa/democratic-republic-of-the-congo/kisangani",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "democratic republic of the congo"
+  },
+  {
+    "name": "Lubumbashi",
+    "slug": "lubumbashi",
+    "path": "africa/middle-africa/democratic-republic-of-the-congo/lubumbashi",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "democratic republic of the congo"
+  },
+  {
+    "name": "Mbuji-Mayi",
+    "slug": "mbuji-mayi",
+    "path": "africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "democratic republic of the congo"
+  },
+  {
+    "name": "Malabo",
+    "slug": "malabo",
+    "path": "africa/middle-africa/equatorial-guinea/malabo",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "equatorial guinea"
+  },
+  {
+    "name": "Libreville",
+    "slug": "libreville",
+    "path": "africa/middle-africa/gabon/libreville",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "gabon"
+  },
+  {
+    "name": "S\u00e3o Tom\u00e9",
+    "slug": "sao-tome",
+    "path": "africa/middle-africa/sao-tome-and-principe/sao-tome",
+    "continent": "africa",
+    "region": "middle africa",
+    "country": "sao tome and principe"
+  },
+  {
+    "name": "Algiers",
+    "slug": "algiers",
+    "path": "africa/northern-africa/algeria/algiers",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "algeria"
+  },
+  {
+    "name": "Alexandria",
+    "slug": "alexandria",
+    "path": "africa/northern-africa/egypt/alexandria",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "egypt"
+  },
+  {
+    "name": "Cairo",
+    "slug": "cairo",
+    "path": "africa/northern-africa/egypt/cairo",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "egypt"
+  },
+  {
+    "name": "Giza",
+    "slug": "giza",
+    "path": "africa/northern-africa/egypt/giza",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "egypt"
+  },
+  {
+    "name": "Tripoli",
+    "slug": "tripoli",
+    "path": "africa/northern-africa/libya/tripoli",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "libya"
+  },
+  {
+    "name": "Casablanca",
+    "slug": "casablanca",
+    "path": "africa/northern-africa/morocco/casablanca",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "morocco"
+  },
+  {
+    "name": "Rabat",
+    "slug": "rabat",
+    "path": "africa/northern-africa/morocco/rabat",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "morocco"
+  },
+  {
+    "name": "Khartoum",
+    "slug": "khartoum",
+    "path": "africa/northern-africa/sudan/khartoum",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "sudan"
+  },
+  {
+    "name": "Omdurman",
+    "slug": "omdurman",
+    "path": "africa/northern-africa/sudan/omdurman",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "sudan"
+  },
+  {
+    "name": "Tunis",
+    "slug": "tunis",
+    "path": "africa/northern-africa/tunisia/tunis",
+    "continent": "africa",
+    "region": "northern africa",
+    "country": "tunisia"
+  },
+  {
+    "name": "Gaborone",
+    "slug": "gaborone",
+    "path": "africa/southern-africa/botswana/gaborone",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "botswana"
+  },
+  {
+    "name": "Mbabane",
+    "slug": "mbabane",
+    "path": "africa/southern-africa/eswatini/mbabane",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "eswatini"
+  },
+  {
+    "name": "Maseru",
+    "slug": "maseru",
+    "path": "africa/southern-africa/lesotho/maseru",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "lesotho"
+  },
+  {
+    "name": "Windhoek",
+    "slug": "windhoek",
+    "path": "africa/southern-africa/namibia/windhoek",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "namibia"
+  },
+  {
+    "name": "Cape Town",
+    "slug": "cape-town",
+    "path": "africa/southern-africa/south-africa/cape-town",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "south africa"
+  },
+  {
+    "name": "Durban",
+    "slug": "durban",
+    "path": "africa/southern-africa/south-africa/durban",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "south africa"
+  },
+  {
+    "name": "Johannesburg",
+    "slug": "johannesburg",
+    "path": "africa/southern-africa/south-africa/johannesburg",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "south africa"
+  },
+  {
+    "name": "Pretoria",
+    "slug": "pretoria",
+    "path": "africa/southern-africa/south-africa/pretoria",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "south africa"
+  },
+  {
+    "name": "Soweto",
+    "slug": "soweto",
+    "path": "africa/southern-africa/south-africa/soweto",
+    "continent": "africa",
+    "region": "southern africa",
+    "country": "south africa"
+  },
+  {
+    "name": "Porto-Novo",
+    "slug": "porto-novo",
+    "path": "africa/western-africa/benin/porto-novo",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "benin"
+  },
+  {
+    "name": "Ouagadougou",
+    "slug": "ouagadougou",
+    "path": "africa/western-africa/burkina-faso/ouagadougou",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "burkina faso"
+  },
+  {
+    "name": "Praia",
+    "slug": "praia",
+    "path": "africa/western-africa/cabo-verde/praia",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "cabo verde"
+  },
+  {
+    "name": "Abidjan",
+    "slug": "abidjan",
+    "path": "africa/western-africa/cote-d-ivoire/abidjan",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "cote d ivoire"
+  },
+  {
+    "name": "Abobo",
+    "slug": "abobo",
+    "path": "africa/western-africa/cote-d-ivoire/abobo",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "cote d ivoire"
+  },
+  {
+    "name": "Yamoussoukro",
+    "slug": "yamoussoukro",
+    "path": "africa/western-africa/cote-d-ivoire/yamoussoukro",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "cote d ivoire"
+  },
+  {
+    "name": "Banjul",
+    "slug": "banjul",
+    "path": "africa/western-africa/gambia/banjul",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "gambia"
+  },
+  {
+    "name": "Accra",
+    "slug": "accra",
+    "path": "africa/western-africa/ghana/accra",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "ghana"
+  },
+  {
+    "name": "Kumasi",
+    "slug": "kumasi",
+    "path": "africa/western-africa/ghana/kumasi",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "ghana"
+  },
+  {
+    "name": "Camayenne",
+    "slug": "camayenne",
+    "path": "africa/western-africa/guinea/camayenne",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "guinea"
+  },
+  {
+    "name": "Conakry",
+    "slug": "conakry",
+    "path": "africa/western-africa/guinea/conakry",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "guinea"
+  },
+  {
+    "name": "Bissau",
+    "slug": "bissau",
+    "path": "africa/western-africa/guinea-bissau/bissau",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "guinea bissau"
+  },
+  {
+    "name": "Monrovia",
+    "slug": "monrovia",
+    "path": "africa/western-africa/liberia/monrovia",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "liberia"
+  },
+  {
+    "name": "Bamako",
+    "slug": "bamako",
+    "path": "africa/western-africa/mali/bamako",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "mali"
+  },
+  {
+    "name": "Nouakchott",
+    "slug": "nouakchott",
+    "path": "africa/western-africa/mauritania/nouakchott",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "mauritania"
+  },
+  {
+    "name": "Niamey",
+    "slug": "niamey",
+    "path": "africa/western-africa/niger/niamey",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "niger"
+  },
+  {
+    "name": "Abuja",
+    "slug": "abuja",
+    "path": "africa/western-africa/nigeria/abuja",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Benin City",
+    "slug": "benin-city",
+    "path": "africa/western-africa/nigeria/benin-city",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Ibadan",
+    "slug": "ibadan",
+    "path": "africa/western-africa/nigeria/ibadan",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Kaduna",
+    "slug": "kaduna",
+    "path": "africa/western-africa/nigeria/kaduna",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Kano",
+    "slug": "kano",
+    "path": "africa/western-africa/nigeria/kano",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Lagos",
+    "slug": "lagos",
+    "path": "africa/western-africa/nigeria/lagos",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Onitsha",
+    "slug": "onitsha",
+    "path": "africa/western-africa/nigeria/onitsha",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Port Harcourt",
+    "slug": "port-harcourt",
+    "path": "africa/western-africa/nigeria/port-harcourt",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "nigeria"
+  },
+  {
+    "name": "Dakar",
+    "slug": "dakar",
+    "path": "africa/western-africa/senegal/dakar",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "senegal"
+  },
+  {
+    "name": "Freetown",
+    "slug": "freetown",
+    "path": "africa/western-africa/sierra-leone/freetown",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "sierra leone"
+  },
+  {
+    "name": "Lom\u00e9",
+    "slug": "lome",
+    "path": "africa/western-africa/togo/lome",
+    "continent": "africa",
+    "region": "western africa",
+    "country": "togo"
+  },
+  {
+    "name": "Almaty",
+    "slug": "almaty",
+    "path": "asia/central-asia/kazakhstan/almaty",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "kazakhstan"
+  },
+  {
+    "name": "Astana",
+    "slug": "astana",
+    "path": "asia/central-asia/kazakhstan/astana",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "kazakhstan"
+  },
+  {
+    "name": "Bishkek",
+    "slug": "bishkek",
+    "path": "asia/central-asia/kyrgyzstan/bishkek",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "kyrgyzstan"
+  },
+  {
+    "name": "Dushanbe",
+    "slug": "dushanbe",
+    "path": "asia/central-asia/tajikistan/dushanbe",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "tajikistan"
+  },
+  {
+    "name": "Ashgabat",
+    "slug": "ashgabat",
+    "path": "asia/central-asia/turkmenistan/ashgabat",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "turkmenistan"
+  },
+  {
+    "name": "Tashkent",
+    "slug": "tashkent",
+    "path": "asia/central-asia/uzbekistan/tashkent",
+    "continent": "asia",
+    "region": "central asia",
+    "country": "uzbekistan"
+  },
+  {
+    "name": "Anshan",
+    "slug": "anshan",
+    "path": "asia/east-asia/china/anshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Bao'an",
+    "slug": "bao-an",
+    "path": "asia/east-asia/china/bao-an",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Baoding",
+    "slug": "baoding",
+    "path": "asia/east-asia/china/baoding",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Baoji",
+    "slug": "baoji",
+    "path": "asia/east-asia/china/baoji",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Baoshan",
+    "slug": "baoshan",
+    "path": "asia/east-asia/china/baoshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Baotou",
+    "slug": "baotou",
+    "path": "asia/east-asia/china/baotou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Bayan Nur",
+    "slug": "bayan-nur",
+    "path": "asia/east-asia/china/bayan-nur",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Bazhong",
+    "slug": "bazhong",
+    "path": "asia/east-asia/china/bazhong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Beijing",
+    "slug": "beijing",
+    "path": "asia/east-asia/china/beijing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Bozhou",
+    "slug": "bozhou",
+    "path": "asia/east-asia/china/bozhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Changchun",
+    "slug": "changchun",
+    "path": "asia/east-asia/china/changchun",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Changde",
+    "slug": "changde",
+    "path": "asia/east-asia/china/changde",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Changsha",
+    "slug": "changsha",
+    "path": "asia/east-asia/china/changsha",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Changshu",
+    "slug": "changshu",
+    "path": "asia/east-asia/china/changshu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Changzhou",
+    "slug": "changzhou",
+    "path": "asia/east-asia/china/changzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Chaozhou",
+    "slug": "chaozhou",
+    "path": "asia/east-asia/china/chaozhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Chengdu",
+    "slug": "chengdu",
+    "path": "asia/east-asia/china/chengdu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Chengtangcun",
+    "slug": "chengtangcun",
+    "path": "asia/east-asia/china/chengtangcun",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Chongqing",
+    "slug": "chongqing",
+    "path": "asia/east-asia/china/chongqing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Cixi",
+    "slug": "cixi",
+    "path": "asia/east-asia/china/cixi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Dalian",
+    "slug": "dalian",
+    "path": "asia/east-asia/china/dalian",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Daqing",
+    "slug": "daqing",
+    "path": "asia/east-asia/china/daqing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Datong",
+    "slug": "datong",
+    "path": "asia/east-asia/china/datong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Dazhou",
+    "slug": "dazhou",
+    "path": "asia/east-asia/china/dazhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Dongguan",
+    "slug": "dongguan",
+    "path": "asia/east-asia/china/dongguan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Foshan",
+    "slug": "foshan",
+    "path": "asia/east-asia/china/foshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Fushun",
+    "slug": "fushun",
+    "path": "asia/east-asia/china/fushun",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Fuyang",
+    "slug": "fuyang",
+    "path": "asia/east-asia/china/fuyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Fuzhou",
+    "slug": "fuzhou",
+    "path": "asia/east-asia/china/fuzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Ganzhou",
+    "slug": "ganzhou",
+    "path": "asia/east-asia/china/ganzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Guangzhou",
+    "slug": "guangzhou",
+    "path": "asia/east-asia/china/guangzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Guankou",
+    "slug": "guankou",
+    "path": "asia/east-asia/china/guankou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Guilin",
+    "slug": "guilin",
+    "path": "asia/east-asia/china/guilin",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Guiyang",
+    "slug": "guiyang",
+    "path": "asia/east-asia/china/guiyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Haikou",
+    "slug": "haikou",
+    "path": "asia/east-asia/china/haikou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Handan",
+    "slug": "handan",
+    "path": "asia/east-asia/china/handan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Hangzhou",
+    "slug": "hangzhou",
+    "path": "asia/east-asia/china/hangzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Harbin",
+    "slug": "harbin",
+    "path": "asia/east-asia/china/harbin",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Hefei",
+    "slug": "hefei",
+    "path": "asia/east-asia/china/hefei",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Heze",
+    "slug": "heze",
+    "path": "asia/east-asia/china/heze",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Hohhot",
+    "slug": "hohhot",
+    "path": "asia/east-asia/china/hohhot",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Huai'an",
+    "slug": "huai-an",
+    "path": "asia/east-asia/china/huai-an",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Huainan",
+    "slug": "huainan",
+    "path": "asia/east-asia/china/huainan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Huizhou",
+    "slug": "huizhou",
+    "path": "asia/east-asia/china/huizhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jiading",
+    "slug": "jiading",
+    "path": "asia/east-asia/china/jiading",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jiangmen",
+    "slug": "jiangmen",
+    "path": "asia/east-asia/china/jiangmen",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jiangyin",
+    "slug": "jiangyin",
+    "path": "asia/east-asia/china/jiangyin",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jieyang",
+    "slug": "jieyang",
+    "path": "asia/east-asia/china/jieyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jilin",
+    "slug": "jilin",
+    "path": "asia/east-asia/china/jilin",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jinan",
+    "slug": "jinan",
+    "path": "asia/east-asia/china/jinan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jinhua",
+    "slug": "jinhua",
+    "path": "asia/east-asia/china/jinhua",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jinjiang",
+    "slug": "jinjiang",
+    "path": "asia/east-asia/china/jinjiang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Jinzhou",
+    "slug": "jinzhou",
+    "path": "asia/east-asia/china/jinzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Kaifeng",
+    "slug": "kaifeng",
+    "path": "asia/east-asia/china/kaifeng",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Kunming",
+    "slug": "kunming",
+    "path": "asia/east-asia/china/kunming",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Kunshan",
+    "slug": "kunshan",
+    "path": "asia/east-asia/china/kunshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Lanzhou",
+    "slug": "lanzhou",
+    "path": "asia/east-asia/china/lanzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Lianjiang",
+    "slug": "lianjiang",
+    "path": "asia/east-asia/china/lianjiang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Lianyungang",
+    "slug": "lianyungang",
+    "path": "asia/east-asia/china/lianyungang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Linyi",
+    "slug": "linyi",
+    "path": "asia/east-asia/china/linyi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Liupanshui",
+    "slug": "liupanshui",
+    "path": "asia/east-asia/china/liupanshui",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Liuzhou",
+    "slug": "liuzhou",
+    "path": "asia/east-asia/china/liuzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Lu\u2019an",
+    "slug": "luan",
+    "path": "asia/east-asia/china/luan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "L\u00fcliang",
+    "slug": "luliang",
+    "path": "asia/east-asia/china/luliang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Luoyang",
+    "slug": "luoyang",
+    "path": "asia/east-asia/china/luoyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Mianyang",
+    "slug": "mianyang",
+    "path": "asia/east-asia/china/mianyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Minhang",
+    "slug": "minhang",
+    "path": "asia/east-asia/china/minhang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanchang",
+    "slug": "nanchang",
+    "path": "asia/east-asia/china/nanchang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanchong",
+    "slug": "nanchong",
+    "path": "asia/east-asia/china/nanchong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanhai",
+    "slug": "nanhai",
+    "path": "asia/east-asia/china/nanhai",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanjing",
+    "slug": "nanjing",
+    "path": "asia/east-asia/china/nanjing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanning",
+    "slug": "nanning",
+    "path": "asia/east-asia/china/nanning",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nantong",
+    "slug": "nantong",
+    "path": "asia/east-asia/china/nantong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Nanyang",
+    "slug": "nanyang",
+    "path": "asia/east-asia/china/nanyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Ningbo",
+    "slug": "ningbo",
+    "path": "asia/east-asia/china/ningbo",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Ordos",
+    "slug": "ordos",
+    "path": "asia/east-asia/china/ordos",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Pudong",
+    "slug": "pudong",
+    "path": "asia/east-asia/china/pudong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Puning",
+    "slug": "puning",
+    "path": "asia/east-asia/china/puning",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Putian",
+    "slug": "putian",
+    "path": "asia/east-asia/china/putian",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Puxi",
+    "slug": "puxi",
+    "path": "asia/east-asia/china/puxi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Puyang",
+    "slug": "puyang",
+    "path": "asia/east-asia/china/puyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Qingdao",
+    "slug": "qingdao",
+    "path": "asia/east-asia/china/qingdao",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Qingyang",
+    "slug": "qingyang",
+    "path": "asia/east-asia/china/qingyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Qingyuan",
+    "slug": "qingyuan",
+    "path": "asia/east-asia/china/qingyuan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Quanzhou",
+    "slug": "quanzhou",
+    "path": "asia/east-asia/china/quanzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Qujing",
+    "slug": "qujing",
+    "path": "asia/east-asia/china/qujing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shanghai",
+    "slug": "shanghai",
+    "path": "asia/east-asia/china/shanghai",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shangqiu",
+    "slug": "shangqiu",
+    "path": "asia/east-asia/china/shangqiu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shantou",
+    "slug": "shantou",
+    "path": "asia/east-asia/china/shantou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shaoxing",
+    "slug": "shaoxing",
+    "path": "asia/east-asia/china/shaoxing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shenyang",
+    "slug": "shenyang",
+    "path": "asia/east-asia/china/shenyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shenzhen",
+    "slug": "shenzhen",
+    "path": "asia/east-asia/china/shenzhen",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shijiazhuang",
+    "slug": "shijiazhuang",
+    "path": "asia/east-asia/china/shijiazhuang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Shiyan",
+    "slug": "shiyan",
+    "path": "asia/east-asia/china/shiyan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Songjiang",
+    "slug": "songjiang",
+    "path": "asia/east-asia/china/songjiang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Suqian",
+    "slug": "suqian",
+    "path": "asia/east-asia/china/suqian",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Suzhou",
+    "slug": "suzhou",
+    "path": "asia/east-asia/china/suzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Tai\u2019an",
+    "slug": "taian",
+    "path": "asia/east-asia/china/taian",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Taiyuan",
+    "slug": "taiyuan",
+    "path": "asia/east-asia/china/taiyuan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Taizhou",
+    "slug": "taizhou",
+    "path": "asia/east-asia/china/taizhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Tangshan",
+    "slug": "tangshan",
+    "path": "asia/east-asia/china/tangshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Tianjin",
+    "slug": "tianjin",
+    "path": "asia/east-asia/china/tianjin",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Urumqi",
+    "slug": "urumqi",
+    "path": "asia/east-asia/china/urumqi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wanzhou",
+    "slug": "wanzhou",
+    "path": "asia/east-asia/china/wanzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Weifang",
+    "slug": "weifang",
+    "path": "asia/east-asia/china/weifang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wenzhou",
+    "slug": "wenzhou",
+    "path": "asia/east-asia/china/wenzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wuhan",
+    "slug": "wuhan",
+    "path": "asia/east-asia/china/wuhan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wuhu",
+    "slug": "wuhu",
+    "path": "asia/east-asia/china/wuhu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wuxi",
+    "slug": "wuxi",
+    "path": "asia/east-asia/china/wuxi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Wuzhong",
+    "slug": "wuzhong",
+    "path": "asia/east-asia/china/wuzhong",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Xi'an",
+    "slug": "xi-an",
+    "path": "asia/east-asia/china/xi-an",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Xiamen",
+    "slug": "xiamen",
+    "path": "asia/east-asia/china/xiamen",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Xi\u2019an",
+    "slug": "xian",
+    "path": "asia/east-asia/china/xian",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Xining",
+    "slug": "xining",
+    "path": "asia/east-asia/china/xining",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Xinyang",
+    "slug": "xinyang",
+    "path": "asia/east-asia/china/xinyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yancheng",
+    "slug": "yancheng",
+    "path": "asia/east-asia/china/yancheng",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yangzhou",
+    "slug": "yangzhou",
+    "path": "asia/east-asia/china/yangzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yantai",
+    "slug": "yantai",
+    "path": "asia/east-asia/china/yantai",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yichang",
+    "slug": "yichang",
+    "path": "asia/east-asia/china/yichang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yinchuan",
+    "slug": "yinchuan",
+    "path": "asia/east-asia/china/yinchuan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yiwu",
+    "slug": "yiwu",
+    "path": "asia/east-asia/china/yiwu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Yunfu",
+    "slug": "yunfu",
+    "path": "asia/east-asia/china/yunfu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zaozhuang",
+    "slug": "zaozhuang",
+    "path": "asia/east-asia/china/zaozhuang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhangjiagang",
+    "slug": "zhangjiagang",
+    "path": "asia/east-asia/china/zhangjiagang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhanjiang",
+    "slug": "zhanjiang",
+    "path": "asia/east-asia/china/zhanjiang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhaoqing",
+    "slug": "zhaoqing",
+    "path": "asia/east-asia/china/zhaoqing",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhengzhou",
+    "slug": "zhengzhou",
+    "path": "asia/east-asia/china/zhengzhou",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhongshan",
+    "slug": "zhongshan",
+    "path": "asia/east-asia/china/zhongshan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zhuhai",
+    "slug": "zhuhai",
+    "path": "asia/east-asia/china/zhuhai",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zibo",
+    "slug": "zibo",
+    "path": "asia/east-asia/china/zibo",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Zunyi",
+    "slug": "zunyi",
+    "path": "asia/east-asia/china/zunyi",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "china"
+  },
+  {
+    "name": "Fukuoka",
+    "slug": "fukuoka",
+    "path": "asia/east-asia/japan/fukuoka",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Kawasaki",
+    "slug": "kawasaki",
+    "path": "asia/east-asia/japan/kawasaki",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Kobe",
+    "slug": "kobe",
+    "path": "asia/east-asia/japan/kobe",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Kyoto",
+    "slug": "kyoto",
+    "path": "asia/east-asia/japan/kyoto",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Nagoya",
+    "slug": "nagoya",
+    "path": "asia/east-asia/japan/nagoya",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Osaka",
+    "slug": "osaka",
+    "path": "asia/east-asia/japan/osaka",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Saitama",
+    "slug": "saitama",
+    "path": "asia/east-asia/japan/saitama",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Sapporo",
+    "slug": "sapporo",
+    "path": "asia/east-asia/japan/sapporo",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Tokyo",
+    "slug": "tokyo",
+    "path": "asia/east-asia/japan/tokyo",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Yokohama",
+    "slug": "yokohama",
+    "path": "asia/east-asia/japan/yokohama",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "japan"
+  },
+  {
+    "name": "Ulaanbaatar",
+    "slug": "ulaanbaatar",
+    "path": "asia/east-asia/mongolia/ulaanbaatar",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "mongolia"
+  },
+  {
+    "name": "Pyongyang",
+    "slug": "pyongyang",
+    "path": "asia/east-asia/north-korea/pyongyang",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "north korea"
+  },
+  {
+    "name": "Busan",
+    "slug": "busan",
+    "path": "asia/east-asia/south-korea/busan",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Daegu",
+    "slug": "daegu",
+    "path": "asia/east-asia/south-korea/daegu",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Daejeon",
+    "slug": "daejeon",
+    "path": "asia/east-asia/south-korea/daejeon",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Gwangju",
+    "slug": "gwangju",
+    "path": "asia/east-asia/south-korea/gwangju",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Incheon",
+    "slug": "incheon",
+    "path": "asia/east-asia/south-korea/incheon",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Seoul",
+    "slug": "seoul",
+    "path": "asia/east-asia/south-korea/seoul",
+    "continent": "asia",
+    "region": "east asia",
+    "country": "south korea"
+  },
+  {
+    "name": "Bandar Seri Begawan",
+    "slug": "bandar-seri-begawan",
+    "path": "asia/southeast-asia/brunei/bandar-seri-begawan",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "brunei"
+  },
+  {
+    "name": "Phnom Penh",
+    "slug": "phnom-penh",
+    "path": "asia/southeast-asia/cambodia/phnom-penh",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "cambodia"
+  },
+  {
+    "name": "Bandung",
+    "slug": "bandung",
+    "path": "asia/southeast-asia/indonesia/bandung",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Bekasi",
+    "slug": "bekasi",
+    "path": "asia/southeast-asia/indonesia/bekasi",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Depok",
+    "slug": "depok",
+    "path": "asia/southeast-asia/indonesia/depok",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Jakarta",
+    "slug": "jakarta",
+    "path": "asia/southeast-asia/indonesia/jakarta",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Makassar",
+    "slug": "makassar",
+    "path": "asia/southeast-asia/indonesia/makassar",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Medan",
+    "slug": "medan",
+    "path": "asia/southeast-asia/indonesia/medan",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Palembang",
+    "slug": "palembang",
+    "path": "asia/southeast-asia/indonesia/palembang",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Semarang",
+    "slug": "semarang",
+    "path": "asia/southeast-asia/indonesia/semarang",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "South Tangerang",
+    "slug": "south-tangerang",
+    "path": "asia/southeast-asia/indonesia/south-tangerang",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Surabaya",
+    "slug": "surabaya",
+    "path": "asia/southeast-asia/indonesia/surabaya",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Tangerang",
+    "slug": "tangerang",
+    "path": "asia/southeast-asia/indonesia/tangerang",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "indonesia"
+  },
+  {
+    "name": "Vientiane",
+    "slug": "vientiane",
+    "path": "asia/southeast-asia/laos/vientiane",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "laos"
+  },
+  {
+    "name": "Kuala Lumpur",
+    "slug": "kuala-lumpur",
+    "path": "asia/southeast-asia/malaysia/kuala-lumpur",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "malaysia"
+  },
+  {
+    "name": "Naypyidaw",
+    "slug": "naypyidaw",
+    "path": "asia/southeast-asia/myanmar/naypyidaw",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "myanmar"
+  },
+  {
+    "name": "Yangon",
+    "slug": "yangon",
+    "path": "asia/southeast-asia/myanmar/yangon",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "myanmar"
+  },
+  {
+    "name": "Caloocan",
+    "slug": "caloocan",
+    "path": "asia/southeast-asia/philippines/caloocan",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "philippines"
+  },
+  {
+    "name": "Davao",
+    "slug": "davao",
+    "path": "asia/southeast-asia/philippines/davao",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "philippines"
+  },
+  {
+    "name": "Manila",
+    "slug": "manila",
+    "path": "asia/southeast-asia/philippines/manila",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "philippines"
+  },
+  {
+    "name": "Quezon City",
+    "slug": "quezon-city",
+    "path": "asia/southeast-asia/philippines/quezon-city",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "philippines"
+  },
+  {
+    "name": "Singapore",
+    "slug": "singapore",
+    "path": "asia/southeast-asia/singapore/singapore",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "singapore"
+  },
+  {
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "path": "asia/southeast-asia/thailand/bangkok",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "thailand"
+  },
+  {
+    "name": "Dili",
+    "slug": "dili",
+    "path": "asia/southeast-asia/timor-leste/dili",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "timor leste"
+  },
+  {
+    "name": "Can Tho",
+    "slug": "can-tho",
+    "path": "asia/southeast-asia/vietnam/can-tho",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Hai Phong",
+    "slug": "hai-phong",
+    "path": "asia/southeast-asia/vietnam/hai-phong",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Haiphong",
+    "slug": "haiphong",
+    "path": "asia/southeast-asia/vietnam/haiphong",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Hanoi",
+    "slug": "hanoi",
+    "path": "asia/southeast-asia/vietnam/hanoi",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "slug": "ho-chi-minh-city",
+    "path": "asia/southeast-asia/vietnam/ho-chi-minh-city",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Hue",
+    "slug": "hue",
+    "path": "asia/southeast-asia/vietnam/hue",
+    "continent": "asia",
+    "region": "southeast asia",
+    "country": "vietnam"
+  },
+  {
+    "name": "Kabul",
+    "slug": "kabul",
+    "path": "asia/southern-asia/afghanistan/kabul",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "afghanistan"
+  },
+  {
+    "name": "Chattogram",
+    "slug": "chattogram",
+    "path": "asia/southern-asia/bangladesh/chattogram",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bangladesh"
+  },
+  {
+    "name": "Chittagong",
+    "slug": "chittagong",
+    "path": "asia/southern-asia/bangladesh/chittagong",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bangladesh"
+  },
+  {
+    "name": "Dhaka",
+    "slug": "dhaka",
+    "path": "asia/southern-asia/bangladesh/dhaka",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bangladesh"
+  },
+  {
+    "name": "Gazipur",
+    "slug": "gazipur",
+    "path": "asia/southern-asia/bangladesh/gazipur",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bangladesh"
+  },
+  {
+    "name": "Khulna",
+    "slug": "khulna",
+    "path": "asia/southern-asia/bangladesh/khulna",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bangladesh"
+  },
+  {
+    "name": "Thimphu",
+    "slug": "thimphu",
+    "path": "asia/southern-asia/bhutan/thimphu",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "bhutan"
+  },
+  {
+    "name": "Agra",
+    "slug": "agra",
+    "path": "asia/southern-asia/india/agra",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Ahmedabad",
+    "slug": "ahmedabad",
+    "path": "asia/southern-asia/india/ahmedabad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Bengaluru",
+    "slug": "bengaluru",
+    "path": "asia/southern-asia/india/bengaluru",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Bhopal",
+    "slug": "bhopal",
+    "path": "asia/southern-asia/india/bhopal",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Chennai",
+    "slug": "chennai",
+    "path": "asia/southern-asia/india/chennai",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Coimbatore",
+    "slug": "coimbatore",
+    "path": "asia/southern-asia/india/coimbatore",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Delhi",
+    "slug": "delhi",
+    "path": "asia/southern-asia/india/delhi",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Faridabad",
+    "slug": "faridabad",
+    "path": "asia/southern-asia/india/faridabad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Hyderabad",
+    "slug": "hyderabad",
+    "path": "asia/southern-asia/india/hyderabad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Indore",
+    "slug": "indore",
+    "path": "asia/southern-asia/india/indore",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "path": "asia/southern-asia/india/jaipur",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Jamshedpur",
+    "slug": "jamshedpur",
+    "path": "asia/southern-asia/india/jamshedpur",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Kallakurichi",
+    "slug": "kallakurichi",
+    "path": "asia/southern-asia/india/kallakurichi",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Kanpur",
+    "slug": "kanpur",
+    "path": "asia/southern-asia/india/kanpur",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Kolkata",
+    "slug": "kolkata",
+    "path": "asia/southern-asia/india/kolkata",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Lucknow",
+    "slug": "lucknow",
+    "path": "asia/southern-asia/india/lucknow",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Ludhiana",
+    "slug": "ludhiana",
+    "path": "asia/southern-asia/india/ludhiana",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Madurai",
+    "slug": "madurai",
+    "path": "asia/southern-asia/india/madurai",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Mumbai",
+    "slug": "mumbai",
+    "path": "asia/southern-asia/india/mumbai",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Nagpur",
+    "slug": "nagpur",
+    "path": "asia/southern-asia/india/nagpur",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Najafgarh",
+    "slug": "najafgarh",
+    "path": "asia/southern-asia/india/najafgarh",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Nashik",
+    "slug": "nashik",
+    "path": "asia/southern-asia/india/nashik",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Navi Mumbai",
+    "slug": "navi-mumbai",
+    "path": "asia/southern-asia/india/navi-mumbai",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "New Delhi",
+    "slug": "new-delhi",
+    "path": "asia/southern-asia/india/new-delhi",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Patna",
+    "slug": "patna",
+    "path": "asia/southern-asia/india/patna",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Pimpri-Chinchwad",
+    "slug": "pimpri-chinchwad",
+    "path": "asia/southern-asia/india/pimpri-chinchwad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Pune",
+    "slug": "pune",
+    "path": "asia/southern-asia/india/pune",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Rajkot",
+    "slug": "rajkot",
+    "path": "asia/southern-asia/india/rajkot",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Rasap\u016bdipalem",
+    "slug": "rasapudipalem",
+    "path": "asia/southern-asia/india/rasapudipalem",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Surat",
+    "slug": "surat",
+    "path": "asia/southern-asia/india/surat",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Th\u0101ne",
+    "slug": "thane",
+    "path": "asia/southern-asia/india/thane",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Tirunelveli",
+    "slug": "tirunelveli",
+    "path": "asia/southern-asia/india/tirunelveli",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Vadodara",
+    "slug": "vadodara",
+    "path": "asia/southern-asia/india/vadodara",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "india"
+  },
+  {
+    "name": "Isfahan",
+    "slug": "isfahan",
+    "path": "asia/southern-asia/iran/isfahan",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "iran"
+  },
+  {
+    "name": "Karaj",
+    "slug": "karaj",
+    "path": "asia/southern-asia/iran/karaj",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "iran"
+  },
+  {
+    "name": "Mashhad",
+    "slug": "mashhad",
+    "path": "asia/southern-asia/iran/mashhad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "iran"
+  },
+  {
+    "name": "Tabriz",
+    "slug": "tabriz",
+    "path": "asia/southern-asia/iran/tabriz",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "iran"
+  },
+  {
+    "name": "Tehran",
+    "slug": "tehran",
+    "path": "asia/southern-asia/iran/tehran",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "iran"
+  },
+  {
+    "name": "Mal\u00e9",
+    "slug": "male",
+    "path": "asia/southern-asia/maldives/male",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "maldives"
+  },
+  {
+    "name": "Kathmandu",
+    "slug": "kathmandu",
+    "path": "asia/southern-asia/nepal/kathmandu",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "nepal"
+  },
+  {
+    "name": "Bannu",
+    "slug": "bannu",
+    "path": "asia/southern-asia/pakistan/bannu",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Faisalabad",
+    "slug": "faisalabad",
+    "path": "asia/southern-asia/pakistan/faisalabad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Gujranwala",
+    "slug": "gujranwala",
+    "path": "asia/southern-asia/pakistan/gujranwala",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Islamabad",
+    "slug": "islamabad",
+    "path": "asia/southern-asia/pakistan/islamabad",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Karachi",
+    "slug": "karachi",
+    "path": "asia/southern-asia/pakistan/karachi",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Lahore",
+    "slug": "lahore",
+    "path": "asia/southern-asia/pakistan/lahore",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Multan",
+    "slug": "multan",
+    "path": "asia/southern-asia/pakistan/multan",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Peshawar",
+    "slug": "peshawar",
+    "path": "asia/southern-asia/pakistan/peshawar",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Quetta",
+    "slug": "quetta",
+    "path": "asia/southern-asia/pakistan/quetta",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Rawalpindi",
+    "slug": "rawalpindi",
+    "path": "asia/southern-asia/pakistan/rawalpindi",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "pakistan"
+  },
+  {
+    "name": "Sri Jayawardenepura Kotte",
+    "slug": "sri-jayawardenepura-kotte",
+    "path": "asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte",
+    "continent": "asia",
+    "region": "southern asia",
+    "country": "sri lanka"
+  },
+  {
+    "name": "Yerevan",
+    "slug": "yerevan",
+    "path": "asia/western-asia/armenia/yerevan",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "armenia"
+  },
+  {
+    "name": "Baku",
+    "slug": "baku",
+    "path": "asia/western-asia/azerbaijan/baku",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "azerbaijan"
+  },
+  {
+    "name": "Manama",
+    "slug": "manama",
+    "path": "asia/western-asia/bahrain/manama",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "bahrain"
+  },
+  {
+    "name": "Nicosia",
+    "slug": "nicosia",
+    "path": "asia/western-asia/cyprus/nicosia",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "cyprus"
+  },
+  {
+    "name": "Tbilisi",
+    "slug": "tbilisi",
+    "path": "asia/western-asia/georgia/tbilisi",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "georgia"
+  },
+  {
+    "name": "Al Maw\u015fil al Jad\u012bdah",
+    "slug": "al-mawsil-al-jadidah",
+    "path": "asia/western-asia/iraq/al-mawsil-al-jadidah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Baghdad",
+    "slug": "baghdad",
+    "path": "asia/western-asia/iraq/baghdad",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Basra",
+    "slug": "basra",
+    "path": "asia/western-asia/iraq/basra",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Basrah",
+    "slug": "basrah",
+    "path": "asia/western-asia/iraq/basrah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Erbil",
+    "slug": "erbil",
+    "path": "asia/western-asia/iraq/erbil",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Mosul",
+    "slug": "mosul",
+    "path": "asia/western-asia/iraq/mosul",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "iraq"
+  },
+  {
+    "name": "Jerusalem",
+    "slug": "jerusalem",
+    "path": "asia/western-asia/israel/jerusalem",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "israel"
+  },
+  {
+    "name": "Amman",
+    "slug": "amman",
+    "path": "asia/western-asia/jordan/amman",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "jordan"
+  },
+  {
+    "name": "Kuwait City",
+    "slug": "kuwait-city",
+    "path": "asia/western-asia/kuwait/kuwait-city",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "kuwait"
+  },
+  {
+    "name": "Beirut",
+    "slug": "beirut",
+    "path": "asia/western-asia/lebanon/beirut",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "lebanon"
+  },
+  {
+    "name": "Muscat",
+    "slug": "muscat",
+    "path": "asia/western-asia/oman/muscat",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "oman"
+  },
+  {
+    "name": "Ramallah",
+    "slug": "ramallah",
+    "path": "asia/western-asia/palestine/ramallah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "palestine"
+  },
+  {
+    "name": "Doha",
+    "slug": "doha",
+    "path": "asia/western-asia/qatar/doha",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "qatar"
+  },
+  {
+    "name": "Jeddah",
+    "slug": "jeddah",
+    "path": "asia/western-asia/saudi-arabia/jeddah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "saudi arabia"
+  },
+  {
+    "name": "Makkah",
+    "slug": "makkah",
+    "path": "asia/western-asia/saudi-arabia/makkah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "saudi arabia"
+  },
+  {
+    "name": "Riyadh",
+    "slug": "riyadh",
+    "path": "asia/western-asia/saudi-arabia/riyadh",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "saudi arabia"
+  },
+  {
+    "name": "Aleppo",
+    "slug": "aleppo",
+    "path": "asia/western-asia/syria/aleppo",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "syria"
+  },
+  {
+    "name": "Damascus",
+    "slug": "damascus",
+    "path": "asia/western-asia/syria/damascus",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "syria"
+  },
+  {
+    "name": "Adana",
+    "slug": "adana",
+    "path": "asia/western-asia/turkey/adana",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Ankara",
+    "slug": "ankara",
+    "path": "asia/western-asia/turkey/ankara",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Antalya",
+    "slug": "antalya",
+    "path": "asia/western-asia/turkey/antalya",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Bursa",
+    "slug": "bursa",
+    "path": "asia/western-asia/turkey/bursa",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Diyarbak\u0131r",
+    "slug": "diyarbakr",
+    "path": "asia/western-asia/turkey/diyarbakr",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Gaziantep",
+    "slug": "gaziantep",
+    "path": "asia/western-asia/turkey/gaziantep",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Istanbul",
+    "slug": "istanbul",
+    "path": "asia/western-asia/turkey/istanbul",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Izmir",
+    "slug": "izmir",
+    "path": "asia/western-asia/turkey/izmir",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Kayseri",
+    "slug": "kayseri",
+    "path": "asia/western-asia/turkey/kayseri",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Konya",
+    "slug": "konya",
+    "path": "asia/western-asia/turkey/konya",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "turkey"
+  },
+  {
+    "name": "Abu Dhabi",
+    "slug": "abu-dhabi",
+    "path": "asia/western-asia/united-arab-emirates/abu-dhabi",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "united arab emirates"
+  },
+  {
+    "name": "Dubai",
+    "slug": "dubai",
+    "path": "asia/western-asia/united-arab-emirates/dubai",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "united arab emirates"
+  },
+  {
+    "name": "Sharjah",
+    "slug": "sharjah",
+    "path": "asia/western-asia/united-arab-emirates/sharjah",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "united arab emirates"
+  },
+  {
+    "name": "Sana'a",
+    "slug": "sana-a",
+    "path": "asia/western-asia/yemen/sana-a",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "yemen"
+  },
+  {
+    "name": "Sanaa",
+    "slug": "sanaa",
+    "path": "asia/western-asia/yemen/sanaa",
+    "continent": "asia",
+    "region": "western asia",
+    "country": "yemen"
+  },
+  {
+    "name": "Minsk",
+    "slug": "minsk",
+    "path": "europe/eastern-europe/belarus/minsk",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "belarus"
+  },
+  {
+    "name": "Sofia",
+    "slug": "sofia",
+    "path": "europe/eastern-europe/bulgaria/sofia",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "bulgaria"
+  },
+  {
+    "name": "Prague",
+    "slug": "prague",
+    "path": "europe/eastern-europe/czechia/prague",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "czechia"
+  },
+  {
+    "name": "Budapest",
+    "slug": "budapest",
+    "path": "europe/eastern-europe/hungary/budapest",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "hungary"
+  },
+  {
+    "name": "Chisinau",
+    "slug": "chisinau",
+    "path": "europe/eastern-europe/moldova/chisinau",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "moldova"
+  },
+  {
+    "name": "Warsaw",
+    "slug": "warsaw",
+    "path": "europe/eastern-europe/poland/warsaw",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "poland"
+  },
+  {
+    "name": "Bucharest",
+    "slug": "bucharest",
+    "path": "europe/eastern-europe/romania/bucharest",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "romania"
+  },
+  {
+    "name": "Moscow",
+    "slug": "moscow",
+    "path": "europe/eastern-europe/russia/moscow",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "russia"
+  },
+  {
+    "name": "Novosibirsk",
+    "slug": "novosibirsk",
+    "path": "europe/eastern-europe/russia/novosibirsk",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "russia"
+  },
+  {
+    "name": "Saint Petersburg",
+    "slug": "saint-petersburg",
+    "path": "europe/eastern-europe/russia/saint-petersburg",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "russia"
+  },
+  {
+    "name": "Yekaterinburg",
+    "slug": "yekaterinburg",
+    "path": "europe/eastern-europe/russia/yekaterinburg",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "russia"
+  },
+  {
+    "name": "Bratislava",
+    "slug": "bratislava",
+    "path": "europe/eastern-europe/slovakia/bratislava",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "slovakia"
+  },
+  {
+    "name": "Kharkiv",
+    "slug": "kharkiv",
+    "path": "europe/eastern-europe/ukraine/kharkiv",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "ukraine"
+  },
+  {
+    "name": "Kyiv",
+    "slug": "kyiv",
+    "path": "europe/eastern-europe/ukraine/kyiv",
+    "continent": "europe",
+    "region": "eastern europe",
+    "country": "ukraine"
+  },
+  {
+    "name": "Copenhagen",
+    "slug": "copenhagen",
+    "path": "europe/northern-europe/denmark/copenhagen",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "denmark"
+  },
+  {
+    "name": "Tallinn",
+    "slug": "tallinn",
+    "path": "europe/northern-europe/estonia/tallinn",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "estonia"
+  },
+  {
+    "name": "Helsinki",
+    "slug": "helsinki",
+    "path": "europe/northern-europe/finland/helsinki",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "finland"
+  },
+  {
+    "name": "Reykjavik",
+    "slug": "reykjavik",
+    "path": "europe/northern-europe/iceland/reykjavik",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "iceland"
+  },
+  {
+    "name": "Dublin",
+    "slug": "dublin",
+    "path": "europe/northern-europe/ireland/dublin",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "ireland"
+  },
+  {
+    "name": "Riga",
+    "slug": "riga",
+    "path": "europe/northern-europe/latvia/riga",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "latvia"
+  },
+  {
+    "name": "Vilnius",
+    "slug": "vilnius",
+    "path": "europe/northern-europe/lithuania/vilnius",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "lithuania"
+  },
+  {
+    "name": "Oslo",
+    "slug": "oslo",
+    "path": "europe/northern-europe/norway/oslo",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "norway"
+  },
+  {
+    "name": "Stockholm",
+    "slug": "stockholm",
+    "path": "europe/northern-europe/sweden/stockholm",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "sweden"
+  },
+  {
+    "name": "London",
+    "slug": "london",
+    "path": "europe/northern-europe/united-kingdom/london",
+    "continent": "europe",
+    "region": "northern europe",
+    "country": "united kingdom"
+  },
+  {
+    "name": "Tirana",
+    "slug": "tirana",
+    "path": "europe/southern-europe/albania/tirana",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "albania"
+  },
+  {
+    "name": "Andorra la Vella",
+    "slug": "andorra-la-vella",
+    "path": "europe/southern-europe/andorra/andorra-la-vella",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "andorra"
+  },
+  {
+    "name": "Sarajevo",
+    "slug": "sarajevo",
+    "path": "europe/southern-europe/bosnia-and-herzegovina/sarajevo",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "bosnia and herzegovina"
+  },
+  {
+    "name": "Zagreb",
+    "slug": "zagreb",
+    "path": "europe/southern-europe/croatia/zagreb",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "croatia"
+  },
+  {
+    "name": "Athens",
+    "slug": "athens",
+    "path": "europe/southern-europe/greece/athens",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "greece"
+  },
+  {
+    "name": "Milan",
+    "slug": "milan",
+    "path": "europe/southern-europe/italy/milan",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "italy"
+  },
+  {
+    "name": "Rome",
+    "slug": "rome",
+    "path": "europe/southern-europe/italy/rome",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "italy"
+  },
+  {
+    "name": "Valletta",
+    "slug": "valletta",
+    "path": "europe/southern-europe/malta/valletta",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "malta"
+  },
+  {
+    "name": "Podgorica",
+    "slug": "podgorica",
+    "path": "europe/southern-europe/montenegro/podgorica",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "montenegro"
+  },
+  {
+    "name": "Skopje",
+    "slug": "skopje",
+    "path": "europe/southern-europe/north-macedonia/skopje",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "north macedonia"
+  },
+  {
+    "name": "Lisbon",
+    "slug": "lisbon",
+    "path": "europe/southern-europe/portugal/lisbon",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "portugal"
+  },
+  {
+    "name": "San Marino",
+    "slug": "san-marino",
+    "path": "europe/southern-europe/san-marino/san-marino",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "san marino"
+  },
+  {
+    "name": "Belgrade",
+    "slug": "belgrade",
+    "path": "europe/southern-europe/serbia/belgrade",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "serbia"
+  },
+  {
+    "name": "Ljubljana",
+    "slug": "ljubljana",
+    "path": "europe/southern-europe/slovenia/ljubljana",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "slovenia"
+  },
+  {
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "path": "europe/southern-europe/spain/barcelona",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "spain"
+  },
+  {
+    "name": "Madrid",
+    "slug": "madrid",
+    "path": "europe/southern-europe/spain/madrid",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "spain"
+  },
+  {
+    "name": "Vatican City",
+    "slug": "vatican-city",
+    "path": "europe/southern-europe/vatican-city/vatican-city",
+    "continent": "europe",
+    "region": "southern europe",
+    "country": "vatican city"
+  },
+  {
+    "name": "Vienna",
+    "slug": "vienna",
+    "path": "europe/western-europe/austria/vienna",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "austria"
+  },
+  {
+    "name": "Brussels",
+    "slug": "brussels",
+    "path": "europe/western-europe/belgium/brussels",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "belgium"
+  },
+  {
+    "name": "Paris",
+    "slug": "paris",
+    "path": "europe/western-europe/france/paris",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "france"
+  },
+  {
+    "name": "Berlin",
+    "slug": "berlin",
+    "path": "europe/western-europe/germany/berlin",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "germany"
+  },
+  {
+    "name": "Hamburg",
+    "slug": "hamburg",
+    "path": "europe/western-europe/germany/hamburg",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "germany"
+  },
+  {
+    "name": "Munich",
+    "slug": "munich",
+    "path": "europe/western-europe/germany/munich",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "germany"
+  },
+  {
+    "name": "Vaduz",
+    "slug": "vaduz",
+    "path": "europe/western-europe/liechtenstein/vaduz",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "liechtenstein"
+  },
+  {
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "path": "europe/western-europe/luxembourg/luxembourg",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "luxembourg"
+  },
+  {
+    "name": "Monaco",
+    "slug": "monaco",
+    "path": "europe/western-europe/monaco/monaco",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "monaco"
+  },
+  {
+    "name": "Amsterdam",
+    "slug": "amsterdam",
+    "path": "europe/western-europe/netherlands/amsterdam",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "netherlands"
+  },
+  {
+    "name": "Bern",
+    "slug": "bern",
+    "path": "europe/western-europe/switzerland/bern",
+    "continent": "europe",
+    "region": "western europe",
+    "country": "switzerland"
+  },
+  {
+    "name": "Saint John's",
+    "slug": "saint-john-s",
+    "path": "north-america/caribbean/antigua-and-barbuda/saint-john-s",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "antigua and barbuda"
+  },
+  {
+    "name": "Nassau",
+    "slug": "nassau",
+    "path": "north-america/caribbean/bahamas/nassau",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "bahamas"
+  },
+  {
+    "name": "Bridgetown",
+    "slug": "bridgetown",
+    "path": "north-america/caribbean/barbados/bridgetown",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "barbados"
+  },
+  {
+    "name": "Havana",
+    "slug": "havana",
+    "path": "north-america/caribbean/cuba/havana",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "cuba"
+  },
+  {
+    "name": "Roseau",
+    "slug": "roseau",
+    "path": "north-america/caribbean/dominica/roseau",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "dominica"
+  },
+  {
+    "name": "Santo Domingo",
+    "slug": "santo-domingo",
+    "path": "north-america/caribbean/dominican-republic/santo-domingo",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "dominican republic"
+  },
+  {
+    "name": "Saint George's",
+    "slug": "saint-george-s",
+    "path": "north-america/caribbean/grenada/saint-george-s",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "grenada"
+  },
+  {
+    "name": "Port-au-Prince",
+    "slug": "port-au-prince",
+    "path": "north-america/caribbean/haiti/port-au-prince",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "haiti"
+  },
+  {
+    "name": "Kingston",
+    "slug": "kingston",
+    "path": "north-america/caribbean/jamaica/kingston",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "jamaica"
+  },
+  {
+    "name": "Basseterre",
+    "slug": "basseterre",
+    "path": "north-america/caribbean/saint-kitts-and-nevis/basseterre",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "saint kitts and nevis"
+  },
+  {
+    "name": "Castries",
+    "slug": "castries",
+    "path": "north-america/caribbean/saint-lucia/castries",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "saint lucia"
+  },
+  {
+    "name": "Kingstown",
+    "slug": "kingstown",
+    "path": "north-america/caribbean/saint-vincent-and-the-grenadines/kingstown",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "saint vincent and the grenadines"
+  },
+  {
+    "name": "Port of Spain",
+    "slug": "port-of-spain",
+    "path": "north-america/caribbean/trinidad-and-tobago/port-of-spain",
+    "continent": "north america",
+    "region": "caribbean",
+    "country": "trinidad and tobago"
+  },
+  {
+    "name": "Belmopan",
+    "slug": "belmopan",
+    "path": "north-america/central-america/belize/belmopan",
+    "continent": "north america",
+    "region": "central america",
+    "country": "belize"
+  },
+  {
+    "name": "San Jos\u00e9",
+    "slug": "san-jose",
+    "path": "north-america/central-america/costa-rica/san-jose",
+    "continent": "north america",
+    "region": "central america",
+    "country": "costa rica"
+  },
+  {
+    "name": "San Salvador",
+    "slug": "san-salvador",
+    "path": "north-america/central-america/el-salvador/san-salvador",
+    "continent": "north america",
+    "region": "central america",
+    "country": "el salvador"
+  },
+  {
+    "name": "Guatemala City",
+    "slug": "guatemala-city",
+    "path": "north-america/central-america/guatemala/guatemala-city",
+    "continent": "north america",
+    "region": "central america",
+    "country": "guatemala"
+  },
+  {
+    "name": "Tegucigalpa",
+    "slug": "tegucigalpa",
+    "path": "north-america/central-america/honduras/tegucigalpa",
+    "continent": "north america",
+    "region": "central america",
+    "country": "honduras"
+  },
+  {
+    "name": "Ciudad Ju\u00e1rez",
+    "slug": "ciudad-juarez",
+    "path": "north-america/central-america/mexico/ciudad-juarez",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Ecatepec de Morelos",
+    "slug": "ecatepec-de-morelos",
+    "path": "north-america/central-america/mexico/ecatepec-de-morelos",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Guadalajara",
+    "slug": "guadalajara",
+    "path": "north-america/central-america/mexico/guadalajara",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Iztapalapa",
+    "slug": "iztapalapa",
+    "path": "north-america/central-america/mexico/iztapalapa",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Le\u00f3n de los Aldama",
+    "slug": "leon-de-los-aldama",
+    "path": "north-america/central-america/mexico/leon-de-los-aldama",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Le\u00f3n",
+    "slug": "leon",
+    "path": "north-america/central-america/mexico/leon",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Mexico City",
+    "slug": "mexico-city",
+    "path": "north-america/central-america/mexico/mexico-city",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Puebla",
+    "slug": "puebla",
+    "path": "north-america/central-america/mexico/puebla",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Santiago de Quer\u00e9taro",
+    "slug": "santiago-de-queretaro",
+    "path": "north-america/central-america/mexico/santiago-de-queretaro",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Tijuana",
+    "slug": "tijuana",
+    "path": "north-america/central-america/mexico/tijuana",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Zapopan",
+    "slug": "zapopan",
+    "path": "north-america/central-america/mexico/zapopan",
+    "continent": "north america",
+    "region": "central america",
+    "country": "mexico"
+  },
+  {
+    "name": "Managua",
+    "slug": "managua",
+    "path": "north-america/central-america/nicaragua/managua",
+    "continent": "north america",
+    "region": "central america",
+    "country": "nicaragua"
+  },
+  {
+    "name": "Panama City",
+    "slug": "panama-city",
+    "path": "north-america/central-america/panama/panama-city",
+    "continent": "north america",
+    "region": "central america",
+    "country": "panama"
+  },
+  {
+    "name": "Montreal",
+    "slug": "montreal",
+    "path": "north-america/northern-america/canada/montreal",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "canada"
+  },
+  {
+    "name": "Ottawa",
+    "slug": "ottawa",
+    "path": "north-america/northern-america/canada/ottawa",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "canada"
+  },
+  {
+    "name": "Toronto",
+    "slug": "toronto",
+    "path": "north-america/northern-america/canada/toronto",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "canada"
+  },
+  {
+    "name": "Brooklyn",
+    "slug": "brooklyn",
+    "path": "north-america/northern-america/united-states/brooklyn",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Chicago",
+    "slug": "chicago",
+    "path": "north-america/northern-america/united-states/chicago",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Dallas",
+    "slug": "dallas",
+    "path": "north-america/northern-america/united-states/dallas",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Houston",
+    "slug": "houston",
+    "path": "north-america/northern-america/united-states/houston",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Los Angeles",
+    "slug": "los-angeles",
+    "path": "north-america/northern-america/united-states/los-angeles",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Manhattan",
+    "slug": "manhattan",
+    "path": "north-america/northern-america/united-states/manhattan",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "New York City",
+    "slug": "new-york-city",
+    "path": "north-america/northern-america/united-states/new-york-city",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Philadelphia",
+    "slug": "philadelphia",
+    "path": "north-america/northern-america/united-states/philadelphia",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Phoenix",
+    "slug": "phoenix",
+    "path": "north-america/northern-america/united-states/phoenix",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Queens",
+    "slug": "queens",
+    "path": "north-america/northern-america/united-states/queens",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "San Antonio",
+    "slug": "san-antonio",
+    "path": "north-america/northern-america/united-states/san-antonio",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "San Diego",
+    "slug": "san-diego",
+    "path": "north-america/northern-america/united-states/san-diego",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "The Bronx",
+    "slug": "the-bronx",
+    "path": "north-america/northern-america/united-states/the-bronx",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Washington, D.C.",
+    "slug": "washington-d-c",
+    "path": "north-america/northern-america/united-states/washington-d-c",
+    "continent": "north america",
+    "region": "northern america",
+    "country": "united states"
+  },
+  {
+    "name": "Adelaide",
+    "slug": "adelaide",
+    "path": "oceania/australia-and-new-zealand/australia/adelaide",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Brisbane",
+    "slug": "brisbane",
+    "path": "oceania/australia-and-new-zealand/australia/brisbane",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Canberra",
+    "slug": "canberra",
+    "path": "oceania/australia-and-new-zealand/australia/canberra",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Melbourne",
+    "slug": "melbourne",
+    "path": "oceania/australia-and-new-zealand/australia/melbourne",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Perth",
+    "slug": "perth",
+    "path": "oceania/australia-and-new-zealand/australia/perth",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Sydney",
+    "slug": "sydney",
+    "path": "oceania/australia-and-new-zealand/australia/sydney",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "australia"
+  },
+  {
+    "name": "Auckland",
+    "slug": "auckland",
+    "path": "oceania/australia-and-new-zealand/new-zealand/auckland",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "new zealand"
+  },
+  {
+    "name": "Wellington",
+    "slug": "wellington",
+    "path": "oceania/australia-and-new-zealand/new-zealand/wellington",
+    "continent": "oceania",
+    "region": "australia and new zealand",
+    "country": "new zealand"
+  },
+  {
+    "name": "Suva",
+    "slug": "suva",
+    "path": "oceania/melanesia/fiji/suva",
+    "continent": "oceania",
+    "region": "melanesia",
+    "country": "fiji"
+  },
+  {
+    "name": "Port Moresby",
+    "slug": "port-moresby",
+    "path": "oceania/melanesia/papua-new-guinea/port-moresby",
+    "continent": "oceania",
+    "region": "melanesia",
+    "country": "papua new guinea"
+  },
+  {
+    "name": "Honiara",
+    "slug": "honiara",
+    "path": "oceania/melanesia/solomon-islands/honiara",
+    "continent": "oceania",
+    "region": "melanesia",
+    "country": "solomon islands"
+  },
+  {
+    "name": "Port Vila",
+    "slug": "port-vila",
+    "path": "oceania/melanesia/vanuatu/port-vila",
+    "continent": "oceania",
+    "region": "melanesia",
+    "country": "vanuatu"
+  },
+  {
+    "name": "South Tarawa",
+    "slug": "south-tarawa",
+    "path": "oceania/micronesia/kiribati/south-tarawa",
+    "continent": "oceania",
+    "region": "micronesia",
+    "country": "kiribati"
+  },
+  {
+    "name": "Majuro",
+    "slug": "majuro",
+    "path": "oceania/micronesia/marshall-islands/majuro",
+    "continent": "oceania",
+    "region": "micronesia",
+    "country": "marshall islands"
+  },
+  {
+    "name": "Palikir",
+    "slug": "palikir",
+    "path": "oceania/micronesia/micronesia/palikir",
+    "continent": "oceania",
+    "region": "micronesia",
+    "country": "micronesia"
+  },
+  {
+    "name": "Yaren",
+    "slug": "yaren",
+    "path": "oceania/micronesia/nauru/yaren",
+    "continent": "oceania",
+    "region": "micronesia",
+    "country": "nauru"
+  },
+  {
+    "name": "Ngerulmud",
+    "slug": "ngerulmud",
+    "path": "oceania/micronesia/palau/ngerulmud",
+    "continent": "oceania",
+    "region": "micronesia",
+    "country": "palau"
+  },
+  {
+    "name": "Apia",
+    "slug": "apia",
+    "path": "oceania/polynesia/samoa/apia",
+    "continent": "oceania",
+    "region": "polynesia",
+    "country": "samoa"
+  },
+  {
+    "name": "Nuku\u02bbalofa",
+    "slug": "nukualofa",
+    "path": "oceania/polynesia/tonga/nukualofa",
+    "continent": "oceania",
+    "region": "polynesia",
+    "country": "tonga"
+  },
+  {
+    "name": "Funafuti",
+    "slug": "funafuti",
+    "path": "oceania/polynesia/tuvalu/funafuti",
+    "continent": "oceania",
+    "region": "polynesia",
+    "country": "tuvalu"
+  },
+  {
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "path": "south-america/south-america/argentina/buenos-aires",
+    "continent": "south america",
+    "region": "south america",
+    "country": "argentina"
+  },
+  {
+    "name": "C\u00f3rdoba",
+    "slug": "cordoba",
+    "path": "south-america/south-america/argentina/cordoba",
+    "continent": "south america",
+    "region": "south america",
+    "country": "argentina"
+  },
+  {
+    "name": "La Paz",
+    "slug": "la-paz",
+    "path": "south-america/south-america/bolivia/la-paz",
+    "continent": "south america",
+    "region": "south america",
+    "country": "bolivia"
+  },
+  {
+    "name": "Santa Cruz de la Sierra",
+    "slug": "santa-cruz-de-la-sierra",
+    "path": "south-america/south-america/bolivia/santa-cruz-de-la-sierra",
+    "continent": "south america",
+    "region": "south america",
+    "country": "bolivia"
+  },
+  {
+    "name": "Sucre",
+    "slug": "sucre",
+    "path": "south-america/south-america/bolivia/sucre",
+    "continent": "south america",
+    "region": "south america",
+    "country": "bolivia"
+  },
+  {
+    "name": "Bel\u00e9m",
+    "slug": "belem",
+    "path": "south-america/south-america/brazil/belem",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Belo Horizonte",
+    "slug": "belo-horizonte",
+    "path": "south-america/south-america/brazil/belo-horizonte",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Bras\u00edlia",
+    "slug": "brasilia",
+    "path": "south-america/south-america/brazil/brasilia",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Curitiba",
+    "slug": "curitiba",
+    "path": "south-america/south-america/brazil/curitiba",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Fortaleza",
+    "slug": "fortaleza",
+    "path": "south-america/south-america/brazil/fortaleza",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Goi\u00e2nia",
+    "slug": "goiania",
+    "path": "south-america/south-america/brazil/goiania",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Guarulhos",
+    "slug": "guarulhos",
+    "path": "south-america/south-america/brazil/guarulhos",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Manaus",
+    "slug": "manaus",
+    "path": "south-america/south-america/brazil/manaus",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Porto Alegre",
+    "slug": "porto-alegre",
+    "path": "south-america/south-america/brazil/porto-alegre",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Recife",
+    "slug": "recife",
+    "path": "south-america/south-america/brazil/recife",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "path": "south-america/south-america/brazil/rio-de-janeiro",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Salvador",
+    "slug": "salvador",
+    "path": "south-america/south-america/brazil/salvador",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "S\u00e3o Paulo",
+    "slug": "sao-paulo",
+    "path": "south-america/south-america/brazil/sao-paulo",
+    "continent": "south america",
+    "region": "south america",
+    "country": "brazil"
+  },
+  {
+    "name": "Santiago",
+    "slug": "santiago",
+    "path": "south-america/south-america/chile/santiago",
+    "continent": "south america",
+    "region": "south america",
+    "country": "chile"
+  },
+  {
+    "name": "Bogot\u00e1",
+    "slug": "bogota",
+    "path": "south-america/south-america/colombia/bogota",
+    "continent": "south america",
+    "region": "south america",
+    "country": "colombia"
+  },
+  {
+    "name": "Cali",
+    "slug": "cali",
+    "path": "south-america/south-america/colombia/cali",
+    "continent": "south america",
+    "region": "south america",
+    "country": "colombia"
+  },
+  {
+    "name": "Medell\u00edn",
+    "slug": "medellin",
+    "path": "south-america/south-america/colombia/medellin",
+    "continent": "south america",
+    "region": "south america",
+    "country": "colombia"
+  },
+  {
+    "name": "Guayaquil",
+    "slug": "guayaquil",
+    "path": "south-america/south-america/ecuador/guayaquil",
+    "continent": "south america",
+    "region": "south america",
+    "country": "ecuador"
+  },
+  {
+    "name": "Quito",
+    "slug": "quito",
+    "path": "south-america/south-america/ecuador/quito",
+    "continent": "south america",
+    "region": "south america",
+    "country": "ecuador"
+  },
+  {
+    "name": "Georgetown",
+    "slug": "georgetown",
+    "path": "south-america/south-america/guyana/georgetown",
+    "continent": "south america",
+    "region": "south america",
+    "country": "guyana"
+  },
+  {
+    "name": "Asunci\u00f3n",
+    "slug": "asuncion",
+    "path": "south-america/south-america/paraguay/asuncion",
+    "continent": "south america",
+    "region": "south america",
+    "country": "paraguay"
+  },
+  {
+    "name": "Lima",
+    "slug": "lima",
+    "path": "south-america/south-america/peru/lima",
+    "continent": "south america",
+    "region": "south america",
+    "country": "peru"
+  },
+  {
+    "name": "Paramaribo",
+    "slug": "paramaribo",
+    "path": "south-america/south-america/suriname/paramaribo",
+    "continent": "south america",
+    "region": "south america",
+    "country": "suriname"
+  },
+  {
+    "name": "Montevideo",
+    "slug": "montevideo",
+    "path": "south-america/south-america/uruguay/montevideo",
+    "continent": "south america",
+    "region": "south america",
+    "country": "uruguay"
+  },
+  {
+    "name": "Caracas",
+    "slug": "caracas",
+    "path": "south-america/south-america/venezuela/caracas",
+    "continent": "south america",
+    "region": "south america",
+    "country": "venezuela"
+  },
+  {
+    "name": "Maracaibo",
+    "slug": "maracaibo",
+    "path": "south-america/south-america/venezuela/maracaibo",
+    "continent": "south america",
+    "region": "south america",
+    "country": "venezuela"
+  },
+  {
+    "name": "Valencia",
+    "slug": "valencia-ve",
+    "path": "south-america/south-america/venezuela/valencia-ve",
+    "continent": "south america",
+    "region": "south america",
+    "country": "venezuela"
+  }
+]

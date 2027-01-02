@@ -61,6 +61,19 @@ landmark sprites over span-aware urban fabric. The
 live from this repository; regenerate the composite above with
 `python3 packages/assets/arts/scripts/export_showcase.py`.
 
+**Browse all 512 interactively** on the
+[explore page](https://hieudoanm.github.io/awesome-cities/explore) — search and
+continent filters, every scene streamed live. Or scroll the whole corpus in one
+image (`python3 packages/assets/arts/scripts/export_contact_sheet.py`
+regenerates it):
+
+<details>
+<summary>Full contact sheet — all 512 skylines</summary>
+
+![All 512 city skylines grouped by continent](packages/assets/arts/sprites/cities-contact-sheet.png)
+
+</details>
+
 ## Download the app
 
 The macOS explorer is distributed as a DMG installer (with a zipped `.app` also

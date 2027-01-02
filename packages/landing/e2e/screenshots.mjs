@@ -49,6 +49,7 @@ const SHOTS = [
   { path: '/#features', name: 'features', scroll: true },
   { path: '/#how-it-works', name: 'how-it-works', scroll: true },
   { path: '/#download', name: 'download', scroll: true },
+  { path: '/explore', name: 'explore' },
 ];
 
 const VIEWPORT = { width: 1600, height: 900 }; // 16:9
@@ -131,6 +132,9 @@ try {
         anchor
       );
       await page.waitForTimeout(250);
+    } else if (path !== '/') {
+      await page.goto(`${base}${path}`, { waitUntil: 'networkidle' });
+      await page.waitForTimeout(400);
     } else {
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.waitForTimeout(250);
@@ -141,9 +145,10 @@ try {
     index += 1;
   }
 
-  // full-page capture of the whole scroll length
+  // full-page capture of the whole scroll length — always the home page
+  await page.goto(`${base}/`, { waitUntil: 'networkidle' });
   await page.evaluate(() => window.scrollTo(0, 0));
-  await page.waitForTimeout(250);
+  await page.waitForTimeout(400);
   const fullFile = `${String(index).padStart(2, '0')}-full-page.png`;
   await page.screenshot({ path: join(SHOTS_DIR, fullFile), fullPage: true });
   console.log(`saved screenshots/${fullFile} (full page)`);
