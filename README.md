@@ -15,6 +15,7 @@ pixel-art skylines and a native macOS explorer app.
 
 - [Overview](#overview)
 - [At a glance](#at-a-glance)
+- [Pixel-art skylines](#pixel-art-skylines)
 - [Download the app](#download-the-app)
 - [Explore regions](#explore-regions)
 - [City directory](#city-directory)
@@ -48,6 +49,17 @@ collection keys off the same slugs.
 |                |                   |                |                       |
 | -------------- | ----------------- | -------------- | --------------------- |
 | **512** cities | **195** countries | **22** regions | **512** city skylines |
+
+## Pixel-art skylines
+
+[![Fifteen skylines from the corpus — london, new york, chicago, paris, tokyo, cairo, sydney, rio de janeiro, new delhi, toronto, ho chi minh city, hanoi, hue, can tho, hai phong](packages/assets/arts/sprites/showcase.png)](https://hieudoanm.github.io/awesome-cities/)
+
+Every one of the **512** cities carries a deterministic 180×60 transparent
+skyline — generated in code, never drawn in an editor — compositing bespoke
+landmark sprites over span-aware urban fabric. The
+[landing page](https://hieudoanm.github.io/awesome-cities/) streams the scenes
+live from this repository; regenerate the composite above with
+`python3 packages/assets/arts/scripts/export_showcase.py`.
 
 ## Download the app
 

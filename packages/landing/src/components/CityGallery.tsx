@@ -67,6 +67,21 @@ const CITIES: Array<{ name: string; path: string; note: string }> = [
     path: 'asia/southern-asia/india/new-delhi',
     note: 'india gate · lotus temple',
   },
+  {
+    name: 'hue',
+    path: 'asia/southeast-asia/vietnam/hue',
+    note: 'thien mu · citadel · phu cam spires',
+  },
+  {
+    name: 'can tho',
+    path: 'asia/southeast-asia/vietnam/can-tho',
+    note: 'ong pagoda · cable-stayed bridge',
+  },
+  {
+    name: 'hai phong',
+    path: 'asia/southeast-asia/vietnam/hai-phong',
+    note: 'opera house · du hang pagoda',
+  },
 ];
 
 export const CityGallery = () => (
