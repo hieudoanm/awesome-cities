@@ -2754,11 +2754,6 @@
             }
           },
           "baotou": {
-            "baogang-tailings-dam": {
-              "file": "landmarks/asia/east-asia/china/baotou/baogang-tailings-dam.png",
-              "width": 11,
-              "height": 32
-            },
             "baotou-museum": {
               "file": "landmarks/asia/east-asia/china/baotou/baotou-museum.png",
               "width": 21,
@@ -2778,6 +2773,11 @@
               "file": "landmarks/asia/east-asia/china/baotou/meidaizhao-monastery.png",
               "width": 21,
               "height": 12
+            },
+            "wudang-zhao-monastery": {
+              "file": "landmarks/asia/east-asia/china/baotou/wudang-zhao-monastery.png",
+              "width": 17,
+              "height": 15
             }
           },
           "bayan-nur": {
@@ -3137,10 +3137,10 @@
               "width": 19,
               "height": 10
             },
-            "hangzhou-bay-bridge": {
-              "file": "landmarks/asia/east-asia/china/cixi/hangzhou-bay-bridge.png",
-              "width": 41,
-              "height": 21
+            "hangzhou-bay-bridge-cixi": {
+              "file": "landmarks/asia/east-asia/china/cixi/hangzhou-bay-bridge-cixi.png",
+              "width": 29,
+              "height": 14
             },
             "minghe-ancient-town": {
               "file": "landmarks/asia/east-asia/china/cixi/minghe-ancient-town.png",
@@ -4320,10 +4320,10 @@
             }
           },
           "luliang": {
-            "fenyang-wenfeng-pagoda": {
-              "file": "landmarks/asia/east-asia/china/luliang/fenyang-wenfeng-pagoda.png",
-              "width": 27,
-              "height": 37
+            "north-wudang-zhenwu-temple": {
+              "file": "landmarks/asia/east-asia/china/luliang/north-wudang-zhenwu-temple.png",
+              "width": 20,
+              "height": 16
             },
             "qikou-old-town": {
               "file": "landmarks/asia/east-asia/china/luliang/qikou-old-town.png",
@@ -4978,10 +4978,10 @@
               "width": 23,
               "height": 14
             },
-            "guidefu-confucian-temple": {
-              "file": "landmarks/asia/east-asia/china/shangqiu/guidefu-confucian-temple.png",
-              "width": 31,
-              "height": 27
+            "guide-fu-confucian-temple": {
+              "file": "landmarks/asia/east-asia/china/shangqiu/guide-fu-confucian-temple.png",
+              "width": 19,
+              "height": 12
             },
             "shangqiu-museum": {
               "file": "landmarks/asia/east-asia/china/shangqiu/shangqiu-museum.png",
@@ -5135,10 +5135,10 @@
               "width": 27,
               "height": 10
             },
-            "nanyan-palace": {
-              "file": "landmarks/asia/east-asia/china/shiyan/nanyan-palace.png",
-              "width": 41,
-              "height": 28
+            "nanyan-temple": {
+              "file": "landmarks/asia/east-asia/china/shiyan/nanyan-temple.png",
+              "width": 21,
+              "height": 13
             },
             "wudang-golden-hall": {
               "file": "landmarks/asia/east-asia/china/shiyan/wudang-golden-hall.png",
@@ -5150,10 +5150,10 @@
               "width": 18,
               "height": 12
             },
-            "zixiao-palace": {
-              "file": "landmarks/asia/east-asia/china/shiyan/zixiao-palace.png",
-              "width": 41,
-              "height": 28
+            "zixiao-temple": {
+              "file": "landmarks/asia/east-asia/china/shiyan/zixiao-temple.png",
+              "width": 19,
+              "height": 13
             }
           },
           "songjiang": {
@@ -8466,6 +8466,11 @@
             }
           },
           "surat": {
+            "chintamani-jain-temple": {
+              "file": "landmarks/asia/southern-asia/india/surat/chintamani-jain-temple.png",
+              "width": 25,
+              "height": 32
+            },
             "dutch-garden-mausoleum": {
               "file": "landmarks/asia/southern-asia/india/surat/dutch-garden-mausoleum.png",
               "width": 23,
@@ -8970,6 +8975,11 @@
               "width": 20,
               "height": 12
             },
+            "cunningham-clock-tower-peshawar": {
+              "file": "landmarks/asia/southern-asia/pakistan/peshawar/cunningham-clock-tower-peshawar.png",
+              "width": 5,
+              "height": 15
+            },
             "islamia-college-peshawar": {
               "file": "landmarks/asia/southern-asia/pakistan/peshawar/islamia-college-peshawar.png",
               "width": 19,
@@ -9014,6 +9024,11 @@
             }
           },
           "rawalpindi": {
+            "army-museum-rawalpindi": {
+              "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/army-museum-rawalpindi.png",
+              "width": 19,
+              "height": 7
+            },
             "ayub-national-park-monument": {
               "file": "landmarks/asia/southern-asia/pakistan/rawalpindi/ayub-national-park-monument.png",
               "width": 7,
@@ -17491,7 +17506,7 @@
   },
   "counts": {
     "props": 36,
-    "landmarks": 2560,
+    "landmarks": 2563,
     "cities": 512,
     "landmark-cities": 512
   }
