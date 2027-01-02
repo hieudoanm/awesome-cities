@@ -7325,7 +7325,7 @@
             "binh-thuy-temple": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/binh-thuy-temple.png",
               "width": 23,
-              "height": 24
+              "height": 33
             },
             "can-tho-bridge": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-bridge.png",
@@ -7334,18 +7334,18 @@
             },
             "can-tho-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/can-tho-museum.png",
-              "width": 29,
-              "height": 22
+              "width": 25,
+              "height": 17
             },
             "ninh-kieu-pier-tower": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/ninh-kieu-pier-tower.png",
-              "width": 17,
-              "height": 25
+              "width": 25,
+              "height": 18
             },
             "ong-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/can-tho/ong-pagoda.png",
               "width": 23,
-              "height": 11
+              "height": 25
             }
           },
           "hai-phong": {
@@ -7357,17 +7357,17 @@
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/du-hang-pagoda.png",
               "width": 23,
-              "height": 24
+              "height": 33
             },
             "hai-phong-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/hai-phong-museum.png",
-              "width": 29,
-              "height": 15
+              "width": 23,
+              "height": 12
             },
             "hai-phong-opera-house": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/hai-phong-opera-house.png",
-              "width": 29,
-              "height": 22
+              "width": 25,
+              "height": 16
             },
             "lach-tray-stadium": {
               "file": "landmarks/asia/southeast-asia/vietnam/hai-phong/lach-tray-stadium.png",
@@ -7384,17 +7384,17 @@
             "du-hang-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/du-hang-pagoda.png",
               "width": 23,
-              "height": 24
+              "height": 33
             },
             "hai-phong-museum": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/hai-phong-museum.png",
-              "width": 29,
-              "height": 15
+              "width": 23,
+              "height": 12
             },
             "hai-phong-opera-house": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/hai-phong-opera-house.png",
-              "width": 29,
-              "height": 22
+              "width": 25,
+              "height": 16
             },
             "lach-tray-stadium": {
               "file": "landmarks/asia/southeast-asia/vietnam/haiphong/lach-tray-stadium.png",
@@ -7459,18 +7459,18 @@
           "hue": {
             "hue-cathedral": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-cathedral.png",
-              "width": 19,
-              "height": 22
+              "width": 25,
+              "height": 28
             },
             "hue-imperial-citadel": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-imperial-citadel.png",
-              "width": 29,
-              "height": 22
+              "width": 28,
+              "height": 26
             },
             "hue-museum-of-royal-fine-arts": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/hue-museum-of-royal-fine-arts.png",
-              "width": 29,
-              "height": 15
+              "width": 31,
+              "height": 13
             },
             "thien-mu-pagoda": {
               "file": "landmarks/asia/southeast-asia/vietnam/hue/thien-mu-pagoda.png",
