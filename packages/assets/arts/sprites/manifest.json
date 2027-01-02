@@ -4534,28 +4534,28 @@
           "nanchong": {
             "langzhong-ancient-city": {
               "file": "landmarks/asia/east-asia/china/nanchong/langzhong-ancient-city.png",
-              "height": 14,
-              "width": 27
+              "width": 27,
+              "height": 14
             },
             "nanchong-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/nanchong/nanchong-confucius-temple.png",
-              "height": 9,
-              "width": 20
+              "width": 20,
+              "height": 9
             },
             "nanchong-museum": {
               "file": "landmarks/asia/east-asia/china/nanchong/nanchong-museum.png",
-              "height": 7,
-              "width": 19
+              "width": 19,
+              "height": 7
             },
             "nanchong-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/nanchong/nanchong-sports-center-stadium.png",
-              "height": 11,
-              "width": 25
+              "width": 25,
+              "height": 11
             },
             "white-pagoda-nanchong": {
               "file": "landmarks/asia/east-asia/china/nanchong/white-pagoda-nanchong.png",
-              "height": 27,
-              "width": 17
+              "width": 17,
+              "height": 27
             }
           },
           "nanhai": {
@@ -4777,28 +4777,28 @@
           "puning": {
             "puning-church": {
               "file": "landmarks/asia/east-asia/china/puning/puning-church.png",
-              "height": 15,
-              "width": 12
+              "width": 12,
+              "height": 15
             },
             "puning-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/puning/puning-confucius-temple.png",
-              "height": 10,
-              "width": 18
+              "width": 18,
+              "height": 10
             },
             "puning-mosque": {
               "file": "landmarks/asia/east-asia/china/puning/puning-mosque.png",
-              "height": 13,
-              "width": 15
+              "width": 15,
+              "height": 13
             },
             "puning-museum": {
               "file": "landmarks/asia/east-asia/china/puning/puning-museum.png",
-              "height": 8,
-              "width": 20
+              "width": 20,
+              "height": 8
             },
             "puning-stadium": {
               "file": "landmarks/asia/east-asia/china/puning/puning-stadium.png",
-              "height": 11,
-              "width": 23
+              "width": 23,
+              "height": 11
             }
           },
           "putian": {
@@ -5803,28 +5803,28 @@
           "yancheng": {
             "yancheng-christian-church": {
               "file": "landmarks/asia/east-asia/china/yancheng/yancheng-christian-church.png",
-              "height": 16,
-              "width": 13
+              "width": 13,
+              "height": 16
             },
             "yancheng-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/yancheng/yancheng-confucius-temple.png",
-              "height": 9,
-              "width": 15
+              "width": 15,
+              "height": 9
             },
             "yancheng-mosque": {
               "file": "landmarks/asia/east-asia/china/yancheng/yancheng-mosque.png",
-              "height": 14,
-              "width": 14
+              "width": 14,
+              "height": 14
             },
             "yancheng-museum": {
               "file": "landmarks/asia/east-asia/china/yancheng/yancheng-museum.png",
-              "height": 6,
-              "width": 25
+              "width": 25,
+              "height": 6
             },
             "yancheng-stadium": {
               "file": "landmarks/asia/east-asia/china/yancheng/yancheng-stadium.png",
-              "height": 11,
-              "width": 25
+              "width": 25,
+              "height": 11
             }
           },
           "yangzhou": {
@@ -5992,28 +5992,28 @@
           "zaozhuang": {
             "baoduguang-temple": {
               "file": "landmarks/asia/east-asia/china/zaozhuang/baoduguang-temple.png",
-              "height": 15,
-              "width": 21
+              "width": 21,
+              "height": 15
             },
             "qingtan-temple": {
               "file": "landmarks/asia/east-asia/china/zaozhuang/qingtan-temple.png",
-              "height": 11,
-              "width": 20
+              "width": 20,
+              "height": 11
             },
             "taierzhuang-ancient-city": {
               "file": "landmarks/asia/east-asia/china/zaozhuang/taierzhuang-ancient-city.png",
-              "height": 12,
-              "width": 27
+              "width": 27,
+              "height": 12
             },
             "zaozhuang-museum": {
               "file": "landmarks/asia/east-asia/china/zaozhuang/zaozhuang-museum.png",
-              "height": 7,
-              "width": 19
+              "width": 19,
+              "height": 7
             },
             "zaozhuang-sports-center-stadium": {
               "file": "landmarks/asia/east-asia/china/zaozhuang/zaozhuang-sports-center-stadium.png",
-              "height": 11,
-              "width": 25
+              "width": 25,
+              "height": 11
             }
           },
           "zhangjiagang": {
