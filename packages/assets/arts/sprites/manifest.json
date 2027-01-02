@@ -4831,28 +4831,28 @@
           "puxi": {
             "jing-an-temple": {
               "file": "landmarks/asia/east-asia/china/puxi/jing-an-temple.png",
-              "width": 19,
-              "height": 8
+              "width": 25,
+              "height": 25
             },
             "longhua-temple": {
               "file": "landmarks/asia/east-asia/china/puxi/longhua-temple.png",
-              "width": 19,
-              "height": 8
+              "width": 21,
+              "height": 33
             },
             "shanghai-customs-house": {
               "file": "landmarks/asia/east-asia/china/puxi/shanghai-customs-house.png",
-              "width": 15,
-              "height": 9
+              "width": 21,
+              "height": 31
             },
             "shanghai-museum": {
               "file": "landmarks/asia/east-asia/china/puxi/shanghai-museum.png",
-              "width": 21,
-              "height": 10
+              "width": 23,
+              "height": 16
             },
             "yu-garden": {
               "file": "landmarks/asia/east-asia/china/puxi/yu-garden.png",
-              "width": 16,
-              "height": 9
+              "width": 29,
+              "height": 14
             }
           },
           "puyang": {
@@ -5425,13 +5425,13 @@
           "tianjin": {
             "ancient-culture-street-gate": {
               "file": "landmarks/asia/east-asia/china/tianjin/ancient-culture-street-gate.png",
-              "width": 15,
-              "height": 13
+              "width": 22,
+              "height": 16
             },
             "tianjin-cathedral": {
               "file": "landmarks/asia/east-asia/china/tianjin/tianjin-cathedral.png",
-              "width": 11,
-              "height": 17
+              "width": 25,
+              "height": 28
             },
             "tianjin-eye": {
               "file": "landmarks/asia/east-asia/china/tianjin/tianjin-eye.png",
@@ -5440,8 +5440,8 @@
             },
             "tianjin-olympic-center-stadium": {
               "file": "landmarks/asia/east-asia/china/tianjin/tianjin-olympic-center-stadium.png",
-              "width": 35,
-              "height": 15
+              "width": 29,
+              "height": 14
             },
             "tianjin-tv-tower": {
               "file": "landmarks/asia/east-asia/china/tianjin/tianjin-tv-tower.png",
@@ -5695,8 +5695,8 @@
           "xiamen": {
             "gulangyu-sunlight-rock": {
               "file": "landmarks/asia/east-asia/china/xiamen/gulangyu-sunlight-rock.png",
-              "width": 16,
-              "height": 9
+              "width": 26,
+              "height": 19
             },
             "hulishan-fortress": {
               "file": "landmarks/asia/east-asia/china/xiamen/hulishan-fortress.png",
@@ -5715,8 +5715,8 @@
             },
             "xiamen-stadium": {
               "file": "landmarks/asia/east-asia/china/xiamen/xiamen-stadium.png",
-              "width": 35,
-              "height": 15
+              "width": 29,
+              "height": 14
             }
           },
           "xian": {
@@ -6345,8 +6345,8 @@
           "nagoya": {
             "atsuta-shrine": {
               "file": "landmarks/asia/east-asia/japan/nagoya/atsuta-shrine.png",
-              "width": 17,
-              "height": 8
+              "width": 28,
+              "height": 19
             },
             "nagoya-castle": {
               "file": "landmarks/asia/east-asia/japan/nagoya/nagoya-castle.png",
@@ -6355,13 +6355,13 @@
             },
             "nagoya-tv-tower": {
               "file": "landmarks/asia/east-asia/japan/nagoya/nagoya-tv-tower.png",
-              "width": 7,
-              "height": 20
+              "width": 11,
+              "height": 32
             },
             "osu-kannon": {
               "file": "landmarks/asia/east-asia/japan/nagoya/osu-kannon.png",
-              "width": 19,
-              "height": 8
+              "width": 25,
+              "height": 16
             },
             "vantelin-dome-nagoya": {
               "file": "landmarks/asia/east-asia/japan/nagoya/vantelin-dome-nagoya.png",
