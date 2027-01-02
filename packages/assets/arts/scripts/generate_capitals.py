@@ -417,13 +417,36 @@ def draw_cactus(c, x, y):
 
 
 def draw_rock(c, x, y):
+    """Boulder: angular faceted silhouette — a lit top plane, a mid-tone
+    flank and a shadowed foot, so it reads as hard stone instead of a smooth
+    mound."""
+    mid = rgb(126, 119, 105)
+    lite = rgb(158, 150, 134)
+    dark = rgb(101, 95, 84)
+    # faceted outline: flat base, kinked asymmetric faces, no smooth curve
     c.fill_poly(
-        [(x - 5, y), (x - 3, y - 3), (x + 1, y - 4), (x + 5, y)],
-        rgb(126, 119, 105),
+        [
+            (x - 5, y),
+            (x - 4, y - 2),
+            (x - 2, y - 4),
+            (x + 1, y - 3),
+            (x + 3, y - 3),
+            (x + 5, y - 1),
+            (x + 5, y),
+        ],
+        mid,
     )
-    c.line(x - 3, y - 2, x + 2, y - 2, rgb(101, 95, 84))
-    c.line(x - 2, y - 3, x + 1, y - 3, rgb(158, 150, 134))
-    c.line(x - 1, y - 2, x - 1, y - 1, rgb(101, 95, 84))
+    # lit top plane
+    c.line(x - 2, y - 4, x - 1, y - 4, lite)
+    c.line(x - 3, y - 3, x + 2, y - 3, lite)
+    c.set(x - 1, y - 2, lite)
+    # shadowed foot and right underside
+    c.line(x - 5, y, x + 5, y, dark)
+    c.line(x + 4, y - 1, x + 4, y, dark)
+    c.set(x + 3, y - 2, dark)
+    # one facet crease
+    c.set(x, y - 2, dark)
+    c.set(x + 1, y - 1, dark)
 
 
 def draw_pine(c, x, y, snow=False):
@@ -1039,7 +1062,6 @@ def draw_motorcycle(c, x, y):
     c.set(x + 1, y - 5, rgb(232, 238, 242))
     c.set(x + 1, y - 4, rgb(210, 216, 222))
     c.line(x - 3, y - 4, x - 2, y - 3, leathers)
-    c.set(x + 1, y - 8, GLASS_DARK)
 
 
 VEHICLE_DRAW = {
@@ -1330,12 +1352,25 @@ def feature_twintowers(c, x, base, rng):
 
 
 def feature_needle(c, x, base, rng):
-    c.line(x, base, x, base - 38, CONCRETE_DARK)
-    c.line(x - 1, base, x, base - 30, CONCRETE)
-    c.line(x + 1, base, x, base - 30, CONCRETE)
-    c.fill_ellipse(x, base - 28, 6, 3, CONCRETE)
-    c.rect(x - 4, base - 29, x + 4, base - 27, INK)
+    """Observation needle: legs flare at the foot and taper to the pod, the
+    pod reads as a ringed disk with a lit rim, mast tip above."""
+    lite = rgb(214, 216, 210)
+    # flared foot tapering into the shaft
+    c.line(x - 2, base, x - 1, base - 12, CONCRETE_DARK)
+    c.line(x + 2, base, x + 1, base - 12, CONCRETE_DARK)
+    c.line(x, base, x, base - 30, CONCRETE_DARK)
+    c.line(x - 1, base - 8, x - 1, base - 30, CONCRETE)
+    c.line(x + 1, base - 8, x + 1, base - 30, CONCRETE)
+    c.line(x - 1, base - 30, x - 2, base - 33, CONCRETE)
+    c.line(x + 1, base - 30, x + 2, base - 33, CONCRETE)
+    # ringed pod: disk with lit top rim, dark underside, window band
+    c.fill_ellipse(x, base - 31, 6, 3, CONCRETE)
+    c.line(x - 5, base - 32, x + 5, base - 32, lite)
+    c.line(x - 5, base - 30, x + 5, base - 30, INK)
+    c.line(x - 4, base - 29, x + 4, base - 29, CONCRETE_DARK)
+    c.line(x, base - 34, x, base - 38, CONCRETE_DARK)
     c.line(x, base - 38, x, base - 44, CONCRETE_DARK)
+    c.set(x, base - 44, rgb(255, 96, 82))
 
 
 def feature_eiffel(c, x, base, rng):
@@ -1750,11 +1785,43 @@ def feature_mbs(c, x, base, rng):
 
 
 def feature_brasilia(c, x, base, rng):
-    c.fill_rect(x - 4, base - 30, x + 4, base, CONCRETE)
-    c.fill_rect(x - 12, base - 7, x + 12, base, CONCRETE_DARK)
-    c.fill_ellipse(x - 15, base - 11, 8, 5, CONCRETE)
-    c.fill_ellipse(x + 15, base - 14, 8, 8, CONCRETE)
-    c.line(x - 15, base - 16, x - 15, base - 7, CONCRETE_DARK)
+    """National Congress of Brazil: the iconic twin administrative slabs
+    flanked by the upturned bowl of the Chamber of Deputies on one side and
+    the smaller Senate dome on the other, on the low podium — Niemeyer's
+    most recognisable skyline composition."""
+    pale = rgb(214, 216, 210)
+    lit = rgb(234, 236, 230)
+    shade_c = rgb(160, 164, 158)
+    glass = rgb(64, 78, 88)
+    # podium platform
+    c.fill_rect(x - 22, base - 2, x + 22, base, shade_c)
+    c.fill_rect(x - 22, base - 3, x + 22, base - 2, pale)
+    # chamber bowl (left): wider at the rim than the foot — the upturned dome
+    bx = x - 15
+    c.fill_poly(
+        [(bx - 8, base - 12), (bx + 8, base - 12), (bx + 4, base - 3), (bx - 4, base - 3)],
+        pale,
+    )
+    c.line(bx - 8, base - 12, bx - 4, base - 3, shade_c)
+    c.line(bx - 8, base - 12, bx + 8, base - 12, lit)
+    c.fill_rect(bx - 2, base - 4, bx + 2, base - 3, shade_c)
+    # senate dome (right): half-sphere on a drum
+    dx = x + 15
+    c.fill_rect(dx - 5, base - 6, dx + 5, base - 3, shade_c)
+    c.fill_ellipse(dx, base - 8, 5, 4, lit)
+    c.fill_rect(dx - 5, base - 8, dx + 5, base - 5, lit)
+    c.line(dx + 3, base - 10, dx + 4, base - 6, pale)
+    c.line(dx - 4, base - 6, dx + 4, base - 6, shade_c)
+    c.set(dx, base - 12, lit)
+    # twin slabs: two parallel towers with a light seam between them, the
+    # horizontal storeys reading as fine window lines
+    for tx in (x - 4, x + 2):
+        c.fill_rect(tx, base - 28, tx + 2, base - 3, pale)
+        c.line(tx, base - 28, tx, base - 3, lit)
+        c.line(tx + 2, base - 28, tx + 2, base - 3, shade_c)
+        for wy in range(base - 26, base - 4, 3):
+            c.line(tx, wy, tx + 2, wy, glass)
+    c.fill_rect(x - 4, base - 29, x + 4, base - 28, lit)
 
 
 def feature_faisal(c, x, base, rng):
@@ -1829,18 +1896,40 @@ def feature_steps(c, x, base, rng):
 
 
 def feature_rock(c, x, base, rng):
+    """Table mesa: flat caprock, banded sedimentary strata stepping down the
+    shaded face, talus spill at the foot — reads as weathered geology instead
+    of a smooth mound."""
+    cap = rgb(168, 132, 96)
+    mid = rgb(144, 112, 82)
+    dark = rgb(112, 84, 62)
+    lite = rgb(190, 154, 114)
+    # silhouette: flat top, stepped cliffs, sloping talus
     c.fill_poly(
         [
             (x - 20, base),
-            (x - 14, base - 12),
-            (x - 7, base - 19),
-            (x + 4, base - 23),
-            (x + 14, base - 12),
+            (x - 17, base - 6),
+            (x - 13, base - 8),
+            (x - 12, base - 16),
+            (x - 10, base - 17),
+            (x - 9, base - 22),
+            (x + 8, base - 22),
+            (x + 10, base - 17),
+            (x + 12, base - 16),
+            (x + 13, base - 8),
+            (x + 17, base - 6),
             (x + 20, base),
         ],
-        rgb(144, 112, 82),
+        mid,
     )
-    c.line(x - 7, base - 19, x + 4, base - 23, rgb(112, 84, 62))
+    # caprock rim in light, then strata bands stepping down the face
+    c.line(x - 9, base - 22, x + 8, base - 22, lite)
+    c.line(x - 10, base - 18, x + 10, base - 18, dark)
+    c.line(x - 11, base - 14, x + 12, base - 14, dark)
+    c.line(x - 12, base - 10, x + 13, base - 10, dark)
+    c.line(x - 15, base - 6, x + 16, base - 6, dark)
+    # sunlit left face versus shadowed right face
+    c.line(x - 9, base - 21, x - 15, base - 3, lite)
+    c.line(x + 9, base - 21, x + 17, base - 3, dark)
 
 
 def feature_lighthouse(c, x, base, rng):

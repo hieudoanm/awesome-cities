@@ -254,57 +254,11 @@ def compose_sheet(entries, path, scale=3, cols=9, pad=6, bg=(0, 0, 0, 0)):
     write_png(sheet, width, height, path)
 
 
-def instantiated_archetypes():
-    """Archetype names instantiated by at least one city in the landmark
-    catalog. Byte-level dedupe against the landmark tree is meaningless
-    since per-city material variation made every landmark sprite unique —
-    but a structure whose archetype already represents real landmarks is
-    still conceptually a duplicate, so the dedupe oracle is name-based."""
-    import landmark_sprites as lm
-
-    used = set()
-    landmarks = gen.load_landmarks()
-    for entry in gen.build_corpus():
-        if entry["code"] not in lm.target_countries():
-            continue
-        city_id = entry["id"]
-        bespoke_slugs = {
-            slug for slug, _d, _x in gen.BESPOKE_LANDMARKS.get(city_id, [])
-        }
-        titles = list(lm.CURATED_TITLES.get(city_id, []))
-        titles += [t for _r, t in landmarks.get(city_id, [])]
-        for title in titles:
-            if lm.slugify_title(title) in bespoke_slugs:
-                continue
-            feature = gen.classify_landmark(title)
-            if feature in gen.FEATURES:
-                used.add(feature)
-    return used
-
-
 def main():
-    (OUT / "props" / "structures").mkdir(parents=True, exist_ok=True)
+    # landmarks live in sprites/landmarks only — the props tree carries
+    # nature, street furniture and vehicles, never monument archetypes
     for category in PROP_CATEGORIES:
         (OUT / "props" / category).mkdir(parents=True, exist_ok=True)
-
-    existing = instantiated_archetypes()
-    # wipe so archetypes that became instantiated since the last run do not
-    # linger as stale duplicates
-    for stale in (OUT / "props" / "structures").glob("*.png"):
-        stale.unlink()
-    count = 0
-    skipped_dupes = 0
-    for name in sorted(gen.FEATURES):
-        if name in existing:
-            skipped_dupes += 1
-            continue
-        result = render_one(gen.FEATURES[name], f"sprite:{name}")
-        if result is None:
-            print(f"  WARNING empty sprite: {name}")
-            continue
-        pixels, width, height = result
-        write_png(pixels, width, height, OUT / "props" / "structures" / f"{name}.png")
-        count += 1
 
     prop_count = 0
     for name, draw in sorted(PROPS.items()):
@@ -322,21 +276,13 @@ def main():
         )
         prop_count += 1
 
-    compose_sheet(
-        sorted((OUT / "props" / "structures").glob("*.png")),
-        OUT / "props" / "structures.png",
-        cols=9,
-    )
     for category in PROP_CATEGORIES:
         compose_sheet(
             sorted((OUT / "props" / category).glob("*.png")),
             OUT / "props" / f"{category}.png",
             cols=8,
         )
-    print(
-        f"sprites exported: {count} structures "
-        f"({skipped_dupes} dupes skipped), {prop_count} props -> {OUT}"
-    )
+    print(f"sprites exported: {prop_count} props -> {OUT}")
     write_manifest()
 
 

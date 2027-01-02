@@ -39,7 +39,7 @@
       "rock": {
         "file": "props/nature/rock.png",
         "width": 11,
-        "height": 4
+        "height": 5
       },
       "snow_pine": {
         "file": "props/nature/snow_pine.png",
@@ -114,83 +114,6 @@
         "height": 10
       }
     },
-    "structures": {
-      "brasilia": {
-        "file": "props/structures/brasilia.png",
-        "width": 47,
-        "height": 31
-      },
-      "canalhouses": {
-        "file": "props/structures/canalhouses.png",
-        "width": 30,
-        "height": 33
-      },
-      "faisal": {
-        "file": "props/structures/faisal.png",
-        "width": 49,
-        "height": 41
-      },
-      "flame": {
-        "file": "props/structures/flame.png",
-        "width": 29,
-        "height": 42
-      },
-      "kremlin": {
-        "file": "props/structures/kremlin.png",
-        "width": 37,
-        "height": 32
-      },
-      "lotus": {
-        "file": "props/structures/lotus.png",
-        "width": 15,
-        "height": 39
-      },
-      "modern_church": {
-        "file": "props/structures/modern_church.png",
-        "width": 21,
-        "height": 39
-      },
-      "one_wtc": {
-        "file": "props/structures/one_wtc.png",
-        "width": 13,
-        "height": 53
-      },
-      "q1": {
-        "file": "props/structures/q1.png",
-        "width": 13,
-        "height": 50
-      },
-      "rock": {
-        "file": "props/structures/rock.png",
-        "width": 41,
-        "height": 24
-      },
-      "shrine": {
-        "file": "props/structures/shrine.png",
-        "width": 37,
-        "height": 26
-      },
-      "spire": {
-        "file": "props/structures/spire.png",
-        "width": 11,
-        "height": 32
-      },
-      "transamerica": {
-        "file": "props/structures/transamerica.png",
-        "width": 15,
-        "height": 47
-      },
-      "tv_tower": {
-        "file": "props/structures/tv_tower.png",
-        "width": 13,
-        "height": 45
-      },
-      "windmill": {
-        "file": "props/structures/windmill.png",
-        "width": 21,
-        "height": 31
-      }
-    },
     "vehicles": {
       "airplane": {
         "file": "props/vehicles/airplane.png",
@@ -235,7 +158,7 @@
       "motorcycle": {
         "file": "props/vehicles/motorcycle.png",
         "width": 8,
-        "height": 9
+        "height": 6
       },
       "pickup": {
         "file": "props/vehicles/pickup.png",
@@ -14547,11 +14470,6 @@
       "width": 414,
       "height": 130
     },
-    "props-structures": {
-      "file": "props/structures.png",
-      "width": 1383,
-      "height": 352
-    },
     "props-vehicles": {
       "file": "props/vehicles.png",
       "width": 510,
@@ -17572,7 +17490,7 @@
     }
   },
   "counts": {
-    "props": 51,
+    "props": 36,
     "landmarks": 2560,
     "cities": 512,
     "landmark-cities": 512
