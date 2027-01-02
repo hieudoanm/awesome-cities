@@ -6987,6 +6987,13 @@ CURATED_TITLES = {
         "South Australian Museum",
     ],
     # ----------------------------------------------------------- vietnam
+    "ho-chi-minh-city": [
+        "Notre-Dame Cathedral Basilica",
+        "Independence Palace",
+        "Ben Thanh Market",
+        "Bitexco Financial Tower",
+        "Landmark 81",
+    ],
     "hanoi": [
         "Ho Chi Minh Mausoleum",
         "Temple of Literature",

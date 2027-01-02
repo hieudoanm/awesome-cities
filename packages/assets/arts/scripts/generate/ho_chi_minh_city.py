@@ -59,18 +59,19 @@ def draw_independence_palace(c, x, base):
     width = 44
     x0, x1 = x - width // 2, x + width // 2
     top = base - 16
-    c.fill_rect(x0, top, x1, base, wall)
-    c.fill_rect(x1 - 3, top, x1, base, shade)
-    # horizontal floor lines — the strong horizontal rhythm of the real facade
+    # recessed continuous glazing wall first — dark, so the fins stand proud
+    c.fill_rect(x0, top, x1, base, GLASS_DARK)
+    # spandrel bands floor by floor: pale concrete eyebrows shading the glass
     for fy in range(top + 3, base - 1, 4):
-        c.line(x0, fy, x1, fy, lattice)
-    # vertical bamboo-like lattice columns across the front
-    for cx in range(x0 + 2, x1 - 2, 4):
-        c.line(cx, top + 1, cx, base - 1, shade)
-    # recessed dark window strips between the lattice
-    for cx in range(x0 + 4, x1 - 3, 4):
-        for fy in range(top + 2, base - 2, 4):
-            c.fill_rect(cx - 1, fy, cx, fy + 1, GLASS_DARK)
+        c.line(x0, fy, x1, fy, wall)
+    # the signature vertical concrete fins — the bamboo-screen brise-soleil
+    # that is the whole point of the facade, bright against the dark glazing
+    for cx in range(x0 + 1, x1, 4):
+        c.line(cx, top, cx, base, wall)
+        c.line(cx + 1, top, cx + 1, base, lattice)
+    # pale parapet and shaded right edge close the slab
+    c.line(x0, top, x1, top, wall)
+    c.fill_rect(x1 - 1, top, x1, base, shade)
     # central entrance portico
     c.fill_rect(x - 3, base - 6, x + 3, base, shade)
     c.fill_rect(x - 2, base - 5, x + 2, base, INK)
@@ -139,13 +140,21 @@ def draw_bitexco_tower(c, x, base):
     # crown
     c.fill_rect(x - 2, top - 2, x + 2, top, glass_dark)
     c.line(x, top - 2, x, top - 5, INK)
-    # helipad — cantilevered disc on the right face, about 3/4 up
+    # helipad — the dramatic cantilevered skydeck jutting off the right face
+    # about 3/4 up: long flat disc, lit rim, dark underside, angled strut
     hy = top + 9
-    c.fill_rect(x + 4, hy, x + 11, hy + 2, rgb(96, 108, 120))
-    c.fill_rect(x + 4, hy + 2, x + 11, hy + 2, rgb(64, 74, 86))
-    c.set(x + 8, hy - 1, WHITE)
-    c.line(x + 7, hy, x + 9, hy, WHITE)
-    c.line(x + 5, hy + 3, x + 3, hy + 6, rgb(96, 108, 120))
+    deck = rgb(140, 152, 164)
+    dark = rgb(64, 74, 86)
+    c.fill_rect(x + 3, hy, x + 13, hy + 1, deck)
+    c.line(x + 3, hy, x + 13, hy, rgb(196, 206, 216))
+    c.line(x + 3, hy + 2, x + 13, hy + 2, dark)
+    # the white H marking on the pad
+    c.line(x + 7, hy, x + 7, hy + 1, WHITE)
+    c.line(x + 9, hy, x + 9, hy + 1, WHITE)
+    c.set(x + 8, hy + 1, WHITE)
+    # angled support strut back to the shaft
+    c.line(x + 5, hy + 3, x + 2, hy + 6, dark)
+    c.set(x + 12, hy + 3, dark)
     # lobby podium
     c.fill_rect(x - 8, base - 4, x + 8, base, rgb(226, 230, 234))
     c.fill_rect(x - 7, base - 3, x + 7, base - 1, GLASS_DARK)

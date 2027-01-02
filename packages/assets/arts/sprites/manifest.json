@@ -7435,25 +7435,25 @@
               "width": 49,
               "height": 28
             },
+            "bitexco-financial-tower": {
+              "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/bitexco-financial-tower.png",
+              "width": 22,
+              "height": 48
+            },
             "independence-palace": {
               "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/independence-palace.png",
               "width": 45,
               "height": 25
             },
-            "notre-dame-cathedral-basilica-of-saigon": {
-              "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/notre-dame-cathedral-basilica-of-saigon.png",
-              "width": 37,
-              "height": 34
+            "landmark-81": {
+              "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/landmark-81.png",
+              "width": 25,
+              "height": 52
             },
             "notre-dame-cathedral-basilica": {
               "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/notre-dame-cathedral-basilica.png",
               "width": 31,
               "height": 29
-            },
-            "war-remnants-museum": {
-              "file": "landmarks/asia/southeast-asia/vietnam/ho-chi-minh-city/war-remnants-museum.png",
-              "width": 27,
-              "height": 15
             }
           },
           "hue": {
