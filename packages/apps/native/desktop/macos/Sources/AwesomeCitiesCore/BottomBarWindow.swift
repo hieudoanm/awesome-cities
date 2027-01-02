@@ -56,8 +56,19 @@ public final class BottomBarWindow: NSPanel {
         }
     }
 
+    /// The one screen the bar is pinned to. `NSScreen.main` follows keyboard
+    /// focus, so on multi-display setups it re-points at whichever screen the
+    /// user is working on and the bar would wander between displays. The
+    /// primary screen — `screens.first`, the display the arrangement keeps the
+    /// menu bar on — is where the Dock lives, and it only changes when the
+    /// user rearranges displays (which fires the parameters notification we
+    /// already observe).
+    public static func dockScreen() -> NSScreen? {
+        NSScreen.screens.first ?? NSScreen.main
+    }
+
     private func repositionIfNeeded() {
-        guard let screen = NSScreen.main else { return }
+        guard let screen = Self.dockScreen() else { return }
         let target = NSRect(
             x: screen.frame.minX,
             y: screen.visibleFrame.minY,
@@ -70,12 +81,13 @@ public final class BottomBarWindow: NSPanel {
     }
 
     /// Test seam — the tracked frame the dock geometry currently implies.
-    var testDockTargetY: CGFloat? { NSScreen.main?.visibleFrame.minY }
+    var testDockTargetY: CGFloat? { Self.dockScreen()?.visibleFrame.minY }
 
-    /// Pin the bar to the bottom of the main screen: full width, its bottom
-    /// edge flush with the top of the Dock area (`visibleFrame` already
-    /// excludes the Dock when it is not auto-hidden).
-    public func positionOverDock(screen: NSScreen? = NSScreen.main) {
+    /// Pin the bar to the bottom of the primary screen — fixed to that one
+    /// display no matter where focus roams: full width, its bottom edge flush
+    /// with the top of the Dock area (`visibleFrame` already excludes the Dock
+    /// when it is not auto-hidden).
+    public func positionOverDock(screen: NSScreen? = BottomBarWindow.dockScreen()) {
         guard let screen else { return }
         let frame = NSRect(
             x: screen.frame.minX,
