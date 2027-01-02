@@ -91,18 +91,23 @@ def draw_kayseri_museum(c, x, base):
 
 
 def draw_kadir_has_stadium(c, x, base):
-    """Kadir Has Stadium: the erciyes bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Kadir Has Stadium: twin crescent shell roofs sweeping over the side
+    stands — open behind both goals, the anatolian wave."""
+    white = rgb(232, 234, 236)
+    dark = rgb(178, 182, 186)
+    red = rgb(200, 60, 50)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
+    # low ring wall — open at both ends
+    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, rgb(150, 154, 158))
     c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # twin crescent roofs — one over each side stand, curving up at the ends
+    c.fill_poly([(x0 + 3, base - 4), (x0 + 4, base - 9), (x0 + 12, base - 7), (x0 + 12, base - 4)], white)
+    c.fill_poly([(x0 + width - 3, base - 4), (x0 + width - 4, base - 9), (x0 + width - 12, base - 7), (x0 + width - 12, base - 4)], white)
+    c.line(x0 + 4, base - 9, x0 + 12, base - 7, dark)
+    c.line(x0 + width - 4, base - 9, x0 + width - 12, base - 7, dark)
+    # red seat flash — the kayserispor colour at the open end
+    c.line(x0 + 12, base - 1, x0 + width - 12, base - 1, red)
 
 LANDMARKS = [
     ("kayseri-castle", draw_kayseri_castle, 20),

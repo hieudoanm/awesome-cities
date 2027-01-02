@@ -99,18 +99,28 @@ def draw_crystal_hall(c, x, base):
 
 
 def draw_baku_olympic_stadium(c, x, base):
-    """Baku Olympic Stadium: the flame-ringed bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Baku Olympic Stadium: the 2015 ring on the caspian shore — vast circular
+    drum wrapped in diamond-patterned etfe cushions that light up at night."""
+    skin = rgb(214, 222, 230)
+    dark = rgb(170, 182, 194)
+    glow = rgb(120, 170, 220)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # the circular drum — tall continuous facade
+    c.fill_rect(x0 + 2, base - 8, x0 + width - 2, base, skin)
+    c.fill_ellipse(x, base - 8, width // 2 - 2, 2, skin)
+    c.line(x0 + 2, base - 8, x0 + 2, base, dark)
+    c.line(x0 + width - 2, base - 8, x0 + width - 2, base, dark)
+    # diamond etfe cushion grid — crosshatch lattice over the skin
+    for k in range(3):
+        yy = base - 7 + k * 2
+        for px in range(x0 + 3, x0 + width - 3, 4):
+            c.set(px, yy, dark)
+            c.set(px + 2, yy + 1, dark)
+    # lit panels — the light-show accents
+    for px in (x0 + 5, x0 + 11, x0 + 17):
+        c.set(px, base - 4, glow)
+        c.set(px, base - 6, glow)
 
 LANDMARKS = [
     ("flame-towers", draw_flame_towers, 20),

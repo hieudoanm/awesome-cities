@@ -79,18 +79,23 @@ def draw_selimiye_konya(c, x, base):
 
 
 def draw_konya_stadium(c, x, base):
-    """Konya Stadium: the anatolian bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Konya Büyükşehir Stadium: the 2014 all-covered modern arena — continuous
+    white translucent shell undulating over the full ring, green seams."""
+    white = rgb(238, 240, 240)
+    dark = rgb(186, 190, 192)
+    green = rgb(90, 140, 100)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(110, 118, 120))
     c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
+    # undulating shell — the full-coverage roof with a wave crest line
     c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    c.line(x0 + 2, base - 8, x0 + width // 2, base - 9, dark)
+    c.line(x0 + width // 2, base - 9, x0 + width - 2, base - 8, dark)
+    c.set(x, base - 9, dark)
+    # green seam accents — seljuk-green cladding panels
+    for px in range(x0 + 4, x0 + width - 2, 6):
+        c.line(px, base - 3, px, base - 2, green)
 
 def draw_alaeddin_mosque(c, x, base):
     """Alaeddin Mosque: the seljuk sultans' mosque on its citadel

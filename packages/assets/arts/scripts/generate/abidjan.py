@@ -87,18 +87,27 @@ def draw_la_pyramide(c, x, base):
 
 
 def draw_fhb_stadium(c, x, base):
-    """Félix Houphouët-Boigny Stadium: the Abidjan bowl — continuous
-    ring, white roof canopy, corner floodlights."""
+    """Félix Houphouët-Boigny Stadium: the renovated ivorian national bowl —
+    sweeping orange ring canopy over all four stands, white bowl, the
+    elephants' home in ebimpé."""
     white = rgb(228, 230, 232)
     dark = rgb(182, 186, 192)
+    orange = rgb(232, 126, 40)
+    orange_d = rgb(196, 96, 26)
     width = 28
     x0 = x - width // 2
     c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
     c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
     c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # the orange ring canopy — continuous elliptical sweep in the national colour
+    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, orange)
+    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, orange_d)
+    # thin white rim flashing under the canopy
+    c.line(x0 + 3, base - 6, x0 + width - 3, base - 6, dark)
+    # corner floodlight pylons
+    for px in (x0 + 2, x0 + width - 2):
+        c.line(px, base - 8, px, base - 12, dark)
+        c.set(px, base - 13, INK)
 
 LANDMARKS = [
     ("st-paul-s-cathedral-abidjan", draw_st_pauls_abidjan, 20),

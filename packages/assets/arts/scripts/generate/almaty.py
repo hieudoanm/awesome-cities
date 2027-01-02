@@ -91,18 +91,22 @@ def draw_instruments_museum(c, x, base):
 
 
 def draw_almaty_stadium(c, x, base):
-    """Almaty Central Stadium: the national bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Almaty Central Stadium: the soviet concrete bowl beneath the zailiyskiy
+    alatau — steep cantilevered visor shell over the main stand, open ends,
+    snow-peak backdrop."""
+    concrete = rgb(196, 198, 200)
+    dark = rgb(156, 158, 162)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
+    # the great cantilevered visor — sloping shell over one side only
+    c.fill_poly([(x0 + 4, base - 4), (x0 + width // 2 + 2, base - 9), (x0 + width - 2, base - 4)], rgb(218, 220, 222))
+    c.line(x0 + 4, base - 4, x0 + width // 2 + 2, base - 9, dark)
+    c.line(x0 + width // 2 + 2, base - 9, x0 + width - 2, base - 4, dark)
+    # exposed concrete pylons under the shell
+    for px in range(x0 + 6, x0 + width - 2, 5):
+        c.line(px, base - 4, px + 1, base - 6, dark)
 
 LANDMARKS = [
     ("zenkov-cathedral", draw_zenkov, 20),

@@ -106,18 +106,26 @@ def draw_shah_rukn(c, x, base):
 
 
 def draw_multan_cricket(c, x, base):
-    """Multan Cricket Stadium: the sultan bowl — continuous ring,
-    sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Multan Cricket Stadium: the southern punjab oval — low ring of stands
+    around the green outfield, tall slim floodlight pylons in a row, curved
+    pavilion roof."""
+    green = rgb(84, 140, 88)
+    concrete = rgb(206, 202, 194)
+    dark = rgb(160, 156, 150)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # green outfield apron — cricket ground first
+    c.fill_rect(x0 + 1, base - 1, x0 + width - 1, base, green)
+    # low ring of stands
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base - 1, concrete)
+    c.line(x0 + 2, base - 4, x0 + width - 2, base - 4, dark)
+    # curved pavilion roof on one flank
+    c.fill_ellipse(x - 4, base - 6, 6, 1, concrete)
+    c.line(x0 + 4, base - 6, x0 + 12, base - 6, dark)
+    # tall slim floodlight pylons — cricket's row of light masts
+    for px in range(x0 + 3, x0 + width - 1, 7):
+        c.line(px, base - 4, px, base - 12, dark)
+        c.fill_rect(px - 1, base - 13, px + 1, base - 12, INK)
 
 LANDMARKS = [
     ("shrine-of-bahauddin-zakariya", draw_bahauddin_shrine, 20),

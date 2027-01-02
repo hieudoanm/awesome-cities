@@ -102,18 +102,25 @@ def draw_beirut_clock_tower(c, x, base):
 
 
 def draw_camille_chamoun(c, x, base):
-    """Camille Chamoun Sports City Stadium: the national bowl —
-    continuous ring, sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """Camille Chamoun Stadium: the great concrete sports-city bowl — open
+    asphalt-grey ring, single sweeping roof over the west stand only, weathered
+    and immense."""
+    concrete = rgb(168, 164, 156)
+    dark = rgb(128, 124, 118)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    # weathered open bowl — low continuous ring
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    # tier lines — weathering streaks down the concrete
+    for px in range(x0 + 4, x0 + width - 2, 5):
+        c.line(px, base - 4, px, base - 1, dark)
+    # single sweeping roof over the west (left) stand only
+    c.fill_poly([(x0 + 1, base - 5), (x0 + 2, base - 10), (x0 + 10, base - 10), (x0 + 9, base - 5)], rgb(200, 196, 188))
+    c.line(x0 + 2, base - 10, x0 + 10, base - 10, dark)
+    # slim roof edge supports
+    for px in (x0 + 3, x0 + 6, x0 + 9):
+        c.line(px, base - 10, px, base - 5, dark)
 
 LANDMARKS = [
     ("pigeons-rock-monument", draw_pigeons_rock, 20),
