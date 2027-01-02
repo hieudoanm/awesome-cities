@@ -19,7 +19,7 @@ from pathlib import Path
 W, H = 180, 60
 BASE_Y = H - 1  # buildings touch the bottom edge; no ground strip
 ROOT = Path(__file__).resolve().parent.parent
-OUT_DIR = ROOT / "cities"
+OUT_DIR = ROOT / "sprites" / "cities"
 
 
 def rgb(r, g, b, a=255):
@@ -7974,7 +7974,7 @@ def main():
         "--output-dir",
         type=Path,
         default=OUT_DIR,
-        help="asset output directory (default: packages/assets/arts/cities)",
+        help="asset output directory (default: packages/assets/arts/sprites/cities)",
     )
     args = parser.parse_args()
 

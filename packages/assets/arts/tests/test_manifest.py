@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ARTS = Path(__file__).resolve().parent.parent
-CITIES = ARTS / "cities"
+CITIES = ARTS / "sprites" / "cities"
 DATA = ARTS.parent.parent / "data" / "csv"
 
 REQUIRED_ENTRY_KEYS = {

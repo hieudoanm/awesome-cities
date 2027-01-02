@@ -11,7 +11,7 @@ from functools import cache
 from pathlib import Path
 
 ARTS = Path(__file__).resolve().parent.parent
-CITIES = ARTS / "cities"
+CITIES = ARTS / "sprites" / "cities"
 GENERATOR = ARTS / "scripts" / "generate_capitals.py"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\.png$")

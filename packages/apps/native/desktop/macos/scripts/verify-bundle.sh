@@ -15,7 +15,7 @@ test -f "$APP/Contents/Resources/cities.csv"
 test -f "$APP/Contents/Resources/provinces_states.csv"
 test -f "$APP/Contents/Resources/cities/manifest.json"
 test -f "$APP/Contents/Resources/cities/europe/northern-europe/united-kingdom/london.png"
-expected_pngs=$(find "$ROOT/packages/assets/arts/cities" -name '*.png' | wc -l | tr -d ' ')
+expected_pngs=$(find "$ROOT/packages/assets/arts/sprites/cities" -name '*.png' | wc -l | tr -d ' ')
 bundled_pngs=$(find "$APP/Contents/Resources/cities" -name '*.png' | wc -l | tr -d ' ')
 test "$bundled_pngs" = "$expected_pngs"
 plutil -lint "$APP/Contents/Info.plist"

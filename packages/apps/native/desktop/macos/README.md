@@ -1,17 +1,17 @@
 # AwesomeCities for macOS
 
 AwesomeCities is a native AppKit city explorer using the offline pixel-art
-corpus in `packages/assets/arts/cities`. The main window shows a crisp 3×
-nearest-neighbor rendering of the selected city. A separate searchable picker
+corpus in `packages/assets/arts/sprites/cities`. The main window shows a crisp
+3× nearest-neighbor rendering of the selected city. A separate searchable picker
 window handles the 1,024-city corpus; the Touch Bar and persistent bottom bar
 both show only the current city.
 
 ## Data
 
-- `packages/assets/arts/cities/manifest.json` maps cities to hierarchical image
-  files and scene metadata.
-- `packages/assets/arts/cities/<continent>/<region>/<country>/*.png` contains
-  the 180×60 pixel art.
+- `packages/assets/arts/sprites/cities/manifest.json` maps cities to
+  hierarchical image files and scene metadata.
+- `packages/assets/arts/sprites/cities/<continent>/<region>/<country>/*.png`
+  contains the 180×60 pixel art.
 - `packages/data/csv/countries.csv` is the country metadata source of truth:
   `id,name,code,capital,continent,region`; `region` is additional geographic
   metadata.

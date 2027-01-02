@@ -60,6 +60,23 @@ def scan():
         slot[png.stem] = entry(png)
     manifest["landmarks"] = landmarks
 
+    # city scenes mirror the same taxonomy: continent/region/country/city.png
+    cities = {}
+    cities_root = SPRITES / "cities"
+    if cities_root.is_dir():
+        for png in sorted(cities_root.rglob("*.png")):
+            rel = png.relative_to(cities_root)
+            if len(rel.parts) != 4:
+                continue
+            continent, region, country, city_png = rel.parts
+            slot = (
+                cities.setdefault(continent, {})
+                .setdefault(region, {})
+                .setdefault(country, {})
+            )
+            slot[city_png[:-4]] = entry(png)
+    manifest["cities"] = cities
+
     for png in sorted(SPRITES.glob("*.png")):
         manifest["sheets"][png.stem] = entry(png)
     # category contact sheets live next to their sprite subfolders
@@ -79,6 +96,12 @@ def scan():
             for city in country.values()
         ),
         "cities": sum(
+            len(country)
+            for continent in cities.values()
+            for region in continent.values()
+            for country in region.values()
+        ),
+        "landmark-cities": sum(
             1
             for continent in landmarks.values()
             for region in continent.values()
@@ -97,7 +120,8 @@ def write_manifest():
     c = manifest["counts"]
     print(
         f"sprites manifest: {c['props']} props, "
-        f"{c['landmarks']} landmarks across {c['cities']} cities -> {out}"
+        f"{c['landmarks']} landmarks across {c['landmark-cities']} cities, "
+        f"{c['cities']} city scenes -> {out}"
     )
 
 

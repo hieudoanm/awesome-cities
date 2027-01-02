@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ARTS = Path(__file__).resolve().parent.parent
-CITIES = ARTS / "cities"
+CITIES = ARTS / "sprites" / "cities"
 GENERATOR = ARTS / "scripts" / "generate_capitals.py"
 
 

@@ -4,7 +4,7 @@
 // silhouettes sit on a deep-navy card so the pixel work reads exactly as it
 // does composited in the app.
 const RAW =
-  'https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/packages/assets/arts/cities';
+  'https://raw.githubusercontent.com/hieudoanm/awesome-cities/master/packages/assets/arts/sprites/cities';
 
 const CITIES: Array<{ name: string; path: string; note: string }> = [
   {

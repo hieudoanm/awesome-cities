@@ -14,8 +14,8 @@ assets.
 ## Shared contract
 
 - **Bundle at build time**: pixel-art scenes come from
-  `packages/assets/arts/cities/`; country, capital, city, and administrative
-  metadata comes from `packages/data/*.csv`.
+  `packages/assets/arts/sprites/cities/`; country, capital, city, and
+  administrative metadata comes from `packages/data/*.csv`.
 - **Offline-complete binaries**: once built, apps render local pixel art and
   query local metadata only. Refreshing artwork or data is a repository/build
   pipeline concern, never an app-runtime responsibility.

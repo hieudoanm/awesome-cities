@@ -97,6 +97,7 @@ public final class CityStore {
         return sourcePackagesURL(fileManager: fileManager)
             .appendingPathComponent("assets", isDirectory: true)
             .appendingPathComponent("arts", isDirectory: true)
+            .appendingPathComponent("sprites", isDirectory: true)
             .appendingPathComponent("cities", isDirectory: true)
             .standardizedFileURL
     }

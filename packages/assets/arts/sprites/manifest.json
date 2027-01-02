@@ -675,28 +675,28 @@
           "juba": {
             "dr-john-garang-mausoleum": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/dr-john-garang-mausoleum.png",
-              "height": 9,
-              "width": 30
+              "width": 30,
+              "height": 9
             },
             "juba-cathedral": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-cathedral.png",
-              "height": 15,
-              "width": 20
+              "width": 20,
+              "height": 15
             },
             "juba-clock-tower": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-clock-tower.png",
-              "height": 19,
-              "width": 5
+              "width": 5,
+              "height": 19
             },
             "juba-grand-mosque": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-grand-mosque.png",
-              "height": 16,
-              "width": 23
+              "width": 23,
+              "height": 16
             },
             "juba-national-stadium": {
               "file": "landmarks/africa/eastern-africa/south-sudan/juba/juba-national-stadium.png",
-              "height": 10,
-              "width": 21
+              "width": 21,
+              "height": 10
             }
           }
         },
@@ -1048,28 +1048,28 @@
           "kisangani": {
             "kisangani-cathedral": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-cathedral.png",
-              "height": 13,
-              "width": 18
+              "width": 18,
+              "height": 13
             },
             "kisangani-central-mosque": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-central-mosque.png",
-              "height": 12,
-              "width": 18
+              "width": 18,
+              "height": 12
             },
             "kisangani-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/kisangani-stadium.png",
-              "height": 13,
-              "width": 23
+              "width": 23,
+              "height": 13
             },
             "tshopo-river-bridge": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/tshopo-river-bridge.png",
-              "height": 7,
-              "width": 27
+              "width": 27,
+              "height": 7
             },
             "wagenia-falls-monument": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/kisangani/wagenia-falls-monument.png",
-              "height": 9,
-              "width": 21
+              "width": 21,
+              "height": 9
             }
           },
           "lubumbashi": {
@@ -1102,28 +1102,28 @@
           "mbuji-mayi": {
             "kasai-oriental-museum": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/kasai-oriental-museum.png",
-              "height": 7,
-              "width": 17
+              "width": 17,
+              "height": 7
             },
             "mbuji-mayi-cathedral": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-cathedral.png",
-              "height": 17,
-              "width": 20
+              "width": 20,
+              "height": 17
             },
             "mbuji-mayi-central-mosque": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-central-mosque.png",
-              "height": 15,
-              "width": 16
+              "width": 16,
+              "height": 15
             },
             "mbuji-mayi-stadium": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/mbuji-mayi-stadium.png",
-              "height": 10,
-              "width": 25
+              "width": 25,
+              "height": 10
             },
             "tshibwe-bridge-monument": {
               "file": "landmarks/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi/tshibwe-bridge-monument.png",
-              "height": 14,
-              "width": 25
+              "width": 25,
+              "height": 14
             }
           }
         },
@@ -14556,11 +14556,3025 @@
       "file": "props/vehicles.png",
       "width": 510,
       "height": 112
+    },
+    "landmarks": {
+      "file": "landmarks/landmarks.png",
+      "width": 1254,
+      "height": 25258
+    }
+  },
+  "cities": {
+    "africa": {
+      "eastern-africa": {
+        "burundi": {
+          "gitega": {
+            "file": "cities/africa/eastern-africa/burundi/gitega.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "comoros": {
+          "moroni": {
+            "file": "cities/africa/eastern-africa/comoros/moroni.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "djibouti": {
+          "djibouti-city": {
+            "file": "cities/africa/eastern-africa/djibouti/djibouti-city.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "eritrea": {
+          "asmara": {
+            "file": "cities/africa/eastern-africa/eritrea/asmara.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "ethiopia": {
+          "addis-ababa": {
+            "file": "cities/africa/eastern-africa/ethiopia/addis-ababa.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "kenya": {
+          "kakamega": {
+            "file": "cities/africa/eastern-africa/kenya/kakamega.png",
+            "width": 180,
+            "height": 60
+          },
+          "nairobi": {
+            "file": "cities/africa/eastern-africa/kenya/nairobi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "madagascar": {
+          "antananarivo": {
+            "file": "cities/africa/eastern-africa/madagascar/antananarivo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "malawi": {
+          "lilongwe": {
+            "file": "cities/africa/eastern-africa/malawi/lilongwe.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mauritius": {
+          "port-louis": {
+            "file": "cities/africa/eastern-africa/mauritius/port-louis.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mozambique": {
+          "maputo": {
+            "file": "cities/africa/eastern-africa/mozambique/maputo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "rwanda": {
+          "kigali": {
+            "file": "cities/africa/eastern-africa/rwanda/kigali.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "seychelles": {
+          "victoria": {
+            "file": "cities/africa/eastern-africa/seychelles/victoria.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "somalia": {
+          "mogadishu": {
+            "file": "cities/africa/eastern-africa/somalia/mogadishu.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "south-sudan": {
+          "juba": {
+            "file": "cities/africa/eastern-africa/south-sudan/juba.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "tanzania": {
+          "dar-es-salaam": {
+            "file": "cities/africa/eastern-africa/tanzania/dar-es-salaam.png",
+            "width": 180,
+            "height": 60
+          },
+          "dodoma": {
+            "file": "cities/africa/eastern-africa/tanzania/dodoma.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "uganda": {
+          "kampala": {
+            "file": "cities/africa/eastern-africa/uganda/kampala.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "zambia": {
+          "lusaka": {
+            "file": "cities/africa/eastern-africa/zambia/lusaka.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "zimbabwe": {
+          "harare": {
+            "file": "cities/africa/eastern-africa/zimbabwe/harare.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "middle-africa": {
+        "angola": {
+          "luanda": {
+            "file": "cities/africa/middle-africa/angola/luanda.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cameroon": {
+          "douala": {
+            "file": "cities/africa/middle-africa/cameroon/douala.png",
+            "width": 180,
+            "height": 60
+          },
+          "yaounde": {
+            "file": "cities/africa/middle-africa/cameroon/yaounde.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "central-african-republic": {
+          "bangui": {
+            "file": "cities/africa/middle-africa/central-african-republic/bangui.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "chad": {
+          "n-djamena": {
+            "file": "cities/africa/middle-africa/chad/n-djamena.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "congo": {
+          "brazzaville": {
+            "file": "cities/africa/middle-africa/congo/brazzaville.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "democratic-republic-of-the-congo": {
+          "kinshasa": {
+            "file": "cities/africa/middle-africa/democratic-republic-of-the-congo/kinshasa.png",
+            "width": 180,
+            "height": 60
+          },
+          "kisangani": {
+            "file": "cities/africa/middle-africa/democratic-republic-of-the-congo/kisangani.png",
+            "width": 180,
+            "height": 60
+          },
+          "lubumbashi": {
+            "file": "cities/africa/middle-africa/democratic-republic-of-the-congo/lubumbashi.png",
+            "width": 180,
+            "height": 60
+          },
+          "mbuji-mayi": {
+            "file": "cities/africa/middle-africa/democratic-republic-of-the-congo/mbuji-mayi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "equatorial-guinea": {
+          "malabo": {
+            "file": "cities/africa/middle-africa/equatorial-guinea/malabo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "gabon": {
+          "libreville": {
+            "file": "cities/africa/middle-africa/gabon/libreville.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "sao-tome-and-principe": {
+          "sao-tome": {
+            "file": "cities/africa/middle-africa/sao-tome-and-principe/sao-tome.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "northern-africa": {
+        "algeria": {
+          "algiers": {
+            "file": "cities/africa/northern-africa/algeria/algiers.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "egypt": {
+          "alexandria": {
+            "file": "cities/africa/northern-africa/egypt/alexandria.png",
+            "width": 180,
+            "height": 60
+          },
+          "cairo": {
+            "file": "cities/africa/northern-africa/egypt/cairo.png",
+            "width": 180,
+            "height": 60
+          },
+          "giza": {
+            "file": "cities/africa/northern-africa/egypt/giza.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "libya": {
+          "tripoli": {
+            "file": "cities/africa/northern-africa/libya/tripoli.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "morocco": {
+          "casablanca": {
+            "file": "cities/africa/northern-africa/morocco/casablanca.png",
+            "width": 180,
+            "height": 60
+          },
+          "rabat": {
+            "file": "cities/africa/northern-africa/morocco/rabat.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "sudan": {
+          "khartoum": {
+            "file": "cities/africa/northern-africa/sudan/khartoum.png",
+            "width": 180,
+            "height": 60
+          },
+          "omdurman": {
+            "file": "cities/africa/northern-africa/sudan/omdurman.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "tunisia": {
+          "tunis": {
+            "file": "cities/africa/northern-africa/tunisia/tunis.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "southern-africa": {
+        "botswana": {
+          "gaborone": {
+            "file": "cities/africa/southern-africa/botswana/gaborone.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "eswatini": {
+          "mbabane": {
+            "file": "cities/africa/southern-africa/eswatini/mbabane.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "lesotho": {
+          "maseru": {
+            "file": "cities/africa/southern-africa/lesotho/maseru.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "namibia": {
+          "windhoek": {
+            "file": "cities/africa/southern-africa/namibia/windhoek.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "south-africa": {
+          "cape-town": {
+            "file": "cities/africa/southern-africa/south-africa/cape-town.png",
+            "width": 180,
+            "height": 60
+          },
+          "durban": {
+            "file": "cities/africa/southern-africa/south-africa/durban.png",
+            "width": 180,
+            "height": 60
+          },
+          "johannesburg": {
+            "file": "cities/africa/southern-africa/south-africa/johannesburg.png",
+            "width": 180,
+            "height": 60
+          },
+          "pretoria": {
+            "file": "cities/africa/southern-africa/south-africa/pretoria.png",
+            "width": 180,
+            "height": 60
+          },
+          "soweto": {
+            "file": "cities/africa/southern-africa/south-africa/soweto.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "western-africa": {
+        "benin": {
+          "porto-novo": {
+            "file": "cities/africa/western-africa/benin/porto-novo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "burkina-faso": {
+          "ouagadougou": {
+            "file": "cities/africa/western-africa/burkina-faso/ouagadougou.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cabo-verde": {
+          "praia": {
+            "file": "cities/africa/western-africa/cabo-verde/praia.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cote-d-ivoire": {
+          "abidjan": {
+            "file": "cities/africa/western-africa/cote-d-ivoire/abidjan.png",
+            "width": 180,
+            "height": 60
+          },
+          "abobo": {
+            "file": "cities/africa/western-africa/cote-d-ivoire/abobo.png",
+            "width": 180,
+            "height": 60
+          },
+          "yamoussoukro": {
+            "file": "cities/africa/western-africa/cote-d-ivoire/yamoussoukro.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "gambia": {
+          "banjul": {
+            "file": "cities/africa/western-africa/gambia/banjul.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "ghana": {
+          "accra": {
+            "file": "cities/africa/western-africa/ghana/accra.png",
+            "width": 180,
+            "height": 60
+          },
+          "kumasi": {
+            "file": "cities/africa/western-africa/ghana/kumasi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "guinea": {
+          "camayenne": {
+            "file": "cities/africa/western-africa/guinea/camayenne.png",
+            "width": 180,
+            "height": 60
+          },
+          "conakry": {
+            "file": "cities/africa/western-africa/guinea/conakry.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "guinea-bissau": {
+          "bissau": {
+            "file": "cities/africa/western-africa/guinea-bissau/bissau.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "liberia": {
+          "monrovia": {
+            "file": "cities/africa/western-africa/liberia/monrovia.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mali": {
+          "bamako": {
+            "file": "cities/africa/western-africa/mali/bamako.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mauritania": {
+          "nouakchott": {
+            "file": "cities/africa/western-africa/mauritania/nouakchott.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "niger": {
+          "niamey": {
+            "file": "cities/africa/western-africa/niger/niamey.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "nigeria": {
+          "abuja": {
+            "file": "cities/africa/western-africa/nigeria/abuja.png",
+            "width": 180,
+            "height": 60
+          },
+          "benin-city": {
+            "file": "cities/africa/western-africa/nigeria/benin-city.png",
+            "width": 180,
+            "height": 60
+          },
+          "ibadan": {
+            "file": "cities/africa/western-africa/nigeria/ibadan.png",
+            "width": 180,
+            "height": 60
+          },
+          "kaduna": {
+            "file": "cities/africa/western-africa/nigeria/kaduna.png",
+            "width": 180,
+            "height": 60
+          },
+          "kano": {
+            "file": "cities/africa/western-africa/nigeria/kano.png",
+            "width": 180,
+            "height": 60
+          },
+          "lagos": {
+            "file": "cities/africa/western-africa/nigeria/lagos.png",
+            "width": 180,
+            "height": 60
+          },
+          "onitsha": {
+            "file": "cities/africa/western-africa/nigeria/onitsha.png",
+            "width": 180,
+            "height": 60
+          },
+          "port-harcourt": {
+            "file": "cities/africa/western-africa/nigeria/port-harcourt.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "senegal": {
+          "dakar": {
+            "file": "cities/africa/western-africa/senegal/dakar.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "sierra-leone": {
+          "freetown": {
+            "file": "cities/africa/western-africa/sierra-leone/freetown.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "togo": {
+          "lome": {
+            "file": "cities/africa/western-africa/togo/lome.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
+    },
+    "asia": {
+      "central-asia": {
+        "kazakhstan": {
+          "almaty": {
+            "file": "cities/asia/central-asia/kazakhstan/almaty.png",
+            "width": 180,
+            "height": 60
+          },
+          "astana": {
+            "file": "cities/asia/central-asia/kazakhstan/astana.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "kyrgyzstan": {
+          "bishkek": {
+            "file": "cities/asia/central-asia/kyrgyzstan/bishkek.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "tajikistan": {
+          "dushanbe": {
+            "file": "cities/asia/central-asia/tajikistan/dushanbe.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "turkmenistan": {
+          "ashgabat": {
+            "file": "cities/asia/central-asia/turkmenistan/ashgabat.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "uzbekistan": {
+          "tashkent": {
+            "file": "cities/asia/central-asia/uzbekistan/tashkent.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "east-asia": {
+        "china": {
+          "anshan": {
+            "file": "cities/asia/east-asia/china/anshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "bao-an": {
+            "file": "cities/asia/east-asia/china/bao-an.png",
+            "width": 180,
+            "height": 60
+          },
+          "baoding": {
+            "file": "cities/asia/east-asia/china/baoding.png",
+            "width": 180,
+            "height": 60
+          },
+          "baoji": {
+            "file": "cities/asia/east-asia/china/baoji.png",
+            "width": 180,
+            "height": 60
+          },
+          "baoshan": {
+            "file": "cities/asia/east-asia/china/baoshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "baotou": {
+            "file": "cities/asia/east-asia/china/baotou.png",
+            "width": 180,
+            "height": 60
+          },
+          "bayan-nur": {
+            "file": "cities/asia/east-asia/china/bayan-nur.png",
+            "width": 180,
+            "height": 60
+          },
+          "bazhong": {
+            "file": "cities/asia/east-asia/china/bazhong.png",
+            "width": 180,
+            "height": 60
+          },
+          "beijing": {
+            "file": "cities/asia/east-asia/china/beijing.png",
+            "width": 180,
+            "height": 60
+          },
+          "bozhou": {
+            "file": "cities/asia/east-asia/china/bozhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "changchun": {
+            "file": "cities/asia/east-asia/china/changchun.png",
+            "width": 180,
+            "height": 60
+          },
+          "changde": {
+            "file": "cities/asia/east-asia/china/changde.png",
+            "width": 180,
+            "height": 60
+          },
+          "changsha": {
+            "file": "cities/asia/east-asia/china/changsha.png",
+            "width": 180,
+            "height": 60
+          },
+          "changshu": {
+            "file": "cities/asia/east-asia/china/changshu.png",
+            "width": 180,
+            "height": 60
+          },
+          "changzhou": {
+            "file": "cities/asia/east-asia/china/changzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "chaozhou": {
+            "file": "cities/asia/east-asia/china/chaozhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "chengdu": {
+            "file": "cities/asia/east-asia/china/chengdu.png",
+            "width": 180,
+            "height": 60
+          },
+          "chengtangcun": {
+            "file": "cities/asia/east-asia/china/chengtangcun.png",
+            "width": 180,
+            "height": 60
+          },
+          "chongqing": {
+            "file": "cities/asia/east-asia/china/chongqing.png",
+            "width": 180,
+            "height": 60
+          },
+          "cixi": {
+            "file": "cities/asia/east-asia/china/cixi.png",
+            "width": 180,
+            "height": 60
+          },
+          "dalian": {
+            "file": "cities/asia/east-asia/china/dalian.png",
+            "width": 180,
+            "height": 60
+          },
+          "daqing": {
+            "file": "cities/asia/east-asia/china/daqing.png",
+            "width": 180,
+            "height": 60
+          },
+          "datong": {
+            "file": "cities/asia/east-asia/china/datong.png",
+            "width": 180,
+            "height": 60
+          },
+          "dazhou": {
+            "file": "cities/asia/east-asia/china/dazhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "dongguan": {
+            "file": "cities/asia/east-asia/china/dongguan.png",
+            "width": 180,
+            "height": 60
+          },
+          "foshan": {
+            "file": "cities/asia/east-asia/china/foshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "fushun": {
+            "file": "cities/asia/east-asia/china/fushun.png",
+            "width": 180,
+            "height": 60
+          },
+          "fuyang": {
+            "file": "cities/asia/east-asia/china/fuyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "fuzhou": {
+            "file": "cities/asia/east-asia/china/fuzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "ganzhou": {
+            "file": "cities/asia/east-asia/china/ganzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "guangzhou": {
+            "file": "cities/asia/east-asia/china/guangzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "guankou": {
+            "file": "cities/asia/east-asia/china/guankou.png",
+            "width": 180,
+            "height": 60
+          },
+          "guilin": {
+            "file": "cities/asia/east-asia/china/guilin.png",
+            "width": 180,
+            "height": 60
+          },
+          "guiyang": {
+            "file": "cities/asia/east-asia/china/guiyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "haikou": {
+            "file": "cities/asia/east-asia/china/haikou.png",
+            "width": 180,
+            "height": 60
+          },
+          "handan": {
+            "file": "cities/asia/east-asia/china/handan.png",
+            "width": 180,
+            "height": 60
+          },
+          "hangzhou": {
+            "file": "cities/asia/east-asia/china/hangzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "harbin": {
+            "file": "cities/asia/east-asia/china/harbin.png",
+            "width": 180,
+            "height": 60
+          },
+          "hefei": {
+            "file": "cities/asia/east-asia/china/hefei.png",
+            "width": 180,
+            "height": 60
+          },
+          "heze": {
+            "file": "cities/asia/east-asia/china/heze.png",
+            "width": 180,
+            "height": 60
+          },
+          "hohhot": {
+            "file": "cities/asia/east-asia/china/hohhot.png",
+            "width": 180,
+            "height": 60
+          },
+          "huai-an": {
+            "file": "cities/asia/east-asia/china/huai-an.png",
+            "width": 180,
+            "height": 60
+          },
+          "huainan": {
+            "file": "cities/asia/east-asia/china/huainan.png",
+            "width": 180,
+            "height": 60
+          },
+          "huizhou": {
+            "file": "cities/asia/east-asia/china/huizhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "jiading": {
+            "file": "cities/asia/east-asia/china/jiading.png",
+            "width": 180,
+            "height": 60
+          },
+          "jiangmen": {
+            "file": "cities/asia/east-asia/china/jiangmen.png",
+            "width": 180,
+            "height": 60
+          },
+          "jiangyin": {
+            "file": "cities/asia/east-asia/china/jiangyin.png",
+            "width": 180,
+            "height": 60
+          },
+          "jieyang": {
+            "file": "cities/asia/east-asia/china/jieyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "jilin": {
+            "file": "cities/asia/east-asia/china/jilin.png",
+            "width": 180,
+            "height": 60
+          },
+          "jinan": {
+            "file": "cities/asia/east-asia/china/jinan.png",
+            "width": 180,
+            "height": 60
+          },
+          "jinhua": {
+            "file": "cities/asia/east-asia/china/jinhua.png",
+            "width": 180,
+            "height": 60
+          },
+          "jinjiang": {
+            "file": "cities/asia/east-asia/china/jinjiang.png",
+            "width": 180,
+            "height": 60
+          },
+          "jinzhou": {
+            "file": "cities/asia/east-asia/china/jinzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "kaifeng": {
+            "file": "cities/asia/east-asia/china/kaifeng.png",
+            "width": 180,
+            "height": 60
+          },
+          "kunming": {
+            "file": "cities/asia/east-asia/china/kunming.png",
+            "width": 180,
+            "height": 60
+          },
+          "kunshan": {
+            "file": "cities/asia/east-asia/china/kunshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "lanzhou": {
+            "file": "cities/asia/east-asia/china/lanzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "lianjiang": {
+            "file": "cities/asia/east-asia/china/lianjiang.png",
+            "width": 180,
+            "height": 60
+          },
+          "lianyungang": {
+            "file": "cities/asia/east-asia/china/lianyungang.png",
+            "width": 180,
+            "height": 60
+          },
+          "linyi": {
+            "file": "cities/asia/east-asia/china/linyi.png",
+            "width": 180,
+            "height": 60
+          },
+          "liupanshui": {
+            "file": "cities/asia/east-asia/china/liupanshui.png",
+            "width": 180,
+            "height": 60
+          },
+          "liuzhou": {
+            "file": "cities/asia/east-asia/china/liuzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "luan": {
+            "file": "cities/asia/east-asia/china/luan.png",
+            "width": 180,
+            "height": 60
+          },
+          "luliang": {
+            "file": "cities/asia/east-asia/china/luliang.png",
+            "width": 180,
+            "height": 60
+          },
+          "luoyang": {
+            "file": "cities/asia/east-asia/china/luoyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "mianyang": {
+            "file": "cities/asia/east-asia/china/mianyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "minhang": {
+            "file": "cities/asia/east-asia/china/minhang.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanchang": {
+            "file": "cities/asia/east-asia/china/nanchang.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanchong": {
+            "file": "cities/asia/east-asia/china/nanchong.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanhai": {
+            "file": "cities/asia/east-asia/china/nanhai.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanjing": {
+            "file": "cities/asia/east-asia/china/nanjing.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanning": {
+            "file": "cities/asia/east-asia/china/nanning.png",
+            "width": 180,
+            "height": 60
+          },
+          "nantong": {
+            "file": "cities/asia/east-asia/china/nantong.png",
+            "width": 180,
+            "height": 60
+          },
+          "nanyang": {
+            "file": "cities/asia/east-asia/china/nanyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "ningbo": {
+            "file": "cities/asia/east-asia/china/ningbo.png",
+            "width": 180,
+            "height": 60
+          },
+          "ordos": {
+            "file": "cities/asia/east-asia/china/ordos.png",
+            "width": 180,
+            "height": 60
+          },
+          "pudong": {
+            "file": "cities/asia/east-asia/china/pudong.png",
+            "width": 180,
+            "height": 60
+          },
+          "puning": {
+            "file": "cities/asia/east-asia/china/puning.png",
+            "width": 180,
+            "height": 60
+          },
+          "putian": {
+            "file": "cities/asia/east-asia/china/putian.png",
+            "width": 180,
+            "height": 60
+          },
+          "puxi": {
+            "file": "cities/asia/east-asia/china/puxi.png",
+            "width": 180,
+            "height": 60
+          },
+          "puyang": {
+            "file": "cities/asia/east-asia/china/puyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "qingdao": {
+            "file": "cities/asia/east-asia/china/qingdao.png",
+            "width": 180,
+            "height": 60
+          },
+          "qingyang": {
+            "file": "cities/asia/east-asia/china/qingyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "qingyuan": {
+            "file": "cities/asia/east-asia/china/qingyuan.png",
+            "width": 180,
+            "height": 60
+          },
+          "quanzhou": {
+            "file": "cities/asia/east-asia/china/quanzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "qujing": {
+            "file": "cities/asia/east-asia/china/qujing.png",
+            "width": 180,
+            "height": 60
+          },
+          "shanghai": {
+            "file": "cities/asia/east-asia/china/shanghai.png",
+            "width": 180,
+            "height": 60
+          },
+          "shangqiu": {
+            "file": "cities/asia/east-asia/china/shangqiu.png",
+            "width": 180,
+            "height": 60
+          },
+          "shantou": {
+            "file": "cities/asia/east-asia/china/shantou.png",
+            "width": 180,
+            "height": 60
+          },
+          "shaoxing": {
+            "file": "cities/asia/east-asia/china/shaoxing.png",
+            "width": 180,
+            "height": 60
+          },
+          "shenyang": {
+            "file": "cities/asia/east-asia/china/shenyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "shenzhen": {
+            "file": "cities/asia/east-asia/china/shenzhen.png",
+            "width": 180,
+            "height": 60
+          },
+          "shijiazhuang": {
+            "file": "cities/asia/east-asia/china/shijiazhuang.png",
+            "width": 180,
+            "height": 60
+          },
+          "shiyan": {
+            "file": "cities/asia/east-asia/china/shiyan.png",
+            "width": 180,
+            "height": 60
+          },
+          "songjiang": {
+            "file": "cities/asia/east-asia/china/songjiang.png",
+            "width": 180,
+            "height": 60
+          },
+          "suqian": {
+            "file": "cities/asia/east-asia/china/suqian.png",
+            "width": 180,
+            "height": 60
+          },
+          "suzhou": {
+            "file": "cities/asia/east-asia/china/suzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "taian": {
+            "file": "cities/asia/east-asia/china/taian.png",
+            "width": 180,
+            "height": 60
+          },
+          "taiyuan": {
+            "file": "cities/asia/east-asia/china/taiyuan.png",
+            "width": 180,
+            "height": 60
+          },
+          "taizhou": {
+            "file": "cities/asia/east-asia/china/taizhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "tangshan": {
+            "file": "cities/asia/east-asia/china/tangshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "tianjin": {
+            "file": "cities/asia/east-asia/china/tianjin.png",
+            "width": 180,
+            "height": 60
+          },
+          "urumqi": {
+            "file": "cities/asia/east-asia/china/urumqi.png",
+            "width": 180,
+            "height": 60
+          },
+          "wanzhou": {
+            "file": "cities/asia/east-asia/china/wanzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "weifang": {
+            "file": "cities/asia/east-asia/china/weifang.png",
+            "width": 180,
+            "height": 60
+          },
+          "wenzhou": {
+            "file": "cities/asia/east-asia/china/wenzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "wuhan": {
+            "file": "cities/asia/east-asia/china/wuhan.png",
+            "width": 180,
+            "height": 60
+          },
+          "wuhu": {
+            "file": "cities/asia/east-asia/china/wuhu.png",
+            "width": 180,
+            "height": 60
+          },
+          "wuxi": {
+            "file": "cities/asia/east-asia/china/wuxi.png",
+            "width": 180,
+            "height": 60
+          },
+          "wuzhong": {
+            "file": "cities/asia/east-asia/china/wuzhong.png",
+            "width": 180,
+            "height": 60
+          },
+          "xi-an": {
+            "file": "cities/asia/east-asia/china/xi-an.png",
+            "width": 180,
+            "height": 60
+          },
+          "xiamen": {
+            "file": "cities/asia/east-asia/china/xiamen.png",
+            "width": 180,
+            "height": 60
+          },
+          "xian": {
+            "file": "cities/asia/east-asia/china/xian.png",
+            "width": 180,
+            "height": 60
+          },
+          "xining": {
+            "file": "cities/asia/east-asia/china/xining.png",
+            "width": 180,
+            "height": 60
+          },
+          "xinyang": {
+            "file": "cities/asia/east-asia/china/xinyang.png",
+            "width": 180,
+            "height": 60
+          },
+          "yancheng": {
+            "file": "cities/asia/east-asia/china/yancheng.png",
+            "width": 180,
+            "height": 60
+          },
+          "yangzhou": {
+            "file": "cities/asia/east-asia/china/yangzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "yantai": {
+            "file": "cities/asia/east-asia/china/yantai.png",
+            "width": 180,
+            "height": 60
+          },
+          "yichang": {
+            "file": "cities/asia/east-asia/china/yichang.png",
+            "width": 180,
+            "height": 60
+          },
+          "yinchuan": {
+            "file": "cities/asia/east-asia/china/yinchuan.png",
+            "width": 180,
+            "height": 60
+          },
+          "yiwu": {
+            "file": "cities/asia/east-asia/china/yiwu.png",
+            "width": 180,
+            "height": 60
+          },
+          "yunfu": {
+            "file": "cities/asia/east-asia/china/yunfu.png",
+            "width": 180,
+            "height": 60
+          },
+          "zaozhuang": {
+            "file": "cities/asia/east-asia/china/zaozhuang.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhangjiagang": {
+            "file": "cities/asia/east-asia/china/zhangjiagang.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhanjiang": {
+            "file": "cities/asia/east-asia/china/zhanjiang.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhaoqing": {
+            "file": "cities/asia/east-asia/china/zhaoqing.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhengzhou": {
+            "file": "cities/asia/east-asia/china/zhengzhou.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhongshan": {
+            "file": "cities/asia/east-asia/china/zhongshan.png",
+            "width": 180,
+            "height": 60
+          },
+          "zhuhai": {
+            "file": "cities/asia/east-asia/china/zhuhai.png",
+            "width": 180,
+            "height": 60
+          },
+          "zibo": {
+            "file": "cities/asia/east-asia/china/zibo.png",
+            "width": 180,
+            "height": 60
+          },
+          "zunyi": {
+            "file": "cities/asia/east-asia/china/zunyi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "japan": {
+          "fukuoka": {
+            "file": "cities/asia/east-asia/japan/fukuoka.png",
+            "width": 180,
+            "height": 60
+          },
+          "kawasaki": {
+            "file": "cities/asia/east-asia/japan/kawasaki.png",
+            "width": 180,
+            "height": 60
+          },
+          "kobe": {
+            "file": "cities/asia/east-asia/japan/kobe.png",
+            "width": 180,
+            "height": 60
+          },
+          "kyoto": {
+            "file": "cities/asia/east-asia/japan/kyoto.png",
+            "width": 180,
+            "height": 60
+          },
+          "nagoya": {
+            "file": "cities/asia/east-asia/japan/nagoya.png",
+            "width": 180,
+            "height": 60
+          },
+          "osaka": {
+            "file": "cities/asia/east-asia/japan/osaka.png",
+            "width": 180,
+            "height": 60
+          },
+          "saitama": {
+            "file": "cities/asia/east-asia/japan/saitama.png",
+            "width": 180,
+            "height": 60
+          },
+          "sapporo": {
+            "file": "cities/asia/east-asia/japan/sapporo.png",
+            "width": 180,
+            "height": 60
+          },
+          "tokyo": {
+            "file": "cities/asia/east-asia/japan/tokyo.png",
+            "width": 180,
+            "height": 60
+          },
+          "yokohama": {
+            "file": "cities/asia/east-asia/japan/yokohama.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mongolia": {
+          "ulaanbaatar": {
+            "file": "cities/asia/east-asia/mongolia/ulaanbaatar.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "north-korea": {
+          "pyongyang": {
+            "file": "cities/asia/east-asia/north-korea/pyongyang.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "south-korea": {
+          "busan": {
+            "file": "cities/asia/east-asia/south-korea/busan.png",
+            "width": 180,
+            "height": 60
+          },
+          "daegu": {
+            "file": "cities/asia/east-asia/south-korea/daegu.png",
+            "width": 180,
+            "height": 60
+          },
+          "daejeon": {
+            "file": "cities/asia/east-asia/south-korea/daejeon.png",
+            "width": 180,
+            "height": 60
+          },
+          "gwangju": {
+            "file": "cities/asia/east-asia/south-korea/gwangju.png",
+            "width": 180,
+            "height": 60
+          },
+          "incheon": {
+            "file": "cities/asia/east-asia/south-korea/incheon.png",
+            "width": 180,
+            "height": 60
+          },
+          "seoul": {
+            "file": "cities/asia/east-asia/south-korea/seoul.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "southeast-asia": {
+        "brunei": {
+          "bandar-seri-begawan": {
+            "file": "cities/asia/southeast-asia/brunei/bandar-seri-begawan.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cambodia": {
+          "phnom-penh": {
+            "file": "cities/asia/southeast-asia/cambodia/phnom-penh.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "indonesia": {
+          "bandung": {
+            "file": "cities/asia/southeast-asia/indonesia/bandung.png",
+            "width": 180,
+            "height": 60
+          },
+          "bekasi": {
+            "file": "cities/asia/southeast-asia/indonesia/bekasi.png",
+            "width": 180,
+            "height": 60
+          },
+          "depok": {
+            "file": "cities/asia/southeast-asia/indonesia/depok.png",
+            "width": 180,
+            "height": 60
+          },
+          "jakarta": {
+            "file": "cities/asia/southeast-asia/indonesia/jakarta.png",
+            "width": 180,
+            "height": 60
+          },
+          "makassar": {
+            "file": "cities/asia/southeast-asia/indonesia/makassar.png",
+            "width": 180,
+            "height": 60
+          },
+          "medan": {
+            "file": "cities/asia/southeast-asia/indonesia/medan.png",
+            "width": 180,
+            "height": 60
+          },
+          "palembang": {
+            "file": "cities/asia/southeast-asia/indonesia/palembang.png",
+            "width": 180,
+            "height": 60
+          },
+          "semarang": {
+            "file": "cities/asia/southeast-asia/indonesia/semarang.png",
+            "width": 180,
+            "height": 60
+          },
+          "south-tangerang": {
+            "file": "cities/asia/southeast-asia/indonesia/south-tangerang.png",
+            "width": 180,
+            "height": 60
+          },
+          "surabaya": {
+            "file": "cities/asia/southeast-asia/indonesia/surabaya.png",
+            "width": 180,
+            "height": 60
+          },
+          "tangerang": {
+            "file": "cities/asia/southeast-asia/indonesia/tangerang.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "laos": {
+          "vientiane": {
+            "file": "cities/asia/southeast-asia/laos/vientiane.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "malaysia": {
+          "kuala-lumpur": {
+            "file": "cities/asia/southeast-asia/malaysia/kuala-lumpur.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "myanmar": {
+          "naypyidaw": {
+            "file": "cities/asia/southeast-asia/myanmar/naypyidaw.png",
+            "width": 180,
+            "height": 60
+          },
+          "yangon": {
+            "file": "cities/asia/southeast-asia/myanmar/yangon.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "philippines": {
+          "caloocan": {
+            "file": "cities/asia/southeast-asia/philippines/caloocan.png",
+            "width": 180,
+            "height": 60
+          },
+          "davao": {
+            "file": "cities/asia/southeast-asia/philippines/davao.png",
+            "width": 180,
+            "height": 60
+          },
+          "manila": {
+            "file": "cities/asia/southeast-asia/philippines/manila.png",
+            "width": 180,
+            "height": 60
+          },
+          "quezon-city": {
+            "file": "cities/asia/southeast-asia/philippines/quezon-city.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "singapore": {
+          "singapore": {
+            "file": "cities/asia/southeast-asia/singapore/singapore.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "thailand": {
+          "bangkok": {
+            "file": "cities/asia/southeast-asia/thailand/bangkok.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "timor-leste": {
+          "dili": {
+            "file": "cities/asia/southeast-asia/timor-leste/dili.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "vietnam": {
+          "can-tho": {
+            "file": "cities/asia/southeast-asia/vietnam/can-tho.png",
+            "width": 180,
+            "height": 60
+          },
+          "hai-phong": {
+            "file": "cities/asia/southeast-asia/vietnam/hai-phong.png",
+            "width": 180,
+            "height": 60
+          },
+          "haiphong": {
+            "file": "cities/asia/southeast-asia/vietnam/haiphong.png",
+            "width": 180,
+            "height": 60
+          },
+          "hanoi": {
+            "file": "cities/asia/southeast-asia/vietnam/hanoi.png",
+            "width": 180,
+            "height": 60
+          },
+          "ho-chi-minh-city": {
+            "file": "cities/asia/southeast-asia/vietnam/ho-chi-minh-city.png",
+            "width": 180,
+            "height": 60
+          },
+          "hue": {
+            "file": "cities/asia/southeast-asia/vietnam/hue.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "southern-asia": {
+        "afghanistan": {
+          "kabul": {
+            "file": "cities/asia/southern-asia/afghanistan/kabul.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bangladesh": {
+          "chattogram": {
+            "file": "cities/asia/southern-asia/bangladesh/chattogram.png",
+            "width": 180,
+            "height": 60
+          },
+          "chittagong": {
+            "file": "cities/asia/southern-asia/bangladesh/chittagong.png",
+            "width": 180,
+            "height": 60
+          },
+          "dhaka": {
+            "file": "cities/asia/southern-asia/bangladesh/dhaka.png",
+            "width": 180,
+            "height": 60
+          },
+          "gazipur": {
+            "file": "cities/asia/southern-asia/bangladesh/gazipur.png",
+            "width": 180,
+            "height": 60
+          },
+          "khulna": {
+            "file": "cities/asia/southern-asia/bangladesh/khulna.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bhutan": {
+          "thimphu": {
+            "file": "cities/asia/southern-asia/bhutan/thimphu.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "india": {
+          "agra": {
+            "file": "cities/asia/southern-asia/india/agra.png",
+            "width": 180,
+            "height": 60
+          },
+          "ahmedabad": {
+            "file": "cities/asia/southern-asia/india/ahmedabad.png",
+            "width": 180,
+            "height": 60
+          },
+          "bengaluru": {
+            "file": "cities/asia/southern-asia/india/bengaluru.png",
+            "width": 180,
+            "height": 60
+          },
+          "bhopal": {
+            "file": "cities/asia/southern-asia/india/bhopal.png",
+            "width": 180,
+            "height": 60
+          },
+          "chennai": {
+            "file": "cities/asia/southern-asia/india/chennai.png",
+            "width": 180,
+            "height": 60
+          },
+          "coimbatore": {
+            "file": "cities/asia/southern-asia/india/coimbatore.png",
+            "width": 180,
+            "height": 60
+          },
+          "delhi": {
+            "file": "cities/asia/southern-asia/india/delhi.png",
+            "width": 180,
+            "height": 60
+          },
+          "faridabad": {
+            "file": "cities/asia/southern-asia/india/faridabad.png",
+            "width": 180,
+            "height": 60
+          },
+          "hyderabad": {
+            "file": "cities/asia/southern-asia/india/hyderabad.png",
+            "width": 180,
+            "height": 60
+          },
+          "indore": {
+            "file": "cities/asia/southern-asia/india/indore.png",
+            "width": 180,
+            "height": 60
+          },
+          "jaipur": {
+            "file": "cities/asia/southern-asia/india/jaipur.png",
+            "width": 180,
+            "height": 60
+          },
+          "jamshedpur": {
+            "file": "cities/asia/southern-asia/india/jamshedpur.png",
+            "width": 180,
+            "height": 60
+          },
+          "kallakurichi": {
+            "file": "cities/asia/southern-asia/india/kallakurichi.png",
+            "width": 180,
+            "height": 60
+          },
+          "kanpur": {
+            "file": "cities/asia/southern-asia/india/kanpur.png",
+            "width": 180,
+            "height": 60
+          },
+          "kolkata": {
+            "file": "cities/asia/southern-asia/india/kolkata.png",
+            "width": 180,
+            "height": 60
+          },
+          "lucknow": {
+            "file": "cities/asia/southern-asia/india/lucknow.png",
+            "width": 180,
+            "height": 60
+          },
+          "ludhiana": {
+            "file": "cities/asia/southern-asia/india/ludhiana.png",
+            "width": 180,
+            "height": 60
+          },
+          "madurai": {
+            "file": "cities/asia/southern-asia/india/madurai.png",
+            "width": 180,
+            "height": 60
+          },
+          "mumbai": {
+            "file": "cities/asia/southern-asia/india/mumbai.png",
+            "width": 180,
+            "height": 60
+          },
+          "nagpur": {
+            "file": "cities/asia/southern-asia/india/nagpur.png",
+            "width": 180,
+            "height": 60
+          },
+          "najafgarh": {
+            "file": "cities/asia/southern-asia/india/najafgarh.png",
+            "width": 180,
+            "height": 60
+          },
+          "nashik": {
+            "file": "cities/asia/southern-asia/india/nashik.png",
+            "width": 180,
+            "height": 60
+          },
+          "navi-mumbai": {
+            "file": "cities/asia/southern-asia/india/navi-mumbai.png",
+            "width": 180,
+            "height": 60
+          },
+          "new-delhi": {
+            "file": "cities/asia/southern-asia/india/new-delhi.png",
+            "width": 180,
+            "height": 60
+          },
+          "patna": {
+            "file": "cities/asia/southern-asia/india/patna.png",
+            "width": 180,
+            "height": 60
+          },
+          "pimpri-chinchwad": {
+            "file": "cities/asia/southern-asia/india/pimpri-chinchwad.png",
+            "width": 180,
+            "height": 60
+          },
+          "pune": {
+            "file": "cities/asia/southern-asia/india/pune.png",
+            "width": 180,
+            "height": 60
+          },
+          "rajkot": {
+            "file": "cities/asia/southern-asia/india/rajkot.png",
+            "width": 180,
+            "height": 60
+          },
+          "rasapudipalem": {
+            "file": "cities/asia/southern-asia/india/rasapudipalem.png",
+            "width": 180,
+            "height": 60
+          },
+          "surat": {
+            "file": "cities/asia/southern-asia/india/surat.png",
+            "width": 180,
+            "height": 60
+          },
+          "thane": {
+            "file": "cities/asia/southern-asia/india/thane.png",
+            "width": 180,
+            "height": 60
+          },
+          "tirunelveli": {
+            "file": "cities/asia/southern-asia/india/tirunelveli.png",
+            "width": 180,
+            "height": 60
+          },
+          "vadodara": {
+            "file": "cities/asia/southern-asia/india/vadodara.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "iran": {
+          "isfahan": {
+            "file": "cities/asia/southern-asia/iran/isfahan.png",
+            "width": 180,
+            "height": 60
+          },
+          "karaj": {
+            "file": "cities/asia/southern-asia/iran/karaj.png",
+            "width": 180,
+            "height": 60
+          },
+          "mashhad": {
+            "file": "cities/asia/southern-asia/iran/mashhad.png",
+            "width": 180,
+            "height": 60
+          },
+          "tabriz": {
+            "file": "cities/asia/southern-asia/iran/tabriz.png",
+            "width": 180,
+            "height": 60
+          },
+          "tehran": {
+            "file": "cities/asia/southern-asia/iran/tehran.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "maldives": {
+          "male": {
+            "file": "cities/asia/southern-asia/maldives/male.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "nepal": {
+          "kathmandu": {
+            "file": "cities/asia/southern-asia/nepal/kathmandu.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "pakistan": {
+          "bannu": {
+            "file": "cities/asia/southern-asia/pakistan/bannu.png",
+            "width": 180,
+            "height": 60
+          },
+          "faisalabad": {
+            "file": "cities/asia/southern-asia/pakistan/faisalabad.png",
+            "width": 180,
+            "height": 60
+          },
+          "gujranwala": {
+            "file": "cities/asia/southern-asia/pakistan/gujranwala.png",
+            "width": 180,
+            "height": 60
+          },
+          "islamabad": {
+            "file": "cities/asia/southern-asia/pakistan/islamabad.png",
+            "width": 180,
+            "height": 60
+          },
+          "karachi": {
+            "file": "cities/asia/southern-asia/pakistan/karachi.png",
+            "width": 180,
+            "height": 60
+          },
+          "lahore": {
+            "file": "cities/asia/southern-asia/pakistan/lahore.png",
+            "width": 180,
+            "height": 60
+          },
+          "multan": {
+            "file": "cities/asia/southern-asia/pakistan/multan.png",
+            "width": 180,
+            "height": 60
+          },
+          "peshawar": {
+            "file": "cities/asia/southern-asia/pakistan/peshawar.png",
+            "width": 180,
+            "height": 60
+          },
+          "quetta": {
+            "file": "cities/asia/southern-asia/pakistan/quetta.png",
+            "width": 180,
+            "height": 60
+          },
+          "rawalpindi": {
+            "file": "cities/asia/southern-asia/pakistan/rawalpindi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "sri-lanka": {
+          "sri-jayawardenepura-kotte": {
+            "file": "cities/asia/southern-asia/sri-lanka/sri-jayawardenepura-kotte.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "western-asia": {
+        "armenia": {
+          "yerevan": {
+            "file": "cities/asia/western-asia/armenia/yerevan.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "azerbaijan": {
+          "baku": {
+            "file": "cities/asia/western-asia/azerbaijan/baku.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bahrain": {
+          "manama": {
+            "file": "cities/asia/western-asia/bahrain/manama.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cyprus": {
+          "nicosia": {
+            "file": "cities/asia/western-asia/cyprus/nicosia.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "georgia": {
+          "tbilisi": {
+            "file": "cities/asia/western-asia/georgia/tbilisi.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "iraq": {
+          "al-mawsil-al-jadidah": {
+            "file": "cities/asia/western-asia/iraq/al-mawsil-al-jadidah.png",
+            "width": 180,
+            "height": 60
+          },
+          "baghdad": {
+            "file": "cities/asia/western-asia/iraq/baghdad.png",
+            "width": 180,
+            "height": 60
+          },
+          "basra": {
+            "file": "cities/asia/western-asia/iraq/basra.png",
+            "width": 180,
+            "height": 60
+          },
+          "basrah": {
+            "file": "cities/asia/western-asia/iraq/basrah.png",
+            "width": 180,
+            "height": 60
+          },
+          "erbil": {
+            "file": "cities/asia/western-asia/iraq/erbil.png",
+            "width": 180,
+            "height": 60
+          },
+          "mosul": {
+            "file": "cities/asia/western-asia/iraq/mosul.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "israel": {
+          "jerusalem": {
+            "file": "cities/asia/western-asia/israel/jerusalem.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "jordan": {
+          "amman": {
+            "file": "cities/asia/western-asia/jordan/amman.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "kuwait": {
+          "kuwait-city": {
+            "file": "cities/asia/western-asia/kuwait/kuwait-city.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "lebanon": {
+          "beirut": {
+            "file": "cities/asia/western-asia/lebanon/beirut.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "oman": {
+          "muscat": {
+            "file": "cities/asia/western-asia/oman/muscat.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "palestine": {
+          "ramallah": {
+            "file": "cities/asia/western-asia/palestine/ramallah.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "qatar": {
+          "doha": {
+            "file": "cities/asia/western-asia/qatar/doha.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "saudi-arabia": {
+          "jeddah": {
+            "file": "cities/asia/western-asia/saudi-arabia/jeddah.png",
+            "width": 180,
+            "height": 60
+          },
+          "makkah": {
+            "file": "cities/asia/western-asia/saudi-arabia/makkah.png",
+            "width": 180,
+            "height": 60
+          },
+          "riyadh": {
+            "file": "cities/asia/western-asia/saudi-arabia/riyadh.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "syria": {
+          "aleppo": {
+            "file": "cities/asia/western-asia/syria/aleppo.png",
+            "width": 180,
+            "height": 60
+          },
+          "damascus": {
+            "file": "cities/asia/western-asia/syria/damascus.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "turkey": {
+          "adana": {
+            "file": "cities/asia/western-asia/turkey/adana.png",
+            "width": 180,
+            "height": 60
+          },
+          "ankara": {
+            "file": "cities/asia/western-asia/turkey/ankara.png",
+            "width": 180,
+            "height": 60
+          },
+          "antalya": {
+            "file": "cities/asia/western-asia/turkey/antalya.png",
+            "width": 180,
+            "height": 60
+          },
+          "bursa": {
+            "file": "cities/asia/western-asia/turkey/bursa.png",
+            "width": 180,
+            "height": 60
+          },
+          "diyarbakr": {
+            "file": "cities/asia/western-asia/turkey/diyarbakr.png",
+            "width": 180,
+            "height": 60
+          },
+          "gaziantep": {
+            "file": "cities/asia/western-asia/turkey/gaziantep.png",
+            "width": 180,
+            "height": 60
+          },
+          "istanbul": {
+            "file": "cities/asia/western-asia/turkey/istanbul.png",
+            "width": 180,
+            "height": 60
+          },
+          "izmir": {
+            "file": "cities/asia/western-asia/turkey/izmir.png",
+            "width": 180,
+            "height": 60
+          },
+          "kayseri": {
+            "file": "cities/asia/western-asia/turkey/kayseri.png",
+            "width": 180,
+            "height": 60
+          },
+          "konya": {
+            "file": "cities/asia/western-asia/turkey/konya.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "united-arab-emirates": {
+          "abu-dhabi": {
+            "file": "cities/asia/western-asia/united-arab-emirates/abu-dhabi.png",
+            "width": 180,
+            "height": 60
+          },
+          "dubai": {
+            "file": "cities/asia/western-asia/united-arab-emirates/dubai.png",
+            "width": 180,
+            "height": 60
+          },
+          "sharjah": {
+            "file": "cities/asia/western-asia/united-arab-emirates/sharjah.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "yemen": {
+          "sana-a": {
+            "file": "cities/asia/western-asia/yemen/sana-a.png",
+            "width": 180,
+            "height": 60
+          },
+          "sanaa": {
+            "file": "cities/asia/western-asia/yemen/sanaa.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
+    },
+    "europe": {
+      "eastern-europe": {
+        "belarus": {
+          "minsk": {
+            "file": "cities/europe/eastern-europe/belarus/minsk.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bulgaria": {
+          "sofia": {
+            "file": "cities/europe/eastern-europe/bulgaria/sofia.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "czechia": {
+          "prague": {
+            "file": "cities/europe/eastern-europe/czechia/prague.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "hungary": {
+          "budapest": {
+            "file": "cities/europe/eastern-europe/hungary/budapest.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "moldova": {
+          "chisinau": {
+            "file": "cities/europe/eastern-europe/moldova/chisinau.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "poland": {
+          "warsaw": {
+            "file": "cities/europe/eastern-europe/poland/warsaw.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "romania": {
+          "bucharest": {
+            "file": "cities/europe/eastern-europe/romania/bucharest.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "russia": {
+          "moscow": {
+            "file": "cities/europe/eastern-europe/russia/moscow.png",
+            "width": 180,
+            "height": 60
+          },
+          "novosibirsk": {
+            "file": "cities/europe/eastern-europe/russia/novosibirsk.png",
+            "width": 180,
+            "height": 60
+          },
+          "saint-petersburg": {
+            "file": "cities/europe/eastern-europe/russia/saint-petersburg.png",
+            "width": 180,
+            "height": 60
+          },
+          "yekaterinburg": {
+            "file": "cities/europe/eastern-europe/russia/yekaterinburg.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "slovakia": {
+          "bratislava": {
+            "file": "cities/europe/eastern-europe/slovakia/bratislava.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "ukraine": {
+          "kharkiv": {
+            "file": "cities/europe/eastern-europe/ukraine/kharkiv.png",
+            "width": 180,
+            "height": 60
+          },
+          "kyiv": {
+            "file": "cities/europe/eastern-europe/ukraine/kyiv.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "northern-europe": {
+        "denmark": {
+          "copenhagen": {
+            "file": "cities/europe/northern-europe/denmark/copenhagen.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "estonia": {
+          "tallinn": {
+            "file": "cities/europe/northern-europe/estonia/tallinn.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "finland": {
+          "helsinki": {
+            "file": "cities/europe/northern-europe/finland/helsinki.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "iceland": {
+          "reykjavik": {
+            "file": "cities/europe/northern-europe/iceland/reykjavik.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "ireland": {
+          "dublin": {
+            "file": "cities/europe/northern-europe/ireland/dublin.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "latvia": {
+          "riga": {
+            "file": "cities/europe/northern-europe/latvia/riga.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "lithuania": {
+          "vilnius": {
+            "file": "cities/europe/northern-europe/lithuania/vilnius.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "norway": {
+          "oslo": {
+            "file": "cities/europe/northern-europe/norway/oslo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "sweden": {
+          "stockholm": {
+            "file": "cities/europe/northern-europe/sweden/stockholm.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "united-kingdom": {
+          "london": {
+            "file": "cities/europe/northern-europe/united-kingdom/london.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "southern-europe": {
+        "albania": {
+          "tirana": {
+            "file": "cities/europe/southern-europe/albania/tirana.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "andorra": {
+          "andorra-la-vella": {
+            "file": "cities/europe/southern-europe/andorra/andorra-la-vella.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bosnia-and-herzegovina": {
+          "sarajevo": {
+            "file": "cities/europe/southern-europe/bosnia-and-herzegovina/sarajevo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "croatia": {
+          "zagreb": {
+            "file": "cities/europe/southern-europe/croatia/zagreb.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "greece": {
+          "athens": {
+            "file": "cities/europe/southern-europe/greece/athens.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "italy": {
+          "milan": {
+            "file": "cities/europe/southern-europe/italy/milan.png",
+            "width": 180,
+            "height": 60
+          },
+          "rome": {
+            "file": "cities/europe/southern-europe/italy/rome.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "malta": {
+          "valletta": {
+            "file": "cities/europe/southern-europe/malta/valletta.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "montenegro": {
+          "podgorica": {
+            "file": "cities/europe/southern-europe/montenegro/podgorica.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "north-macedonia": {
+          "skopje": {
+            "file": "cities/europe/southern-europe/north-macedonia/skopje.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "portugal": {
+          "lisbon": {
+            "file": "cities/europe/southern-europe/portugal/lisbon.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "san-marino": {
+          "san-marino": {
+            "file": "cities/europe/southern-europe/san-marino/san-marino.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "serbia": {
+          "belgrade": {
+            "file": "cities/europe/southern-europe/serbia/belgrade.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "slovenia": {
+          "ljubljana": {
+            "file": "cities/europe/southern-europe/slovenia/ljubljana.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "spain": {
+          "barcelona": {
+            "file": "cities/europe/southern-europe/spain/barcelona.png",
+            "width": 180,
+            "height": 60
+          },
+          "madrid": {
+            "file": "cities/europe/southern-europe/spain/madrid.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "vatican-city": {
+          "vatican-city": {
+            "file": "cities/europe/southern-europe/vatican-city/vatican-city.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "western-europe": {
+        "austria": {
+          "vienna": {
+            "file": "cities/europe/western-europe/austria/vienna.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "belgium": {
+          "brussels": {
+            "file": "cities/europe/western-europe/belgium/brussels.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "france": {
+          "paris": {
+            "file": "cities/europe/western-europe/france/paris.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "germany": {
+          "berlin": {
+            "file": "cities/europe/western-europe/germany/berlin.png",
+            "width": 180,
+            "height": 60
+          },
+          "hamburg": {
+            "file": "cities/europe/western-europe/germany/hamburg.png",
+            "width": 180,
+            "height": 60
+          },
+          "munich": {
+            "file": "cities/europe/western-europe/germany/munich.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "liechtenstein": {
+          "vaduz": {
+            "file": "cities/europe/western-europe/liechtenstein/vaduz.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "luxembourg": {
+          "luxembourg": {
+            "file": "cities/europe/western-europe/luxembourg/luxembourg.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "monaco": {
+          "monaco": {
+            "file": "cities/europe/western-europe/monaco/monaco.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "netherlands": {
+          "amsterdam": {
+            "file": "cities/europe/western-europe/netherlands/amsterdam.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "switzerland": {
+          "bern": {
+            "file": "cities/europe/western-europe/switzerland/bern.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
+    },
+    "north-america": {
+      "caribbean": {
+        "antigua-and-barbuda": {
+          "saint-john-s": {
+            "file": "cities/north-america/caribbean/antigua-and-barbuda/saint-john-s.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bahamas": {
+          "nassau": {
+            "file": "cities/north-america/caribbean/bahamas/nassau.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "barbados": {
+          "bridgetown": {
+            "file": "cities/north-america/caribbean/barbados/bridgetown.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "cuba": {
+          "havana": {
+            "file": "cities/north-america/caribbean/cuba/havana.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "dominica": {
+          "roseau": {
+            "file": "cities/north-america/caribbean/dominica/roseau.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "dominican-republic": {
+          "santo-domingo": {
+            "file": "cities/north-america/caribbean/dominican-republic/santo-domingo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "grenada": {
+          "saint-george-s": {
+            "file": "cities/north-america/caribbean/grenada/saint-george-s.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "haiti": {
+          "port-au-prince": {
+            "file": "cities/north-america/caribbean/haiti/port-au-prince.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "jamaica": {
+          "kingston": {
+            "file": "cities/north-america/caribbean/jamaica/kingston.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "saint-kitts-and-nevis": {
+          "basseterre": {
+            "file": "cities/north-america/caribbean/saint-kitts-and-nevis/basseterre.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "saint-lucia": {
+          "castries": {
+            "file": "cities/north-america/caribbean/saint-lucia/castries.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "saint-vincent-and-the-grenadines": {
+          "kingstown": {
+            "file": "cities/north-america/caribbean/saint-vincent-and-the-grenadines/kingstown.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "trinidad-and-tobago": {
+          "port-of-spain": {
+            "file": "cities/north-america/caribbean/trinidad-and-tobago/port-of-spain.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "central-america": {
+        "belize": {
+          "belmopan": {
+            "file": "cities/north-america/central-america/belize/belmopan.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "costa-rica": {
+          "san-jose": {
+            "file": "cities/north-america/central-america/costa-rica/san-jose.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "el-salvador": {
+          "san-salvador": {
+            "file": "cities/north-america/central-america/el-salvador/san-salvador.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "guatemala": {
+          "guatemala-city": {
+            "file": "cities/north-america/central-america/guatemala/guatemala-city.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "honduras": {
+          "tegucigalpa": {
+            "file": "cities/north-america/central-america/honduras/tegucigalpa.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "mexico": {
+          "ciudad-juarez": {
+            "file": "cities/north-america/central-america/mexico/ciudad-juarez.png",
+            "width": 180,
+            "height": 60
+          },
+          "ecatepec-de-morelos": {
+            "file": "cities/north-america/central-america/mexico/ecatepec-de-morelos.png",
+            "width": 180,
+            "height": 60
+          },
+          "guadalajara": {
+            "file": "cities/north-america/central-america/mexico/guadalajara.png",
+            "width": 180,
+            "height": 60
+          },
+          "iztapalapa": {
+            "file": "cities/north-america/central-america/mexico/iztapalapa.png",
+            "width": 180,
+            "height": 60
+          },
+          "leon-de-los-aldama": {
+            "file": "cities/north-america/central-america/mexico/leon-de-los-aldama.png",
+            "width": 180,
+            "height": 60
+          },
+          "leon": {
+            "file": "cities/north-america/central-america/mexico/leon.png",
+            "width": 180,
+            "height": 60
+          },
+          "mexico-city": {
+            "file": "cities/north-america/central-america/mexico/mexico-city.png",
+            "width": 180,
+            "height": 60
+          },
+          "puebla": {
+            "file": "cities/north-america/central-america/mexico/puebla.png",
+            "width": 180,
+            "height": 60
+          },
+          "santiago-de-queretaro": {
+            "file": "cities/north-america/central-america/mexico/santiago-de-queretaro.png",
+            "width": 180,
+            "height": 60
+          },
+          "tijuana": {
+            "file": "cities/north-america/central-america/mexico/tijuana.png",
+            "width": 180,
+            "height": 60
+          },
+          "zapopan": {
+            "file": "cities/north-america/central-america/mexico/zapopan.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "nicaragua": {
+          "managua": {
+            "file": "cities/north-america/central-america/nicaragua/managua.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "panama": {
+          "panama-city": {
+            "file": "cities/north-america/central-america/panama/panama-city.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "northern-america": {
+        "canada": {
+          "montreal": {
+            "file": "cities/north-america/northern-america/canada/montreal.png",
+            "width": 180,
+            "height": 60
+          },
+          "ottawa": {
+            "file": "cities/north-america/northern-america/canada/ottawa.png",
+            "width": 180,
+            "height": 60
+          },
+          "toronto": {
+            "file": "cities/north-america/northern-america/canada/toronto.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "united-states": {
+          "brooklyn": {
+            "file": "cities/north-america/northern-america/united-states/brooklyn.png",
+            "width": 180,
+            "height": 60
+          },
+          "chicago": {
+            "file": "cities/north-america/northern-america/united-states/chicago.png",
+            "width": 180,
+            "height": 60
+          },
+          "dallas": {
+            "file": "cities/north-america/northern-america/united-states/dallas.png",
+            "width": 180,
+            "height": 60
+          },
+          "houston": {
+            "file": "cities/north-america/northern-america/united-states/houston.png",
+            "width": 180,
+            "height": 60
+          },
+          "los-angeles": {
+            "file": "cities/north-america/northern-america/united-states/los-angeles.png",
+            "width": 180,
+            "height": 60
+          },
+          "manhattan": {
+            "file": "cities/north-america/northern-america/united-states/manhattan.png",
+            "width": 180,
+            "height": 60
+          },
+          "new-york-city": {
+            "file": "cities/north-america/northern-america/united-states/new-york-city.png",
+            "width": 180,
+            "height": 60
+          },
+          "philadelphia": {
+            "file": "cities/north-america/northern-america/united-states/philadelphia.png",
+            "width": 180,
+            "height": 60
+          },
+          "phoenix": {
+            "file": "cities/north-america/northern-america/united-states/phoenix.png",
+            "width": 180,
+            "height": 60
+          },
+          "queens": {
+            "file": "cities/north-america/northern-america/united-states/queens.png",
+            "width": 180,
+            "height": 60
+          },
+          "san-antonio": {
+            "file": "cities/north-america/northern-america/united-states/san-antonio.png",
+            "width": 180,
+            "height": 60
+          },
+          "san-diego": {
+            "file": "cities/north-america/northern-america/united-states/san-diego.png",
+            "width": 180,
+            "height": 60
+          },
+          "the-bronx": {
+            "file": "cities/north-america/northern-america/united-states/the-bronx.png",
+            "width": 180,
+            "height": 60
+          },
+          "washington-d-c": {
+            "file": "cities/north-america/northern-america/united-states/washington-d-c.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
+    },
+    "oceania": {
+      "australia-and-new-zealand": {
+        "australia": {
+          "adelaide": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/adelaide.png",
+            "width": 180,
+            "height": 60
+          },
+          "brisbane": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/brisbane.png",
+            "width": 180,
+            "height": 60
+          },
+          "canberra": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/canberra.png",
+            "width": 180,
+            "height": 60
+          },
+          "melbourne": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/melbourne.png",
+            "width": 180,
+            "height": 60
+          },
+          "perth": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/perth.png",
+            "width": 180,
+            "height": 60
+          },
+          "sydney": {
+            "file": "cities/oceania/australia-and-new-zealand/australia/sydney.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "new-zealand": {
+          "auckland": {
+            "file": "cities/oceania/australia-and-new-zealand/new-zealand/auckland.png",
+            "width": 180,
+            "height": 60
+          },
+          "wellington": {
+            "file": "cities/oceania/australia-and-new-zealand/new-zealand/wellington.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "melanesia": {
+        "fiji": {
+          "suva": {
+            "file": "cities/oceania/melanesia/fiji/suva.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "papua-new-guinea": {
+          "port-moresby": {
+            "file": "cities/oceania/melanesia/papua-new-guinea/port-moresby.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "solomon-islands": {
+          "honiara": {
+            "file": "cities/oceania/melanesia/solomon-islands/honiara.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "vanuatu": {
+          "port-vila": {
+            "file": "cities/oceania/melanesia/vanuatu/port-vila.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "micronesia": {
+        "kiribati": {
+          "south-tarawa": {
+            "file": "cities/oceania/micronesia/kiribati/south-tarawa.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "marshall-islands": {
+          "majuro": {
+            "file": "cities/oceania/micronesia/marshall-islands/majuro.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "micronesia": {
+          "palikir": {
+            "file": "cities/oceania/micronesia/micronesia/palikir.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "nauru": {
+          "yaren": {
+            "file": "cities/oceania/micronesia/nauru/yaren.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "palau": {
+          "ngerulmud": {
+            "file": "cities/oceania/micronesia/palau/ngerulmud.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      },
+      "polynesia": {
+        "samoa": {
+          "apia": {
+            "file": "cities/oceania/polynesia/samoa/apia.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "tonga": {
+          "nukualofa": {
+            "file": "cities/oceania/polynesia/tonga/nukualofa.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "tuvalu": {
+          "funafuti": {
+            "file": "cities/oceania/polynesia/tuvalu/funafuti.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
+    },
+    "south-america": {
+      "south-america": {
+        "argentina": {
+          "buenos-aires": {
+            "file": "cities/south-america/south-america/argentina/buenos-aires.png",
+            "width": 180,
+            "height": 60
+          },
+          "cordoba": {
+            "file": "cities/south-america/south-america/argentina/cordoba.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "bolivia": {
+          "la-paz": {
+            "file": "cities/south-america/south-america/bolivia/la-paz.png",
+            "width": 180,
+            "height": 60
+          },
+          "santa-cruz-de-la-sierra": {
+            "file": "cities/south-america/south-america/bolivia/santa-cruz-de-la-sierra.png",
+            "width": 180,
+            "height": 60
+          },
+          "sucre": {
+            "file": "cities/south-america/south-america/bolivia/sucre.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "brazil": {
+          "belem": {
+            "file": "cities/south-america/south-america/brazil/belem.png",
+            "width": 180,
+            "height": 60
+          },
+          "belo-horizonte": {
+            "file": "cities/south-america/south-america/brazil/belo-horizonte.png",
+            "width": 180,
+            "height": 60
+          },
+          "brasilia": {
+            "file": "cities/south-america/south-america/brazil/brasilia.png",
+            "width": 180,
+            "height": 60
+          },
+          "curitiba": {
+            "file": "cities/south-america/south-america/brazil/curitiba.png",
+            "width": 180,
+            "height": 60
+          },
+          "fortaleza": {
+            "file": "cities/south-america/south-america/brazil/fortaleza.png",
+            "width": 180,
+            "height": 60
+          },
+          "goiania": {
+            "file": "cities/south-america/south-america/brazil/goiania.png",
+            "width": 180,
+            "height": 60
+          },
+          "guarulhos": {
+            "file": "cities/south-america/south-america/brazil/guarulhos.png",
+            "width": 180,
+            "height": 60
+          },
+          "manaus": {
+            "file": "cities/south-america/south-america/brazil/manaus.png",
+            "width": 180,
+            "height": 60
+          },
+          "porto-alegre": {
+            "file": "cities/south-america/south-america/brazil/porto-alegre.png",
+            "width": 180,
+            "height": 60
+          },
+          "recife": {
+            "file": "cities/south-america/south-america/brazil/recife.png",
+            "width": 180,
+            "height": 60
+          },
+          "rio-de-janeiro": {
+            "file": "cities/south-america/south-america/brazil/rio-de-janeiro.png",
+            "width": 180,
+            "height": 60
+          },
+          "salvador": {
+            "file": "cities/south-america/south-america/brazil/salvador.png",
+            "width": 180,
+            "height": 60
+          },
+          "sao-paulo": {
+            "file": "cities/south-america/south-america/brazil/sao-paulo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "chile": {
+          "santiago": {
+            "file": "cities/south-america/south-america/chile/santiago.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "colombia": {
+          "bogota": {
+            "file": "cities/south-america/south-america/colombia/bogota.png",
+            "width": 180,
+            "height": 60
+          },
+          "cali": {
+            "file": "cities/south-america/south-america/colombia/cali.png",
+            "width": 180,
+            "height": 60
+          },
+          "medellin": {
+            "file": "cities/south-america/south-america/colombia/medellin.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "ecuador": {
+          "guayaquil": {
+            "file": "cities/south-america/south-america/ecuador/guayaquil.png",
+            "width": 180,
+            "height": 60
+          },
+          "quito": {
+            "file": "cities/south-america/south-america/ecuador/quito.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "guyana": {
+          "georgetown": {
+            "file": "cities/south-america/south-america/guyana/georgetown.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "paraguay": {
+          "asuncion": {
+            "file": "cities/south-america/south-america/paraguay/asuncion.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "peru": {
+          "lima": {
+            "file": "cities/south-america/south-america/peru/lima.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "suriname": {
+          "paramaribo": {
+            "file": "cities/south-america/south-america/suriname/paramaribo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "uruguay": {
+          "montevideo": {
+            "file": "cities/south-america/south-america/uruguay/montevideo.png",
+            "width": 180,
+            "height": 60
+          }
+        },
+        "venezuela": {
+          "caracas": {
+            "file": "cities/south-america/south-america/venezuela/caracas.png",
+            "width": 180,
+            "height": 60
+          },
+          "maracaibo": {
+            "file": "cities/south-america/south-america/venezuela/maracaibo.png",
+            "width": 180,
+            "height": 60
+          },
+          "valencia-ve": {
+            "file": "cities/south-america/south-america/venezuela/valencia-ve.png",
+            "width": 180,
+            "height": 60
+          }
+        }
+      }
     }
   },
   "counts": {
     "props": 51,
     "landmarks": 2560,
-    "cities": 512
+    "cities": 512,
+    "landmark-cities": 512
   }
 }

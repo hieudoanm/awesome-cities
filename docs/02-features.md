@@ -10,8 +10,8 @@ including Retina 2× backing where 1 point = 4 physical pixels exactly.
 ## City collection
 
 512 city skylines across 195 countries, one PNG per city in the nested
-`packages/assets/arts/cities/<continent>/<region>/<country>/` tree. Each scene
-composes a transparent-background skyline silhouette with city-specific or
+`packages/assets/arts/sprites/cities/<continent>/<region>/<country>/` tree. Each
+scene composes a transparent-background skyline silhouette with city-specific or
 regionally appropriate landmarks plus environmental artifacts — trees, palms,
 cacti, boats, waves, hills, dunes, or distant mountains. Landmark choice is
 data-driven: `landmarks.csv` titles classify into visual archetypes through
