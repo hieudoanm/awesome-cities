@@ -2451,28 +2451,28 @@
           "fushun": {
             "fushun-mosque": {
               "file": "landmarks/asia/east-asia/china/fushun/fushun-mosque.png",
-              "width": 21,
-              "height": 14
+              "height": 13,
+              "width": 15
             },
             "fushun-museum": {
               "file": "landmarks/asia/east-asia/china/fushun/fushun-museum.png",
-              "width": 21,
-              "height": 10
+              "height": 8,
+              "width": 19
             },
             "fushun-stadium": {
               "file": "landmarks/asia/east-asia/china/fushun/fushun-stadium.png",
-              "width": 31,
-              "height": 15
+              "height": 13,
+              "width": 27
             },
             "fushun-war-criminals-management-centre": {
               "file": "landmarks/asia/east-asia/china/fushun/fushun-war-criminals-management-centre.png",
-              "width": 15,
-              "height": 9
+              "height": 15,
+              "width": 22
             },
             "ring-of-life": {
               "file": "landmarks/asia/east-asia/china/fushun/ring-of-life.png",
-              "width": 15,
-              "height": 9
+              "height": 19,
+              "width": 25
             }
           },
           "fuyang": {
@@ -3153,28 +3153,28 @@
           "jinzhou": {
             "fengguo-temple": {
               "file": "landmarks/asia/east-asia/china/jinzhou/fengguo-temple.png",
-              "width": 19,
-              "height": 8
+              "height": 11,
+              "width": 27
             },
             "guangji-temple-pagoda-jinzhou": {
               "file": "landmarks/asia/east-asia/china/jinzhou/guangji-temple-pagoda-jinzhou.png",
-              "width": 13,
-              "height": 19
+              "height": 19,
+              "width": 13
             },
             "jinzhou-confucius-temple": {
               "file": "landmarks/asia/east-asia/china/jinzhou/jinzhou-confucius-temple.png",
-              "width": 15,
-              "height": 8
+              "height": 13,
+              "width": 18
             },
             "jinzhou-museum": {
               "file": "landmarks/asia/east-asia/china/jinzhou/jinzhou-museum.png",
-              "width": 21,
-              "height": 10
+              "height": 9,
+              "width": 21
             },
             "jinzhou-stadium": {
               "file": "landmarks/asia/east-asia/china/jinzhou/jinzhou-stadium.png",
-              "width": 31,
-              "height": 15
+              "height": 12,
+              "width": 27
             }
           },
           "kaifeng": {
@@ -5560,28 +5560,28 @@
           "ulaanbaatar": {
             "bogd-khan-palace": {
               "file": "landmarks/asia/east-asia/mongolia/ulaanbaatar/bogd-khan-palace.png",
-              "width": 19,
-              "height": 9
+              "height": 18,
+              "width": 19
             },
             "choijin-lama-temple-museum": {
               "file": "landmarks/asia/east-asia/mongolia/ulaanbaatar/choijin-lama-temple-museum.png",
-              "width": 19,
-              "height": 10
+              "height": 11,
+              "width": 21
             },
             "gandan-monastery": {
               "file": "landmarks/asia/east-asia/mongolia/ulaanbaatar/gandan-monastery.png",
-              "width": 17,
-              "height": 11
+              "height": 11,
+              "width": 17
             },
             "national-stadium-ulaanbaatar": {
               "file": "landmarks/asia/east-asia/mongolia/ulaanbaatar/national-stadium-ulaanbaatar.png",
-              "width": 31,
-              "height": 15
+              "height": 13,
+              "width": 27
             },
             "zaisan-memorial": {
               "file": "landmarks/asia/east-asia/mongolia/ulaanbaatar/zaisan-memorial.png",
-              "width": 19,
-              "height": 13
+              "height": 13,
+              "width": 19
             }
           }
         },
