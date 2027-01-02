@@ -40,22 +40,62 @@ def draw_nanchang_star_wheel(c, x, base):
 
 
 def draw_bayi_monument(c, x, base):
-    """Bayi Monument: nanchang's uprising memorial — the tall granite obelisk of
-    the people's army birthplace, rifle-and-flag crest."""
-    monument_column(c, x, base, 14)
+    """Bayi Monument: the 53.6-metre Nanchang Uprising tower — rectangular granite
+    shaft topped by the upright Hanyang rifle and rippling red August-1 army flag."""
+    granite = rgb(204, 198, 184)
+    dark = rgb(142, 136, 124)
+    red = rgb(176, 46, 38)
+    gold = rgb(228, 175, 55)
+    ink = rgb(31, 42, 55)
+    c.fill_rect(x - 7, base - 1, x + 7, base, dark)
+    c.fill_rect(x - 5, base - 3, x + 5, base - 1, granite)
+    c.fill_rect(x - 3, base - 14, x + 3, base - 3, granite)
+    c.line(x - 3, base - 9, x + 3, base - 9, dark)
+    c.fill_rect(x - 2, base - 11, x + 2, base - 10, gold)
+    c.line(x - 1, base - 14, x - 1, base - 19, ink)
+    c.line(x - 1, base - 19, x + 1, base - 21, ink)
+    c.fill_poly([(x + 1, base - 20), (x + 5, base - 19), (x + 4, base - 16), (x + 1, base - 17)], red)
+    c.line(x + 1, base - 20, x + 5, base - 19, rgb(230, 220, 200))
+    c.set(x + 2, base - 18, gold)
 
 
 def draw_nanchang_stadium(c, x, base):
-    """Nanchang Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 24, "partial")
+    """Nanchang Stadium: the International Sports Centre water-drop — asymmetrical
+    silver shell rising from the lake, with the vivid red inner roof ring."""
+    silver = rgb(206, 212, 210)
+    shade = rgb(154, 164, 166)
+    bluewater = rgb(58, 118, 158)
+    red = rgb(178, 48, 42)
+    grass = rgb(62, 132, 83)
+    c.fill_rect(x - 15, base - 1, x + 15, base, bluewater)
+    c.fill_ellipse(x - 1, base - 5, 13, 6, silver)
+    c.fill_poly([(x - 13, base - 4), (x - 5, base - 11), (x + 10, base - 7), (x + 13, base - 4)], silver)
+    c.line(x - 10, base - 6, x + 10, base - 6, shade)
+    c.fill_ellipse(x, base - 4, 9, 3, red)
+    c.fill_ellipse(x, base - 4, 6, 2, grass)
+    for dx in range(-10, 11, 4):
+        c.line(x + dx, base - 8, x + dx + 2, base - 4, shade)
 
 
 def draw_youmin_temple(c, x, base):
-    """Youmin Temple: chinese temple hall — columned body under a heavy hip roof
-    with lifted eaves."""
-    temple_hall(c, x, base, 11, RED_WALL, GREY_TILE)
-
+    """Youmin Temple: Nanchang's ancient Buddhist monastery — yellow-walled halls
+    in dark tiled roofs, with a small rear pagoda rising behind the main hall."""
+    yellowwall = rgb(204, 158, 82)
+    dark = rgb(92, 72, 48)
+    tile = rgb(72, 76, 72)
+    red = rgb(150, 58, 42)
+    gold = rgb(228, 175, 55)
+    ink = rgb(31, 42, 55)
+    c.fill_rect(x - 9, base - 4, x + 6, base, yellowwall)
+    for px in range(x - 7, x + 6, 3):
+        c.line(px, base - 3, px, base, red)
+    c.fill_rect(x - 1, base - 3, x + 1, base, ink)
+    c.fill_poly([(x - 10, base - 4), (x - 1, base - 8), (x + 7, base - 4), (x + 5, base - 3), (x - 8, base - 3)], tile)
+    c.line(x - 7, base - 5, x + 5, base - 5, dark)
+    c.fill_rect(x + 6, base - 9, x + 8, base, red)
+    for yy in (base - 10, base - 12):
+        c.fill_poly([(x + 5, yy), (x + 7, yy - 2), (x + 9, yy)], tile)
+    c.line(x + 7, base - 14, x + 7, base - 16, gold)
 
 BESPOKE = {
     "nanchang": [

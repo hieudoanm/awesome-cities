@@ -105,18 +105,23 @@ def draw_islamic_centre(c, x, base):
 
 
 def draw_male_stadium(c, x, base):
-    """Male National Stadium: the atoll bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Male National Stadium: Rasmee Dhandu boxed into the dense island city —
+    faded compact concrete stands around one precious patch of grass."""
+    concrete = rgb(174, 168, 154)
+    dark = rgb(104, 102, 94)
+    yellow = rgb(192, 150, 56)
+    blue = rgb(64, 112, 150)
+    grass = rgb(58, 128, 72)
+    c.fill_rect(x - 13, base - 6, x + 13, base, concrete)
+    c.fill_rect(x - 11, base - 5, x + 11, base - 1, dark)
+    c.fill_rect(x - 9, base - 4, x + 9, base - 2, grass)
+    c.line(x - 12, base - 5, x + 12, base - 5, yellow)
+    c.line(x - 12, base - 3, x + 12, base - 3, blue)
+    c.fill_rect(x - 7, base - 9, x + 7, base - 6, concrete)
+    c.line(x - 7, base - 9, x + 7, base - 9, dark)
+    for bx in (x - 15, x + 15):
+        c.fill_rect(bx - 1, base - 12, bx + 1, base, rgb(132, 140, 146))
+        c.line(bx - 1, base - 8, bx + 1, base - 8, dark)
 
 LANDMARKS = [
     ("hukuru-miskiy-mosque", draw_hukuru_miskiy, 20),

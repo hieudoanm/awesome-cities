@@ -111,18 +111,23 @@ def draw_qasr_al_hosn(c, x, base):
 
 
 def draw_zayed_stadium(c, x, base):
-    """Zayed Sports City Stadium: the national bowl — continuous ring,
-    sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Zayed Sports City Stadium: Abu Dhabi's desert colosseum — the circular
+    sand-colored bowl defined by rhythmic tall concrete arches and long ramps."""
+    sand = rgb(204, 178, 132)
+    dark = rgb(150, 126, 88)
+    shadow = rgb(104, 88, 64)
+    grass = rgb(66, 128, 72)
+    c.fill_ellipse(x, base - 4, 14, 5, sand)
+    c.fill_ellipse(x, base - 4, 10, 3, shadow)
+    c.fill_ellipse(x, base - 4, 7, 2, grass)
+    for px in range(x - 12, x + 13, 4):
+        c.line(px, base - 7, px, base, sand)
+        c.line(px + 1, base - 7, px + 1, base, dark)
+        c.set(px, base - 8, sand)
+    for px in range(x - 10, x + 11, 4):
+        c.fill_rect(px, base - 5, px + 1, base - 1, shadow)
+    c.line(x - 14, base - 1, x - 8, base - 6, dark)
+    c.line(x + 14, base - 1, x + 8, base - 6, dark)
 
 LANDMARKS = [
     ("sheikh-zayed-grand-mosque", draw_sheikh_zayed_mosque, 20),

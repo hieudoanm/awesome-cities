@@ -88,18 +88,22 @@ def draw_mukataa(c, x, base):
 
 
 def draw_dura_stadium(c, x, base):
-    """Dura International Stadium: the palestinian bowl — continuous
-    ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Dura International Stadium: Palestine's still-growing football ground —
+    broad completed west/south stands open at one end, green pitch below the hills."""
+    concrete = rgb(190, 182, 164)
+    dark = rgb(122, 116, 102)
+    green = rgb(58, 126, 70)
+    red = rgb(164, 52, 44)
+    hill = rgb(136, 128, 104)
+    c.fill_poly([(x - 15, base), (x - 8, base - 5), (x - 2, base), (x + 8, base - 6), (x + 15, base)], hill)
+    c.fill_rect(x - 12, base - 5, x + 5, base, concrete)
+    c.fill_rect(x - 10, base - 4, x + 3, base - 1, green)
+    c.line(x - 12, base - 5, x + 5, base - 5, dark)
+    c.fill_rect(x - 12, base - 7, x - 2, base - 6, red)
+    c.fill_rect(x - 2, base - 7, x + 5, base - 6, rgb(34, 34, 34))
+    c.fill_rect(x - 7, base - 9, x + 2, base - 8, concrete)
+    c.fill_poly([(x - 8, base - 9), (x - 3, base - 11), (x + 3, base - 9)], rgb(220, 216, 202))
+    c.line(x + 6, base - 1, x + 12, base - 1, dark)
 
 LANDMARKS = [
     ("yasser-arafat-mausoleum", draw_arafat_mausoleum, 20),

@@ -98,20 +98,24 @@ def draw_al_fateh(c, x, base):
 
 
 def draw_tripoli_stadium(c, x, base):
-    """Tripoli Grand Stadium: the big bowl — continuous concrete ring,
-    roofed main stand, tall floodlight masts."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    # floodlight masts
-    for px in (x0 + 2, x0 + width - 3):
-        c.line(px, base - 5, px, base - 12, dark)
-        c.fill_rect(px - 1, base - 13, px + 1, base - 12, concrete)
-
+    """Tripoli International Stadium: the huge Mediterranean concrete bowl —
+    continuous aging upper rim, four tall lattice floodlights and renovated color bands."""
+    concrete = rgb(184, 178, 162)
+    dark = rgb(116, 112, 100)
+    blue = rgb(64, 116, 156)
+    green = rgb(70, 132, 78)
+    grass = rgb(62, 126, 70)
+    c.fill_ellipse(x, base - 4, 15, 5, concrete)
+    c.fill_ellipse(x, base - 4, 12, 3, dark)
+    c.fill_ellipse(x - 4, base - 4, 5, 2, blue)
+    c.fill_ellipse(x + 4, base - 4, 5, 2, green)
+    c.fill_ellipse(x, base - 4, 6, 1, grass)
+    for px in range(x - 13, x + 14, 3):
+        c.line(px, base - 5, px, base, dark)
+    for px in (x - 15, x - 9, x + 9, x + 15):
+        c.line(px, base, px, base - 13, dark)
+        c.line(px - 1, base - 8, px + 1, base - 10, dark)
+        c.fill_rect(px - 2, base - 14, px + 2, base - 12, rgb(226, 224, 202))
 
 LANDMARKS = [
     ("red-castle-museum", draw_red_castle, 20),

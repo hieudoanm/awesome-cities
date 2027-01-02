@@ -47,33 +47,44 @@ def draw_hassan_ii_libreville(c, x, base):
 
 
 def draw_gabon_museum(c, x, base):
-    """National Museum of Gabon: the cultural hall — long low hall,
-    hipped roof, deep veranda."""
-    cream = rgb(228, 218, 198)
-    dark = rgb(184, 174, 154)
-    iron = rgb(148, 128, 100)
+    """National Museum of Gabon: the 1940 colonial house that was long the US
+    embassy — two levels behind a square-pillar gallery under a broad hipped roof."""
+    cream = rgb(226, 212, 184)
+    dark = rgb(160, 142, 112)
+    roof = rgb(116, 92, 66)
+    glass = rgb(82, 126, 148)
     width = 18
     x0 = x - width // 2
-    c.fill_rect(x0, base - 6, x0 + width, base, cream)
+    c.fill_rect(x0 + 1, base - 8, x0 + width - 1, base, cream)
+    for wx in range(x0 + 3, x0 + width - 2, 4):
+        c.fill_rect(wx, base - 6, wx + 1, base - 4, glass)
     for px in range(x0 + 1, x0 + width, 3):
-        c.line(px, base - 4, px, base, dark)
-    for wx in range(x0 + 2, x0 + width - 1, 4):
-        c.fill_rect(wx, base - 4, wx + 1, base - 2, rgb(100, 128, 148))
-    c.fill_poly([(x0 - 1, base - 6), (x0 + 3, base - 9), (x0 + width - 3, base - 9), (x0 + width + 1, base - 6)], iron)
+        c.line(px, base - 3, px, base, dark)
+    c.fill_rect(x0, base - 3, x0 + width, base - 2, rgb(198, 184, 156))
+    c.fill_poly([(x0 - 2, base - 8), (x0 + 2, base - 11), (x0 + width - 2, base - 11), (x0 + width + 2, base - 8)], roof)
+    c.line(x0 - 2, base - 8, x0 + width + 2, base - 8, dark)
+    c.line(x0 + 2, base - 10, x0 + width - 2, base - 10, dark)
 
 
 def draw_omar_bongo(c, x, base):
-    """Stade Omar Bongo: the national bowl — continuous ring, white
-    cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Stade Omar Bongo: Libreville's circular national concrete bowl, its
+    continuous ring animated by Gabonese green, yellow and blue seat blocks."""
+    concrete = rgb(190, 182, 164)
+    dark = rgb(122, 116, 102)
+    green = rgb(58, 126, 78)
+    yellow = rgb(204, 164, 48)
+    blue = rgb(58, 108, 154)
+    grass = rgb(62, 126, 70)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 3, dark)
+    c.fill_ellipse(x - 5, base - 4, 4, 2, green)
+    c.fill_ellipse(x, base - 4, 4, 2, yellow)
+    c.fill_ellipse(x + 5, base - 4, 4, 2, blue)
+    c.fill_ellipse(x, base - 4, 6, 1, grass)
+    for px in range(x - 12, x + 13, 4):
+        c.line(px, base - 5, px, base, dark)
+    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
+    c.line(x - 6, base - 9, x + 6, base - 9, dark)
 
 
 def draw_mines_tower(c, x, base):

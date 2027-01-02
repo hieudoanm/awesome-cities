@@ -69,37 +69,44 @@ def draw_peoples_palace(c, x, base):
 
 
 def draw_djibouti_lighthouse(c, x, base):
-    """Djibouti Port Lighthouse: the harbor light — white tapering
-    tower, red lantern room, gulf of tadjoura backdrop."""
-    white = rgb(238, 238, 234)
-    dark = rgb(192, 192, 188)
-    red = rgb(190, 76, 56)
-    water = rgb(96, 132, 164)
-    # water at the base
-    c.fill_rect(x - 7, base - 1, x + 7, base, water)
-    # tapering tower
-    c.fill_poly([(x - 2, base), (x - 1, base - 12), (x + 1, base - 12), (x + 2, base)], white)
-    c.line(x - 2, base, x - 1, base - 12, dark)
-    c.line(x + 2, base, x + 1, base - 12, dark)
-    # gallery + red lantern room
-    c.fill_rect(x - 2, base - 13, x + 2, base - 12, dark)
-    c.fill_rect(x - 1, base - 15, x + 1, base - 13, red)
-    c.fill_poly([(x - 1, base - 15), (x, base - 17), (x + 1, base - 15)], rgb(88, 92, 100))
+    """Djibouti Port Lighthouse: the active harbor light — a straight white
+    cylindrical concrete tower on a square base with a black lantern."""
+    white = rgb(236, 236, 228)
+    dark = rgb(158, 158, 150)
+    black = rgb(42, 46, 48)
+    water = rgb(78, 122, 154)
+    c.fill_rect(x - 8, base - 1, x + 8, base, water)
+    c.fill_rect(x - 3, base - 3, x + 3, base - 1, dark)
+    c.fill_rect(x - 2, base - 13, x + 2, base - 3, white)
+    c.line(x - 2, base - 13, x - 2, base - 3, dark)
+    c.line(x + 2, base - 13, x + 2, base - 3, dark)
+    for yy in (base - 10, base - 7, base - 4):
+        c.line(x - 2, yy, x + 2, yy, dark)
+    c.fill_rect(x - 3, base - 14, x + 3, base - 13, dark)
+    c.fill_rect(x - 2, base - 16, x + 2, base - 14, black)
+    c.fill_poly([(x - 2, base - 16), (x, base - 18), (x + 2, base - 16)], black)
 
 
 def draw_stade_du_ville(c, x, base):
-    """Stade du Ville: the municipal bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    """Stade du Ville: Djibouti's Chinese-assisted national ground — two simple
+    stands, one covered, around the artificial pitch and eight-lane track."""
+    concrete = rgb(188, 180, 160)
+    dark = rgb(120, 112, 96)
+    track = rgb(166, 82, 52)
+    turf = rgb(58, 136, 78)
+    white = rgb(222, 218, 204)
+    c.fill_ellipse(x, base - 3, 14, 5, track)
+    c.fill_ellipse(x, base - 3, 10, 3, turf)
+    c.fill_rect(x - 13, base - 6, x - 4, base - 3, concrete)
+    c.fill_rect(x + 4, base - 6, x + 13, base - 3, concrete)
+    c.fill_rect(x - 12, base - 9, x - 4, base - 7, concrete)
+    c.fill_poly([(x - 13, base - 9), (x - 8, base - 11), (x - 3, base - 9)], white)
+    c.line(x - 13, base - 9, x - 3, base - 9, dark)
+    for px in range(x - 11, x - 4, 2):
+        c.line(px, base - 6, px, base - 3, dark)
+    for px in (x - 15, x + 15):
+        c.line(px, base, px, base - 10, dark)
+        c.fill_rect(px - 1, base - 11, px + 1, base - 10, rgb(226, 224, 202))
 
 LANDMARKS = [
     ("hamoudi-mosque", draw_hamoudi, 20),

@@ -65,17 +65,25 @@ def draw_asafo_market(c, x, base):
 
 
 def draw_baba_yara(c, x, base):
-    """Baba Yara Stadium: the Kumasi bowl — continuous ring, cantilevered
-    main-stand roof, floodlight masts."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 8, base - 10, x + 8, base - 9, concrete)
+    """Baba Yara Stadium: Kumasi's great open bowl — continuous concrete tiers,
+    Ghana red-yellow-green seats and the covered western grandstand."""
+    concrete = rgb(190, 184, 170)
+    dark = rgb(124, 120, 110)
+    red = rgb(176, 50, 42)
+    yellow = rgb(210, 164, 48)
+    green = rgb(66, 132, 76)
+    grass = rgb(62, 126, 70)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 3, red)
+    c.fill_ellipse(x, base - 4, 9, 2, yellow)
+    c.fill_ellipse(x, base - 4, 7, 1, green)
+    c.fill_ellipse(x, base - 4, 5, 1, grass)
+    c.fill_rect(x - 8, base - 10, x + 8, base - 8, concrete)
+    c.fill_poly([(x - 8, base - 10), (x, base - 12), (x + 8, base - 10)], rgb(216, 212, 198))
     c.line(x - 8, base - 10, x + 8, base - 10, dark)
+    for px in (x - 14, x + 14):
+        c.line(px, base, px, base - 12, dark)
+        c.fill_rect(px - 1, base - 13, px + 1, base - 12, rgb(226, 224, 202))
 
 
 def draw_kumasi_cathedral(c, x, base):

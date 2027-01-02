@@ -57,15 +57,44 @@ def draw_gwangan_bridge(c, x, base):
 
 
 def draw_busan_asiad_stadium(c, x, base):
-    """Busan Asiad Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 26, "full")
+    """Busan Asiad Stadium: the marine-city cable dome — rolling white waves
+    over a circular bowl ringed by the open Saturn-like deck."""
+    white = rgb(232, 232, 226)
+    dark = rgb(154, 160, 164)
+    blue = rgb(64, 122, 166)
+    grass = rgb(62, 132, 83)
+    concrete = rgb(176, 176, 168)
+    c.fill_ellipse(x, base - 4, 15, 5, concrete)
+    c.fill_ellipse(x, base - 4, 12, 3, blue)
+    c.fill_ellipse(x, base - 4, 8, 2, grass)
+    c.fill_ellipse(x, base - 7, 16, 3, white)
+    c.fill_ellipse(x, base - 7, 10, 2, rgb(198, 204, 204))
+    for dx in range(-13, 14, 4):
+        lift = 2 - abs(dx) // 5
+        c.line(x + dx, base - 8 - lift, x + dx + 2, base - 7 - lift, dark)
+    c.line(x - 16, base - 6, x + 16, base - 6, dark)
+    for px in range(x - 14, x + 15, 7):
+        c.line(px, base - 6, px, base - 1, dark)
 
 
 def draw_jagalchi_market(c, x, base):
-    """Jagalchi Market: civic slab block — regular window grid."""
-    office_slab(c, x, base, 14, 8, rgb(210, 204, 194))
-
+    """Jagalchi Market: the seven-storey waterfront fish market — long glass
+    hall facing the harbor under the soaring seagull-wing roof."""
+    glass = rgb(82, 138, 168)
+    darkglass = rgb(52, 92, 118)
+    white = rgb(232, 232, 226)
+    dark = rgb(150, 156, 158)
+    sea = rgb(58, 112, 154)
+    c.fill_rect(x - 13, base - 1, x + 13, base, sea)
+    c.fill_rect(x - 10, base - 7, x + 10, base - 1, glass)
+    for yy in range(base - 6, base - 1, 2):
+        c.line(x - 10, yy, x + 10, yy, darkglass)
+    for px in range(x - 8, x + 9, 4):
+        c.line(px, base - 7, px, base - 1, darkglass)
+    c.fill_poly([(x - 12, base - 7), (x - 2, base - 12), (x + 10, base - 9), (x + 13, base - 7)], white)
+    c.fill_poly([(x - 12, base - 7), (x - 6, base - 10), (x + 2, base - 7)], rgb(212, 214, 210))
+    c.line(x - 11, base - 7, x + 12, base - 7, dark)
+    c.fill_rect(x - 2, base - 3, x + 2, base - 1, darkglass)
 
 BESPOKE = {
     "busan": [

@@ -62,10 +62,21 @@ def draw_qingdao_tv_tower(c, x, base):
 
 
 def draw_qingdao_guoxin_stadium(c, x, base):
-    """Qingdao Guoxin Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 29, "partial")
-
+    """Qingdao Guoxin Stadium: China's first large cable-membrane stadium — sixty
+    small cone-shaped white canopies ringing the concrete bowl."""
+    concrete = rgb(174, 172, 162)
+    dark = rgb(100, 104, 102)
+    seat = rgb(62, 116, 164)
+    membrane = rgb(234, 232, 222)
+    grass = rgb(62, 132, 83)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 3, seat)
+    c.fill_ellipse(x, base - 4, 8, 2, grass)
+    for dx in range(-12, 13, 3):
+        peak = base - 10 - (2 - abs(dx) // 5)
+        c.fill_poly([(x + dx - 2, base - 7), (x + dx, peak), (x + dx + 2, base - 7)], membrane)
+        c.line(x + dx, peak, x + dx, base - 7, dark)
+    c.line(x - 13, base - 7, x + 13, base - 7, dark)
 
 BESPOKE = {
     "qingdao": [

@@ -72,17 +72,26 @@ def draw_maritime_museum(c, x, base):
 
 
 def draw_reunification_stadium(c, x, base):
-    """Reunification Stadium, Douala: the cameroonian national bowl —
-    continuous ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Reunification Stadium, Douala: the renovated Bepanda bowl — a full
+    360-degree mosaic of multicolour seats around the international track."""
+    concrete = rgb(184, 178, 162)
+    dark = rgb(112, 108, 96)
+    red = rgb(172, 54, 44)
+    green = rgb(66, 132, 78)
+    yellow = rgb(204, 160, 48)
+    grass = rgb(62, 126, 70)
+    c.fill_ellipse(x, base - 4, 15, 5, concrete)
+    c.fill_ellipse(x, base - 4, 12, 3, dark)
+    c.fill_ellipse(x - 6, base - 4, 4, 2, red)
+    c.fill_ellipse(x, base - 4, 4, 2, green)
+    c.fill_ellipse(x + 6, base - 4, 4, 2, yellow)
+    c.fill_ellipse(x, base - 4, 7, 1, grass)
+    c.line(x - 14, base - 6, x + 14, base - 6, rgb(214, 210, 198))
+    c.fill_rect(x - 8, base - 10, x + 8, base - 8, concrete)
+    c.fill_poly([(x - 8, base - 10), (x, base - 12), (x + 8, base - 10)], rgb(220, 216, 202))
+    for px in (x - 15, x + 15):
+        c.line(px, base, px, base - 12, dark)
+        c.fill_rect(px - 1, base - 13, px + 1, base - 12, rgb(226, 224, 202))
 
 
 def draw_wouri_bridge(c, x, base):

@@ -64,17 +64,24 @@ def draw_national_heroes(c, x, base):
 
 
 def draw_4_aout(c, x, base):
-    """Stade du 4 Août: the national bowl — continuous ring, cantilevered
-    main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    """Stade du 4 Août: Ouagadougou's national concrete bowl — weathered open
+    ring, roofed west grandstand and seating flashes in Burkina red, green and gold."""
+    concrete = rgb(188, 174, 150)
+    dark = rgb(124, 112, 94)
+    red = rgb(166, 52, 42)
+    green = rgb(70, 132, 78)
+    gold = rgb(204, 160, 52)
+    grass = rgb(64, 126, 70)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 3, dark)
+    c.fill_ellipse(x - 4, base - 4, 5, 2, red)
+    c.fill_ellipse(x + 3, base - 4, 5, 2, green)
+    c.fill_ellipse(x, base - 4, 6, 1, grass)
+    c.fill_rect(x - 8, base - 10, x + 8, base - 8, concrete)
+    c.fill_poly([(x - 8, base - 10), (x, base - 12), (x + 8, base - 10)], rgb(216, 210, 194))
+    c.line(x - 8, base - 10, x + 8, base - 10, gold)
+    for px in range(x - 12, x + 13, 4):
+        c.line(px, base - 5, px, base, dark)
 
 
 def draw_ouaga_city_hall(c, x, base):

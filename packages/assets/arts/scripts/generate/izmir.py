@@ -76,17 +76,21 @@ def draw_asansor(c, x, base):
 
 
 def draw_izmir_stadium(c, x, base):
-    """Izmir Ataturk Stadium: the aegean bowl — continuous ring, white
-    cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Izmir Ataturk Stadium: Turkey's monumental 1971 concrete athletics bowl —
+    exposed slanted exterior columns and a long cantilevered main-stand roof."""
+    concrete = rgb(178, 172, 158)
+    dark = rgb(108, 104, 94)
+    seat = rgb(76, 108, 140)
+    grass = rgb(64, 126, 72)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 3, dark)
+    c.fill_ellipse(x, base - 4, 9, 2, seat)
+    c.fill_ellipse(x, base - 4, 6, 1, grass)
+    for px in range(x - 12, x + 13, 4):
+        c.line(px, base, px + 2, base - 6, dark)
+    c.fill_rect(x - 8, base - 9, x + 6, base - 7, concrete)
+    c.fill_poly([(x - 8, base - 9), (x + 6, base - 9), (x + 10, base - 7), (x - 8, base - 7)], rgb(210, 204, 188))
+    c.line(x - 8, base - 9, x + 6, base - 9, dark)
 
 
 def draw_konak_mosque(c, x, base):

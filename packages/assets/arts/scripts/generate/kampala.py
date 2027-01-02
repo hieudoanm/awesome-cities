@@ -73,17 +73,23 @@ def draw_kasubi(c, x, base):
 
 
 def draw_mandela_stadium(c, x, base):
-    """Mandela National Stadium — Namboole: the national bowl —
-    continuous ring, sweeping cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Mandela National Stadium — Namboole: the rebuilt circular shell wrapped
+    in black-yellow-red geometry beneath a sweeping white wave roof."""
+    black = rgb(38, 40, 38)
+    yellow = rgb(214, 168, 44)
+    red = rgb(170, 48, 40)
+    white = rgb(232, 232, 224)
+    dark = rgb(104, 104, 98)
+    grass = rgb(62, 126, 70)
+    c.fill_ellipse(x, base - 4, 14, 5, black)
+    for ox, col in ((-8, yellow), (-3, red), (2, yellow), (7, red)):
+        c.fill_poly([(x + ox - 2, base - 6), (x + ox, base - 3), (x + ox + 2, base - 6)], col)
+    c.fill_ellipse(x, base - 4, 9, 3, dark)
+    c.fill_ellipse(x, base - 4, 6, 2, grass)
+    for dx in range(-12, 13):
+        lift = (dx + 12) // 6
+        c.line(x + dx, base - 8 - lift, x + dx, base - 6 - lift, white)
+    c.line(x - 12, base - 8, x + 12, base - 10, dark)
 
 
 def draw_uganda_museum(c, x, base):

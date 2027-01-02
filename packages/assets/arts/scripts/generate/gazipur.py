@@ -52,17 +52,21 @@ def draw_masjid_al_mustafa(c, x, base):
 
 
 def draw_gazipur_stadium(c, x, base):
-    """Gazipur Stadium: the delta-north bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Gazipur Stadium: the small district ground north of Dhaka — low open
+    concrete banks, green outfield and simple grassed embankments."""
+    concrete = rgb(176, 170, 154)
+    dark = rgb(112, 106, 92)
+    grass = rgb(62, 132, 72)
+    green = rgb(82, 142, 78)
+    c.fill_ellipse(x, base - 3, 13, 4, green)
+    c.fill_rect(x - 10, base - 5, x + 10, base - 1, concrete)
+    c.fill_rect(x - 8, base - 4, x + 8, base - 2, grass)
+    c.line(x - 10, base - 5, x + 10, base - 5, dark)
+    c.fill_rect(x - 5, base - 8, x + 5, base - 6, concrete)
+    c.fill_poly([(x - 6, base - 8), (x, base - 10), (x + 6, base - 8)], rgb(218, 214, 202))
+    for px in (x - 12, x + 12):
+        c.line(px, base, px, base - 9, dark)
+        c.fill_rect(px - 1, base - 10, px + 1, base - 9, rgb(226, 224, 202))
 
 
 def draw_gazipur_central(c, x, base):
@@ -85,21 +89,23 @@ def draw_gazipur_central(c, x, base):
 
 
 def draw_gazipur_church(c, x, base):
-    """Gazipur Church: the small parish church — brick nave, lancet
-    windows, bell gable cross."""
-    brick = rgb(186, 112, 70)
-    dark = rgb(148, 84, 50)
-    c.fill_rect(x - 4, base - 5, x + 4, base, brick)
-    c.line(x - 4, base - 5, x + 4, base - 5, dark)
-    c.fill_poly([(x - 4, base - 5), (x, base - 8), (x + 4, base - 5)], rgb(150, 92, 62))
-    for wx in (x - 2, x + 1):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-        c.set(wx, base - 4, INK)
-    c.fill_rect(x - 1, base - 9, x + 1, base - 8, brick)
-    c.set(x, base - 9, INK)
+    """Gazipur Church: a small Bangladeshi parish church — brick nave beneath
+    a pale tin gable, porch cross and vegetation pressing close."""
+    brick = rgb(176, 102, 64)
+    dark = rgb(132, 74, 46)
+    tin = rgb(178, 186, 184)
+    glass = rgb(70, 116, 142)
+    leaf = rgb(72, 124, 70)
+    c.fill_rect(x - 5, base - 5, x + 5, base, brick)
+    c.fill_poly([(x - 6, base - 5), (x, base - 9), (x + 6, base - 5)], tin)
+    c.line(x - 6, base - 5, x + 6, base - 5, dark)
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    for wx in (x - 3, x + 2):
+        c.fill_rect(wx, base - 3, wx + 1, base - 2, glass)
     c.line(x, base - 9, x, base - 12, GOLD)
     c.line(x - 1, base - 11, x + 1, base - 11, GOLD)
-
+    c.fill_poly([(x - 8, base), (x - 6, base - 5), (x - 4, base)], leaf)
+    c.fill_poly([(x + 5, base), (x + 7, base - 4), (x + 9, base)], leaf)
 
 LANDMARKS = [
     ("baitur-rauf", draw_baitur_rauf, 20),

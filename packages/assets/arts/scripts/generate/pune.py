@@ -84,18 +84,21 @@ def draw_sinhagad_fort(c,x,base):
 
 
 def draw_shree_shiv_chhatrapati_stadium(c,x,base):
-    """Shree Shiv Chhatrapati Stadium: Pune sports bowl — oval concrete seating,
-    red athletics rim, green center and compact floodlights."""
-    concrete=rgb(170,166,148); dark=rgb(78,84,80); green=rgb(58,132,72); track=rgb(174,72,48)
+    """Shree Shiv Chhatrapati Stadium: Balewadi's main athletics ground — oval
+    red track framed by sculptural concrete and the bold cantilevered roof."""
+    concrete=rgb(178,170,152); dark=rgb(82,86,82); green=rgb(58,132,72); track=rgb(178,70,46); roof=rgb(222,218,204)
     c.fill_ellipse(x,base-5,15,6,concrete)
     c.fill_ellipse(x,base-5,12,4,dark)
     c.fill_ellipse(x,base-5,9,3,track)
     c.fill_ellipse(x,base-5,6,2,green)
     c.fill_rect(x-6,base-5,x+6,base-3,green)
+    c.fill_poly([(x-10,base-8),(x-2,base-13),(x+9,base-10),(x+7,base-7)],roof)
+    c.line(x-10,base-8,x-2,base-13,dark)
+    c.line(x-2,base-13,x+9,base-10,dark)
+    c.fill_rect(x-3,base-9,x+2,base-7,dark)
     for fx in (-13,13):
         c.line(x+fx,base-8,x+fx,base-17,INK)
         c.fill_rect(x+fx-2,base-18,x+fx+2,base-16,rgb(224,224,196))
-
 
 LANDMARKS=[
     ("shaniwar-wada-fort",draw_shaniwar_wada_fort,18),

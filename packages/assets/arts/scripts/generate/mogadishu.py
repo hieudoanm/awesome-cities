@@ -46,32 +46,39 @@ def draw_mogadishu_cathedral_ruins(c, x, base):
 
 
 def draw_mogadishu_lighthouse(c, x, base):
-    """Mogadishu Lighthouse: the italian-era harbor light — tapering
-    white shaft, gallery, lantern, indian ocean base."""
-    white = rgb(238, 238, 234)
-    dark = rgb(192, 192, 188)
-    water = rgb(96, 132, 164)
-    c.fill_rect(x - 7, base - 1, x + 7, base, water)
-    c.fill_poly([(x - 2, base), (x - 1, base - 12), (x + 1, base - 12), (x + 2, base)], white)
-    c.line(x - 2, base, x - 1, base - 12, dark)
-    c.line(x + 2, base, x + 1, base - 12, dark)
-    c.fill_rect(x - 2, base - 13, x + 2, base - 12, dark)
-    c.fill_rect(x - 1, base - 15, x + 1, base - 13, rgb(190, 76, 56))
-    c.fill_poly([(x - 1, base - 15), (x, base - 17), (x + 1, base - 15)], rgb(88, 92, 100))
+    """Mogadishu Lighthouse: Al-Munaara at the old harbour — the hexagonal
+    Italian stone tower left as a hollow, partially collapsed war ruin."""
+    stone = rgb(190, 176, 148)
+    dark = rgb(126, 112, 92)
+    water = rgb(82, 124, 156)
+    rust = rgb(128, 82, 56)
+    c.fill_rect(x - 8, base - 1, x + 8, base, water)
+    c.fill_poly([(x - 3, base - 1), (x - 2, base - 12), (x, base - 14), (x + 2, base - 12), (x + 3, base - 1)], stone)
+    c.fill_poly([(x - 1, base - 12), (x + 1, base - 10), (x + 2, base - 13), (x, base - 14)], dark)
+    c.fill_rect(x - 1, base - 7, x + 1, base - 5, INK)
+    c.set(x, base - 10, INK)
+    c.line(x - 2, base - 3, x + 2, base - 3, dark)
+    c.line(x + 2, base - 12, x + 4, base - 15, rust)
+    c.fill_rect(x - 5, base - 2, x - 3, base - 1, stone)
 
 
 def draw_mogadishu_stadium(c, x, base):
-    """Mogadishu Stadium: the historic bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    """Mogadishu Stadium: Somalia's vast Chinese-built 1977 oval — one huge
+    open single tier of scarred concrete around the renewed artificial pitch."""
+    concrete = rgb(184, 172, 148)
+    dark = rgb(116, 106, 90)
+    pale = rgb(210, 202, 182)
+    turf = rgb(58, 138, 78)
+    c.fill_ellipse(x, base - 4, 15, 6, concrete)
+    c.fill_ellipse(x, base - 4, 12, 4, dark)
+    c.fill_ellipse(x, base - 4, 9, 3, concrete)
+    c.fill_ellipse(x, base - 4, 6, 2, turf)
+    for px in range(x - 12, x + 13, 4):
+        c.line(px, base - 6, px, base, dark)
+    for px in (x - 14, x + 14):
+        c.line(px, base, px, base - 11, dark)
+        c.fill_rect(px - 1, base - 12, px + 1, base - 11, pale)
+    c.line(x - 10, base - 6, x + 10, base - 6, pale)
 
 
 def draw_union_mosque(c, x, base):

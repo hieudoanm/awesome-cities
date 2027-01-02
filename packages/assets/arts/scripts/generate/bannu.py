@@ -46,17 +46,20 @@ def draw_bannu_museum(c, x, base):
 
 
 def draw_bannu_stadium(c, x, base):
-    """Bannu Stadium: the frontier bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    """Bannu Stadium: the arid frontier ground — low earth-and-concrete banks,
+    a small roofed central stand and bare hills beyond."""
+    earth = rgb(188, 148, 98)
+    concrete = rgb(190, 180, 158)
+    dark = rgb(124, 96, 66)
+    grass = rgb(82, 132, 70)
+    hill = rgb(158, 128, 88)
+    c.fill_poly([(x - 15, base - 1), (x - 8, base - 6), (x, base - 2), (x + 8, base - 7), (x + 15, base - 1)], hill)
+    c.fill_ellipse(x, base - 2, 12, 4, earth)
+    c.fill_rect(x - 9, base - 4, x + 9, base - 1, concrete)
+    c.fill_rect(x - 7, base - 3, x + 7, base - 1, grass)
+    c.fill_rect(x - 4, base - 7, x + 4, base - 5, concrete)
+    c.fill_poly([(x - 5, base - 7), (x, base - 9), (x + 5, base - 7)], rgb(216, 206, 184))
+    c.line(x - 5, base - 7, x + 5, base - 7, dark)
 
 
 def draw_bannu_fort(c, x, base):
@@ -79,21 +82,23 @@ def draw_bannu_fort(c, x, base):
 
 
 def draw_bannu_church(c, x, base):
-    """Bannu Church: the small garrison church — brick nave, lancet
-    windows, bell gable."""
-    brick = rgb(186, 112, 70)
-    dark = rgb(148, 84, 50)
-    c.fill_rect(x - 4, base - 5, x + 4, base, brick)
-    c.line(x - 4, base - 5, x + 4, base - 5, dark)
-    c.fill_poly([(x - 4, base - 5), (x, base - 8), (x + 4, base - 5)], rgb(150, 92, 62))
-    for wx in (x - 2, x + 1):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-        c.set(wx, base - 4, INK)
-    c.fill_rect(x - 1, base - 9, x + 1, base - 8, brick)
-    c.set(x, base - 9, INK)
-    c.line(x, base - 9, x, base - 12, GOLD)
-    c.line(x - 1, base - 11, x + 1, base - 11, GOLD)
-
+    """Bannu Church: the old garrison chapel — rough stone-and-brick nave,
+    squat buttresses and a small open bellcote suited to the frontier fort town."""
+    stone = rgb(182, 148, 104)
+    brick = rgb(158, 90, 58)
+    dark = rgb(108, 72, 48)
+    slate = rgb(92, 88, 80)
+    c.fill_rect(x - 5, base - 5, x + 5, base, stone)
+    for bx in (x - 6, x + 5):
+        c.fill_rect(bx, base - 4, bx + 1, base, brick)
+    c.fill_poly([(x - 6, base - 5), (x, base - 9), (x + 6, base - 5)], slate)
+    c.fill_rect(x - 1, base - 3, x + 1, base, INK)
+    c.fill_rect(x - 2, base - 11, x + 2, base - 8, stone)
+    c.set(x, base - 10, INK)
+    c.fill_poly([(x - 3, base - 11), (x, base - 13), (x + 3, base - 11)], slate)
+    c.line(x, base - 13, x, base - 15, GOLD)
+    c.line(x - 1, base - 14, x + 1, base - 14, GOLD)
+    c.line(x - 5, base - 5, x + 5, base - 5, dark)
 
 LANDMARKS = [
     ("thal-gumbad-mosque", draw_thal_gumbad, 20),

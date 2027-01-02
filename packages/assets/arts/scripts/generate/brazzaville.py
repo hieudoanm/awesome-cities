@@ -60,17 +60,26 @@ def draw_brazza_memorial(c, x, base):
 
 
 def draw_eboue_stadium(c, x, base):
-    """Felix Eboue Stadium: the national bowl — continuous ring,
-    simple cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
+    """Felix Eboue Stadium: Roger Erell's 1944 monumental grandstand — nine
+    giant ochre brick arcades filled with white circular-square cement lattice."""
+    ochre = rgb(178, 116, 66)
+    dark = rgb(126, 78, 46)
+    white = rgb(226, 220, 204)
+    grass = rgb(62, 126, 70)
+    width = 21
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
+    c.fill_rect(x - 11, base - 1, x + 11, base, grass)
+    c.fill_rect(x0, base - 9, x0 + width, base - 1, ochre)
+    c.line(x0, base - 9, x0 + width, base - 9, dark)
+    for i in range(5):
+        ax = x0 + 2 + i * 4
+        c.fill_rect(ax, base - 6, ax + 1, base - 1, white)
+        c.set(ax, base - 7, white)
+        c.set(ax + 1, base - 7, white)
+        c.set(ax, base - 4, ochre)
+    c.fill_rect(x - 1, base - 3, x + 1, base - 1, dark)
+    c.fill_rect(x - 2, base - 12, x + 2, base - 9, ochre)
+    c.fill_poly([(x - 3, base - 12), (x, base - 14), (x + 3, base - 12)], white)
 
 
 def draw_corniche_bridge(c, x, base):
