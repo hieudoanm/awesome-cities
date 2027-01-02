@@ -74,17 +74,31 @@ def draw_ethnological_museum(c, x, base):
 
 
 def draw_ma_aziz_stadium(c, x, base):
-    """MA Aziz Stadium: the port city bowl — continuous ring, sweeping
-    cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
+    """MA Aziz Stadium: Chattogram's cricket ground — a concrete 'mock Old
+    Trafford' with pavilion, double-decker stand and steep leafy hill behind."""
+    concrete = rgb(188, 186, 178)
+    dark = rgb(132, 132, 126)
+    green = rgb(62, 132, 72)
+    hill = rgb(58, 112, 62)
     width = 26
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # steep tree-covered hill rising behind the ground
+    c.fill_poly([(x0 - 2, base), (x0 + 3, base - 8), (x0 + 10, base - 4), (x0 + width + 1, base)], hill)
+    # open playing field strip
+    c.fill_rect(x0 + 3, base - 2, x0 + width - 3, base, green)
+    # pavilion at midwicket — gabled clock-like center
+    c.fill_rect(x - 3, base - 7, x + 3, base - 2, concrete)
+    c.fill_poly([(x - 4, base - 7), (x, base - 10), (x + 4, base - 7)], concrete)
+    c.set(x, base - 8, INK)
+    # double-decker opposite grandstand
+    c.fill_rect(x0 + 2, base - 6, x - 5, base - 2, concrete)
+    c.fill_rect(x + 5, base - 6, x0 + width - 2, base - 2, concrete)
+    c.line(x0 + 2, base - 4, x - 5, base - 4, dark)
+    c.line(x + 5, base - 4, x0 + width - 2, base - 4, dark)
+    # rows of simple bench windows rather than a continuous modern roof
+    for wx in range(x0 + 3, x0 + width - 2, 3):
+        if abs(wx - x) > 4:
+            c.set(wx, base - 5, INK)
 
 
 def draw_bayazid_shrine(c, x, base):
