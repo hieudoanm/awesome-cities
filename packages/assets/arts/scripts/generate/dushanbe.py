@@ -85,18 +85,22 @@ def draw_rudaki(c, x, base):
 
 
 def draw_pamir_stadium(c, x, base):
-    """Pamir Stadium: the national bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    """Pamir Stadium: Dushanbe's national bowl — blue-and-white seats beneath
+    the jagged snowline of the surrounding Pamir foothills."""
+    blue = rgb(58, 104, 170)
+    white = rgb(232, 234, 226)
+    concrete = rgb(176, 174, 160)
+    green = rgb(58, 132, 72)
+    # stark mountain ridge rising behind the open stadium
+    c.fill_poly([(x - 15, base - 7), (x - 9, base - 15), (x - 4, base - 9), (x + 2, base - 14), (x + 9, base - 8), (x + 15, base - 12), (x + 15, base - 6), (x - 15, base - 6)], rgb(126, 142, 146))
+    c.fill_poly([(x - 9, base - 15), (x - 7, base - 12), (x - 10, base - 12)], white)
+    c.fill_poly([(x + 2, base - 14), (x + 4, base - 11), (x, base - 11)], white)
+    # open oval with a blue seating band
+    c.fill_ellipse(x, base - 4, 13, 5, concrete)
+    c.fill_ellipse(x, base - 4, 10, 4, blue)
+    c.fill_ellipse(x, base - 4, 7, 2, green)
+    c.fill_rect(x - 7, base - 4, x + 7, base - 2, green)
+    c.line(x - 11, base - 7, x + 11, base - 7, white)
 
 LANDMARKS = [
     ("dushanbe-flagpole-monument", draw_dushanbe_flagpole, 20),

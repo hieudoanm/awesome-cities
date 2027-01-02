@@ -84,18 +84,22 @@ def draw_floating_mosque(c, x, base):
 
 
 def draw_king_abdullah_stadium(c, x, base):
-    """King Abdullah Sports City — the radiant jewel: the gulf's great
-    bowl — continuous ring, sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """King Abdullah Sports City: Jeddah's Jewel — a gleaming circular bowl
+    wrapped by a sweeping white-and-gold roof in the Red Sea desert."""
+    white = rgb(236, 234, 218)
+    gold = rgb(210, 168, 72)
+    concrete = rgb(176, 174, 160)
+    green = rgb(58, 132, 72)
+    # near-perfect circular jewel bowl
+    c.fill_ellipse(x, base - 5, 14, 7, white)
+    c.fill_ellipse(x, base - 5, 11, 5, gold)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    # sweeping overlapping shell arcs
+    c.line(x - 13, base - 11, x + 13, base - 11, white)
+    c.line(x - 10, base - 13, x + 10, base - 13, white)
+    for ax in (x - 10, x + 10):
+        c.line(ax, base - 11, ax + (3 if ax < x else -3), base - 6, concrete)
 
 def draw_historic_gate(c, x, base):
     """Historic Jeddah Gate — Bab Makkah / the coral gate of al-balad:

@@ -29,22 +29,23 @@ def draw_sacred_heart_lome(c, x, base):
 
 
 def draw_lome_grand_mosque(c, x, base):
-    """Lomé Grand Mosque: the white mosque — central dome, twin minarets,
-    arcaded prayer hall."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(66, 124, 92)
-    c.fill_rect(x - 8, base - 5, x + 8, base, white)
-    for ax in range(x - 6, x + 7, 3):
-        c.fill_rect(ax, base - 3, ax + 1, base, rgb(84, 72, 58))
-    paint_dome(c, x, base - 5, 3, white, dark)
-    c.line(x, base - 8, x, base - 10, GOLD)
-    for tx in (x - 10, x + 9):
-        c.fill_rect(tx, base - 13, tx + 1, base, white)
-        c.fill_rect(tx - 1, base - 9, tx + 2, base - 8, dark)
-        c.fill_poly([(tx - 1, base - 13), (tx, base - 16), (tx + 2, base - 13)], green)
-        c.line(tx, base - 16, tx, base - 18, GOLD)
-
+    """Lome Grand Mosque: the central mosque's white prayer hall, green dome
+    and tall square Sahelian minaret with projecting balcony bands."""
+    white = rgb(238, 236, 218)
+    green = rgb(56, 126, 88)
+    dark = rgb(72, 64, 50)
+    c.fill_rect(x - 11, base - 8, x + 11, base, white)
+    for cx in (x - 6, x, x + 6):
+        c.fill_circle(cx, base - 5, 2, INK)
+        c.fill_rect(cx - 2, base - 5, cx + 2, base, INK)
+    c.fill_circle(x, base - 11, 4, green)
+    c.fill_rect(x - 4, base - 11, x + 4, base - 8, green)
+    c.line(x, base - 15, x, base - 18, GOLD)
+    # dominant square minaret at one corner, unlike a pencil Ottoman shaft
+    c.fill_rect(x + 10, base - 24, x + 14, base, white)
+    for yy in (base - 18, base - 13):
+        c.fill_rect(x + 9, yy, x + 15, yy + 1, green)
+    c.fill_poly([(x + 9, base - 24), (x + 12, base - 29), (x + 15, base - 24)], green)
 
 def draw_independence_lome(c, x, base):
     """Independence Monument, Lomé: the white hands-of-freedom monument —
@@ -67,18 +68,19 @@ def draw_independence_lome(c, x, base):
 
 
 def draw_kegue(c, x, base):
-    """Stade de Kégué: the national bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Stade de Kegue: Lome's national stadium — open oval with a white covered
+    grandstand and Togolese red-yellow-green rim accents."""
+    concrete = rgb(170, 166, 148)
+    red = rgb(190, 54, 40)
+    yellow = rgb(226, 176, 52)
+    green = rgb(58, 132, 72)
+    c.fill_ellipse(x, base - 5, 14, 6, concrete)
+    c.fill_ellipse(x, base - 5, 11, 4, red)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    c.line(x - 10, base - 7, x + 10, base - 7, yellow)
+    # prominent cantilevered main-stand roof
+    c.fill_poly([(x - 11, base - 10), (x + 2, base - 13), (x + 10, base - 10), (x + 9, base - 8), (x - 10, base - 8)], rgb(232, 232, 220))
 
 def draw_togo_museum(c, x, base):
     """Togo National Museum: the modernist pavilion — white block, deep

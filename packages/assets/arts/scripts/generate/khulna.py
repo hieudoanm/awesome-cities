@@ -68,18 +68,20 @@ def draw_circuit_house(c, x, base):
 
 
 def draw_khulna_stadium(c, x, base):
-    """Khulna Stadium: the delta bowl — continuous ring, sweeping white
-    cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Khulna Stadium: Bangladeshi cricket ground — wide green oval, low white
+    boundary terraces and a compact raised scoreboard."""
+    white = rgb(232, 230, 214)
+    concrete = rgb(170, 166, 148)
+    green = rgb(58, 132, 72)
+    dark = rgb(78, 84, 80)
+    c.fill_ellipse(x, base - 4, 15, 5, concrete)
+    c.fill_ellipse(x, base - 4, 12, 4, white)
+    c.fill_ellipse(x, base - 4, 9, 3, green)
+    c.fill_rect(x - 9, base - 4, x + 9, base - 2, green)
+    c.fill_rect(x - 4, base - 11, x + 4, base - 8, dark)
+    c.fill_rect(x - 3, base - 10, x + 3, base - 9, rgb(220, 210, 160))
+    c.line(x - 4, base - 8, x - 4, base - 5, dark)
+    c.line(x + 4, base - 8, x + 4, base - 5, dark)
 
 def draw_khulna_clock(c, x, base):
     """Khulna Clock Tower: the civic ghanta ghar — square brick shaft,

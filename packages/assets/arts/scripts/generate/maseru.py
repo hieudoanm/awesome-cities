@@ -25,21 +25,22 @@ def draw_maseru_cathedral(c, x, base):
 
 
 def draw_maseru_mosque(c, x, base):
-    """Maseru Central Mosque: the green-domed central mosque — white
-    prayer hall, pencil minaret."""
-    white = rgb(240, 238, 232)
-    dark = rgb(194, 192, 186)
-    green = rgb(74, 130, 86)
-    c.fill_rect(x - 7, base - 5, x + 7, base, white)
-    c.line(x - 7, base - 5, x + 7, base - 5, dark)
-    paint_dome(c, x, base - 5, 3, green)
-    for wx in range(x - 5, x + 6, 3):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    tx = x + 9
-    c.fill_rect(tx, base - 11, tx + 1, base, white)
-    c.fill_rect(tx - 1, base - 8, tx + 2, base - 7, dark)
-    c.fill_poly([(tx - 1, base - 11), (tx, base - 14), (tx + 2, base - 11)], green)
-
+    """Maseru Central Mosque: compact white mosque below the Maloti hills —
+    single green dome and one stocky square minaret."""
+    white = rgb(238, 236, 218)
+    green = rgb(56, 126, 88)
+    hills = rgb(88, 116, 88)
+    c.fill_poly([(x - 15, base - 4), (x - 9, base - 11), (x - 2, base - 6), (x + 7, base - 12), (x + 15, base - 4)], hills)
+    c.fill_rect(x - 10, base - 8, x + 10, base, white)
+    for cx in (x - 5, x, x + 5):
+        c.fill_circle(cx, base - 5, 1, INK)
+        c.fill_rect(cx - 1, base - 5, cx + 1, base, INK)
+    c.fill_circle(x, base - 11, 4, green)
+    c.fill_rect(x - 4, base - 11, x + 4, base - 8, green)
+    c.line(x, base - 15, x, base - 18, GOLD)
+    c.fill_rect(x + 10, base - 20, x + 13, base, white)
+    c.fill_rect(x + 9, base - 15, x + 14, base - 14, green)
+    c.fill_poly([(x + 9, base - 20), (x + 11, base - 24), (x + 14, base - 20)], green)
 
 def draw_basotho_hat(c, x, base):
     """Basotho Hat Tower: the craft-market landmark — a building shaped
@@ -65,18 +66,18 @@ def draw_basotho_hat(c, x, base):
 
 
 def draw_setsoto(c, x, base):
-    """Setsoto Stadium: the national bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    """Setsoto Stadium: Lesotho's national ground — austere open concrete oval
+    beneath the sharp Maloti mountain skyline."""
+    concrete = rgb(170, 166, 148)
+    blue = rgb(70, 110, 160)
+    green = rgb(58, 132, 72)
+    mountain = rgb(104, 112, 104)
+    c.fill_poly([(x - 16, base - 6), (x - 10, base - 16), (x - 4, base - 8), (x + 2, base - 14), (x + 8, base - 7), (x + 14, base - 12), (x + 16, base - 6)], mountain)
+    c.fill_ellipse(x, base - 4, 14, 5, concrete)
+    c.fill_ellipse(x, base - 4, 11, 4, blue)
+    c.fill_ellipse(x, base - 4, 8, 3, green)
+    c.fill_rect(x - 8, base - 4, x + 8, base - 2, green)
+    c.fill_rect(x - 5, base - 9, x + 5, base - 7, concrete)
 
 def draw_lesotho_parliament(c, x, base):
     """Parliament of Lesotho: the national assembly — white mass,

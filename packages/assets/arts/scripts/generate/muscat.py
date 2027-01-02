@@ -105,18 +105,19 @@ def draw_opera_muscat(c, x, base):
 
 
 def draw_sultan_qaboos_stadium(c, x, base):
-    """Sultan Qaboos Stadium: the omani bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Sultan Qaboos Stadium: Muscat's national arena — white winged canopy,
+    turquoise seating accents and ochre desert hills behind."""
+    white = rgb(238, 236, 220)
+    turquoise = rgb(52, 138, 150)
+    green = rgb(58, 132, 72)
+    ochre = rgb(178, 132, 82)
+    c.fill_poly([(x - 16, base - 5), (x - 9, base - 12), (x - 2, base - 7), (x + 8, base - 13), (x + 16, base - 5)], ochre)
+    c.fill_ellipse(x, base - 4, 14, 5, white)
+    c.fill_ellipse(x, base - 4, 11, 4, turquoise)
+    c.fill_ellipse(x, base - 4, 8, 3, green)
+    c.fill_rect(x - 8, base - 4, x + 8, base - 2, green)
+    # dramatic wing-shaped white roof canopy
+    c.fill_poly([(x - 12, base - 9), (x - 2, base - 14), (x + 12, base - 9), (x + 9, base - 8), (x - 9, base - 8)], white)
 
 LANDMARKS = [
     ("sultan-qaboos-grand-mosque", draw_sultan_qaboos_mosque, 20),

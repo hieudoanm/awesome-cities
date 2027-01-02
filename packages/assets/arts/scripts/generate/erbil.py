@@ -78,18 +78,21 @@ def draw_qaysari_gate(c, x, base):
 
 
 def draw_erbil_stadium(c, x, base):
-    """Erbil Stadium: the kurdistan bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Erbil Stadium: the city's football ground — sand-colored concrete ring,
+    warm amber seating and a broad partial roof in the dry Mesopotamian light."""
+    sand = rgb(202, 172, 118)
+    amber = rgb(210, 126, 48)
+    white = rgb(232, 228, 210)
+    green = rgb(58, 132, 72)
+    c.fill_ellipse(x, base - 5, 13, 6, sand)
+    c.fill_ellipse(x, base - 5, 10, 4, amber)
+    c.fill_ellipse(x, base - 5, 7, 3, green)
+    c.fill_rect(x - 7, base - 5, x + 7, base - 3, green)
+    # long flat grandstand roof, open elsewhere
+    c.fill_rect(x - 10, base - 11, x + 4, base - 9, white)
+    c.line(x - 10, base - 11, x + 4, base - 11, INK)
+    for px in range(x - 9, x + 4, 4):
+        c.line(px, base - 9, px, base - 6, sand)
 
 def draw_muzaffar_minaret(c, x, base):
     """Muzaffar Minaret — the minaret of the muzaffariya: the brick

@@ -81,18 +81,21 @@ def draw_natural_history_maputo(c, x, base):
 
 
 def draw_zimpeto(c, x, base):
-    """Estadio do Zimpeto: the national bowl — continuous ring, sweeping
-    white cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Estadio do Zimpeto: Mozambique's national stadium — broad circular white
+    concrete ring with a golden seating band under a sweeping blue roofline."""
+    white = rgb(232, 230, 214)
+    gold = rgb(226, 176, 52)
+    blue = rgb(70, 110, 160)
+    green = rgb(58, 132, 72)
+    c.fill_ellipse(x, base - 5, 14, 6, white)
+    c.fill_ellipse(x, base - 5, 11, 4, gold)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    # continuous blue ribbon roof around the rim
+    c.line(x - 12, base - 10, x + 12, base - 10, blue)
+    c.line(x - 10, base - 12, x + 10, base - 12, blue)
+    for px in range(x - 9, x + 10, 6):
+        c.line(px, base - 10, px, base - 7, white)
 
 LANDMARKS = [
     ("maputo-cathedral", draw_maputo_cathedral, 20),

@@ -48,18 +48,19 @@ def draw_zoo_gate(c, x, base):
 
 
 def draw_mazembe_stadium(c, x, base):
-    """TP Mazembe Stadium: the copper-belt football cauldron — continuous
-    ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """TP Mazembe Stadium: Lubumbashi's intense football cauldron — tight dark
+    concrete bowl, vivid green field and tall corner floodlights."""
+    concrete = rgb(118, 116, 108)
+    dark = rgb(70, 72, 68)
+    green = rgb(58, 132, 72)
+    light = rgb(230, 220, 150)
+    c.fill_ellipse(x, base - 4, 13, 5, concrete)
+    c.fill_ellipse(x, base - 4, 10, 4, dark)
+    c.fill_ellipse(x, base - 4, 7, 2, green)
+    c.fill_rect(x - 7, base - 4, x + 7, base - 2, green)
+    for mx in (x - 13, x - 6, x + 6, x + 13):
+        c.line(mx, base - 6, mx, base - 17, dark)
+        c.fill_rect(mx - 1, base - 19, mx + 1, base - 17, light)
 
 def draw_lubumbashi_museum(c, x, base):
     """Lubumbashi National Museum: the art-deco museum — cream mass,

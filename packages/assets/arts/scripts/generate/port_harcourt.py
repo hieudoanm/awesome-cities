@@ -44,18 +44,18 @@ def draw_corpus_christi(c, x, base):
 
 
 def draw_liberation_stadium(c, x, base):
-    """Liberation Stadium: the garden-city bowl — continuous ring,
-    cantilevered main-stand roof, floodlights."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
-
+    """Liberation Stadium: Port Harcourt's football arena — blue seating ring,
+    white angular roof and humid green pitch."""
+    concrete = rgb(170, 166, 148)
+    blue = rgb(58, 104, 170)
+    green = rgb(58, 132, 72)
+    white = rgb(232, 232, 220)
+    c.fill_ellipse(x, base - 5, 14, 6, concrete)
+    c.fill_ellipse(x, base - 5, 11, 4, blue)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    c.fill_poly([(x - 11, base - 10), (x - 1, base - 14), (x + 10, base - 10), (x + 8, base - 8), (x - 10, base - 8)], white)
+    c.line(x - 1, base - 14, x - 1, base - 8, INK)
 
 def draw_pleasure_park_tower(c, x, base):
     """Port Harcourt Pleasure Park tower: the amusement observation tower —

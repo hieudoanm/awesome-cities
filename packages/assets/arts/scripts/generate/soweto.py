@@ -46,21 +46,20 @@ def draw_hector_pieterson(c, x, base):
 
 
 def draw_regina_mundi(c, x, base):
-    """Regina Mundi Church: the people's cathedral — the struggle
-    church, twin small towers, the largest catholic church in south
-    africa, sanctuary in the uprising."""
-    brick = rgb(166, 98, 66)
-    dark = rgb(128, 74, 50)
-    slate = rgb(96, 100, 108)
-    for tx in (x - 8, x + 4):
-        c.fill_rect(tx, base - 10, tx + 3, base, brick)
-        c.line(tx, base - 10, tx, base, dark)
-        c.fill_rect(tx + 1, base - 7, tx + 2, base - 5, INK)
-        c.fill_poly([(tx - 1, base - 10), (tx + 1, base - 13), (tx + 4, base - 10)], slate)
-    c.fill_rect(x - 5, base - 8, x + 4, base, brick)
-    c.fill_poly([(x - 5, base - 8), (x, base - 11), (x + 4, base - 8)], slate)
-    c.fill_rect(x - 1, base - 2, x + 1, base, rgb(64, 48, 34))
-
+    """Regina Mundi Church: Soweto's struggle-era sanctuary — austere red-brick
+    hall with a dark pitched roof, simple cross and deep rectangular windows."""
+    brick = rgb(154, 70, 48)
+    roof = rgb(72, 62, 54)
+    cream = rgb(226, 204, 154)
+    c.fill_rect(x - 11, base - 9, x + 11, base, brick)
+    c.fill_poly([(x - 13, base - 9), (x, base - 16), (x + 13, base - 9)], roof)
+    # plain brick west front with tall narrow windows
+    for wx in (x - 7, x - 3, x + 3, x + 7):
+        c.fill_rect(wx, base - 7, wx + 1, base - 2, INK)
+    c.fill_rect(x - 2, base - 7, x + 2, base, INK)
+    c.fill_rect(x - 3, base - 13, x + 3, base - 9, brick)
+    c.line(x, base - 16, x, base - 21, cream)
+    c.line(x - 2, base - 19, x + 2, base - 19, cream)
 
 def draw_fnb_stadium(c, x, base):
     """FNB Stadium — Soccer City, the Calabash: the 2010 world cup final

@@ -76,18 +76,24 @@ def draw_bursa_walls(c, x, base):
 
 
 def draw_bursa_stadium(c, x, base):
-    """Bursa Ataturk Stadium: the croco arena bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Bursa Ataturk Stadium: the Timsah Arena — a green crocodile-shaped
+    membrane bowl, with the huge reptile head rising at one end."""
+    green = rgb(64, 150, 82)
+    dark = rgb(38, 92, 52)
+    white = rgb(232, 236, 224)
+    pitch = rgb(58, 132, 72)
+    # elongated crocodile-body stadium shell
+    c.fill_ellipse(x, base - 5, 14, 6, green)
+    c.fill_ellipse(x, base - 5, 11, 4, dark)
+    c.fill_ellipse(x, base - 5, 8, 3, pitch)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, pitch)
+    # scaly segmented membrane panels around the rim
+    for sx in range(x - 12, x + 13, 4):
+        c.line(sx, base - 10, sx + 2, base - 6, white)
+    # unmistakable crocodile head block rearing above the right end
+    c.fill_poly([(x + 10, base - 8), (x + 13, base - 15), (x + 17, base - 14), (x + 16, base - 7)], green)
+    c.set(x + 14, base - 13, INK)
+    c.line(x + 15, base - 10, x + 17, base - 10, white)
 
 def draw_emir_sultan(c, x, base):
     """Emir Sultan Mosque: the timber-and-stone sufi shrine — layered

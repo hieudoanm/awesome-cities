@@ -70,18 +70,21 @@ def draw_al_nilin(c, x, base):
 
 
 def draw_omdurman_stadium(c, x, base):
-    """Omdurman Stadium: the city bowl — continuous concrete ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
-
+    """Omdurman Stadium: Sudanese football bowl — sun-baked concrete terraces,
+    red seating band and broad open oval under the desert sky."""
+    sand = rgb(196, 164, 112)
+    red = rgb(178, 62, 44)
+    green = rgb(58, 132, 72)
+    white = rgb(232, 230, 214)
+    c.fill_ellipse(x, base - 5, 14, 6, sand)
+    c.fill_ellipse(x, base - 5, 11, 4, red)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    # slim VIP canopy at one side
+    c.fill_rect(x - 9, base - 11, x + 2, base - 9, white)
+    c.line(x - 9, base - 11, x + 2, base - 11, INK)
+    for px in range(x - 8, x + 2, 5):
+        c.line(px, base - 9, px, base - 6, sand)
 
 def draw_khalifa_house(c, x, base):
     """Khalifa House Museum: the Mahdist courtyard house — mud-brick

@@ -26,34 +26,36 @@ def draw_gitega_museum(c, x, base):
 
 
 def draw_gitega_cathedral(c, x, base):
-    """Gitega Cathedral — Christ the King: the catholic cathedral of the
-    new capital — twin small towers, gabled nave."""
-    brick = rgb(166, 98, 66)
-    dark = rgb(128, 74, 50)
-    slate = rgb(96, 100, 108)
-    for tx in (x - 8, x + 4):
-        c.fill_rect(tx, base - 10, tx + 3, base, brick)
-        c.line(tx, base - 10, tx, base, dark)
-        c.fill_rect(tx + 1, base - 7, tx + 2, base - 5, INK)
-        c.fill_poly([(tx - 1, base - 10), (tx + 1, base - 13), (tx + 4, base - 10)], slate)
-    c.fill_rect(x - 5, base - 8, x + 4, base, brick)
-    c.fill_poly([(x - 5, base - 8), (x, base - 11), (x + 4, base - 8)], slate)
-    c.fill_rect(x - 1, base - 2, x + 1, base, rgb(64, 48, 34))
-
+    """Gitega Cathedral: Burundi's hilltop Catholic cathedral — broad red-brick
+    nave under a very steep roof, with a plain white cross tower."""
+    brick = rgb(162, 82, 52)
+    roof = rgb(94, 70, 54)
+    white = rgb(238, 236, 218)
+    c.fill_rect(x - 10, base - 9, x + 10, base, brick)
+    # disproportionately tall steep roof dominating the brick mass
+    c.fill_poly([(x - 12, base - 9), (x, base - 21), (x + 12, base - 9)], roof)
+    c.line(x, base - 21, x, base - 24, white)
+    c.line(x - 2, base - 23, x + 2, base - 23, white)
+    # small attached white bell porch
+    c.fill_rect(x - 2, base - 13, x + 2, base, white)
+    c.fill_circle(x, base - 6, 2, INK)
+    c.fill_rect(x - 2, base - 6, x + 2, base, INK)
+    for wx in (x - 7, x + 6):
+        c.fill_rect(wx, base - 7, wx + 1, base - 3, INK)
 
 def draw_ingoma_stadium(c, x, base):
-    """Ingoma Stadium: the 'drum' stadium — continuous ring, white
-    cantilevered roof ring."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Ingoma Stadium: Gitega's hill-country ground — a modest open oval with
+    rust-red running track and green highland slopes rising close behind."""
+    concrete = rgb(172, 166, 148)
+    rust = rgb(166, 78, 44)
+    green = rgb(58, 132, 72)
+    hills = rgb(70, 116, 64)
+    c.fill_poly([(x - 15, base - 5), (x - 8, base - 13), (x - 1, base - 7), (x + 7, base - 14), (x + 15, base - 5)], hills)
+    c.fill_ellipse(x, base - 4, 13, 5, concrete)
+    c.fill_ellipse(x, base - 4, 10, 4, rust)
+    c.fill_ellipse(x, base - 4, 7, 2, green)
+    c.fill_rect(x - 7, base - 4, x + 7, base - 2, green)
+    c.fill_rect(x - 4, base - 10, x + 4, base - 7, concrete)
 
 def draw_gitega_palace(c, x, base):
     """Royal Palace of Gitega: the mwami's traditional seat — the great

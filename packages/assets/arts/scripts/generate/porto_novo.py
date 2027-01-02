@@ -94,18 +94,20 @@ def draw_palais_congres(c, x, base):
 
 
 def draw_charles_de_gaulle(c, x, base):
-    """Stade Charles de Gaulle: the Porto-Novo bowl — continuous ring,
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
-
+    """Stade Charles de Gaulle: Porto-Novo's municipal stadium — simple open
+    oval, pale concrete tiers and a small covered central grandstand."""
+    concrete = rgb(184, 178, 160)
+    rust = rgb(166, 88, 52)
+    green = rgb(58, 132, 72)
+    white = rgb(232, 232, 220)
+    c.fill_ellipse(x, base - 4, 13, 5, concrete)
+    c.fill_ellipse(x, base - 4, 10, 4, rust)
+    c.fill_ellipse(x, base - 4, 7, 2, green)
+    c.fill_rect(x - 7, base - 4, x + 7, base - 2, green)
+    c.fill_rect(x - 5, base - 11, x + 5, base - 7, white)
+    c.fill_poly([(x - 6, base - 11), (x, base - 14), (x + 6, base - 11)], white)
+    for px in (x - 4, x, x + 4):
+        c.line(px, base - 7, px, base - 4, concrete)
 
 LANDMARKS = [
     ("porto-novo-cathedral", draw_porto_novo_cathedral, 20),

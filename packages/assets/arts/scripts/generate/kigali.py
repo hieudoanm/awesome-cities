@@ -45,34 +45,38 @@ def draw_convention_centre(c, x, base):
 
 
 def draw_sainte_famille(c, x, base):
-    """Sainte-Famille Cathedral: the old red-brick cathedral — gabled
-    nave, small bell gable, the 1994 memory."""
-    brick = rgb(162, 94, 66)
-    dark = rgb(126, 72, 50)
-    slate = rgb(96, 100, 108)
-    c.fill_rect(x - 8, base - 8, x + 8, base, brick)
-    c.fill_poly([(x - 8, base - 8), (x, base - 13), (x + 8, base - 8)], slate)
-    for wx in range(x - 6, x + 7, 3):
-        c.line(wx, base - 2, wx, base - 5, INK)
-    # small bell gable at the west front
-    c.fill_rect(x - 1, base - 15, x + 1, base - 13, brick)
-    c.fill_rect(x - 1, base - 14, x + 1, base - 13, INK)
-    c.line(x, base - 15, x, base - 17, GOLD)
-
+    """Sainte-Famille Cathedral: Kigali's great brick church — a monumental
+    triangular gable and continuous steep reddish roof over the long nave."""
+    brick = rgb(164, 82, 52)
+    roof = rgb(112, 58, 42)
+    cream = rgb(226, 204, 154)
+    # broad triangular west front rising the full height of the church
+    c.fill_rect(x - 11, base - 9, x + 11, base, brick)
+    c.fill_poly([(x - 13, base - 9), (x, base - 24), (x + 13, base - 9)], roof)
+    # narrow vertical slit windows stepped up the gable
+    for yy in range(base - 18, base - 7, 3):
+        half=(yy-(base-24))//2
+        c.line(x, yy, x, yy+1, cream)
+    c.fill_circle(x, base - 6, 3, INK)
+    c.fill_rect(x - 3, base - 6, x + 3, base, INK)
+    c.line(x, base - 24, x, base - 28, cream)
+    c.line(x - 2, base - 26, x + 2, base - 26, cream)
 
 def draw_amahoro(c, x, base):
-    """Amahoro Stadium: the national bowl — continuous ring, sweeping
-    white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 28
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Amahoro Stadium: Rwanda's national stadium — orange-yellow seating ring
+    set into Kigali's green thousand-hills landscape."""
+    orange = rgb(210, 126, 48)
+    yellow = rgb(226, 176, 52)
+    green = rgb(58, 132, 72)
+    hills = rgb(70, 116, 64)
+    c.fill_poly([(x - 16, base - 5), (x - 9, base - 13), (x - 2, base - 8), (x + 5, base - 14), (x + 15, base - 5)], hills)
+    c.fill_ellipse(x, base - 4, 14, 5, orange)
+    c.fill_ellipse(x, base - 4, 11, 4, yellow)
+    c.fill_ellipse(x, base - 4, 8, 3, green)
+    c.fill_rect(x - 8, base - 4, x + 8, base - 2, green)
+    # simple white canopy over the main stand only
+    c.fill_rect(x - 8, base - 10, x + 4, base - 8, rgb(232, 232, 220))
+    c.line(x - 8, base - 10, x + 4, base - 10, INK)
 
 def draw_kigali_city_tower(c, x, base):
     """Kigali City Tower: the blue-glass landmark — curved glass slab,

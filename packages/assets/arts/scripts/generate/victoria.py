@@ -63,18 +63,20 @@ def draw_seychelles_museum(c, x, base):
 
 
 def draw_stad_linite(c, x, base):
-    """Stad Linite: the national stadium — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 24
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 6, base - 9, x + 6, base - 8, concrete)
-    c.line(x - 6, base - 9, x + 6, base - 9, dark)
-
+    """Stad Linite: Seychelles' island stadium — small green football ground
+    framed by palms and steep granite-green island hills."""
+    concrete = rgb(170, 166, 148)
+    green = rgb(58, 132, 72)
+    hills = rgb(58, 112, 62)
+    trunk = rgb(104, 70, 42)
+    c.fill_poly([(x - 16, base - 5), (x - 10, base - 14), (x - 3, base - 8), (x + 6, base - 15), (x + 15, base - 5)], hills)
+    c.fill_ellipse(x, base - 3, 12, 4, concrete)
+    c.fill_ellipse(x, base - 3, 8, 3, green)
+    c.fill_rect(x - 8, base - 3, x + 8, base - 1, green)
+    for px in (x - 14, x + 14):
+        c.line(px, base, px, base - 9, trunk)
+        for dx, dy in [(-3, -1), (3, -1), (-2, -3), (2, -3), (0, -2)]:
+            c.line(px, base - 9, px + dx, base - 9 + dy, green)
 
 def draw_navasakti_temple(c, x, base):
     """Arulmigu Navasakti Vinayagar Temple: the hindu temple of victoria —

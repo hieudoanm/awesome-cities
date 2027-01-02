@@ -107,18 +107,21 @@ def draw_metekhi(c, x, base):
 
 
 def draw_paichadze_stadium(c, x, base):
-    """Boris Paichadze — Dinamo Arena: the georgian bowl — continuous
-    ring, sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
-    x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
-
+    """Boris Paichadze Stadium: Tbilisi's Dinamo Arena — immense elliptical bowl
+    wrapped in repeating white arches beneath the Caucasus foothills."""
+    white = rgb(232, 232, 220)
+    blue = rgb(70, 110, 160)
+    green = rgb(58, 132, 72)
+    hills = rgb(88, 116, 88)
+    c.fill_poly([(x - 16, base - 6), (x - 9, base - 13), (x - 2, base - 8), (x + 6, base - 14), (x + 16, base - 6)], hills)
+    c.fill_ellipse(x, base - 5, 15, 6, white)
+    c.fill_ellipse(x, base - 5, 12, 4, blue)
+    c.fill_ellipse(x, base - 5, 8, 3, green)
+    c.fill_rect(x - 8, base - 5, x + 8, base - 3, green)
+    for ax in range(x - 12, x + 13, 4):
+        c.fill_circle(ax, base - 5, 1, INK)
+        c.fill_rect(ax - 1, base - 5, ax + 1, base - 2, INK)
+    c.line(x - 13, base - 11, x + 13, base - 11, white)
 
 LANDMARKS = [
     ("narikala-fortress", draw_narikala, 20),
