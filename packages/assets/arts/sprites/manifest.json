@@ -3076,28 +3076,28 @@
           "changzhou": {
             "changzhou-museum": {
               "file": "landmarks/asia/east-asia/china/changzhou/changzhou-museum.png",
-              "width": 21,
-              "height": 10
+              "height": 9,
+              "width": 31
             },
             "changzhou-olympic-sports-centre": {
               "file": "landmarks/asia/east-asia/china/changzhou/changzhou-olympic-sports-centre.png",
-              "width": 35,
-              "height": 15
+              "height": 14,
+              "width": 28
             },
             "hongmei-pavilion": {
               "file": "landmarks/asia/east-asia/china/changzhou/hongmei-pavilion.png",
-              "width": 11,
-              "height": 8
+              "height": 13,
+              "width": 29
             },
             "tianning-pagoda": {
               "file": "landmarks/asia/east-asia/china/changzhou/tianning-pagoda.png",
-              "width": 11,
-              "height": 22
+              "height": 22,
+              "width": 11
             },
             "tianning-temple": {
               "file": "landmarks/asia/east-asia/china/changzhou/tianning-temple.png",
-              "width": 15,
-              "height": 8
+              "height": 17,
+              "width": 27
             }
           },
           "chaozhou": {
@@ -5128,28 +5128,28 @@
           "shenyang": {
             "mukden-palace": {
               "file": "landmarks/asia/east-asia/china/shenyang/mukden-palace.png",
-              "width": 19,
-              "height": 11
+              "height": 11,
+              "width": 19
             },
             "shenyang-olympic-stadium": {
               "file": "landmarks/asia/east-asia/china/shenyang/shenyang-olympic-stadium.png",
-              "width": 33,
-              "height": 15
+              "height": 15,
+              "width": 27
             },
             "shenyang-tv-tower": {
               "file": "landmarks/asia/east-asia/china/shenyang/shenyang-tv-tower.png",
-              "width": 7,
-              "height": 20
+              "height": 31,
+              "width": 9
             },
             "south-tower-shenyang": {
               "file": "landmarks/asia/east-asia/china/shenyang/south-tower-shenyang.png",
-              "width": 5,
-              "height": 18
+              "height": 21,
+              "width": 13
             },
             "zhao-mausoleum": {
               "file": "landmarks/asia/east-asia/china/shenyang/zhao-mausoleum.png",
-              "width": 9,
-              "height": 12
+              "height": 14,
+              "width": 29
             }
           },
           "shenzhen": {
@@ -5614,28 +5614,28 @@
           "wuxi": {
             "grand-buddha-at-ling-shan": {
               "file": "landmarks/asia/east-asia/china/wuxi/grand-buddha-at-ling-shan.png",
-              "width": 9,
-              "height": 14
+              "height": 14,
+              "width": 9
             },
             "huishan-temple-pagoda": {
               "file": "landmarks/asia/east-asia/china/wuxi/huishan-temple-pagoda.png",
-              "width": 11,
-              "height": 34
+              "height": 24,
+              "width": 27
             },
             "nanchan-temple": {
               "file": "landmarks/asia/east-asia/china/wuxi/nanchan-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 9,
+              "width": 29
             },
             "taihu-lake-pavilion": {
               "file": "landmarks/asia/east-asia/china/wuxi/taihu-lake-pavilion.png",
-              "width": 13,
-              "height": 8
+              "height": 14,
+              "width": 31
             },
             "wuxi-olympic-stadium": {
               "file": "landmarks/asia/east-asia/china/wuxi/wuxi-olympic-stadium.png",
-              "width": 35,
-              "height": 15
+              "height": 12,
+              "width": 31
             }
           },
           "wuzhong": {
@@ -5857,28 +5857,28 @@
           "yantai": {
             "nanshan-temple": {
               "file": "landmarks/asia/east-asia/china/yantai/nanshan-temple.png",
-              "width": 17,
-              "height": 8
+              "height": 18,
+              "width": 25
             },
             "penglai-pavilion": {
               "file": "landmarks/asia/east-asia/china/yantai/penglai-pavilion.png",
-              "width": 21,
-              "height": 11
+              "height": 11,
+              "width": 21
             },
             "yantai-hill-lighthouse": {
               "file": "landmarks/asia/east-asia/china/yantai/yantai-hill-lighthouse.png",
-              "width": 13,
-              "height": 18
+              "height": 26,
+              "width": 27
             },
             "yantai-museum": {
               "file": "landmarks/asia/east-asia/china/yantai/yantai-museum.png",
-              "width": 19,
-              "height": 10
+              "height": 10,
+              "width": 27
             },
             "yantai-sports-park-stadium": {
               "file": "landmarks/asia/east-asia/china/yantai/yantai-sports-park-stadium.png",
-              "width": 33,
-              "height": 15
+              "height": 13,
+              "width": 33
             }
           },
           "yichang": {
