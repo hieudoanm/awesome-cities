@@ -3,6 +3,7 @@ BESPOKE_LANDMARKS by the loader at the end of generate_capitals.py.
 """
 
 from _ealib import (
+    INK,
     GOLD,
     GREY_TILE,
     RED_WALL,
@@ -36,9 +37,24 @@ def draw_kobe_port_tower(c, x, base):
 
 
 def draw_ikuta_shrine(c, x, base):
-    """Ikuta Shrine: chinese temple hall — columned body under a heavy hip roof
-    with lifted eaves."""
-    temple_hall(c, x, base, 14, RED_WALL, GREY_TILE)
+    """Ikuta Shrine: the vermilion heart of kobe — red-lacquered worship hall
+    behind its torii gate, deep eaves, sacred grove crowding close."""
+    vermilion = rgb(200, 62, 40)
+    dark = rgb(152, 44, 30)
+    roof = rgb(70, 72, 78)
+    grove = rgb(70, 110, 76)
+    # torii gate first — vermilion posts and double lintels
+    c.line(x - 4, base, x - 4, base - 6, vermilion)
+    c.line(x + 4, base, x + 4, base - 6, vermilion)
+    c.line(x - 5, base - 6, x + 5, base - 6, vermilion)
+    c.line(x - 4, base - 4, x + 4, base - 4, vermilion)
+    # worship hall behind — compact vermilion body, deep roof
+    c.fill_rect(x - 3, base - 8, x + 3, base - 6, vermilion)
+    c.fill_poly([(x - 5, base - 8), (x - 3, base - 11), (x + 3, base - 11), (x + 5, base - 8)], roof)
+    c.line(x - 5, base - 8, x - 3, base - 11, INK)
+    # sacred grove crowding close
+    c.fill_circle(x - 7, base - 3, 1, grove)
+    c.fill_circle(x + 7, base - 3, 1, grove)
 
 
 def draw_kobe_city_hall_observation(c, x, base):
@@ -49,9 +65,27 @@ def draw_kobe_city_hall_observation(c, x, base):
 
 
 def draw_noevir_stadium_kobe(c, x, base):
-    """Noevir Stadium Kobe: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 30, "partial")
+    """Noevir Stadium Kobe: the misaki park arena — white continuous shell
+    with great exposed rib arches leaping over the bowl."""
+    white = rgb(236, 238, 240)
+    dark = rgb(180, 184, 188)
+    width = 24
+    x0 = x - width // 2
+    # the bowl — low silver ring
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, rgb(150, 154, 158))
+    c.fill_ellipse(x, base - 7, width // 2 - 2, 2, white)
+    c.line(x0 + 2, base - 7, x0 + width - 2, base - 7, dark)
+    # great rib arches leaping over the shell
+    c.fill_ellipse(x, base - 7, width // 2 + 1, 5, white)
+    c.fill_rect(x0 - 1, base - 7, x0 + width + 1, base - 5, rgb(32, 34, 42))
+    c.fill_rect(x0 - 1, base - 6, x0 + width + 1, base - 4, rgb(32, 34, 42))
+    c.fill_rect(x0, base - 5, x0 + width, base - 4, rgb(32, 34, 42))
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, rgb(150, 154, 158))
+    c.fill_ellipse(x, base - 7, width // 2 - 2, 2, white)
+    c.line(x0 + 2, base - 7, x0 + width - 2, base - 7, dark)
+    # rib lines across the arch
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.line(px, base - 9, px + 1, base - 10, dark)
 
 
 def draw_akashi_kaikyo_bridge(c, x, base):

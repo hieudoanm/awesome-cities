@@ -35,9 +35,35 @@ def draw_leifeng_pagoda(c, x, base):
 
 
 def draw_lingyin_temple(c, x, base):
-    """Lingyin Temple: chinese temple hall — columned body under a heavy hip roof
-    with lifted eaves."""
-    temple_hall(c, x, base, 12, RED_WALL, IMPERIAL_YELLOW)
+    """Lingyin Temple: the grand double-eaved main hall deep in the forest —
+    massive sweeping hip roofs in two tiers, red lantern row along the front,
+    incense-grey stone steps."""
+    timber = rgb(150, 84, 52)
+    roof = rgb(88, 90, 96)
+    dark = rgb(64, 66, 72)
+    red = rgb(190, 50, 40)
+    # stone steps — incense-grey forecourt
+    c.fill_rect(x - 7, base - 1, x + 7, base, rgb(150, 152, 150))
+    # the hall body — wide timber grid
+    c.fill_rect(x - 6, base - 6, x + 6, base - 1, timber)
+    for px in range(x - 5, x + 6, 2):
+        c.line(px, base - 6, px, base - 1, dark)
+    # lower eave sweep — first of the two roof tiers
+    c.fill_poly([(x - 8, base - 6), (x - 6, base - 9), (x + 6, base - 9), (x + 8, base - 6)], roof)
+    c.line(x - 8, base - 6, x - 6, base - 9, dark)
+    c.line(x + 6, base - 9, x + 8, base - 6, dark)
+    # upper tier — the second great hip roof
+    c.fill_rect(x - 4, base - 11, x + 4, base - 9, timber)
+    c.fill_poly([(x - 6, base - 11), (x - 4, base - 14), (x + 4, base - 14), (x + 6, base - 11)], roof)
+    c.line(x - 6, base - 11, x - 4, base - 14, dark)
+    c.line(x + 4, base - 14, x + 6, base - 11, dark)
+    # upturned eave corners
+    c.set(x - 8, base - 7, dark)
+    c.set(x + 8, base - 7, dark)
+    # red lantern row along the front
+    for px in (x - 4, x - 1, x + 2):
+        c.fill_circle(px, base - 5, 0, red)
+        c.set(px, base - 4, red)
 
 
 def draw_liuhe_pagoda(c, x, base):
@@ -46,15 +72,51 @@ def draw_liuhe_pagoda(c, x, base):
 
 
 def draw_west_lake_causeway_bridge(c, x, base):
-    """West Lake Causeway Bridge: modern cable-stayed bridge — towers, fan cables,
-    low deck."""
-    cable_bridge(c, x, base, 26, 12)
+    """West Lake Causeway: the long low stone embankment across the lake —
+    willow-green banks, small arched moon bridge mid-span, still water."""
+    stone = rgb(200, 196, 186)
+    dark = rgb(158, 154, 146)
+    water = rgb(96, 132, 164)
+    willow = rgb(104, 140, 92)
+    width = 24
+    x0 = x - width // 2
+    # the lake — water band
+    c.fill_rect(x0, base - 1, x0 + width, base, water)
+    # long low causeway — flat stone embankment line
+    c.fill_rect(x0, base - 3, x0 + width, base - 2, stone)
+    c.line(x0, base - 3, x0 + width, base - 3, dark)
+    # the small arched moon bridge mid-span — one hump
+    c.fill_ellipse(x, base - 3, 3, 2, stone)
+    c.line(x - 3, base - 5, x + 3, base - 5, dark)
+    # balustrade posts along the embankment
+    for px in range(x0 + 1, x0 + width, 4):
+        c.set(px, base - 4, dark)
+    # willow tufts at either end
+    for px in (x0 + 1, x0 + width - 2):
+        c.fill_circle(px, base - 6, 1, willow)
+        c.line(px, base - 4, px, base - 5, rgb(88, 70, 50))
 
 
 def draw_hangzhou_olympic_stadium(c, x, base):
-    """Hangzhou Olympic Stadium: modern stadium ring — concrete tiers, roof shell,
-    floodlight pylons."""
-    stadium_bowl(c, x, base, 27, "partial")
+    """Hangzhou Olympic Stadium: the Big Lotus — white overlapping petals in
+    two rings blooming around the bowl, the asian games cauldron flower."""
+    white = rgb(238, 240, 242)
+    dark = rgb(182, 186, 192)
+    width = 26
+    x0 = x - width // 2
+    # dark inner bowl visible between petals
+    c.fill_ellipse(x, base - 6, width // 2 - 3, 2, rgb(70, 76, 84))
+    # outer petal ring — big overlapping white shells
+    for px in range(x0 + 3, x0 + width - 2, 4):
+        c.fill_ellipse(px, base - 7, 2, 3, white)
+        c.line(px, base - 10, px, base - 4, dark)
+    # inner petal ring — smaller shells offset between the outer
+    for px in range(x0 + 5, x0 + width - 3, 4):
+        c.fill_ellipse(px, base - 6, 1, 2, white)
+    # bowl base
+    c.fill_rect(x0 + 4, base - 3, x0 + width - 4, base, white)
+    c.line(x0 + 4, base - 3, x0 + width - 4, base - 3, dark)
+
 
 
 BESPOKE = {
