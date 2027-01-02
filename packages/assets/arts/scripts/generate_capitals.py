@@ -276,7 +276,7 @@ def window_color(rng):
     return GLASS_LIGHT
 
 
-def draw_skyline(c, env, features, rng, landmark_xs=None):
+def draw_skyline(c, env, features, rng, landmark_xs=None, landmark_spans=None):
     modern = bool(
         {
             "towers",
@@ -296,17 +296,33 @@ def draw_skyline(c, env, features, rng, landmark_xs=None):
     # fabric frames the monuments instead of walling them in
     if landmark_xs is None:
         landmark_xs = positions_for(min(len(features), 5)) if features else []
+    # dense bespoke scenes carry five monuments edge-to-edge: the fabric's job
+    # is continuous low infill the landmarks rise out of, not thinned-out
+    # framing — sparse coverage here reads as dead gaps between the portraits
+    dense = len(landmark_xs) >= 4
     x = 2
     while x < W - 4:
         bw = rng.randint(5, 10)
-        near_landmark = any(abs((x + bw // 2) - lx) < 15 for lx in landmark_xs)
-        gap_chance = 0.45 if near_landmark else 0.10
+        if landmark_spans:
+            overlap = any(x <= hi + 1 and x + bw >= lo - 1 for lo, hi in landmark_spans)
+            near_landmark = overlap or any(
+                x <= hi + 5 and x + bw >= lo - 5 for lo, hi in landmark_spans
+            )
+        else:
+            overlap = False
+            dist = min((abs((x + bw // 2) - lx) for lx in landmark_xs), default=99)
+            near_landmark = dist < (12 if dense else 15)
+        gap_chance = (0.10 if near_landmark else 0.05) if dense else (0.45 if near_landmark else 0.10)
         if rng.random() < gap_chance:
             x += bw + rng.randint(2, 5)
             continue
-        bh = rng.randint(10, 24) + (rng.randint(6, 18) if modern else 0)
-        if near_landmark:
+        bh = rng.randint(10, 24) + (rng.randint(6, 18) if modern and not dense else 0)
+        if overlap:
+            bh = min(bh, rng.randint(8, 13))
+        elif near_landmark:
             bh = min(bh, rng.randint(8, 15))
+        elif dense:
+            bh = min(bh, rng.randint(12, 20))
         top = BASE_Y - bh
         color = rng.choice(colors)
         right = min(x + bw, W - 1)
@@ -3097,6 +3113,28 @@ def feature_span(feature):
     return _FEATURE_SPANS[feature]
 
 
+_BESPOKE_SPANS = {}
+
+
+def bespoke_span(draw):
+    """Horizontal ink extent of a bespoke landmark relative to its draw anchor,
+    measured once from real pixels — same overlap oracle as feature_span."""
+    if draw not in _BESPOKE_SPANS:
+        probe = Canvas()
+        draw(probe, W // 2, BASE_Y)
+        xs = [
+            x
+            for y in range(H)
+            for x in range(W)
+            if probe.pixels[(y * W + x) * 4 + 3] > 0
+        ]
+        center = W // 2
+        _BESPOKE_SPANS[draw] = (
+            (min(xs) - center, max(xs) - center) if xs else (-5, 5)
+        )
+    return _BESPOKE_SPANS[draw]
+
+
 def positions_for(count, features=None):
     """Width-aware slot layout. Wide monuments — stadiums, bridges, palaces,
     up to 49px across — get the separation their pixels need instead of the
@@ -3150,9 +3188,21 @@ def render_capital(
             canonical = canonical_feature(name)
             if canonical not in features:
                 features.append(canonical)
-    positions = positions_for(len(features), features) if features else []
+    spans = None
+    if city_id in BESPOKE_LANDMARKS:
+        entries = BESPOKE_LANDMARKS[city_id]
+        positions = [x for _slug, _draw, x in entries]
+        spans = [
+            (x + bespoke_span(draw)[0], x + bespoke_span(draw)[1])
+            for _slug, draw, x in entries
+        ]
+    else:
+        positions = positions_for(len(features), features) if features else []
     draw_backdrop(c, env, rng)
-    draw_skyline(c, env, feature_names, rng, landmark_xs=positions or None)
+    draw_skyline(
+        c, env, feature_names, rng,
+        landmark_xs=positions or None, landmark_spans=spans,
+    )
     draw_foreground(c, env, rng)
 
     if city_id in BESPOKE_LANDMARKS:
