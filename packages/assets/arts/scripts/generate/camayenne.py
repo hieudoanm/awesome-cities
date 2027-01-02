@@ -73,17 +73,24 @@ def draw_hotel_camayenne(c, x, base):
 
 
 def draw_camayenne_stadium(c, x, base):
-    """Camayenne Stadium: the coastal bowl — continuous ring, simple
-    cantilevered main-stand roof."""
-    concrete = rgb(198, 196, 190)
-    dark = rgb(158, 156, 150)
-    width = 26
+    """Camayenne Stadium: the seaside ground of the peninsula — low open ring
+    a stone's throw from the surf, palm pairs behind the goals."""
+    concrete = rgb(196, 192, 184)
+    dark = rgb(152, 148, 142)
+    palm = rgb(80, 120, 80)
+    width = 22
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
-    c.fill_rect(x0 + 4, base - 7, x0 + width - 4, base - 5, rgb(94, 100, 110))
-    c.line(x0 + 2, base - 2, x0 + width - 2, base - 2, dark)
-    c.fill_rect(x - 7, base - 10, x + 7, base - 9, concrete)
-    c.line(x - 7, base - 10, x + 7, base - 10, dark)
+    # low open ring — modest seaside concrete
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 4, x0 + width - 2, base - 4, dark)
+    # single small roof over the honour stand — centre only
+    c.fill_rect(x - 3, base - 7, x + 3, base - 4, rgb(226, 228, 230))
+    c.line(x - 3, base - 7, x + 3, base - 7, dark)
+    # palm pairs behind the goals — leaning silhouettes
+    for px in (x0 + 2, x0 + width - 2):
+        c.line(px, base, px + 1, base - 6, rgb(120, 90, 60))
+        c.fill_circle(px + 1, base - 7, 1, palm)
+
 
 
 LANDMARKS = [

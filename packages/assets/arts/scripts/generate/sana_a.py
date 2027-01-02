@@ -114,17 +114,26 @@ def draw_al_saleh_mosque(c, x, base):
 
 
 def draw_althawra_stadium(c, x, base):
-    """Althawra Stadium Sana'a: the yemeni bowl — continuous ring,
-    sweeping white cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Althawra Stadium: the revolution stadium of sana'a — high-altitude
+    concrete ring open to the mountain air, deep single-stand roof, the
+    yemeni flag's band at the rim."""
+    concrete = rgb(190, 184, 172)
+    dark = rgb(148, 142, 132)
+    red = rgb(190, 60, 50)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # concrete ring — exposed tiers
+    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, concrete)
+    c.line(x0 + 2, base - 5, x0 + width - 2, base - 5, dark)
+    c.line(x0 + 2, base - 3, x0 + width - 2, base - 3, dark)
+    # the tricolour band — red flash at the rim
+    c.line(x0 + 2, base - 1, x0 + width - 2, base - 1, red)
+    # deep single-stand roof over the west side
+    c.fill_poly([(x0 + 2, base - 5), (x0 + 3, base - 10), (x0 + 12, base - 10), (x0 + 11, base - 5)], rgb(216, 214, 208))
+    c.line(x0 + 3, base - 10, x0 + 12, base - 10, dark)
+    # mountain backdrop hint — the high city's ridge
+    c.fill_poly([(x0 + width - 6, base - 5), (x0 + width - 3, base - 8), (x0 + width, base - 5)], rgb(130, 124, 116))
+
 
 
 LANDMARKS = [

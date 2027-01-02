@@ -57,20 +57,24 @@ def draw_mahabat_khan(c, x, base):
 
 
 def draw_peshawar_museum(c, x, base):
-    """Peshawar Museum: the gandhara treasury — red-brick raj mass,
-    arched verandas, small central dome over the fasting buddhas."""
-    red = rgb(178, 94, 64)
-    dark = rgb(140, 70, 46)
-    cream = rgb(232, 222, 200)
-    width = 16
-    x0 = x - width // 2
-    c.fill_rect(x0, base - 5, x0 + width, base, red)
-    c.line(x0, base - 5, x0 + width, base - 5, dark)
-    c.line(x0, base - 3, x0 + width, base - 3, cream)
-    for wx in range(x0 + 2, x0 + width - 1, 4):
-        c.fill_rect(wx, base - 3, wx, base - 1, INK)
-    c.fill_ellipse(x, base - 5, 2, 1, cream)
-    c.line(x, base - 6, x, base - 8, GOLD)
+    """Peshawar Museum: the gandhara treasury — victorian red-brick hall with
+    white stone dressings, arched windows, colonial cupola."""
+    brick = rgb(172, 88, 62)
+    dark = rgb(132, 64, 46)
+    white = rgb(238, 236, 228)
+    # victorian brick mass — white-dressed arched windows
+    c.fill_rect(x - 6, base - 5, x + 6, base, brick)
+    for px in range(x - 4, x + 5, 3):
+        c.fill_rect(px, base - 4, px + 1, base - 1, INK)
+        c.fill_ellipse(px, base - 4, 0, 0, INK)
+        c.line(px - 1, base - 4, px + 2, base - 4, white)
+    c.line(x - 6, base - 2, x + 6, base - 2, dark)
+    # white parapet line — colonial dressing
+    c.line(x - 6, base - 5, x + 6, base - 5, white)
+    # central cupola — small white dome on the roofline
+    c.fill_rect(x - 1, base - 7, x + 1, base - 5, white)
+    c.fill_ellipse(x, base - 7, 2, 1, white)
+    c.line(x, base - 9, x, base - 10, INK)
 
 
 def draw_islamia_college(c, x, base):
@@ -100,33 +104,48 @@ def draw_islamia_college(c, x, base):
 
 
 def draw_arbab_niaz(c, x, base):
-    """Arbab Niaz Stadium: the frontier cricket bowl — continuous ring,
-    sweeping cantilevered roof."""
-    white = rgb(228, 230, 232)
-    dark = rgb(182, 186, 192)
-    width = 26
+    """Arbab Niaz Stadium: peshawar's cricket ground — low ring around the
+    green, covered pavilion end, the khyber's dusty light towers."""
+    green = rgb(84, 140, 88)
+    concrete = rgb(200, 194, 184)
+    dark = rgb(156, 150, 142)
+    width = 24
     x0 = x - width // 2
-    c.fill_rect(x0 + 2, base - 5, x0 + width - 2, base, rgb(96, 102, 112))
-    c.fill_rect(x0 + 3, base - 4, x0 + width - 3, base, white)
-    c.line(x0 + 3, base - 2, x0 + width - 3, base - 2, dark)
-    c.fill_ellipse(x, base - 8, width // 2 - 1, 2, white)
-    c.line(x0 + 2, base - 8, x0 + width - 2, base - 8, dark)
+    # green outfield
+    c.fill_rect(x0 + 1, base - 1, x0 + width - 1, base, green)
+    # low dusty-concrete ring
+    c.fill_rect(x0 + 2, base - 4, x0 + width - 2, base - 1, concrete)
+    c.line(x0 + 2, base - 4, x0 + width - 2, base - 4, dark)
+    # covered pavilion — pitched slab at one end
+    c.fill_poly([(x0 + 3, base - 4), (x0 + 4, base - 8), (x0 + 10, base - 8), (x0 + 9, base - 4)], concrete)
+    c.line(x0 + 4, base - 8, x0 + 10, base - 8, dark)
+    # dusty light towers — tall lattice pair at the open end
+    for px in (x0 + width - 5, x0 + width - 2):
+        c.line(px, base - 4, px, base - 12, dark)
+        c.fill_rect(px - 1, base - 13, px + 1, base - 12, INK)
 
 
 def draw_cunningham_clock(c, x, base):
-    """Cunningham Clock Tower: the victorian timekeeper of the saddar —
-    stone shaft, four-dial crown, small pyramid cap."""
-    stone = rgb(212, 196, 170)
-    dark = rgb(170, 156, 132)
-    c.fill_rect(x - 2, base - 4, x + 2, base, stone)
-    c.fill_rect(x - 1, base - 10, x + 1, base - 4, stone)
-    c.line(x - 2, base - 4, x - 2, base, dark)
-    c.line(x - 1, base - 10, x - 1, base - 4, dark)
-    c.line(x + 1, base - 10, x + 1, base - 4, dark)
-    c.fill_circle(x, base - 9, 1, INK)
-    c.set(x, base - 9, stone)
-    c.fill_poly([(x - 2, base - 11), (x, base - 14), (x + 2, base - 11)], rgb(100, 104, 112))
-    c.line(x, base - 14, x, base - 16, GOLD)
+    """Cunningham Clock Tower: ghanta ghar of peshawar — white victorian
+    clock tower, four-faced dial stage, the cantonment's landmark."""
+    white = rgb(240, 238, 230)
+    dark = rgb(192, 188, 178)
+    grey = rgb(120, 124, 130)
+    # tower shaft — white victorian stages, slightly tapering
+    c.fill_poly([(x - 2, base), (x - 1, base - 9), (x + 1, base - 9), (x + 2, base)], white)
+    c.line(x - 2, base, x - 1, base - 9, dark)
+    c.line(x + 1, base - 9, x + 2, base, dark)
+    # string courses — victorian banding
+    c.line(x - 1, base - 4, x + 1, base - 4, dark)
+    c.line(x - 1, base - 6, x + 1, base - 6, dark)
+    # the four-faced dial stage — wider clock box
+    c.fill_rect(x - 2, base - 12, x + 2, base - 9, white)
+    c.line(x - 2, base - 12, x + 2, base - 12, dark)
+    c.fill_circle(x, base - 10, 1, grey)
+    # crenellated cap + small spire
+    c.fill_rect(x - 2, base - 13, x + 2, base - 12, dark)
+    c.fill_poly([(x - 1, base - 13), (x, base - 15), (x + 1, base - 13)], grey)
+
 
 
 LANDMARKS = [
